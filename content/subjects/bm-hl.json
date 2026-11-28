@@ -51,7 +51,7 @@
     { "id": "tqm", "region": "hl5", "name": "Total quality management", "short": "TQM", "hl": true },
     { "id": "defect-capacity", "region": "hl5", "name": "Defect rate and capacity utilisation", "short": "Defect & capacity", "hl": true },
     { "id": "cradle-to-cradle", "region": "hl5", "name": "Cradle-to-cradle design", "short": "Cradle-to-cradle", "hl": true },
-    { "id": "outsourcing", "region": "hl5", "name": "Outsourcing, offshoring and reshoring", "short": "Outsourcing", "hl": true },
+    { "id": "outsourcing", "region": "hl5", "name": "Outsourcing, offshoring and reshoring", "short": "Outsourcing" },
 
     { "id": "data-mining", "region": "mis", "name": "Data mining and data analytics", "short": "Data mining", "hl": true },
     { "id": "databases", "region": "mis", "name": "Databases", "short": "Databases", "hl": true },

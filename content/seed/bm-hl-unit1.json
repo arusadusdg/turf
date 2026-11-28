@@ -376,6 +376,29 @@
       "explain": "Using her hairdressing skills is another valid reason, but the case points mainly to wanting control.",
       "source": "October mock style"
     },
+    {
+      "id": "bm-entr-12",
+      "tile": "entrepreneurs",
+      "type": "short",
+      "prompt": "Explain one reason why an entrepreneur should write a business plan before starting up. [2]",
+      "answer": "A business plan sets out the idea, the target market, how the product will be made and sold, and financial forecasts. Banks and investors usually want to see one before they lend, so a convincing plan makes it much easier to raise the start-up finance the entrepreneur needs.",
+      "points": [
+        "Identifies a purpose of a business plan, e.g. to raise finance from banks or investors, to plan and reduce risk, or to set targets to measure progress against.",
+        "Explains the effect, e.g. lenders want evidence that the idea is viable, so a plan makes a loan more likely; or working through costs and demand early reduces the chance of failure."
+      ],
+      "marks": 2,
+      "explain": "The business plan is an IB toolkit tool for Unit 1. Its most common exam use is getting finance.",
+      "source": "1.1 revision notes; IB guide toolkit (business plan)"
+    },
+    {
+      "id": "bm-entr-13",
+      "tile": "entrepreneurs",
+      "type": "flash",
+      "prompt": "Name four sections you would expect in a business plan.",
+      "answer": "Any four of: the business idea and objectives, the market and target customers (market research), the marketing plan, operations (location, equipment, suppliers), the people who will run it, and financial forecasts (start-up costs, cash-flow forecast, expected profit).",
+      "explain": "A plan is only as good as its assumptions: a cash-flow forecast built on over-optimistic sales can mislead both the owner and the bank.",
+      "source": "1.1 revision notes; IB guide toolkit (business plan)"
+    },
 
     {
       "id": "bm-sect-01",
@@ -738,8 +761,8 @@
       "tile": "partnerships",
       "type": "flash",
       "prompt": "Define a partnership.",
-      "answer": "A business owned by usually 2 to 20 people who share ownership, decision-making and profits. An ordinary partnership is unincorporated.",
-      "explain": "Partners usually have unlimited liability. The maximum number of partners varies by country; 2 to 20 is the usual textbook figure.",
+      "answer": "A business owned by two or more people (partners) who share ownership, decision-making and profits. An ordinary partnership is unincorporated, so the partners usually have unlimited liability.",
+      "explain": "Exam trap: do not give '2 to 20 partners' as a feature. The legal limit differs between countries (your class notes use 2 to 20), so IB markschemes do not credit it.",
       "source": "BM_HL_1_2_and_1_4_Full_Notes"
     },
     {
@@ -858,14 +881,29 @@
       "explain": "Conflict is also a strong answer: partners with different views can slow decisions and damage the business.",
       "source": "BM_HL_1_2_and_1_4_Full_Notes"
     },
+    {
+      "id": "bm-part-11",
+      "tile": "partnerships",
+      "type": "mcq",
+      "prompt": "A question asks you to state two features of a partnership. Which answer would an IB examiner NOT credit?",
+      "options": [
+        "It is owned by between 2 and 20 partners",
+        "Partners usually have unlimited liability",
+        "Decisions are shared between the partners",
+        "Partners often agree rules in a deed"
+      ],
+      "answer": "It is owned by between 2 and 20 partners",
+      "explain": "The maximum number of partners differs between countries, so it is not a general feature. Also avoid saying profits or debts are split 50:50: a partnership can have more than two partners.",
+      "source": "2025 IB markscheme conventions; IB TSM glossary (partnership)"
+    },
 
     {
       "id": "bm-privco-01",
       "tile": "private-companies",
       "type": "flash",
       "prompt": "Define a privately held company (Ltd / GmbH).",
-      "answer": "An incorporated business whose shares can only be sold privately to people the owners invite, such as family and friends, and not on a stock exchange.",
-      "explain": "'Ltd' is used in the UK and 'GmbH' in Germany. Examples: Aldi, Mars, IKEA, Dyson, Bosch.",
+      "answer": "An incorporated business owned by shareholders who have limited liability. Its shares cannot be traded on a stock exchange: they are sold privately, usually only with the agreement of the existing shareholders (often family and friends).",
+      "explain": "'Ltd' is used in the UK and 'GmbH' in Germany. Examples: Aldi, Mars, IKEA, Dyson, Bosch. Private does not mean small.",
       "source": "BM_HL_1_2_and_1_4_Full_Notes"
     },
     {
@@ -1114,6 +1152,20 @@
       "explain": "Every point should use a detail from the case (share issue, Polish factory, 25,000 shareholders) to reach full marks.",
       "source": "October mock style"
     },
+    {
+      "id": "bm-pubco-12",
+      "tile": "public-companies",
+      "type": "short",
+      "prompt": "State two features of a publicly held company. [2]",
+      "answer": "Its shares are traded on a stock exchange, so anyone can buy them. It must publish audited financial statements.",
+      "points": [
+        "Shares can be bought and sold by the public on a stock exchange.",
+        "A second, different feature, e.g. must publish audited accounts, shareholders have limited liability, separate legal entity, many shareholders, risk of a hostile takeover."
+      ],
+      "marks": 2,
+      "explain": "'State' needs no explanation or application. Trap: 'it can raise a lot of money' on its own is not credited as a feature; say how (by selling shares to the public).",
+      "source": "IB TSM glossary (publicly held company); 2025 IB markscheme conventions"
+    },
 
     {
       "id": "bm-socent-01",
@@ -1137,9 +1189,9 @@
       "id": "bm-socent-03",
       "tile": "social-enterprises",
       "type": "flash",
-      "prompt": "Name the three types of cooperative, with an example of each.",
+      "prompt": "Name three types of cooperative, with an example of each.",
       "answer": "Consumer cooperative (The Co-op Group, UK), worker cooperative (Mondragon, Spain) and producer/agricultural cooperative (Amul, India).",
-      "explain": "Ask who the members are: customers, employees or producers such as farmers.",
+      "explain": "Ask who the members are: customers, employees or producers such as farmers. Other types exist too, e.g. retailer co-ops (REWE), housing co-ops and credit unions, so do not write that there are only three.",
       "source": "BM_HL_1_2_and_1_4_Full_Notes"
     },
     {
@@ -1245,6 +1297,15 @@
       "explain": "Motivated, loyal staff who believe in the mission is another strong benefit to use.",
       "source": "October mock style"
     },
+    {
+      "id": "bm-socent-12",
+      "tile": "social-enterprises",
+      "type": "flash",
+      "prompt": "What is a public sector social enterprise?",
+      "answer": "A government-owned or part-owned organisation that trades commercially and earns revenue or a surplus, but whose main purpose is a public service or social benefit rather than profit for owners.",
+      "explain": "Example from your notes: Hong Kong Disneyland, part-owned by the Hong Kong government to promote tourism and jobs. The other for-profit types in the syllabus are private sector social enterprises and cooperatives.",
+      "source": "IB guide 1.2; BM_HL_1_2_and_1_4_Full_Notes"
+    },
 
     {
       "id": "bm-ngo-01",
@@ -1269,7 +1330,7 @@
       "tile": "ngos",
       "type": "flash",
       "prompt": "How are NGOs usually funded?",
-      "answer": "Mainly through donations, fundraising, membership fees and grants, sometimes with some trading income such as charity shops.",
+      "answer": "Mainly through donations, fundraising, membership fees and grants (often including government grants, even though NGOs stay independent of government), sometimes with some trading income such as charity shops.",
       "explain": "Relying on donations makes income unpredictable, especially in a recession.",
       "source": "IB syllabus"
     },
@@ -1364,6 +1425,15 @@
       "marks": 2,
       "explain": "NGOs can also work with businesses, e.g. certifying sustainable products, which can improve a firm's image.",
       "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-ngo-11",
+      "tile": "ngos",
+      "type": "flash",
+      "prompt": "NGO vs charity: are they the same thing?",
+      "answer": "Not exactly. Both are non-profit. A charity has a purpose defined by law and is closely regulated; an NGO is any non-profit organisation that is independent of government. Many NGOs, such as Oxfam, are also registered charities in some countries.",
+      "explain": "The IB syllabus names NGOs as its non-profit social enterprise, so use the term NGO in exam answers.",
+      "source": "1.2 revision notes; IB guide 1.2"
     },
 
     {
@@ -1490,7 +1560,7 @@
       "type": "flash",
       "prompt": "What does SMART stand for?",
       "answer": "Specific, Measurable, Achievable, Realistic (or Relevant) and Time-bound.",
-      "explain": "If a target has no number or no deadline, it is not SMART.",
+      "explain": "Some notes use 'Agreed' for the A. If a target has no number or no deadline, it is not SMART.",
       "source": "IB syllabus"
     },
     {
@@ -1629,8 +1699,8 @@
       "tile": "ethics-csr",
       "type": "flash",
       "prompt": "Define corporate social responsibility (CSR).",
-      "answer": "A business's voluntary commitment to act ethically and consider the impact of its actions on society and the environment, beyond what the law requires.",
-      "explain": "Key words: voluntary, beyond the law, society and the environment.",
+      "answer": "The view that a business should act in ways that benefit society and its stakeholders, and accept responsibility for how its actions affect people, communities and the environment, voluntarily going beyond what the law requires.",
+      "explain": "Key ideas for the marks: society and stakeholders, accountability for the firm's impact, voluntary (beyond the law).",
       "source": "IB syllabus"
     },
     {
@@ -1760,7 +1830,7 @@
       "type": "flash",
       "prompt": "What is greenwashing?",
       "answer": "Making misleading claims that a business or product is more environmentally friendly than it really is, to improve its image.",
-      "explain": "Greenwashing can backfire badly if customers, the media or regulators expose it.",
+      "explain": "Greenwashing is not a term in the IB guide, but examiners accept it. It can backfire badly when customers, the media or regulators expose it, as Volkswagen found with its 2015 diesel emissions scandal.",
       "source": "IB syllabus"
     },
     {
@@ -1857,8 +1927,8 @@
       "tile": "stakeholder-types",
       "type": "flash",
       "prompt": "Define a stakeholder.",
-      "answer": "Any individual or group affected by, or with an interest in, the actions of a business.",
-      "explain": "Stakeholders can be internal (inside the business) or external (outside it).",
+      "answer": "An individual or group that affects, or is affected by, the actions and decisions of a business.",
+      "explain": "Use both directions ('affects or is affected by'). Stakeholders can be internal (inside the business) or external (outside it).",
       "source": "BM_HL_1_2_and_1_4_Full_Notes"
     },
     {
@@ -1867,7 +1937,7 @@
       "type": "flash",
       "prompt": "Name three internal stakeholders.",
       "answer": "Employees, managers (directors) and shareholders (owners).",
-      "explain": "Internal stakeholders are members of the organisation itself.",
+      "explain": "Internal stakeholders are members of the organisation itself. Some revision notes class shareholders as external, because most never work in the business, so employees or managers are the safest internal examples.",
       "source": "BM_HL_1_2_and_1_4_Full_Notes"
     },
     {
@@ -1970,6 +2040,15 @@
       "answer": "That the loan and interest are repaid in full and on time, so it wants the business to stay solvent with healthy cash flow.",
       "explain": "Lenders are external stakeholders; they can refuse further loans or demand repayment if the business looks risky.",
       "source": "IB syllabus"
+    },
+    {
+      "id": "bm-stake-12",
+      "tile": "stakeholder-types",
+      "type": "flash",
+      "prompt": "Are shareholders internal or external stakeholders?",
+      "answer": "Usually classed as internal, because they own the business; your class notes and most IB textbooks do this. Some sources class them as external, because most shareholders of a large company never work in it.",
+      "explain": "In the exam, avoid the risk: use employees or managers as your internal example, and customers, suppliers or the local community as your external example.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes; 1.4 revision notes"
     },
 
     {

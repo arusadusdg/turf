@@ -150,6 +150,35 @@
       "source": "Unit 1.5 Growth and Evolution"
     },
     {
+      "id": "bm-eos-13",
+      "tile": "economies-of-scale",
+      "type": "mcq",
+      "prompt": "Which definition of economies of scale would earn full marks?",
+      "options": [
+        "Costs fall as a business gets bigger",
+        "Average cost per unit falls as output increases",
+        "Total costs fall as a firm produces more units",
+        "A large firm earns more profit than a small one"
+      ],
+      "answer": "Average cost per unit falls as output increases",
+      "explain": "Markschemes want two ideas: output (scale) increases, and average or unit cost falls. 'Costs fall' is wrong, because total cost rises as output grows.",
+      "source": "IB TSM glossary (economy of scale); 2025 IB markscheme conventions"
+    },
+    {
+      "id": "bm-eos-14",
+      "tile": "economies-of-scale",
+      "type": "short",
+      "prompt": "State two types of internal economy of scale. [2]",
+      "answer": "Purchasing (bulk-buying) economies and financial economies.",
+      "points": [
+        "One named internal economy of scale, e.g. purchasing/bulk-buying, technical, managerial, marketing, financial or risk-bearing.",
+        "A second, different named internal economy of scale."
+      ],
+      "marks": 2,
+      "explain": "Give the names. An example on its own, such as 'a discount on flour', is not credited, and external economies (e.g. a skilled local workforce) do not count.",
+      "source": "IB guide 1.5; 2025 IB markscheme conventions"
+    },
+    {
       "id": "bm-dos-01",
       "tile": "diseconomies-of-scale",
       "type": "flash",
@@ -403,10 +432,10 @@
       "id": "bm-merge-01",
       "tile": "mergers-integration",
       "type": "flash",
-      "prompt": "Merger vs acquisition: what is the difference?",
-      "answer": "A merger is when two firms agree to combine into one new business. An acquisition (takeover) is when one company buys a controlling interest (more than 50% of the shares) in another.",
-      "explain": "A takeover is often hostile: the target's managers do not agree to it.",
-      "source": "IB syllabus"
+      "prompt": "Merger vs acquisition vs takeover: what is the difference?",
+      "answer": "A merger is when two firms agree to join together as one business. An acquisition is when one company buys a controlling interest (over 50% of the shares) in another, with the target's agreement. A takeover is an acquisition that is usually hostile: the target's board does not want it.",
+      "explain": "The IB glossary separates them: acquisition = agreed, takeover = usually hostile, e.g. Kraft and Cadbury (2010). Some notes call an agreed acquisition a 'friendly takeover'.",
+      "source": "IB TSM glossary (merger and acquisition, takeover); 1.5 revision notes"
     },
     {
       "id": "bm-merge-02",
@@ -440,8 +469,8 @@
       "tile": "mergers-integration",
       "type": "flash",
       "prompt": "Define conglomerate integration and give an example.",
-      "answer": "Joining with a firm in an unrelated industry, e.g. Amazon buying the supermarket chain Whole Foods.",
-      "explain": "Conglomerates spread risk across different markets, but managers may lack knowledge of the new industry.",
+      "answer": "Joining with a firm in an unrelated industry, e.g. Berkshire Hathaway (insurance and investments) buying Duracell (batteries) in 2016.",
+      "explain": "Conglomerates spread risk across markets, but managers may lack knowledge of the new industry. Your notes use Amazon + Whole Foods: that one is debatable (Amazon already sold groceries online), so justify the label if you use it.",
       "source": "Unit 1.5 Growth and Evolution"
     },
     {
@@ -544,11 +573,35 @@
       "source": "Unit 1.5 Growth and Evolution"
     },
     {
+      "id": "bm-merge-13",
+      "tile": "mergers-integration",
+      "type": "mcq",
+      "prompt": "Company A buys 60% of Company B's shares after B's board recommends A's offer to its shareholders. What is this best called?",
+      "options": [
+        "A merger of two equal firms",
+        "A hostile takeover of B",
+        "An acquisition (friendly takeover)",
+        "A joint venture with B"
+      ],
+      "answer": "An acquisition (friendly takeover)",
+      "explain": "A buys a controlling stake with the agreement of B's board, so it is an acquisition. If B's board had opposed it, it would be a hostile takeover. In a merger the two firms agree to combine into one business.",
+      "source": "IB TSM glossary (merger and acquisition, takeover)"
+    },
+    {
+      "id": "bm-merge-14",
+      "tile": "mergers-integration",
+      "type": "flash",
+      "prompt": "Your notes list Microsoft buying Activision Blizzard as conglomerate integration. Is that the best label?",
+      "answer": "Not really. Microsoft already makes and sells games through Xbox, so a game publisher is in a related industry. It is better described as vertical integration (a console and subscription platform buying a supplier of games), with some horizontal overlap. Keep 'conglomerate' for unrelated industries.",
+      "explain": "Test: are the products or supply chains connected? If yes, it is horizontal or vertical. Apple buying Beats (headphones, music streaming) is related to Apple's products too.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
       "id": "bm-fran-01",
       "tile": "franchising",
       "type": "flash",
       "prompt": "Define franchising.",
-      "answer": "An arrangement where a franchisor sells the right to use its brand name, products and business model to a franchisee, in return for an initial fee and ongoing royalties.",
+      "answer": "An arrangement where a franchisor sells franchisees the right to trade under its brand and use its products and business model, in return for an initial fee and ongoing royalties; franchisees must follow the franchisor's operating and quality standards.",
       "explain": "The franchisee owns and runs the outlet; the franchisor owns the brand.",
       "source": "Unit 1.5 Growth and Evolution"
     },
@@ -667,6 +720,15 @@
       "source": "Unit 1.5 Growth and Evolution"
     },
     {
+      "id": "bm-fran-11",
+      "tile": "franchising",
+      "type": "flash",
+      "prompt": "Is a franchise a legal form of business ownership, like a sole trader or a company?",
+      "answer": "No. Franchising is a method of external growth for the franchisor (and a way to start a business for the franchisee). The franchisee can be a sole trader, a partnership or a company; many franchisors require a private limited company.",
+      "explain": "So 'should we franchise?' is a growth decision, while 'sole trader or GmbH?' is a decision about legal form.",
+      "source": "1.5 revision notes; IB guide 1.5"
+    },
+    {
       "id": "bm-alliance-01",
       "tile": "alliances-jv",
       "type": "flash",
@@ -680,8 +742,8 @@
       "tile": "alliances-jv",
       "type": "flash",
       "prompt": "Define a strategic alliance.",
-      "answer": "An agreement, usually short term, between businesses to share resources and work towards a shared goal. No new company is formed, and it can be with a competitor.",
-      "explain": "The firms cooperate but stay fully independent.",
+      "answer": "An agreement between two or more businesses to cooperate and share resources for their mutual benefit, often for a specific project or goal. No new company is formed, and the partner can even be a competitor.",
+      "explain": "The firms cooperate but stay fully independent. Alliances can be short or long term (many end once the goal is met), so do not define them as 'always short term'.",
       "source": "Unit 1.5 Growth and Evolution"
     },
     {
@@ -1067,8 +1129,8 @@
       "tile": "lean-kaizen",
       "type": "flash",
       "prompt": "Define lean production.",
-      "answer": "An approach to operations that aims to minimise waste (of time, materials, space, energy and labour) while keeping or improving quality, so the business is more efficient.",
-      "explain": "Lean is about doing more with less: same or better output and quality, with less waste.",
+      "answer": "A systematic approach to production that aims to cut waste at every stage (materials, time, space, energy and human effort) while making the high-quality products customers want with as few resources as possible.",
+      "explain": "Lean is about doing more with less. The two features the syllabus names are less waste and greater efficiency.",
       "source": "IB syllabus"
     },
     {
@@ -1077,8 +1139,8 @@
       "type": "flash",
       "prompt": "What are the seven types of waste in lean production? (TIMWOOD)",
       "answer": "Transport, Inventory (excess stock), Motion, Waiting, Over-production, Over-processing and Defects.",
-      "explain": "Some texts add an eighth: unused employee talent.",
-      "source": "IB syllabus"
+      "explain": "Some texts add an eighth: unused employee talent. The list is not in the IB guide, but it is a strong way to explain 'less waste' with examples.",
+      "source": "5.3 revision notes (lean production)"
     },
     {
       "id": "bm-lean-03",
@@ -1196,6 +1258,36 @@
       "marks": 2,
       "explain": "Link the advantage to a result: lower costs or higher productivity.",
       "source": "IB syllabus"
+    },
+    {
+      "id": "bm-lean-12",
+      "tile": "lean-kaizen",
+      "type": "short",
+      "prompt": "State two features of continuous improvement (Kaizen). [2]",
+      "answer": "Improvements are small and ongoing rather than one-off big changes. Employees at all levels, including shop-floor workers, suggest and make the improvements.",
+      "points": [
+        "One feature, e.g. small, incremental, ongoing improvements to products or processes.",
+        "A second feature, e.g. involves employees at all levels, aims to remove waste, changes are planned and reviewed, links to TQM and zero defects."
+      ],
+      "marks": 2,
+      "explain": "'State' needs no explanation. Do not describe JIT here: JIT is the other lean method in the syllabus.",
+      "source": "IB guide 5.3; 5.3 revision notes"
+    },
+    {
+      "id": "bm-lean-13",
+      "tile": "lean-kaizen",
+      "type": "short",
+      "prompt": "Explain two impacts of introducing lean production on an organisation. [4]",
+      "answer": "First, costs: cutting waste such as excess stock, waiting time and defects means fewer resources are used per unit, so average cost falls and profit margins can rise. Second, employees: lean needs multi-skilled staff who work in teams and suggest improvements, which can raise motivation, but the culture change needs training and can cause stress or resistance if staff fear it is a way to cut jobs.",
+      "points": [
+        "Identifies an impact, e.g. lower costs or higher efficiency from less waste.",
+        "Explains it, e.g. fewer resources per unit, so average cost falls and margins rise.",
+        "Identifies a second impact, e.g. on employees, quality, suppliers or culture.",
+        "Explains it, e.g. teamwork and involvement raise motivation, but training costs and resistance in the short term."
+      ],
+      "marks": 4,
+      "explain": "The syllabus asks for the impact of lean production and TQM on an organisation (AO3), so be ready with both benefits and problems.",
+      "source": "IB guide 5.3; 5.3 revision notes"
     },
     {
       "id": "bm-jit-01",
@@ -1327,6 +1419,30 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bm-jit-12",
+      "tile": "jit",
+      "type": "mcq",
+      "prompt": "Compared with just-in-case, which cost is likely to RISE when a firm switches to JIT?",
+      "options": [
+        "Storage and warehouse costs",
+        "Ordering and delivery costs",
+        "Cost of stock going out of date",
+        "Insurance and security of stock"
+      ],
+      "answer": "Ordering and delivery costs",
+      "explain": "JIT means many small, frequent orders, so administration, transport and delivery costs rise and bulk discounts are lost. The other three are stockholding costs, which fall under JIT.",
+      "source": "5.3 and 5.6 revision notes (JIT vs JIC)"
+    },
+    {
+      "id": "bm-jit-13",
+      "tile": "jit",
+      "type": "flash",
+      "prompt": "Is JIT always better than just-in-case (JIC)?",
+      "answer": "No. JIC is the better choice when a stock-out would be very costly or dangerous, supply is unreliable or demand is hard to predict (e.g. vital medicines, seasonal peaks). JIT suits firms with reliable, nearby suppliers and steady demand.",
+      "explain": "Answers that only praise JIT lose balance marks. The choice depends on the managers' attitude to risk.",
+      "source": "IB guide 5.6 (JIT vs JIC); 5.6 revision notes"
+    },
+    {
       "id": "bm-qcqa-01",
       "tile": "quality-control-assurance",
       "type": "flash",
@@ -1445,12 +1561,50 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bm-qcqa-11",
+      "tile": "quality-control-assurance",
+      "type": "mcq",
+      "prompt": "Quality circles, benchmarking and TQM are all examples of which approach to quality?",
+      "options": [
+        "Quality control",
+        "Quality assurance",
+        "Just-in-case",
+        "Cradle-to-cradle"
+      ],
+      "answer": "Quality assurance",
+      "explain": "They build quality into the process and involve staff, so they are quality assurance methods. Quality control means inspecting output at the end and rejecting faulty items.",
+      "source": "5.3 revision notes (quality management)"
+    },
+    {
+      "id": "bm-qcqa-12",
+      "tile": "quality-control-assurance",
+      "type": "short",
+      "prompt": "Explain one reason why national or international quality standards (e.g. ISO 9001) are important for a business. [2]",
+      "answer": "Certification to a recognised standard shows customers that the business has effective quality systems, checked by an independent body. This builds trust and can win contracts, because some business customers and overseas markets only buy from certified suppliers.",
+      "points": [
+        "Identifies a reason, e.g. reassures customers, gives a competitive advantage, allows entry to new markets, or reduces legal risk.",
+        "Explains the effect, e.g. independent certification builds trust, so the firm wins contracts or access to markets that require certified suppliers."
+      ],
+      "marks": 2,
+      "explain": "You do not need details of particular standards: focus on what certification shows customers and what it lets the business do.",
+      "source": "IB guide 5.3; 5.3 revision notes"
+    },
+    {
+      "id": "bm-qcqa-13",
+      "tile": "quality-control-assurance",
+      "type": "flash",
+      "prompt": "A student defines quality assurance as 'checking products for faults'. Why would this get at most 1 mark?",
+      "answer": "It describes detection, which is quality control. The key idea of QA is prevention: systems and agreed standards build quality in at every stage of production, with workers checking their own work, so faults do not happen in the first place.",
+      "explain": "Detect = QC (end of the line, inspectors). Prevent = QA (every stage, everyone).",
+      "source": "5.3 revision notes (quality management)"
+    },
+    {
       "id": "bm-circle-01",
       "tile": "quality-circles-benchmarking",
       "type": "flash",
       "prompt": "Define a quality circle.",
-      "answer": "A small group of workers (often 5 to 10) from the same work area who meet regularly to identify, analyse and solve quality and production problems, then present their solutions to management.",
-      "explain": "Quality circles use shop-floor knowledge that managers often lack.",
+      "answer": "A small group of workers who do the same or similar work and meet regularly to identify, analyse and solve quality and production problems. Often led by a trained facilitator, they are encouraged to put their own solutions into practice.",
+      "explain": "Quality circles use shop-floor knowledge that managers often lack. Membership is usually voluntary.",
       "source": "IB syllabus"
     },
     {
@@ -1485,7 +1639,7 @@
       "tile": "quality-circles-benchmarking",
       "type": "flash",
       "prompt": "Why can quality circles improve motivation?",
-      "answer": "Workers are given responsibility and their ideas are recognised and acted on, which links to Herzberg's motivators and Mayo's human relations findings.",
+      "answer": "Workers are given responsibility and their ideas are recognised and acted on. This matches Herzberg's motivators (recognition, responsibility) and, at HL, Deci and Ryan's needs for competence and relatedness.",
       "explain": "If managers ignore the circle's ideas, the effect can reverse and motivation falls.",
       "source": "IB syllabus"
     },
@@ -1580,11 +1734,20 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bm-circle-12",
+      "tile": "quality-circles-benchmarking",
+      "type": "flash",
+      "prompt": "Internal vs external benchmarking?",
+      "answer": "Internal benchmarking compares performance between parts of the same organisation, e.g. two factories or departments. External benchmarking compares the business with industry leaders or rivals, sometimes in other countries (international benchmarking).",
+      "explain": "Either kind can be process benchmarking (how things are done) or performance benchmarking (results such as defect rates).",
+      "source": "5.3 revision notes (benchmarking)"
+    },
+    {
       "id": "bm-tqm-01",
       "tile": "tqm",
       "type": "flash",
       "prompt": "Define total quality management (TQM).",
-      "answer": "An organisation-wide approach where every employee, in every department and at every stage, is responsible for quality, aiming for zero defects and full customer satisfaction through continuous improvement.",
+      "answer": "A management philosophy in which every employee, in every department and at every stage, is committed to improving quality (of processes, products, services and the organisation's culture), aiming for zero defects and full customer satisfaction.",
       "explain": "TQM is a culture, not a single inspection method.",
       "source": "IB syllabus"
     },
@@ -1700,12 +1863,27 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bm-tqm-11",
+      "tile": "tqm",
+      "type": "mcq",
+      "prompt": "Which statement shows a misunderstanding of TQM?",
+      "options": [
+        "Every department, including sales and finance, is responsible for quality",
+        "Quality is judged from the customer's point of view",
+        "A quality team inspects all output so other staff can focus on speed",
+        "Improvement is continuous rather than a one-off project"
+      ],
+      "answer": "A quality team inspects all output so other staff can focus on speed",
+      "explain": "That describes traditional quality control. In TQM quality is everyone's job in every function, not only a specialist inspection team's.",
+      "source": "IB TSM glossary (total quality management); 5.3 revision notes"
+    },
+    {
       "id": "bm-defect-01",
       "tile": "defect-capacity",
       "type": "flash",
       "prompt": "What is the formula for capacity utilisation?",
       "answer": "Capacity utilisation = (actual output ÷ productive capacity) × 100. It shows the percentage of the maximum possible output that is being used.",
-      "explain": "Productive capacity is the maximum output a firm can produce with its current resources.",
+      "explain": "Productive capacity is the maximum output a firm can produce with its current resources. This formula is on the IB formulae sheet (HL).",
       "source": "IB syllabus"
     },
     {
@@ -1713,8 +1891,8 @@
       "tile": "defect-capacity",
       "type": "flash",
       "prompt": "What is the formula for defect rate?",
-      "answer": "Defect rate = (number of defective units ÷ total units produced) × 100. A lower defect rate means better quality.",
-      "explain": "Some texts write number of defects ÷ total output × 100; it is the same idea.",
+      "answer": "Defect rate = (number of defective units ÷ total units produced) × 100. If only a sample is checked, divide by the number of units tested instead. A lower defect rate means better quality.",
+      "explain": "This formula is not on the IB formulae sheet, so learn it. Divide by total output (or the number tested), never by the number of good units.",
       "source": "IB syllabus"
     },
     {
@@ -1855,6 +2033,62 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bm-defect-14",
+      "tile": "defect-capacity",
+      "type": "calc",
+      "prompt": "A factory made 14,000 phone chargers last month. Inspectors tested a sample of 400, and 10 of the sample were defective.\nCalculate the defect rate.",
+      "answer": "2.5",
+      "unit": "%",
+      "tolerance": 0.05,
+      "marks": 2,
+      "explain": "Only the sample was tested, so divide by the number tested: 10 ÷ 400 × 100 = 2.5%. Trap: 10 ÷ 14,000 × 100 = 0.07% wrongly assumes every untested charger was fine.",
+      "source": "5.6 revision notes (defect rate); 2025 IB markscheme conventions"
+    },
+    {
+      "id": "bm-defect-15",
+      "tile": "defect-capacity",
+      "type": "flash",
+      "prompt": "Which of these operations formulas are on the IB formulae sheet, and which must you learn?",
+      "answer": "On the sheet (HL): capacity utilisation rate = actual output ÷ productive capacity × 100, and productivity rate = total output ÷ total input × 100. Not on the sheet: defect rate = defective units ÷ total output (or number tested) × 100, and labour productivity = output ÷ number of workers.",
+      "explain": "A school test may not give you the formulae sheet, so learn all four anyway.",
+      "source": "IB guide formulae sheet"
+    },
+    {
+      "id": "bm-defect-16",
+      "tile": "defect-capacity",
+      "type": "short",
+      "prompt": "State two disadvantages of operating at a high capacity utilisation rate. [2]",
+      "answer": "There is no spare capacity to accept new or urgent orders. Machines get little downtime for maintenance, so breakdowns are more likely.",
+      "points": [
+        "One disadvantage, e.g. cannot take on extra orders, little time for maintenance so more breakdowns, pressure and stress on staff, quality falls, longer lead times.",
+        "A second, different disadvantage."
+      ],
+      "marks": 2,
+      "explain": "'State' needs no explanation. 'It is expensive' is wrong: high capacity utilisation usually lowers average cost.",
+      "source": "5.6 revision notes; 2025 IB markscheme conventions"
+    },
+    {
+      "id": "bm-defect-17",
+      "tile": "defect-capacity",
+      "type": "calc",
+      "prompt": "A bakery produced 7,200 loaves last week at a capacity utilisation rate of 80%.\nCalculate its productive capacity per week.",
+      "answer": "9000",
+      "unit": "loaves",
+      "tolerance": 0.5,
+      "marks": 2,
+      "explain": "Rearrange the formula: productive capacity = actual output ÷ (capacity utilisation ÷ 100) = 7,200 ÷ 0.8 = 9,000 loaves. Trap: 7,200 × 0.8 = 5,760 is wrong.",
+      "source": "IB guide formulae sheet; 5.6 revision notes"
+    },
+    {
+      "id": "bm-defect-18",
+      "tile": "defect-capacity",
+      "type": "flash",
+      "prompt": "How is a 2-mark 'Calculate (show all your working)' question usually marked?",
+      "answer": "[1] for correct working (the formula with the right numbers) and [1] for the correct answer with its unit or % sign. If you make a slip early on, later steps can still earn credit under the own-figure rule.",
+      "explain": "Round sensibly to 2 decimal places: 16.67%, 16.7% or 17% would be accepted, but rounding down to 16% would not. Always write the % sign.",
+      "source": "2025 IB markscheme conventions"
+    },
+    {
       "id": "bm-c2c-01",
       "tile": "cradle-to-cradle",
       "type": "flash",
@@ -1975,12 +2209,44 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bm-c2c-11",
+      "tile": "cradle-to-cradle",
+      "type": "short",
+      "prompt": "State two features of cradle-to-cradle design and manufacturing. [2]",
+      "answer": "Products are designed so that their materials can be reused or recycled again and again without losing quality. Production is powered by renewable energy.",
+      "points": [
+        "One feature, e.g. the waste from one product becomes the input for another, materials circulate endlessly, safe materials that can return to nature, design for disassembly, renewable energy, careful water use, fair treatment of workers.",
+        "A second, different feature."
+      ],
+      "marks": 2,
+      "explain": "'State' needs no description. A drawback such as 'higher costs' is not a feature.",
+      "source": "IB guide 5.3; 5.3 revision notes"
+    },
+    {
+      "id": "bm-c2c-12",
+      "tile": "cradle-to-cradle",
+      "type": "flash",
+      "prompt": "Besides reusable materials, name three other principles of cradle-to-cradle manufacturing.",
+      "answer": "Any three of: design for disassembly (parts separate easily for reuse), using renewable energy, careful and clean use of water (water stewardship), fair treatment of workers and communities (social fairness), and continuous improvement towards more sustainable products.",
+      "explain": "Examples from the notes: Unilever's renewable electricity and Levi's Water<Less jeans.",
+      "source": "5.3 revision notes (cradle to cradle)"
+    },
+    {
+      "id": "bm-c2c-13",
+      "tile": "cradle-to-cradle",
+      "type": "flash",
+      "prompt": "Why might 'it costs more' earn no marks as a disadvantage of cradle-to-cradle design?",
+      "answer": "It is too vague. Say which cost and why, e.g. research and redesign so every material can be safely recovered, or setting up take-back and recycling systems, which raise costs before any savings arrive.",
+      "explain": "Markschemes credit a cost only when it is linked to what C2C actually requires (R&D, redesign, reuse of materials).",
+      "source": "2025 IB markscheme conventions"
+    },
+    {
       "id": "bm-outsrc-01",
       "tile": "outsourcing",
       "type": "flash",
       "prompt": "Define outsourcing (subcontracting).",
       "answer": "Transferring a business activity that was done in-house to an external firm that specialises in it, e.g. hiring an outside company to run IT support or payroll.",
-      "explain": "Outsourcing is about who does the work, not where. It can be in the same country.",
+      "explain": "Outsourcing is about who does the work, not where; it can be in the same country. Outsourcing, offshoring, insourcing and reshoring are 5.4 content for SL and HL.",
       "source": "IB syllabus"
     },
     {
@@ -2101,12 +2367,41 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bm-outsrc-11",
+      "tile": "outsourcing",
+      "type": "short",
+      "prompt": "Define the term outsourcing. [2]",
+      "answer": "Outsourcing (subcontracting) is when a business has a function it used to perform internally carried out by an external person or organisation instead, usually to cut costs or to focus on its core activities.",
+      "points": [
+        "An internal function or activity is performed by an external organisation (another business or person).",
+        "Further detail, e.g. done to cut costs, gain specialist skills or focus on core activities; the outside firm can be in the same country or abroad."
+      ],
+      "marks": 2,
+      "explain": "Definitions need no application, and an example on its own is not credited. Do not define offshoring by mistake.",
+      "source": "IB TSM glossary (outsourcing/subcontracting); 2025 IB markscheme conventions"
+    },
+    {
+      "id": "bm-outsrc-12",
+      "tile": "outsourcing",
+      "type": "mcq",
+      "prompt": "A German bank pays a company in India to run its customer call centre. What is this?",
+      "options": [
+        "Outsourcing only, because another firm does the work",
+        "Offshoring only, because the work moves abroad",
+        "Both outsourcing and offshoring",
+        "Insourcing, because the bank keeps its customers"
+      ],
+      "answer": "Both outsourcing and offshoring",
+      "explain": "Who does the work changed (outsourcing) and where it is done changed (offshoring). Moving the work to the bank's own office in India would be offshoring only.",
+      "source": "IB TSM glossary (outsourcing, offshoring)"
+    },
+    {
       "id": "bm-dmine-01",
       "tile": "data-mining",
       "type": "flash",
       "prompt": "Define data analytics.",
-      "answer": "The process of collecting, organising and analysing data to find trends and draw conclusions that help managers make better decisions.",
-      "explain": "Data analytics turns raw data into information for decision-making.",
+      "answer": "Examining primary or secondary data, using tools such as statistics, charts (visualisation) and data mining, to answer business questions and help managers make better decisions.",
+      "explain": "Data analytics is the umbrella term; data mining is one technique inside it. Today most of the data is captured and analysed by computer.",
       "source": "IB syllabus"
     },
     {
@@ -2114,8 +2409,8 @@
       "tile": "data-mining",
       "type": "flash",
       "prompt": "Define data mining.",
-      "answer": "Using software to search very large data sets (big data) to discover hidden patterns, correlations and anomalies that can be used to predict behaviour.",
-      "explain": "The key word is 'discover': data mining finds patterns nobody was looking for.",
+      "answer": "Using software to search very large data sets (big data) for trends, patterns and correlations, and using what it finds to predict future behaviour, e.g. what customers will buy next.",
+      "explain": "Data mining is mainly predictive: it finds patterns nobody was specifically looking for and uses them to forecast.",
       "source": "IB syllabus"
     },
     {
@@ -2219,6 +2514,20 @@
       "marks": 2,
       "explain": "Identify the risk, then the cost to the business.",
       "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dmine-11",
+      "tile": "data-mining",
+      "type": "short",
+      "prompt": "State two benefits for a business of a customer loyalty programme. [2]",
+      "answer": "It encourages repeat purchases, which raises sales revenue. It collects data on what customers buy, which can be mined to target offers.",
+      "points": [
+        "One benefit to the business, e.g. encourages repeat buying and retention, collects customer data for targeted marketing, encourages customers to spend more, wins customers from rivals without a scheme.",
+        "A second, different benefit to the business."
+      ],
+      "marks": 2,
+      "explain": "Trap: 'it increases customer loyalty' just repeats the question and is not credited, and benefits to the customer (free gifts, discounts) do not count as benefits to the business.",
+      "source": "IB guide 5.9 (customer loyalty programmes); 2025 IB markscheme conventions"
     },
     {
       "id": "bm-dbase-01",
@@ -2341,11 +2650,25 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bm-dbase-11",
+      "tile": "databases",
+      "type": "short",
+      "prompt": "State two features of a database. [2]",
+      "answer": "It stores large amounts of data in an organised way, so records can be searched, sorted and updated quickly. Several authorised users can use it at the same time, with passwords controlling access.",
+      "points": [
+        "One feature, e.g. organised storage and quick retrieval, easy updating, less repetition of data, password-protected, used by many people at once.",
+        "A second, different feature."
+      ],
+      "marks": 2,
+      "explain": "Features describe what a database is or does. 'State' needs no example from a case.",
+      "source": "IB TSM glossary (database); 2025 IB markscheme conventions"
+    },
+    {
       "id": "bm-cyber-01",
       "tile": "cybersecurity",
       "type": "flash",
       "prompt": "Define cybersecurity.",
-      "answer": "The technologies, processes and practices used to protect an organisation's networks, devices, software and data from attack, damage or unauthorised access.",
+      "answer": "The process of defending an organisation's networks, computers, devices and data against any kind of malicious attack (cyberattack), e.g. with firewalls, encryption, access controls and staff training.",
       "explain": "Cybersecurity is the defence; cybercrime is the threat.",
       "source": "IB syllabus"
     },
@@ -2354,8 +2677,8 @@
       "tile": "cybersecurity",
       "type": "flash",
       "prompt": "Define cybercrime.",
-      "answer": "Criminal activity carried out using computers or the internet, e.g. hacking, phishing, ransomware, identity theft and data theft.",
-      "explain": "Businesses are targets because they hold valuable data and money.",
+      "answer": "A deliberate, malicious attack on an organisation's networks, computers or other electronic systems and devices, e.g. hacking, phishing, ransomware or data theft.",
+      "explain": "Key word for the definition: intentional (deliberate). Businesses are targets because they hold valuable data and money.",
       "source": "IB syllabus"
     },
     {
@@ -2514,10 +2837,10 @@
         "Herzberg's two-factor theory",
         "Taylor's scientific management",
         "Maslow's hierarchy of needs",
-        "Pink's autonomy, mastery and purpose"
+        "Deci and Ryan's self-determination theory"
       ],
       "answer": "Taylor's scientific management",
-      "explain": "Digital Taylorism uses technology to do what Taylor did with a stopwatch: standardise tasks and measure output.",
+      "explain": "Digital Taylorism uses technology to do what Taylor did with a stopwatch: standardise tasks and measure output. Deci and Ryan (HL) help explain why it can demotivate.",
       "source": "IB syllabus"
     },
     {
@@ -2547,7 +2870,7 @@
         "Fewer performance targets to meet"
       ],
       "answer": "Stress and lower motivation from losing autonomy",
-      "explain": "Constant monitoring and rigid targets remove autonomy (Pink) and responsibility (a Herzberg motivator).",
+      "explain": "Constant monitoring and rigid targets remove autonomy (Deci and Ryan's self-determination theory, HL) and responsibility (a Herzberg motivator).",
       "source": "IB syllabus"
     },
     {
@@ -2596,12 +2919,27 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bm-dtay-11",
+      "tile": "digital-taylorism",
+      "type": "mcq",
+      "prompt": "Which motivation theory best explains why constant digital monitoring can demotivate staff?",
+      "options": [
+        "Deci and Ryan: it removes autonomy",
+        "Maslow: it meets physiological needs",
+        "Taylor: workers want piece-rate pay",
+        "Herzberg: it improves hygiene factors"
+      ],
+      "answer": "Deci and Ryan: it removes autonomy",
+      "explain": "Self-determination theory says people are motivated by autonomy, competence and relatedness. Software that sets every task and times every action leaves workers very little autonomy.",
+      "source": "IB guide 2.4 and 5.9"
+    },
+    {
       "id": "bm-vr-01",
       "tile": "virtual-reality",
       "type": "flash",
       "prompt": "Define virtual reality (VR).",
       "answer": "A computer-generated, three-dimensional environment that a user can explore and interact with as if it were real, usually through a headset and hand controllers.",
-      "explain": "VR is listed in the IB syllabus as one of the critical infrastructures in management information systems.",
+      "explain": "VR is its own point in the 5.9 syllabus (HL). Do not call it a 'critical infrastructure': that term covers artificial neural networks, data centres and cloud computing.",
       "source": "IB syllabus"
     },
     {
@@ -2628,7 +2966,7 @@
       "type": "flash",
       "prompt": "Define the Internet of Things (IoT).",
       "answer": "A network of physical objects, such as machines, vehicles and devices, fitted with sensors and software that connect to the internet and share data with each other.",
-      "explain": "IoT is another critical infrastructure in the IB syllabus.",
+      "explain": "The IoT is a separate 5.9 syllabus point (HL), not one of the critical infrastructures (neural networks, data centres, cloud computing).",
       "source": "IB syllabus"
     },
     {
