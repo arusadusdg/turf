@@ -1,0 +1,2680 @@
+{
+ "subject": "maths-aa-sl",
+ "cards": [
+  {
+   "id": "maths-num-01",
+   "tile": "number-toolkit",
+   "type": "flash",
+   "prompt": "What conditions must a and k satisfy for a number to be in standard form a × 10^k?",
+   "answer": "1 ≤ a < 10 and k is an integer. Large numbers have k > 0; numbers between 0 and 1 have k < 0.",
+   "explain": "So 45 × 10^4 and 0.45 × 10^6 are not in standard form: both should be written 4.5 × 10^5.",
+   "source": "IB guide SL 1.1"
+  },
+  {
+   "id": "maths-num-02",
+   "tile": "number-toolkit",
+   "type": "mcq",
+   "prompt": "Which is 0.000 307 written in standard form?",
+   "options": [
+    "3.07 × 10^-4",
+    "3.07 × 10^4",
+    "30.7 × 10^-5",
+    "3.07 × 10^-3"
+   ],
+   "answer": "3.07 × 10^-4",
+   "explain": "The decimal point moves 4 places to the right to make 3.07, so k = -4. 30.7 × 10^-5 has the right value, but a is not between 1 and 10.",
+   "source": "Revision notes 1.1"
+  },
+  {
+   "id": "maths-num-03",
+   "tile": "number-toolkit",
+   "type": "mcq",
+   "prompt": "Your GDC shows 6.4E-7. How must you write this as a final answer in an IB exam?",
+   "options": [
+    "6.4 × 10^-7",
+    "6.4E-7",
+    "6.4^-7",
+    "6.4 × e^-7"
+   ],
+   "answer": "6.4 × 10^-7",
+   "explain": "Calculator notation such as 6.4E-7 is not accepted for a final answer. Rewrite it as a × 10^k.",
+   "source": "IB guide SL 1.1"
+  },
+  {
+   "id": "maths-num-04",
+   "tile": "number-toolkit",
+   "type": "calc",
+   "prompt": "Calculate (4.5 × 10^6) × (8 × 10^-2) without a calculator.\nWrite the result as a × 10^k with 1 ≤ a < 10, and give the value of a (exact).",
+   "answer": "3.6",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "4.5 × 8 = 36 and 10^6 × 10^-2 = 10^4, so the product is 36 × 10^4 = 3.6 × 10^5. a = 3.6.",
+   "source": "Revision notes 1.1"
+  },
+  {
+   "id": "maths-num-05",
+   "tile": "number-toolkit",
+   "type": "calc",
+   "prompt": "Calculate (9 × 10^5) ÷ (1.2 × 10^-3) without a calculator.\nWrite the result as a × 10^k with 1 ≤ a < 10, and give the value of k (exact).",
+   "answer": "8",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "9 ÷ 1.2 = 7.5 and 10^5 ÷ 10^-3 = 10^(5 - (-3)) = 10^8, so the answer is 7.5 × 10^8 and k = 8.",
+   "source": "Revision notes 1.1"
+  },
+  {
+   "id": "maths-num-06",
+   "tile": "number-toolkit",
+   "type": "calc",
+   "prompt": "Without a calculator, write (7.2 × 10^5) + (4.6 × 10^4) as a × 10^k with 1 ≤ a < 10.\nGive the value of a (exact).",
+   "answer": "7.66",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Match the powers of 10 first: 4.6 × 10^4 = 0.46 × 10^5. Then 7.2 + 0.46 = 7.66, so the sum is 7.66 × 10^5.",
+   "source": "Revision notes 1.1"
+  },
+  {
+   "id": "maths-num-07",
+   "tile": "number-toolkit",
+   "type": "calc",
+   "prompt": "Evaluate 27^(2/3) without a calculator (exact).",
+   "answer": "9",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "The denominator 3 means cube root: 27^(1/3) = 3. Then square: 3^2 = 9. Taking the root first keeps the numbers small.",
+   "source": "IB guide SL 1.7"
+  },
+  {
+   "id": "maths-num-08",
+   "tile": "number-toolkit",
+   "type": "calc",
+   "prompt": "Evaluate (16/81)^(-3/4) without a calculator. Give your answer as an exact decimal.",
+   "answer": "3.375",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "A negative exponent flips the fraction: (81/16)^(3/4). Fourth root: 3/2. Cube: 27/8 = 3.375.",
+   "source": "IB guide SL 1.7"
+  },
+  {
+   "id": "maths-num-09",
+   "tile": "number-toolkit",
+   "type": "flash",
+   "prompt": "Unless a question says otherwise, how must final numerical answers be given in IB Maths AA?",
+   "answer": "Exactly, or correct to three significant figures. Keep full calculator accuracy in the working and round only the final answer.",
+   "explain": "Rounding intermediate values can make the final answer wrong to 3 s.f. and cost the last A1 mark.",
+   "source": "TSM 2023 (accuracy) and M25 Paper 1 instructions"
+  },
+  {
+   "id": "maths-num-10",
+   "tile": "number-toolkit",
+   "type": "mcq",
+   "prompt": "Which expression is equal to 3x^-2?",
+   "options": [
+    "3/x^2",
+    "1/(3x^2)",
+    "9/x^2",
+    "-3x^2"
+   ],
+   "answer": "3/x^2",
+   "explain": "The power -2 applies only to x, not to the 3: 3x^-2 = 3 × 1/x^2. 1/(3x^2) would be (3x^2)^-1.",
+   "source": "IB guide SL 1.5"
+  },
+  {
+   "id": "maths-num-11",
+   "tile": "number-toolkit",
+   "type": "short",
+   "prompt": "Show that (8x^6 y^-3)^(2/3) × (2x^2 y) simplifies to 8x^6 y^-1. [3]",
+   "answer": "(8x^6 y^-3)^(2/3) = 8^(2/3) × x^(6 × 2/3) × y^(-3 × 2/3) = 4x^4 y^-2. Then 4x^4 y^-2 × 2x^2 y = 8x^(4+2) y^(-2+1) = 8x^6 y^-1.",
+   "points": [
+    "M1: applies the power 2/3 to every factor in the bracket, e.g. 8^(2/3) × (x^6)^(2/3) × (y^-3)^(2/3)",
+    "A1: 4x^4 y^-2",
+    "A1: multiplies by 2x^2 y, adding the powers: 8x^(4+2) y^(-2+1), giving 8x^6 y^-1 (AG)"
+   ],
+   "marks": 3,
+   "explain": "The common slip is forgetting to apply the power to the 8: 8^(2/3) = (cube root of 8)^2 = 4.",
+   "source": "Revision notes 1.1"
+  },
+  {
+   "id": "maths-num-12",
+   "tile": "number-toolkit",
+   "type": "flash",
+   "prompt": "Round 0.040 96 to 3 significant figures.",
+   "answer": "0.0410. The zeros before the 4 are not significant. The 4th figure (6) rounds the 9 up, which carries: 0.0409|6 becomes 0.0410. Write the final 0 to show 3 s.f.",
+   "explain": "Writing 0.041 is numerically the same but only shows 2 significant figures.",
+   "source": "IB guide prior learning (rounding)"
+  },
+  {
+   "id": "maths-log-01",
+   "tile": "logarithms",
+   "type": "flash",
+   "prompt": "What does log_a(b) = x mean?",
+   "answer": "a^x = b: x is the power you raise a to in order to get b (with a > 0, a ≠ 1 and b > 0).",
+   "explain": "Example: log_5(125) = 3 because 5^3 = 125. ln x means log_e(x) and log x means log_10(x).",
+   "source": "Revision notes 1.2"
+  },
+  {
+   "id": "maths-log-02",
+   "tile": "logarithms",
+   "type": "flash",
+   "prompt": "State the three laws of logarithms (a, x, y > 0).",
+   "answer": "log_a(xy) = log_a x + log_a y; log_a(x/y) = log_a x - log_a y; log_a(x^m) = m log_a x.",
+   "explain": "They are in the formula booklet. There is no law for log_a(x + y).",
+   "source": "IB guide SL 1.7"
+  },
+  {
+   "id": "maths-log-03",
+   "tile": "logarithms",
+   "type": "calc",
+   "prompt": "Find the exact value of log_2(32) + log_3(1/9).",
+   "answer": "3",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "log_2(32) = 5 because 2^5 = 32, and log_3(1/9) = -2 because 3^-2 = 1/9. So 5 + (-2) = 3.",
+   "source": "Revision notes 1.2"
+  },
+  {
+   "id": "maths-log-04",
+   "tile": "logarithms",
+   "type": "calc",
+   "prompt": "Without a calculator, find the exact value of log_4(32). Give your answer as a decimal.",
+   "answer": "2.5",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Change to base 2: log_4(32) = log_2(32) / log_2(4) = 5/2 = 2.5. Check: 4^2.5 = (sqrt 4)^5 = 2^5 = 32.",
+   "source": "IB guide SL 1.7 (change of base)"
+  },
+  {
+   "id": "maths-log-05",
+   "tile": "logarithms",
+   "type": "mcq",
+   "prompt": "Which expression is equal to 2 ln 6 - ln 4?",
+   "options": [
+    "ln 9",
+    "ln 8",
+    "ln 3",
+    "ln 32"
+   ],
+   "answer": "ln 9",
+   "explain": "Power law first: 2 ln 6 = ln 36. Then the quotient law: ln(36/4) = ln 9. ln 8 comes from wrongly treating ln like ordinary numbers (2 × 6 - 4).",
+   "source": "M25 Paper 1 style"
+  },
+  {
+   "id": "maths-log-06",
+   "tile": "logarithms",
+   "type": "mcq",
+   "prompt": "Which statement is true for all x, y > 0?",
+   "options": [
+    "log(x/y) = log x - log y",
+    "log(x + y) = log x + log y",
+    "log(xy) = log x × log y",
+    "log(x^2) = (log x)^2"
+   ],
+   "answer": "log(x/y) = log x - log y",
+   "explain": "The others are common errors: logs turn multiplication into addition, not addition into addition, and log(x^2) = 2 log x.",
+   "source": "Revision notes 1.2"
+  },
+  {
+   "id": "maths-log-07",
+   "tile": "logarithms",
+   "type": "calc",
+   "prompt": "Use technology to evaluate log_3(50). Give your answer correct to 3 s.f.",
+   "answer": "3.56",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0.005,
+   "explain": "log_3(50) = ln 50 / ln 3 = 3.5608... ≈ 3.56. Check: 3^3.56 is about 50.",
+   "source": "IB guide SL 1.5"
+  },
+  {
+   "id": "maths-log-08",
+   "tile": "logarithms",
+   "type": "calc",
+   "prompt": "Given that log_5 x = 3 and log_5 y = 2, find the exact value of log_5(x^2 / y).",
+   "answer": "4",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "log_5(x^2/y) = 2 log_5 x - log_5 y = 2(3) - 2 = 4.",
+   "source": "IB guide SL 1.7"
+  },
+  {
+   "id": "maths-log-09",
+   "tile": "logarithms",
+   "type": "flash",
+   "prompt": "Write the change of base formula, and use it to write log_4 7 in terms of natural logarithms.",
+   "answer": "log_a x = log_b x / log_b a, so log_4 7 = ln 7 / ln 4.",
+   "explain": "Any base b works; on a non-calculator paper choose b so that both logs are easy (often base 2 or 3).",
+   "source": "IB guide SL 1.7"
+  },
+  {
+   "id": "maths-log-10",
+   "tile": "logarithms",
+   "type": "short",
+   "prompt": "Write 3 ln 2 + ln 5 - (1/2) ln 16 in the form ln k, where k is an integer. [3]",
+   "answer": "3 ln 2 = ln 8 and (1/2) ln 16 = ln 16^(1/2) = ln 4. So the expression is ln 8 + ln 5 - ln 4 = ln(8 × 5 / 4) = ln 10, k = 10.",
+   "points": [
+    "A1: uses the power law correctly at least once: 3 ln 2 = ln 8 or (1/2) ln 16 = ln 4",
+    "M1: uses the product and quotient laws to combine into one logarithm, e.g. ln(8 × 5 / 4)",
+    "A1: ln 10 (k = 10)"
+   ],
+   "marks": 3,
+   "explain": "Deal with the coefficients first (power law), then combine. ln 8 + ln 5 is ln 40, not ln 13.",
+   "source": "M25 Paper 1 style"
+  },
+  {
+   "id": "maths-log-11",
+   "tile": "logarithms",
+   "type": "short",
+   "prompt": "Given that log_3 x = a, write (i) log_3(9x^2) and (ii) log_9 x in terms of a. [4]",
+   "answer": "(i) log_3(9x^2) = log_3 9 + log_3 x^2 = 2 + 2a. (ii) log_9 x = log_3 x / log_3 9 = a/2.",
+   "points": [
+    "M1: uses the product law: log_3 9 + log_3 x^2",
+    "A1: 2 + 2a",
+    "M1: changes base to 3: log_3 x / log_3 9",
+    "A1: a/2"
+   ],
+   "marks": 4,
+   "explain": "log_3 9 = 2 because 3^2 = 9. Changing base keeps everything in terms of log_3 x = a.",
+   "source": "IB guide SL 1.7"
+  },
+  {
+   "id": "maths-log-12",
+   "tile": "logarithms",
+   "type": "mcq",
+   "prompt": "What is the exact value of e^(2 ln 3)?",
+   "options": [
+    "9",
+    "6",
+    "e^6",
+    "3e^2"
+   ],
+   "answer": "9",
+   "explain": "2 ln 3 = ln 9, and e^(ln 9) = 9 because e^x and ln x are inverses. 6 comes from multiplying 2 × 3.",
+   "source": "Revision notes 1.2"
+  },
+  {
+   "id": "maths-exq-01",
+   "tile": "exp-equations",
+   "type": "flash",
+   "prompt": "How do you solve an equation like 5^x = 18, where the unknown is in the power?",
+   "answer": "Take logarithms of both sides and use the power law: x ln 5 = ln 18, so x = ln 18 / ln 5 (or x = log_5 18).",
+   "explain": "If both sides can be written as powers of the same base (e.g. 8 and 4 are powers of 2), equate the powers instead.",
+   "source": "Revision notes 1.2"
+  },
+  {
+   "id": "maths-exq-02",
+   "tile": "exp-equations",
+   "type": "calc",
+   "prompt": "Solve 5^x = 18. Give x correct to 3 s.f.",
+   "answer": "1.80",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0.005,
+   "explain": "x = log_5 18 = ln 18 / ln 5 = 1.7958... ≈ 1.80.",
+   "source": "Revision notes 1.2"
+  },
+  {
+   "id": "maths-exq-03",
+   "tile": "exp-equations",
+   "type": "calc",
+   "prompt": "Without a calculator, solve 8^(x + 1) = 4^(2x) (exact).",
+   "answer": "3",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Write both sides in base 2: 2^(3x + 3) = 2^(4x). Equate powers: 3x + 3 = 4x, so x = 3.",
+   "source": "IB guide SL 1.7"
+  },
+  {
+   "id": "maths-exq-04",
+   "tile": "exp-equations",
+   "type": "calc",
+   "prompt": "Without a calculator, solve (1/5)^x = 25^(x - 3) (exact).",
+   "answer": "2",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Base 5: (1/5)^x = 5^(-x) and 25^(x - 3) = 5^(2x - 6). So -x = 2x - 6, giving x = 2.",
+   "source": "IB guide SL 1.7"
+  },
+  {
+   "id": "maths-exq-05",
+   "tile": "exp-equations",
+   "type": "calc",
+   "prompt": "Solve 3e^(2x) = 51. Give x correct to 3 s.f.",
+   "answer": "1.42",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0.005,
+   "explain": "Divide by 3: e^(2x) = 17. Take ln: 2x = ln 17, so x = (ln 17)/2 = 1.4166... ≈ 1.42.",
+   "source": "Revision notes 2.4"
+  },
+  {
+   "id": "maths-exq-06",
+   "tile": "exp-equations",
+   "type": "mcq",
+   "prompt": "Which substitution turns 4^x - 6(2^x) + 8 = 0 into a quadratic equation?",
+   "options": [
+    "y = 2^x, so 4^x = y^2",
+    "y = 4^x, so 2^x = y^2",
+    "y = 2^x, so 4^x = 2y",
+    "y = x^2, so 4^x = 4^y"
+   ],
+   "answer": "y = 2^x, so 4^x = y^2",
+   "explain": "4^x = (2^2)^x = (2^x)^2. The equation becomes y^2 - 6y + 8 = 0. 4^x is not 2 × 2^x.",
+   "source": "Revision notes 1.2 (hidden quadratics)"
+  },
+  {
+   "id": "maths-exq-07",
+   "tile": "exp-equations",
+   "type": "short",
+   "prompt": "Solve 4^x - 6(2^x) + 8 = 0. [4]",
+   "answer": "Let y = 2^x, so 4^x = y^2: y^2 - 6y + 8 = 0, (y - 2)(y - 4) = 0, y = 2 or y = 4. Then 2^x = 2 gives x = 1 and 2^x = 4 gives x = 2.",
+   "points": [
+    "M1: substitutes y = 2^x to obtain y^2 - 6y + 8 = 0",
+    "A1: (y - 2)(y - 4) = 0, so y = 2 or y = 4",
+    "M1: sets 2^x equal to each value of y",
+    "A1: x = 1 or x = 2"
+   ],
+   "marks": 4,
+   "explain": "Do not stop at y = 2 and y = 4: those are values of 2^x, not of x.",
+   "source": "Revision notes 2.4"
+  },
+  {
+   "id": "maths-exq-08",
+   "tile": "exp-equations",
+   "type": "calc",
+   "prompt": "Solve e^(2x) - 5e^x + 6 = 0. Give the larger solution correct to 3 s.f.",
+   "answer": "1.10",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0.005,
+   "explain": "Let y = e^x: y^2 - 5y + 6 = 0, so y = 2 or 3. Then x = ln 2 or x = ln 3. The larger is ln 3 = 1.0986... ≈ 1.10.",
+   "source": "IB guide SL 2.10"
+  },
+  {
+   "id": "maths-exq-09",
+   "tile": "exp-equations",
+   "type": "mcq",
+   "prompt": "Solving e^(2x) - e^x - 6 = 0 gives e^x = 3 or e^x = -2. What are the solutions?",
+   "options": [
+    "x = ln 3 only",
+    "x = ln 3 or x = ln(-2)",
+    "x = ln 3 or x = -ln 2",
+    "x = 3 or x = -2"
+   ],
+   "answer": "x = ln 3 only",
+   "explain": "e^x is always positive, so e^x = -2 has no solution and must be rejected. ln of a negative number is undefined.",
+   "source": "Revision notes 2.4"
+  },
+  {
+   "id": "maths-exq-10",
+   "tile": "exp-equations",
+   "type": "calc",
+   "prompt": "Solve log_2(x + 3) = 5 (exact).",
+   "answer": "29",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Rewrite in exponential form: x + 3 = 2^5 = 32, so x = 29. Check: 29 + 3 > 0, so the log is defined.",
+   "source": "Revision notes 1.2"
+  },
+  {
+   "id": "maths-exq-11",
+   "tile": "exp-equations",
+   "type": "short",
+   "prompt": "Solve log_3 x + log_3(x - 6) = 3. [4]",
+   "answer": "log_3(x(x - 6)) = 3, so x(x - 6) = 3^3 = 27. x^2 - 6x - 27 = 0, (x - 9)(x + 3) = 0, x = 9 or x = -3. Reject x = -3 because log_3 of a negative number is undefined. x = 9.",
+   "points": [
+    "M1: uses the product law: log_3(x(x - 6)) = 3",
+    "M1: removes the logarithm: x(x - 6) = 27",
+    "A1: x^2 - 6x - 27 = 0, giving x = 9 or x = -3",
+    "R1: rejects x = -3 (log of a negative number is undefined), so x = 9"
+   ],
+   "marks": 4,
+   "explain": "Markschemes often hold back the last mark if an invalid solution is not rejected.",
+   "source": "N25 Paper 1 style"
+  },
+  {
+   "id": "maths-exq-12",
+   "tile": "exp-equations",
+   "type": "flash",
+   "prompt": "Why must you check the solutions of a logarithmic equation?",
+   "answer": "A logarithm is only defined for positive arguments, so any value that makes an argument zero or negative must be rejected.",
+   "explain": "Combining logs can create extra solutions, so substitute each answer back into the original equation.",
+   "source": "Revision notes 1.2"
+  },
+  {
+   "id": "maths-ari-01",
+   "tile": "arithmetic",
+   "type": "flash",
+   "prompt": "Arithmetic sequence: what are the formulae for u_n and S_n?",
+   "answer": "u_n = u_1 + (n - 1)d. S_n = (n/2)(2u_1 + (n - 1)d) = (n/2)(u_1 + u_n).",
+   "explain": "Both are in the formula booklet. Use (n/2)(u_1 + u_n) when you know the last term.",
+   "source": "IB guide SL 1.2"
+  },
+  {
+   "id": "maths-ari-02",
+   "tile": "arithmetic",
+   "type": "calc",
+   "prompt": "An arithmetic sequence has u_1 = 7 and d = 4. Find u_25 (exact).",
+   "answer": "103",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "u_25 = u_1 + 24d = 7 + 24 × 4 = 103. There are 24 steps from term 1 to term 25.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-ari-03",
+   "tile": "arithmetic",
+   "type": "calc",
+   "prompt": "In an arithmetic sequence, u_3 = 14 and u_10 = -7. Find the common difference d (exact).",
+   "answer": "-3",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "From term 3 to term 10 there are 7 steps: 7d = -7 - 14 = -21, so d = -3.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-ari-04",
+   "tile": "arithmetic",
+   "type": "calc",
+   "prompt": "In an arithmetic sequence, u_3 = 14 and u_10 = -7. Find u_1 (exact).",
+   "answer": "20",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "d = -3 (7d = -21). Then u_1 = u_3 - 2d = 14 - 2(-3) = 20.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-ari-05",
+   "tile": "arithmetic",
+   "type": "calc",
+   "prompt": "Find the sum of the first 30 terms of the arithmetic sequence 5, 9, 13, 17, ... (exact).",
+   "answer": "1890",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "u_1 = 5, d = 4: S_30 = (30/2)(2 × 5 + 29 × 4) = 15 × 126 = 1890.",
+   "source": "IB guide SL 1.2"
+  },
+  {
+   "id": "maths-ari-06",
+   "tile": "arithmetic",
+   "type": "calc",
+   "prompt": "How many terms of 12, 15, 18, ... must be added for the sum to exceed 1000 for the first time? (whole number)",
+   "answer": "23",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "S_n = (n/2)(24 + 3(n - 1)) > 1000. S_22 = 11 × 87 = 957 and S_23 = 23 × 45 = 1035, so n = 23. A GDC table or solver finds n > 22.6.",
+   "source": "M25 Paper 2 style"
+  },
+  {
+   "id": "maths-ari-07",
+   "tile": "arithmetic",
+   "type": "mcq",
+   "prompt": "The first term of an arithmetic sequence is 6 and the 10th term is 33. What is d?",
+   "options": [
+    "3",
+    "2.7",
+    "3.3",
+    "27"
+   ],
+   "answer": "3",
+   "explain": "u_10 = u_1 + 9d, so 9d = 27 and d = 3. Dividing 27 by 10 (giving 2.7) is the classic n instead of n - 1 slip.",
+   "source": "N25 Paper 1 style"
+  },
+  {
+   "id": "maths-ari-08",
+   "tile": "arithmetic",
+   "type": "mcq",
+   "prompt": "Lea invests €2000 at 3% simple interest per year (3% of the original amount is added each year). Which model fits the value at the end of each year?",
+   "options": [
+    "Arithmetic, d = 60",
+    "Geometric, r = 1.03",
+    "Arithmetic, d = 0.03",
+    "Geometric, r = 0.03"
+   ],
+   "answer": "Arithmetic, d = 60",
+   "explain": "Simple interest adds the same amount, 3% of €2000 = €60, every year, so the values form an arithmetic sequence. Compound interest would be geometric.",
+   "source": "IB guide SL 1.2 (applications)"
+  },
+  {
+   "id": "maths-ari-09",
+   "tile": "arithmetic",
+   "type": "short",
+   "prompt": "Show that the sum of the first n terms of 4, 7, 10, ... is S_n = (n/2)(3n + 5). [2]",
+   "answer": "u_1 = 4 and d = 3. S_n = (n/2)(2 × 4 + (n - 1) × 3) = (n/2)(8 + 3n - 3) = (n/2)(3n + 5).",
+   "points": [
+    "M1: substitutes u_1 = 4 and d = 3 into S_n = (n/2)(2u_1 + (n - 1)d)",
+    "A1: (n/2)(8 + 3n - 3), which simplifies to (n/2)(3n + 5) (AG)"
+   ],
+   "marks": 2,
+   "explain": "In a 'show that', every step must be visible: write the substituted formula before simplifying.",
+   "source": "M25 Paper 2 style"
+  },
+  {
+   "id": "maths-ari-10",
+   "tile": "arithmetic",
+   "type": "short",
+   "prompt": "The 4th term of an arithmetic sequence is 23 and the sum of the first 10 terms is 275. Find u_1 and d. [4]",
+   "answer": "u_1 + 3d = 23 and (10/2)(2u_1 + 9d) = 275, so 2u_1 + 9d = 55. Doubling the first: 2u_1 + 6d = 46. Subtract: 3d = 9, d = 3, u_1 = 23 - 9 = 14.",
+   "points": [
+    "A1: u_1 + 3d = 23",
+    "A1: 5(2u_1 + 9d) = 275 (or 2u_1 + 9d = 55)",
+    "M1: attempts to solve the two equations simultaneously",
+    "A1: d = 3 and u_1 = 14"
+   ],
+   "marks": 4,
+   "explain": "Check: S_10 = 5(28 + 27) = 275. Simultaneous equations are the usual route when you are given two facts.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-ari-11",
+   "tile": "arithmetic",
+   "type": "calc",
+   "prompt": "A theatre has 25 rows. Row 1 has 18 seats and each row has 2 more seats than the row in front. Find the total number of seats (exact).",
+   "answer": "1050",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Arithmetic with u_1 = 18, d = 2, n = 25: S_25 = (25/2)(36 + 24 × 2) = 12.5 × 84 = 1050.",
+   "source": "Revision notes 1.3 (applications)"
+  },
+  {
+   "id": "maths-ari-12",
+   "tile": "arithmetic",
+   "type": "flash",
+   "prompt": "Real data are often only roughly arithmetic. How do you estimate the common difference?",
+   "answer": "Use the average change per step, e.g. (last value - first value) / (number of steps), then predict with u_n = u_1 + (n - 1)d.",
+   "explain": "Number of steps is one less than the number of values. Say that the prediction is only an estimate.",
+   "source": "IB guide SL 1.2"
+  },
+  {
+   "id": "maths-geo-01",
+   "tile": "geometric",
+   "type": "flash",
+   "prompt": "Geometric sequence: what are the formulae for u_n and S_n?",
+   "answer": "u_n = u_1 r^(n - 1). S_n = u_1(r^n - 1)/(r - 1) = u_1(1 - r^n)/(1 - r), for r ≠ 1.",
+   "explain": "Both versions are in the formula booklet; the second is neater when r < 1.",
+   "source": "IB guide SL 1.3"
+  },
+  {
+   "id": "maths-geo-02",
+   "tile": "geometric",
+   "type": "flash",
+   "prompt": "When does a geometric series have a sum to infinity, and what is it?",
+   "answer": "Only when |r| < 1 (that is -1 < r < 1). Then S_∞ = u_1 / (1 - r).",
+   "explain": "If |r| ≥ 1 the terms do not shrink towards 0, so the series diverges and S_∞ does not exist.",
+   "source": "IB guide SL 1.8"
+  },
+  {
+   "id": "maths-geo-03",
+   "tile": "geometric",
+   "type": "calc",
+   "prompt": "A geometric sequence has u_1 = 3 and r = 2. Find u_10 (exact).",
+   "answer": "1536",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "u_10 = 3 × 2^9 = 3 × 512 = 1536. The power is n - 1 = 9, not 10.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-geo-04",
+   "tile": "geometric",
+   "type": "calc",
+   "prompt": "In a geometric sequence, u_2 = 12 and u_5 = 324. Find r (exact).",
+   "answer": "3",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "u_5 / u_2 = r^3 = 324 / 12 = 27, so r = 3.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-geo-05",
+   "tile": "geometric",
+   "type": "calc",
+   "prompt": "Find the sum of the first 8 terms of 5, 10, 20, ... (exact).",
+   "answer": "1275",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "u_1 = 5, r = 2: S_8 = 5(2^8 - 1)/(2 - 1) = 5 × 255 = 1275.",
+   "source": "IB guide SL 1.3"
+  },
+  {
+   "id": "maths-geo-06",
+   "tile": "geometric",
+   "type": "calc",
+   "prompt": "Find the sum to infinity of 24 + 18 + 13.5 + ... (exact).",
+   "answer": "96",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "r = 18/24 = 0.75, and |r| < 1. S_∞ = 24 / (1 - 0.75) = 24 / 0.25 = 96.",
+   "source": "IB guide SL 1.8"
+  },
+  {
+   "id": "maths-geo-07",
+   "tile": "geometric",
+   "type": "calc",
+   "prompt": "A geometric sequence has u_1 = 4 and r = 1.5. Find the smallest n for which u_n > 1000 (whole number).",
+   "answer": "15",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "4 × 1.5^(n - 1) > 1000, so 1.5^(n - 1) > 250 and n - 1 > ln 250 / ln 1.5 = 13.6. So n - 1 = 14 and n = 15. Check: u_14 = 778, u_15 = 1168.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-geo-08",
+   "tile": "geometric",
+   "type": "mcq",
+   "prompt": "Which geometric series has a sum to infinity?",
+   "options": [
+    "8 - 4 + 2 - 1 + ...",
+    "1 + 1.1 + 1.21 + ...",
+    "3 - 3 + 3 - 3 + ...",
+    "0.5 + 1 + 2 + ..."
+   ],
+   "answer": "8 - 4 + 2 - 1 + ...",
+   "explain": "Its ratio is r = -0.5, so |r| < 1. The others have r = 1.1, r = -1 and r = 2, so they do not converge.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-geo-09",
+   "tile": "geometric",
+   "type": "mcq",
+   "prompt": "A geometric sequence has u_1 = 6 and r = -2. What is u_5?",
+   "options": [
+    "96",
+    "-96",
+    "-192",
+    "48"
+   ],
+   "answer": "96",
+   "explain": "u_5 = 6 × (-2)^4 = 6 × 16 = 96. An even power of a negative number is positive; -192 uses the wrong power (5).",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-geo-10",
+   "tile": "geometric",
+   "type": "short",
+   "prompt": "The first three terms of a geometric sequence are k, k + 3 and k + 9. Find k and the common ratio. [4]",
+   "answer": "Equal ratios: (k + 3)/k = (k + 9)/(k + 3), so (k + 3)^2 = k(k + 9). k^2 + 6k + 9 = k^2 + 9k, so 3k = 9 and k = 3. The terms are 3, 6, 12, so r = 2.",
+   "points": [
+    "M1: uses a common ratio: (k + 3)/k = (k + 9)/(k + 3)",
+    "A1: (k + 3)^2 = k(k + 9), i.e. k^2 + 6k + 9 = k^2 + 9k",
+    "A1: k = 3",
+    "A1: r = 2"
+   ],
+   "marks": 4,
+   "explain": "For three geometric terms a, b, c, the middle one satisfies b^2 = ac.",
+   "source": "M25 Paper 1 style"
+  },
+  {
+   "id": "maths-geo-11",
+   "tile": "geometric",
+   "type": "short",
+   "prompt": "Explain why the geometric series 2 + 3 + 4.5 + ... does not have a sum to infinity. [2]",
+   "answer": "The common ratio is r = 3/2 = 1.5. Since |r| > 1 the terms keep getting bigger, so S_n grows without limit and there is no sum to infinity.",
+   "points": [
+    "A1: r = 1.5",
+    "R1: |r| > 1 (not -1 < r < 1), so the series diverges / S_n does not approach a limit"
+   ],
+   "marks": 2,
+   "explain": "Always quote the condition |r| < 1 and compare your r with it.",
+   "source": "IB guide SL 1.8"
+  },
+  {
+   "id": "maths-geo-12",
+   "tile": "geometric",
+   "type": "calc",
+   "prompt": "A video is shared by 5 people on day 1, and the number of new shares rises by 60% each day. Find the total number of shares in the first 10 days. Give your answer correct to 3 s.f.",
+   "answer": "908",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0.5,
+   "explain": "Geometric with u_1 = 5, r = 1.6: S_10 = 5(1.6^10 - 1)/(1.6 - 1) = 907.9... ≈ 908.",
+   "source": "IB guide SL 1.3 (applications)"
+  },
+  {
+   "id": "maths-sig-01",
+   "tile": "sigma",
+   "type": "flash",
+   "prompt": "What does 'sum from k=1 to n of u_k' mean?",
+   "answer": "Substitute k = 1, 2, 3, ..., n into the expression and add the results: u_1 + u_2 + ... + u_n.",
+   "explain": "The numbers below and above the sigma are the first and last values of k; they do not have to start at 1.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-sig-02",
+   "tile": "sigma",
+   "type": "calc",
+   "prompt": "Evaluate the sum from k=1 to 5 of (3k - 1) (exact).",
+   "answer": "40",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "k = 1 to 5 gives 2 + 5 + 8 + 11 + 14 = 40. Or S_5 = (5/2)(2 + 14) = 40.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-sig-03",
+   "tile": "sigma",
+   "type": "calc",
+   "prompt": "How many terms are in the sum from r=4 to 20 of (2r + 1)? (exact)",
+   "answer": "17",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Number of terms = last - first + 1 = 20 - 4 + 1 = 17.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-sig-04",
+   "tile": "sigma",
+   "type": "mcq",
+   "prompt": "What is the value of the sum from k=0 to 6 of 2^k?",
+   "options": [
+    "127",
+    "63",
+    "255",
+    "128"
+   ],
+   "answer": "127",
+   "explain": "k = 0 to 6 is 7 terms: 1 + 2 + 4 + ... + 64. Geometric with u_1 = 1, r = 2: S_7 = 2^7 - 1 = 127.",
+   "source": "IB guide SL 1.3"
+  },
+  {
+   "id": "maths-sig-05",
+   "tile": "sigma",
+   "type": "calc",
+   "prompt": "Evaluate the sum from k=1 to 40 of (5k + 2) (exact).",
+   "answer": "4180",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Arithmetic: u_1 = 7, u_40 = 202, 40 terms. Sum = (40/2)(7 + 202) = 20 × 209 = 4180.",
+   "source": "IB guide SL 1.2"
+  },
+  {
+   "id": "maths-sig-06",
+   "tile": "sigma",
+   "type": "calc",
+   "prompt": "Evaluate the sum from n=1 to 6 of 2 × 3^n (exact).",
+   "answer": "2184",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Geometric: u_1 = 2 × 3 = 6, r = 3, 6 terms. Sum = 6(3^6 - 1)/(3 - 1) = 6 × 728 / 2 = 2184.",
+   "source": "IB guide SL 1.3"
+  },
+  {
+   "id": "maths-sig-07",
+   "tile": "sigma",
+   "type": "mcq",
+   "prompt": "Which is 4 + 7 + 10 + ... + 61 written in sigma notation?",
+   "options": [
+    "sum from k=1 to 20 of (3k + 1)",
+    "sum from k=1 to 61 of (3k + 1)",
+    "sum from k=4 to 61 of (3k + 1)",
+    "sum from k=1 to 19 of (3k + 1)"
+   ],
+   "answer": "sum from k=1 to 20 of (3k + 1)",
+   "explain": "u_k = 3k + 1 gives 4 when k = 1 and 61 when k = 20 (3k = 60). The limits are values of k, not the terms themselves.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-sig-08",
+   "tile": "sigma",
+   "type": "calc",
+   "prompt": "Evaluate the sum from k=1 to infinity of 12(0.25)^k (exact).",
+   "answer": "4",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "The first term (k = 1) is 12 × 0.25 = 3, not 12. r = 0.25, so S_∞ = 3 / (1 - 0.25) = 4.",
+   "source": "IB guide SL 1.8"
+  },
+  {
+   "id": "maths-sig-09",
+   "tile": "sigma",
+   "type": "short",
+   "prompt": "Show that the sum from k=1 to n of (2k - 1) = n^2. [3]",
+   "answer": "The terms 1, 3, 5, ..., (2n - 1) are arithmetic with u_1 = 1 and d = 2. S_n = (n/2)(u_1 + u_n) = (n/2)(1 + 2n - 1) = (n/2)(2n) = n^2.",
+   "points": [
+    "A1: recognises an arithmetic series with u_1 = 1 and d = 2 (or last term 2n - 1)",
+    "M1: substitutes into S_n = (n/2)(u_1 + u_n) or (n/2)(2u_1 + (n - 1)d)",
+    "A1: (n/2)(2n) = n^2 (AG)"
+   ],
+   "marks": 3,
+   "explain": "This is a famous result: the sum of the first n odd numbers is n^2.",
+   "source": "IB guide SL 1.2"
+  },
+  {
+   "id": "maths-sig-10",
+   "tile": "sigma",
+   "type": "short",
+   "prompt": "Given that the sum from k=1 to n of (4k + 3) = 900, find n. [3]",
+   "answer": "Arithmetic with u_1 = 7, d = 4. (n/2)(14 + 4(n - 1)) = 900 gives n(2n + 5) = 900, so 2n^2 + 5n - 900 = 0. (2n + 45)(n - 20) = 0, so n = 20 (n must be a positive integer).",
+   "points": [
+    "M1: recognises arithmetic with u_1 = 7 and d = 4 and uses S_n",
+    "A1: 2n^2 + 5n - 900 = 0 (or equivalent)",
+    "A1: n = 20, rejecting n = -22.5"
+   ],
+   "marks": 3,
+   "explain": "Check: u_20 = 83 and (20/2)(7 + 83) = 900.",
+   "source": "M25 Paper 2 style"
+  },
+  {
+   "id": "maths-sig-11",
+   "tile": "sigma",
+   "type": "flash",
+   "prompt": "What is the sum from k=1 to 10 of 7?",
+   "answer": "70. There is no k in the expression, so you add 7 ten times.",
+   "explain": "A common slip is to answer 7. The number of terms is still 10 - 1 + 1 = 10.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-fin-01",
+   "tile": "finance",
+   "type": "flash",
+   "prompt": "State the compound interest formula and explain k.",
+   "answer": "FV = PV × (1 + r/(100k))^(kn), where r% is the nominal annual rate, n the number of years and k the number of compounding periods per year.",
+   "explain": "k = 1 annually, 2 half-yearly, 4 quarterly, 12 monthly. The formula is in the booklet.",
+   "source": "IB guide SL 1.4"
+  },
+  {
+   "id": "maths-fin-02",
+   "tile": "finance",
+   "type": "flash",
+   "prompt": "How do you model annual depreciation at r% per year?",
+   "answer": "Value after n years = initial value × (1 - r/100)^n. The values form a geometric sequence with ratio 1 - r/100.",
+   "explain": "It is the compound interest formula with a minus sign and k = 1.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-fin-03",
+   "tile": "finance",
+   "type": "calc",
+   "prompt": "€5000 is invested at a nominal annual interest rate of 3%, compounded annually. Find the value after 6 years, correct to the nearest cent (2 d.p.).",
+   "answer": "5970.26",
+   "marks": 2,
+   "unit": "€",
+   "tolerance": 0.005,
+   "explain": "FV = 5000 × (1 + 3/100)^6 = 5000 × 1.194052... = €5970.26.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-fin-04",
+   "tile": "finance",
+   "type": "calc",
+   "prompt": "€8000 is invested at a nominal annual rate of 4.8%, compounded monthly. Find the value after 5 years, correct to the nearest euro.",
+   "answer": "10165",
+   "marks": 2,
+   "unit": "€",
+   "tolerance": 0.5,
+   "explain": "k = 12, so each month the factor is 1 + 4.8/1200 = 1.004, for 60 months: 8000 × 1.004^60 = 10165.13 ≈ €10 165.",
+   "source": "IB guide SL 1.4"
+  },
+  {
+   "id": "maths-fin-05",
+   "tile": "finance",
+   "type": "calc",
+   "prompt": "A car costs €28 000 and depreciates by 15% each year. Find its value after 4 years, correct to the nearest euro.",
+   "answer": "14616",
+   "marks": 2,
+   "unit": "€",
+   "tolerance": 0.5,
+   "explain": "28 000 × (1 - 0.15)^4 = 28 000 × 0.85^4 = 14 616.17 ≈ €14 616.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-fin-06",
+   "tile": "finance",
+   "type": "calc",
+   "prompt": "An investment earns 5% per year, compounded annually. After how many complete years does it first at least double? (whole number)",
+   "answer": "15",
+   "marks": 2,
+   "unit": "years",
+   "tolerance": 0,
+   "explain": "1.05^n ≥ 2 gives n ≥ ln 2 / ln 1.05 = 14.2. Interest is added once a year, so it first doubles after 15 complete years.",
+   "source": "IB guide SL 1.4"
+  },
+  {
+   "id": "maths-fin-07",
+   "tile": "finance",
+   "type": "mcq",
+   "prompt": "€1000 is invested at a nominal annual rate of 6%, compounded quarterly. Which expression gives the value after 3 years?",
+   "options": [
+    "1000(1.015)^12",
+    "1000(1.06)^12",
+    "1000(1.015)^3",
+    "1000(1.06)^3"
+   ],
+   "answer": "1000(1.015)^12",
+   "explain": "Quarterly: k = 4, so the rate per quarter is 6/4 = 1.5% and there are 4 × 3 = 12 quarters.",
+   "source": "IB guide SL 1.4"
+  },
+  {
+   "id": "maths-fin-08",
+   "tile": "finance",
+   "type": "mcq",
+   "prompt": "€1000 earns 5% simple interest per year. What is it worth after 10 years?",
+   "options": [
+    "€1500",
+    "€1628.89",
+    "€1050",
+    "€1600"
+   ],
+   "answer": "€1500",
+   "explain": "Simple interest adds 5% of the original €1000 = €50 each year: 1000 + 10 × 50 = €1500. €1628.89 is the compound interest value 1000 × 1.05^10.",
+   "source": "IB guide SL 1.4"
+  },
+  {
+   "id": "maths-fin-09",
+   "tile": "finance",
+   "type": "short",
+   "prompt": "Explain why the values of a car that depreciates by 12% each year form a geometric sequence, and state the common ratio. [2]",
+   "answer": "Each year the car keeps 88% of its value from the year before, so every value is the previous value multiplied by the same number. A constant ratio between consecutive terms means the sequence is geometric, with r = 0.88.",
+   "points": [
+    "R1: each value is the previous value multiplied by the same factor (it loses the same percentage of its current value), so the ratio of consecutive terms is constant",
+    "A1: r = 1 - 0.12 = 0.88"
+   ],
+   "marks": 2,
+   "explain": "r = 0.12 is a common error: that is the fraction lost, not the fraction kept.",
+   "source": "IB guide SL 1.3"
+  },
+  {
+   "id": "maths-fin-10",
+   "tile": "finance",
+   "type": "calc",
+   "prompt": "€10 000 is invested at 4% per year compounded annually while inflation is 2.5% per year. Using a real interest rate of 4% - 2.5% = 1.5%, find the real value after 5 years, correct to the nearest euro.",
+   "answer": "10773",
+   "marks": 2,
+   "unit": "€",
+   "tolerance": 0.5,
+   "explain": "Real value = 10 000 × 1.015^5 = 10 772.84 ≈ €10 773 in today's money.",
+   "source": "IB guide SL 1.4 (real value)"
+  },
+  {
+   "id": "maths-fin-11",
+   "tile": "finance",
+   "type": "short",
+   "prompt": "Mia invests €3000 at a nominal annual rate of r%, compounded half-yearly. After 4 years it is worth €3500. Find r, correct to 3 s.f. [3]",
+   "answer": "k = 2 and kn = 8: 3000(1 + r/200)^8 = 3500. So 1 + r/200 = (3500/3000)^(1/8) = 1.019455..., and r = 3.89 (3.891...).",
+   "points": [
+    "M1: correct equation 3000(1 + r/200)^8 = 3500 (or a TVM solver with N = 8, PV = -3000, FV = 3500, C/Y = 2)",
+    "A1: 1 + r/200 = 1.0194... (or r = 3.891...)",
+    "A1: r = 3.89"
+   ],
+   "marks": 3,
+   "explain": "With half-yearly compounding the power is 8 (two periods a year for 4 years), not 4.",
+   "source": "IB guide SL 1.4"
+  },
+  {
+   "id": "maths-fin-12",
+   "tile": "finance",
+   "type": "flash",
+   "prompt": "What does 'a nominal annual rate of 6% compounded monthly' mean?",
+   "answer": "6/12 = 0.5% interest is added every month. Over a year the money grows by 1.005^12 - 1 ≈ 6.17%, a bit more than 6%.",
+   "explain": "The nominal rate is the yearly rate before compounding; compounding more often gives slightly more growth.",
+   "source": "Revision notes 1.3"
+  },
+  {
+   "id": "maths-bin-01",
+   "tile": "binomial",
+   "type": "flash",
+   "prompt": "State the binomial theorem for (a + b)^n and the formula for nCr.",
+   "answer": "(a + b)^n = a^n + nC1 a^(n-1) b + ... + nCr a^(n-r) b^r + ... + b^n, where nCr = n! / (r!(n - r)!).",
+   "explain": "The general term nCr a^(n-r) b^r is the one to use when you only need one coefficient.",
+   "source": "IB guide SL 1.9"
+  },
+  {
+   "id": "maths-bin-02",
+   "tile": "binomial",
+   "type": "calc",
+   "prompt": "Find 7C3 without a calculator (exact).",
+   "answer": "35",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "7C3 = 7! / (3! 4!) = (7 × 6 × 5) / (3 × 2 × 1) = 210 / 6 = 35.",
+   "source": "Revision notes 1.5"
+  },
+  {
+   "id": "maths-bin-03",
+   "tile": "binomial",
+   "type": "calc",
+   "prompt": "Find the coefficient of x^3 in the expansion of (2 + x)^6 (exact).",
+   "answer": "160",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Term: 6C3 × 2^3 × x^3 = 20 × 8 x^3 = 160x^3.",
+   "source": "Revision notes 1.5"
+  },
+  {
+   "id": "maths-bin-04",
+   "tile": "binomial",
+   "type": "calc",
+   "prompt": "Find the coefficient of x^2 in the expansion of (3 - 2x)^5 (exact).",
+   "answer": "1080",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Term: 5C2 × 3^3 × (-2x)^2 = 10 × 27 × 4x^2 = 1080x^2. Square the whole of -2x, including the sign.",
+   "source": "Revision notes 1.5"
+  },
+  {
+   "id": "maths-bin-05",
+   "tile": "binomial",
+   "type": "calc",
+   "prompt": "Find the constant term in the expansion of (x - 3/x)^4 (exact).",
+   "answer": "54",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "General term 4Cr x^(4-r) (-3/x)^r has power 4 - 2r, which is 0 when r = 2: 6 × (-3)^2 = 54.",
+   "source": "Revision notes 1.5"
+  },
+  {
+   "id": "maths-bin-06",
+   "tile": "binomial",
+   "type": "mcq",
+   "prompt": "Which row of Pascal's triangle gives the coefficients of (a + b)^5?",
+   "options": [
+    "1 5 10 10 5 1",
+    "1 4 6 4 1",
+    "1 5 10 5 1",
+    "1 6 15 20 15 6 1"
+   ],
+   "answer": "1 5 10 10 5 1",
+   "explain": "(a + b)^n has n + 1 terms, so power 5 needs 6 coefficients: 5C0 to 5C5.",
+   "source": "Revision notes 1.5"
+  },
+  {
+   "id": "maths-bin-07",
+   "tile": "binomial",
+   "type": "mcq",
+   "prompt": "What is the term in x^2 in the expansion of (1 + 3x)^4?",
+   "options": [
+    "54x^2",
+    "18x^2",
+    "6x^2",
+    "9x^2"
+   ],
+   "answer": "54x^2",
+   "explain": "4C2 × 1^2 × (3x)^2 = 6 × 9x^2 = 54x^2. 18x^2 comes from forgetting to square the 3.",
+   "source": "M25 Paper 1 style"
+  },
+  {
+   "id": "maths-bin-08",
+   "tile": "binomial",
+   "type": "short",
+   "prompt": "Find the first three terms, in ascending powers of x, of the expansion of (2 + 3x)^4. [3]",
+   "answer": "(2 + 3x)^4 = 2^4 + 4C1 × 2^3 × (3x) + 4C2 × 2^2 × (3x)^2 + ... = 16 + 96x + 216x^2 + ...",
+   "points": [
+    "M1: uses binomial coefficients 1, 4, 6 with powers of 2 and 3x",
+    "A1: 16 + 96x",
+    "A1: + 216x^2"
+   ],
+   "marks": 3,
+   "explain": "Ascending powers means the constant term first. Keep (3x) in brackets so that it is squared correctly.",
+   "source": "Revision notes 1.5"
+  },
+  {
+   "id": "maths-bin-09",
+   "tile": "binomial",
+   "type": "short",
+   "prompt": "The coefficient of x^2 in the expansion of (1 + kx)^6 is 135. Find the possible values of k. [3]",
+   "answer": "The x^2 term is 6C2 (kx)^2 = 15k^2 x^2. So 15k^2 = 135, k^2 = 9 and k = 3 or k = -3.",
+   "points": [
+    "M1: identifies the x^2 term 6C2 (kx)^2",
+    "A1: 15k^2 = 135",
+    "A1: k = 3 or k = -3"
+   ],
+   "marks": 3,
+   "explain": "Both signs work because k is squared; giving only k = 3 loses the last mark.",
+   "source": "M25 Paper 1 style"
+  },
+  {
+   "id": "maths-bin-10",
+   "tile": "binomial",
+   "type": "flash",
+   "prompt": "Why is nCr equal to nC(n - r)? Give an example.",
+   "answer": "Choosing r items to include is the same as choosing n - r items to leave out. For example 10C3 = 10C7 = 120.",
+   "explain": "This is why every row of Pascal's triangle is symmetrical.",
+   "source": "Revision notes 1.5"
+  },
+  {
+   "id": "maths-bin-11",
+   "tile": "binomial",
+   "type": "calc",
+   "prompt": "Find the coefficient of x^4 in the expansion of (x^2 + 2)^5 (exact).",
+   "answer": "80",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Term 5Cr (x^2)^(5-r) 2^r has power 2(5 - r) = 4 when r = 3: 10 × 2^3 = 80.",
+   "source": "Revision notes 1.5"
+  },
+  {
+   "id": "maths-bin-12",
+   "tile": "binomial",
+   "type": "calc",
+   "prompt": "Using a table of values of 8Cr, find the value of r < 4 for which 8Cr = 56 (exact).",
+   "answer": "3",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "8C0 = 1, 8C1 = 8, 8C2 = 28, 8C3 = 56. So r = 3 (and 8C5 = 56 too, by symmetry).",
+   "source": "IB guide SL 1.9"
+  },
+  {
+   "id": "maths-prf-01",
+   "tile": "proof",
+   "type": "flash",
+   "prompt": "What does the symbol ≡ mean?",
+   "answer": "'Is identically equal to': the two sides are equal for every value of the variable, so the statement is an identity.",
+   "explain": "x^2 - 1 ≡ (x - 1)(x + 1) is true for all x; 2x = 6 is an equation, true only for x = 3.",
+   "source": "IB guide SL 1.6"
+  },
+  {
+   "id": "maths-prf-02",
+   "tile": "proof",
+   "type": "flash",
+   "prompt": "How should you set out a LHS to RHS proof of an identity?",
+   "answer": "Start with one side (usually the LHS), transform it with valid algebra step by step until it becomes the other side, then write LHS = RHS.",
+   "explain": "Do not work on both sides at once or move terms across the ≡ sign.",
+   "source": "Revision notes 1.4"
+  },
+  {
+   "id": "maths-prf-03",
+   "tile": "proof",
+   "type": "mcq",
+   "prompt": "Which of these is an identity?",
+   "options": [
+    "(x + 2)^2 ≡ x^2 + 4x + 4",
+    "(x + 2)^2 ≡ x^2 + 4",
+    "2x + 3 ≡ 7",
+    "x^2 ≡ 2x"
+   ],
+   "answer": "(x + 2)^2 ≡ x^2 + 4x + 4",
+   "explain": "It holds for every x. The others are only true for particular values (e.g. x = 0 or x = 2), so they are equations, not identities.",
+   "source": "IB guide SL 1.6"
+  },
+  {
+   "id": "maths-prf-04",
+   "tile": "proof",
+   "type": "short",
+   "prompt": "Show that (2x + 1)^2 - (2x - 1)^2 ≡ 8x. [2]",
+   "answer": "LHS = (4x^2 + 4x + 1) - (4x^2 - 4x + 1) = 4x^2 + 4x + 1 - 4x^2 + 4x - 1 = 8x = RHS.",
+   "points": [
+    "M1: expands both squares correctly: 4x^2 + 4x + 1 and 4x^2 - 4x + 1",
+    "A1: subtracts using a bracket and simplifies to 8x, so LHS = RHS"
+   ],
+   "marks": 2,
+   "explain": "Put the second expansion in brackets: the minus sign changes every term inside it.",
+   "source": "IB guide SL 1.6"
+  },
+  {
+   "id": "maths-prf-05",
+   "tile": "proof",
+   "type": "short",
+   "prompt": "Prove that the sum of any three consecutive integers is a multiple of 3. [3]",
+   "answer": "Let the integers be n, n + 1 and n + 2, where n is an integer. Their sum is 3n + 3 = 3(n + 1). Since n + 1 is an integer, the sum is a multiple of 3.",
+   "points": [
+    "A1: defines the integers as n, n + 1, n + 2 with n ∈ ℤ",
+    "M1: adds them to get 3n + 3",
+    "R1: writes 3(n + 1) and states that n + 1 is an integer, so the sum is a multiple of 3"
+   ],
+   "marks": 3,
+   "explain": "The concluding sentence earns the reasoning mark: say why the factorised form proves the claim.",
+   "source": "Revision notes 1.4"
+  },
+  {
+   "id": "maths-prf-06",
+   "tile": "proof",
+   "type": "short",
+   "prompt": "Prove that the square of any odd number is odd. [3]",
+   "answer": "Let the odd number be 2n + 1, n ∈ ℤ. (2n + 1)^2 = 4n^2 + 4n + 1 = 2(2n^2 + 2n) + 1. 2(2n^2 + 2n) is even, so the square is one more than an even number, which is odd.",
+   "points": [
+    "A1: writes the odd number as 2n + 1 (or 2n - 1) with n ∈ ℤ",
+    "M1: expands to 4n^2 + 4n + 1",
+    "R1: writes 2(2n^2 + 2n) + 1 and concludes it is odd because it is 1 more than an even number"
+   ],
+   "marks": 3,
+   "explain": "Use 2n for even numbers and 2n + 1 for odd numbers, with n an integer.",
+   "source": "Revision notes 1.4"
+  },
+  {
+   "id": "maths-prf-07",
+   "tile": "proof",
+   "type": "short",
+   "prompt": "Show that 1/2 - 1/3 = 1/6, and prove the generalisation 1/n - 1/(n + 1) ≡ 1/(n(n + 1)). [3]",
+   "answer": "1/2 - 1/3 = 3/6 - 2/6 = 1/6. In general, LHS = (n + 1)/(n(n + 1)) - n/(n(n + 1)) = ((n + 1) - n)/(n(n + 1)) = 1/(n(n + 1)) = RHS.",
+   "points": [
+    "A1: numerical case: 3/6 - 2/6 = 1/6",
+    "M1: writes the LHS over the common denominator n(n + 1)",
+    "A1: numerator (n + 1) - n = 1, giving 1/(n(n + 1)) = RHS"
+   ],
+   "marks": 3,
+   "explain": "The numerical case is n = 2. Checking a case is good practice, but only the algebra proves it for all n.",
+   "source": "IB guide SL 1.6"
+  },
+  {
+   "id": "maths-prf-08",
+   "tile": "proof",
+   "type": "mcq",
+   "prompt": "Which is a valid first line of a proof that the sum of two even numbers is even?",
+   "options": [
+    "Let the numbers be 2m and 2n, where m, n ∈ ℤ",
+    "Let the numbers be 2n and 2n, where n ∈ ℤ",
+    "Try 2 + 4 = 6 and 8 + 10 = 18",
+    "Let the numbers be n and n + 2, where n ∈ ℤ"
+   ],
+   "answer": "Let the numbers be 2m and 2n, where m, n ∈ ℤ",
+   "explain": "Using 2n twice only covers equal numbers; examples prove nothing in general; n and n + 2 need not be even.",
+   "source": "Revision notes 1.4"
+  },
+  {
+   "id": "maths-prf-09",
+   "tile": "proof",
+   "type": "mcq",
+   "prompt": "A student finds that n^2 + n + 41 is prime for n = 1, 2, 3, 4 and 5. What can be concluded?",
+   "options": [
+    "Nothing for all n: checking cases is not a proof",
+    "It is prime for every positive integer n",
+    "It is prime for every odd n",
+    "It has been proved by deduction"
+   ],
+   "answer": "Nothing for all n: checking cases is not a proof",
+   "explain": "In fact n = 40 gives 1681 = 41^2, which is not prime. Examples can suggest a result, but only a general argument proves it.",
+   "source": "Revision notes 1.4"
+  },
+  {
+   "id": "maths-prf-10",
+   "tile": "proof",
+   "type": "short",
+   "prompt": "Show that (n + 3)^2 - (n + 1)^2 is a multiple of 4 for every integer n. [3]",
+   "answer": "(n + 3)^2 - (n + 1)^2 = (n^2 + 6n + 9) - (n^2 + 2n + 1) = 4n + 8 = 4(n + 2). Since n + 2 is an integer, the expression is a multiple of 4.",
+   "points": [
+    "M1: expands both squares",
+    "A1: 4n + 8",
+    "R1: 4(n + 2) where n + 2 ∈ ℤ, so it is a multiple of 4"
+   ],
+   "marks": 3,
+   "explain": "Factorising out the 4 and saying the bracket is an integer is what finishes the proof.",
+   "source": "IB guide SL 1.6"
+  },
+  {
+   "id": "maths-prf-11",
+   "tile": "proof",
+   "type": "calc",
+   "prompt": "To check the identity x^3 - 1 ≡ (x - 1)(x^2 + x + 1), substitute x = 3. What value do both sides give? (exact)",
+   "answer": "26",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "LHS = 27 - 1 = 26. RHS = (3 - 1)(9 + 3 + 1) = 2 × 13 = 26. One check does not prove an identity, but a mismatch would show an error.",
+   "source": "IB guide SL 1.6 (checking results)"
+  },
+  {
+   "id": "maths-lin-01",
+   "tile": "lines",
+   "type": "flash",
+   "prompt": "Name the three forms of the equation of a straight line used in IB Maths.",
+   "answer": "y = mx + c (gradient-intercept form), ax + by + d = 0 (general form) and y - y_1 = m(x - x_1) (point-gradient form).",
+   "explain": "Start from point-gradient form when you know a point and the gradient, then rearrange into the form asked for.",
+   "source": "IB guide SL 2.1"
+  },
+  {
+   "id": "maths-lin-02",
+   "tile": "lines",
+   "type": "flash",
+   "prompt": "How do the gradients of parallel and of perpendicular lines compare?",
+   "answer": "Parallel lines have equal gradients: m_1 = m_2. Perpendicular lines have m_1 × m_2 = -1, so each gradient is the negative reciprocal of the other.",
+   "explain": "Example: a line perpendicular to a line with gradient 2/3 has gradient -3/2.",
+   "source": "IB guide SL 2.1"
+  },
+  {
+   "id": "maths-lin-03",
+   "tile": "lines",
+   "type": "calc",
+   "prompt": "Find the gradient of the line through (-2, 7) and (4, -5) (exact).",
+   "answer": "-2",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "m = (y_2 - y_1)/(x_2 - x_1) = (-5 - 7)/(4 - (-2)) = -12/6 = -2.",
+   "source": "Revision notes 2.1"
+  },
+  {
+   "id": "maths-lin-04",
+   "tile": "lines",
+   "type": "calc",
+   "prompt": "Find the gradient of the line 3x - 4y + 12 = 0. Give your answer as an exact decimal.",
+   "answer": "0.75",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Rearrange: 4y = 3x + 12, so y = 0.75x + 3. The gradient is 3/4 = 0.75 (for ax + by + d = 0 it is -a/b).",
+   "source": "Revision notes 2.1"
+  },
+  {
+   "id": "maths-lin-05",
+   "tile": "lines",
+   "type": "calc",
+   "prompt": "Find the gradient of a line perpendicular to 2x + 5y = 10. Give your answer as an exact decimal.",
+   "answer": "2.5",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "5y = -2x + 10 gives gradient -2/5. The perpendicular gradient is the negative reciprocal: 5/2 = 2.5.",
+   "source": "Revision notes 2.1"
+  },
+  {
+   "id": "maths-lin-06",
+   "tile": "lines",
+   "type": "calc",
+   "prompt": "A mountain road climbs 84 m vertically over a horizontal distance of 1.2 km. Find its gradient as an exact decimal.",
+   "answer": "0.07",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Use the same units: 1.2 km = 1200 m. Gradient = rise / run = 84 / 1200 = 0.07 (a 7% gradient).",
+   "source": "IB guide SL 2.1 (inclines)"
+  },
+  {
+   "id": "maths-lin-07",
+   "tile": "lines",
+   "type": "mcq",
+   "prompt": "Which line is perpendicular to y = 4x - 1?",
+   "options": [
+    "y = -x/4 + 3",
+    "y = 4x + 3",
+    "y = -4x + 3",
+    "y = x/4 + 3"
+   ],
+   "answer": "y = -x/4 + 3",
+   "explain": "4 × (-1/4) = -1. y = -4x + 3 only changes the sign, and y = x/4 + 3 only takes the reciprocal.",
+   "source": "Revision notes 2.1"
+  },
+  {
+   "id": "maths-lin-08",
+   "tile": "lines",
+   "type": "mcq",
+   "prompt": "Which is the equation of the line through (2, -1) with gradient 3?",
+   "options": [
+    "y = 3x - 7",
+    "y = 3x - 5",
+    "y = 3x + 7",
+    "y = 3x - 1"
+   ],
+   "answer": "y = 3x - 7",
+   "explain": "y - (-1) = 3(x - 2), so y + 1 = 3x - 6 and y = 3x - 7. y = 3x - 5 comes from writing y - 1 instead of y + 1.",
+   "source": "Revision notes 2.1"
+  },
+  {
+   "id": "maths-lin-09",
+   "tile": "lines",
+   "type": "short",
+   "prompt": "Find the equation of the line through (1, 4) that is perpendicular to 2x - 3y + 6 = 0. Give it in the form ax + by + d = 0, where a, b, d are integers. [4]",
+   "answer": "3y = 2x + 6, so the given line has gradient 2/3. The perpendicular gradient is -3/2. y - 4 = -(3/2)(x - 1), so 2y - 8 = -3x + 3, giving 3x + 2y - 11 = 0.",
+   "points": [
+    "A1: gradient of the given line is 2/3",
+    "A1: perpendicular gradient is -3/2",
+    "M1: substitutes into point-gradient form: y - 4 = -(3/2)(x - 1)",
+    "A1: 3x + 2y - 11 = 0 (or any integer multiple)"
+   ],
+   "marks": 4,
+   "explain": "Check: (1, 4) gives 3 + 8 - 11 = 0. Multiply through by the denominator to make the coefficients integers.",
+   "source": "Revision notes 2.1"
+  },
+  {
+   "id": "maths-lin-10",
+   "tile": "lines",
+   "type": "short",
+   "prompt": "Show that the lines 6x + 2y = 5 and y = 4 - 3x are parallel. [2]",
+   "answer": "6x + 2y = 5 rearranges to y = -3x + 2.5, gradient -3. y = 4 - 3x also has gradient -3. Equal gradients (and different intercepts), so the lines are parallel.",
+   "points": [
+    "M1: rearranges 6x + 2y = 5 into the form y = mx + c: y = -3x + 5/2",
+    "R1: both gradients are -3, so the lines are parallel"
+   ],
+   "marks": 2,
+   "explain": "In y = 4 - 3x the gradient is the coefficient of x, -3, not 4.",
+   "source": "IB guide SL 2.1"
+  },
+  {
+   "id": "maths-lin-11",
+   "tile": "lines",
+   "type": "calc",
+   "prompt": "Find the x-coordinate of the point where y = 2x - 3 meets x + y = 9 (exact).",
+   "answer": "4",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Substitute: x + (2x - 3) = 9, so 3x = 12 and x = 4 (then y = 5).",
+   "source": "IB guide SL 2.4"
+  },
+  {
+   "id": "maths-lin-12",
+   "tile": "lines",
+   "type": "flash",
+   "prompt": "How do you find the axis intercepts of the line ax + by + d = 0?",
+   "answer": "Put y = 0 to get the x-intercept x = -d/a; put x = 0 to get the y-intercept y = -d/b.",
+   "explain": "Example: 3x - 4y + 12 = 0 meets the axes at (-4, 0) and (0, 3).",
+   "source": "Revision notes 2.1"
+  },
+  {
+   "id": "maths-fun-01",
+   "tile": "functions",
+   "type": "flash",
+   "prompt": "What makes a relation a function?",
+   "answer": "Every input is mapped to exactly one output. On a graph: every vertical line meets the graph at most once (the vertical line test).",
+   "explain": "A function may be one-to-one (x^3) or many-to-one (x^2), but never one-to-many (such as ±sqrt(x)).",
+   "source": "Revision notes 2.3"
+  },
+  {
+   "id": "maths-fun-02",
+   "tile": "functions",
+   "type": "flash",
+   "prompt": "What are the domain and the range of a function?",
+   "answer": "The domain is the set of allowed input values (x-values); the range is the set of output values (y-values) that the function actually produces.",
+   "explain": "If no domain is given, take the largest set of real x for which the function is defined. A sketch helps you find the range.",
+   "source": "IB guide SL 2.2"
+  },
+  {
+   "id": "maths-fun-03",
+   "tile": "functions",
+   "type": "calc",
+   "prompt": "Given f(x) = 3x^2 - 5x + 1, find f(-2) (exact).",
+   "answer": "23",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "f(-2) = 3(-2)^2 - 5(-2) + 1 = 12 + 10 + 1 = 23. Put negative inputs in brackets.",
+   "source": "Revision notes 2.3"
+  },
+  {
+   "id": "maths-fun-04",
+   "tile": "functions",
+   "type": "mcq",
+   "prompt": "What is the largest possible domain of f(x) = sqrt(x - 5)?",
+   "options": [
+    "x ≥ 5",
+    "x > 5",
+    "x ≥ 0",
+    "x ≠ 5"
+   ],
+   "answer": "x ≥ 5",
+   "explain": "You need x - 5 ≥ 0. x = 5 is allowed because sqrt(0) = 0, so the inequality is not strict.",
+   "source": "IB guide SL 2.2"
+  },
+  {
+   "id": "maths-fun-05",
+   "tile": "functions",
+   "type": "mcq",
+   "prompt": "What is the largest possible domain of g(x) = 1/(x + 3)?",
+   "options": [
+    "x ≠ -3",
+    "x ≠ 3",
+    "x > -3",
+    "All real x"
+   ],
+   "answer": "x ≠ -3",
+   "explain": "Only the value that makes the denominator zero is excluded: x + 3 = 0 when x = -3.",
+   "source": "Revision notes 2.3"
+  },
+  {
+   "id": "maths-fun-06",
+   "tile": "functions",
+   "type": "mcq",
+   "prompt": "What is the range of f(x) = x^2 + 4, for x ∈ ℝ?",
+   "options": [
+    "f(x) ≥ 4",
+    "f(x) > 4",
+    "f(x) ≥ 0",
+    "All real numbers"
+   ],
+   "answer": "f(x) ≥ 4",
+   "explain": "x^2 ≥ 0, so x^2 + 4 ≥ 4, and f(0) = 4 is reached. The range is written in terms of f(x) (or y), not x.",
+   "source": "IB guide SL 2.2"
+  },
+  {
+   "id": "maths-fun-07",
+   "tile": "functions",
+   "type": "calc",
+   "prompt": "f(x) = 2x + 7 for 1 ≤ x ≤ 6. Find the largest value in the range of f (exact).",
+   "answer": "19",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "f is increasing, so the range runs from f(1) = 9 to f(6) = 19: 9 ≤ f(x) ≤ 19.",
+   "source": "Revision notes 2.3"
+  },
+  {
+   "id": "maths-fun-08",
+   "tile": "functions",
+   "type": "calc",
+   "prompt": "A taxi fare is C(d) = 3.5 + 1.8d euros for a journey of d km. Find d when C(d) = 21.5 (exact).",
+   "answer": "10",
+   "marks": 2,
+   "unit": "km",
+   "tolerance": 0,
+   "explain": "3.5 + 1.8d = 21.5, so 1.8d = 18 and d = 10 km.",
+   "source": "IB guide SL 2.2 (models)"
+  },
+  {
+   "id": "maths-fun-09",
+   "tile": "functions",
+   "type": "short",
+   "prompt": "f(x) = sqrt(8 - 2x). Find the largest possible domain and the range of f. [3]",
+   "answer": "Need 8 - 2x ≥ 0, so x ≤ 4. Square roots are never negative and f(4) = 0, so the range is f(x) ≥ 0.",
+   "points": [
+    "M1: sets 8 - 2x ≥ 0",
+    "A1: domain x ≤ 4",
+    "A1: range f(x) ≥ 0"
+   ],
+   "marks": 3,
+   "explain": "Dividing by -2 is not needed here, but if you do it, reverse the inequality sign.",
+   "source": "IB guide SL 2.2"
+  },
+  {
+   "id": "maths-fun-10",
+   "tile": "functions",
+   "type": "short",
+   "prompt": "h(t) = 20t - 5t^2 gives the height, in metres, of a ball t seconds after it is thrown, for 0 ≤ t ≤ 4. Find the range of h, and interpret h(1) = 15 in context. [3]",
+   "answer": "The vertex is at t = -20/(2 × -5) = 2, where h = 40 - 20 = 20. h(0) = h(4) = 0, so 0 ≤ h(t) ≤ 20. h(1) = 15 means that 1 second after it is thrown the ball is 15 m above the ground.",
+   "points": [
+    "M1: finds the maximum at t = 2 (vertex formula or GDC)",
+    "A1: 0 ≤ h(t) ≤ 20",
+    "A1: after 1 second the ball is 15 m high"
+   ],
+   "marks": 3,
+   "explain": "Interpreting means using the context and units: time in seconds, height in metres.",
+   "source": "Revision notes 2.4 (modelling)"
+  },
+  {
+   "id": "maths-fun-11",
+   "tile": "functions",
+   "type": "calc",
+   "prompt": "f(x) = x + 2 for x < 3 and f(x) = x^2 - 4 for x ≥ 3. Find f(5) (exact).",
+   "answer": "21",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "5 ≥ 3, so use the second piece: f(5) = 25 - 4 = 21.",
+   "source": "Revision notes 2.3 (piecewise)"
+  },
+  {
+   "id": "maths-cmp-01",
+   "tile": "composite",
+   "type": "flash",
+   "prompt": "What does (f ∘ g)(x) mean?",
+   "answer": "f(g(x)): apply g first, then apply f to the result. The function nearest the x acts first.",
+   "explain": "Order matters: (f ∘ g)(x) is usually different from (g ∘ f)(x).",
+   "source": "IB guide SL 2.5"
+  },
+  {
+   "id": "maths-cmp-02",
+   "tile": "composite",
+   "type": "calc",
+   "prompt": "f(x) = 2x + 1 and g(x) = x^2 - 3. Find (f ∘ g)(2) (exact).",
+   "answer": "3",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "g(2) = 4 - 3 = 1, then f(1) = 2 + 1 = 3.",
+   "source": "Revision notes 2.3"
+  },
+  {
+   "id": "maths-cmp-03",
+   "tile": "composite",
+   "type": "calc",
+   "prompt": "f(x) = 2x + 1 and g(x) = x^2 - 3. Find (g ∘ f)(2) (exact).",
+   "answer": "22",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "f(2) = 5, then g(5) = 25 - 3 = 22. Compare (f ∘ g)(2) = 3: the order changes the answer.",
+   "source": "Revision notes 2.3"
+  },
+  {
+   "id": "maths-cmp-04",
+   "tile": "composite",
+   "type": "mcq",
+   "prompt": "f(x) = 2x + 1 and g(x) = x^2 - 3. Which is (f ∘ g)(x)?",
+   "options": [
+    "2x^2 - 5",
+    "4x^2 + 4x - 2",
+    "2x^2 - 2",
+    "(2x + 1)(x^2 - 3)"
+   ],
+   "answer": "2x^2 - 5",
+   "explain": "f(g(x)) = 2(x^2 - 3) + 1 = 2x^2 - 5. 4x^2 + 4x - 2 is (g ∘ f)(x); 2x^2 - 2 forgets the bracket; the product is f(x) × g(x).",
+   "source": "Revision notes 2.3"
+  },
+  {
+   "id": "maths-cmp-05",
+   "tile": "composite",
+   "type": "calc",
+   "prompt": "f(x) = 3x - 4 and g(x) = x/2 + 1. Solve (f ∘ g)(x) = 11 (exact).",
+   "answer": "8",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "f(g(x)) = 3(x/2 + 1) - 4 = 1.5x - 1. So 1.5x - 1 = 11, 1.5x = 12 and x = 8.",
+   "source": "IB guide SL 2.5"
+  },
+  {
+   "id": "maths-cmp-06",
+   "tile": "composite",
+   "type": "calc",
+   "prompt": "f(x) = x^2 + 1. Find (f ∘ f)(2) (exact).",
+   "answer": "26",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "f(2) = 5, then f(5) = 26. (f ∘ f)(x) means apply f twice, not square f.",
+   "source": "Revision notes 2.3"
+  },
+  {
+   "id": "maths-cmp-07",
+   "tile": "composite",
+   "type": "short",
+   "prompt": "f(x) = sqrt(x) for x ≥ 0 and g(x) = x - 5. Find (f ∘ g)(x) and state its domain. [3]",
+   "answer": "(f ∘ g)(x) = f(x - 5) = sqrt(x - 5). g(x) must be in the domain of f, so x - 5 ≥ 0 and the domain is x ≥ 5.",
+   "points": [
+    "A1: (f ∘ g)(x) = sqrt(x - 5)",
+    "M1: requires g(x) to lie in the domain of f: x - 5 ≥ 0",
+    "A1: domain x ≥ 5"
+   ],
+   "marks": 3,
+   "explain": "The domain of f ∘ g is the set of x in the domain of g whose outputs are allowed inputs for f.",
+   "source": "Revision notes 2.3"
+  },
+  {
+   "id": "maths-cmp-08",
+   "tile": "composite",
+   "type": "short",
+   "prompt": "f(x) = x^2 and g(x) = x + 3. Show that (f ∘ g)(x) - (g ∘ f)(x) = 6x + 6. [3]",
+   "answer": "(f ∘ g)(x) = (x + 3)^2 = x^2 + 6x + 9 and (g ∘ f)(x) = x^2 + 3. Difference = x^2 + 6x + 9 - x^2 - 3 = 6x + 6.",
+   "points": [
+    "A1: (f ∘ g)(x) = (x + 3)^2",
+    "A1: (g ∘ f)(x) = x^2 + 3",
+    "M1: expands and subtracts: x^2 + 6x + 9 - (x^2 + 3) = 6x + 6 (AG)"
+   ],
+   "marks": 3,
+   "explain": "(x + 3)^2 is not x^2 + 9: always expand with the middle term.",
+   "source": "M25 Paper 1 style"
+  },
+  {
+   "id": "maths-cmp-09",
+   "tile": "composite",
+   "type": "mcq",
+   "prompt": "f(x) = e^x and g(x) = 2x. Which is (g ∘ f)(x)?",
+   "options": [
+    "2e^x",
+    "e^(2x)",
+    "2x e^x",
+    "e^(x + 2)"
+   ],
+   "answer": "2e^x",
+   "explain": "g(f(x)) = g(e^x) = 2e^x. e^(2x) is (f ∘ g)(x).",
+   "source": "IB guide SL 2.5"
+  },
+  {
+   "id": "maths-cmp-10",
+   "tile": "composite",
+   "type": "flash",
+   "prompt": "How do you find the domain of f ∘ g?",
+   "answer": "Take the x-values in the domain of g for which g(x) lies in the domain of f.",
+   "explain": "Example: f(x) = ln x needs x > 0, so f(g(x)) = ln(x - 2) needs x - 2 > 0, i.e. x > 2.",
+   "source": "Revision notes 2.3"
+  },
+  {
+   "id": "maths-cmp-11",
+   "tile": "composite",
+   "type": "calc",
+   "prompt": "Given f(3) = 7, f(7) = 2, g(2) = 3 and g(7) = 5, find f(g(2)) (exact).",
+   "answer": "7",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Inside first: g(2) = 3. Then f(3) = 7.",
+   "source": "Revision notes 2.3"
+  },
+  {
+   "id": "maths-inv-01",
+   "tile": "inverse",
+   "type": "flash",
+   "prompt": "Which functions have an inverse function?",
+   "answer": "Only one-to-one functions: each output comes from exactly one input. On a graph, every horizontal line meets it at most once.",
+   "explain": "A many-to-one function such as x^2 needs its domain restricted (e.g. x ≥ 0) before it has an inverse.",
+   "source": "IB guide SL 2.5"
+  },
+  {
+   "id": "maths-inv-02",
+   "tile": "inverse",
+   "type": "flash",
+   "prompt": "How are y = f(x) and y = f⁻¹(x) related?",
+   "answer": "The graph of f⁻¹ is the reflection of the graph of f in the line y = x. The domain of f⁻¹ is the range of f, and the range of f⁻¹ is the domain of f.",
+   "explain": "f(2) = 5 means f⁻¹(5) = 2: the inverse undoes the function.",
+   "source": "IB guide SL 2.2"
+  },
+  {
+   "id": "maths-inv-03",
+   "tile": "inverse",
+   "type": "calc",
+   "prompt": "f(x) = 4x - 7. Find f⁻¹(9) (exact).",
+   "answer": "4",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "f⁻¹(9) is the x with f(x) = 9: 4x - 7 = 9, so x = 4. You do not need the formula for f⁻¹.",
+   "source": "IB guide SL 2.2"
+  },
+  {
+   "id": "maths-inv-04",
+   "tile": "inverse",
+   "type": "calc",
+   "prompt": "f(x) = (x + 5)/2. Find f⁻¹(3) (exact).",
+   "answer": "1",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Solve (x + 5)/2 = 3: x + 5 = 6, x = 1. (Or f⁻¹(x) = 2x - 5, so f⁻¹(3) = 1.)",
+   "source": "Revision notes 2.3"
+  },
+  {
+   "id": "maths-inv-05",
+   "tile": "inverse",
+   "type": "mcq",
+   "prompt": "f(x) = 5 - 2x. Which is f⁻¹(x)?",
+   "options": [
+    "(5 - x)/2",
+    "(x - 5)/2",
+    "1/(5 - 2x)",
+    "5 + 2x"
+   ],
+   "answer": "(5 - x)/2",
+   "explain": "Swap x and y: x = 5 - 2y, so 2y = 5 - x and y = (5 - x)/2. f⁻¹ is not the reciprocal 1/f(x).",
+   "source": "Revision notes 2.3"
+  },
+  {
+   "id": "maths-inv-06",
+   "tile": "inverse",
+   "type": "mcq",
+   "prompt": "f(x) = e^x + 2. What is the domain of f⁻¹?",
+   "options": [
+    "x > 2",
+    "x > 0",
+    "All real x",
+    "x ≥ 2"
+   ],
+   "answer": "x > 2",
+   "explain": "The range of f is f(x) > 2 (e^x > 0 and never equals 0), and the domain of f⁻¹ is the range of f.",
+   "source": "IB guide SL 2.2"
+  },
+  {
+   "id": "maths-inv-07",
+   "tile": "inverse",
+   "type": "short",
+   "prompt": "f(x) = (2x + 3)/(x - 1), x ≠ 1. Find f⁻¹(x). [3]",
+   "answer": "Swap: x = (2y + 3)/(y - 1). Then x(y - 1) = 2y + 3, xy - x = 2y + 3, xy - 2y = x + 3, y(x - 2) = x + 3, so f⁻¹(x) = (x + 3)/(x - 2), x ≠ 2.",
+   "points": [
+    "M1: interchanges x and y and multiplies out: x(y - 1) = 2y + 3",
+    "M1: collects the y terms and factorises: y(x - 2) = x + 3",
+    "A1: f⁻¹(x) = (x + 3)/(x - 2)"
+   ],
+   "marks": 3,
+   "explain": "When y appears twice, gather all the y terms on one side and factorise y out.",
+   "source": "Revision notes 2.3"
+  },
+  {
+   "id": "maths-inv-08",
+   "tile": "inverse",
+   "type": "short",
+   "prompt": "f(x) = 3 + ln(x - 2), x > 2. Find f⁻¹(x) and state the range of f⁻¹. [3]",
+   "answer": "Swap: x = 3 + ln(y - 2), so ln(y - 2) = x - 3, y - 2 = e^(x - 3) and f⁻¹(x) = e^(x - 3) + 2. The range of f⁻¹ is the domain of f: f⁻¹(x) > 2.",
+   "points": [
+    "M1: interchanges x and y (or rearranges) and removes the ln using e",
+    "A1: f⁻¹(x) = e^(x - 3) + 2",
+    "A1: range f⁻¹(x) > 2"
+   ],
+   "marks": 3,
+   "explain": "Exponentials and logs undo each other: ln(A) = B means A = e^B.",
+   "source": "Revision notes 2.4"
+  },
+  {
+   "id": "maths-inv-09",
+   "tile": "inverse",
+   "type": "calc",
+   "prompt": "f(x) = 2^x + 1. Find f⁻¹(33) (exact).",
+   "answer": "5",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Solve 2^x + 1 = 33: 2^x = 32 = 2^5, so x = 5.",
+   "source": "IB guide SL 2.2"
+  },
+  {
+   "id": "maths-inv-10",
+   "tile": "inverse",
+   "type": "calc",
+   "prompt": "f(x) = x^3 - 4. Find f⁻¹(23) (exact).",
+   "answer": "3",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Solve x^3 - 4 = 23: x^3 = 27 and x = 3.",
+   "source": "IB guide SL 2.2"
+  },
+  {
+   "id": "maths-inv-11",
+   "tile": "inverse",
+   "type": "short",
+   "prompt": "Explain why f(x) = x^2 - 4x, x ∈ ℝ, has no inverse, and suggest a domain on which it would have one. [2]",
+   "answer": "f is not one-to-one: for example f(0) = f(4) = 0, so a horizontal line meets the graph twice. The vertex is at x = 2, so restricting the domain to x ≥ 2 (or x ≤ 2) makes f one-to-one.",
+   "points": [
+    "R1: f is not one-to-one, e.g. f(0) = f(4), so it fails the horizontal line test",
+    "A1: restricts the domain at the vertex: x ≥ 2 (or x ≤ 2)"
+   ],
+   "marks": 2,
+   "explain": "Quadratics always need a restriction at the axis of symmetry before they can be inverted.",
+   "source": "IB guide SL 2.5"
+  },
+  {
+   "id": "maths-inv-12",
+   "tile": "inverse",
+   "type": "mcq",
+   "prompt": "For a function f with an inverse, what is (f ∘ f⁻¹)(x)?",
+   "options": [
+    "x",
+    "1",
+    "(f(x))^2",
+    "0"
+   ],
+   "answer": "x",
+   "explain": "f and f⁻¹ undo each other, so the composite is the identity function: (f ∘ f⁻¹)(x) = (f⁻¹ ∘ f)(x) = x.",
+   "source": "IB guide SL 2.5"
+  },
+  {
+   "id": "maths-quad-01",
+   "tile": "quadratics",
+   "type": "flash",
+   "prompt": "What does each form of a quadratic show? ax^2 + bx + c, a(x - p)(x - q), a(x - h)^2 + k",
+   "answer": "ax^2 + bx + c: y-intercept (0, c) and axis x = -b/(2a). a(x - p)(x - q): x-intercepts (p, 0) and (q, 0). a(x - h)^2 + k: vertex (h, k).",
+   "explain": "In all three forms, a > 0 gives a minimum (U shape) and a < 0 a maximum.",
+   "source": "IB guide SL 2.6"
+  },
+  {
+   "id": "maths-quad-02",
+   "tile": "quadratics",
+   "type": "flash",
+   "prompt": "What does the discriminant tell you about ax^2 + bx + c = 0?",
+   "answer": "Δ = b^2 - 4ac. Δ > 0: two distinct real roots. Δ = 0: two equal real roots (one repeated). Δ < 0: no real roots.",
+   "explain": "'Real roots' without 'distinct' means Δ ≥ 0.",
+   "source": "IB guide SL 2.7"
+  },
+  {
+   "id": "maths-quad-03",
+   "tile": "quadratics",
+   "type": "calc",
+   "prompt": "Find the equation of the axis of symmetry x = ? of y = 2x^2 - 12x + 5. Give the value (exact).",
+   "answer": "3",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "x = -b/(2a) = 12/(2 × 2) = 3.",
+   "source": "Revision notes 2.2"
+  },
+  {
+   "id": "maths-quad-04",
+   "tile": "quadratics",
+   "type": "calc",
+   "prompt": "By completing the square, find the minimum value of f(x) = x^2 + 10x + 31 (exact).",
+   "answer": "6",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "x^2 + 10x + 31 = (x + 5)^2 - 25 + 31 = (x + 5)^2 + 6. The minimum is 6, at x = -5.",
+   "source": "Revision notes 2.2"
+  },
+  {
+   "id": "maths-quad-05",
+   "tile": "quadratics",
+   "type": "calc",
+   "prompt": "Find the value of the discriminant of 3x^2 - 5x + 4 (exact).",
+   "answer": "-23",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Δ = b^2 - 4ac = (-5)^2 - 4(3)(4) = 25 - 48 = -23, so the equation has no real roots.",
+   "source": "IB guide SL 2.7"
+  },
+  {
+   "id": "maths-quad-06",
+   "tile": "quadratics",
+   "type": "mcq",
+   "prompt": "What are the x-intercepts of y = -2(x + 3)(x - 5)?",
+   "options": [
+    "x = -3 and x = 5",
+    "x = 3 and x = -5",
+    "x = -2, x = -3 and x = 5",
+    "x = 3 and x = 5"
+   ],
+   "answer": "x = -3 and x = 5",
+   "explain": "Each bracket is zero at its intercept: x + 3 = 0 gives -3, x - 5 = 0 gives 5. The -2 only stretches and reflects the graph.",
+   "source": "IB guide SL 2.6"
+  },
+  {
+   "id": "maths-quad-07",
+   "tile": "quadratics",
+   "type": "mcq",
+   "prompt": "What is the vertex of y = 3(x - 2)^2 - 7?",
+   "options": [
+    "(2, -7)",
+    "(-2, -7)",
+    "(2, 7)",
+    "(-2, 7)"
+   ],
+   "answer": "(2, -7)",
+   "explain": "a(x - h)^2 + k has vertex (h, k). Here h = 2 (the sign inside the bracket flips) and k = -7.",
+   "source": "IB guide SL 2.6"
+  },
+  {
+   "id": "maths-quad-08",
+   "tile": "quadratics",
+   "type": "short",
+   "prompt": "Find the values of k for which x^2 + kx + 9 = 0 has two equal real roots. [3]",
+   "answer": "Two equal roots: Δ = 0. k^2 - 4(1)(9) = 0, so k^2 = 36 and k = 6 or k = -6.",
+   "points": [
+    "M1: sets the discriminant equal to zero: k^2 - 4(1)(9) = 0",
+    "A1: k^2 = 36",
+    "A1: k = 6 or k = -6"
+   ],
+   "marks": 3,
+   "explain": "Check: k = 6 gives (x + 3)^2 = 0. Missing the negative value is a common way to lose the last mark.",
+   "source": "M25 Paper 1 style"
+  },
+  {
+   "id": "maths-quad-09",
+   "tile": "quadratics",
+   "type": "short",
+   "prompt": "Find the range of values of k for which 2x^2 - 4x + k = 0 has no real roots. [3]",
+   "answer": "No real roots: Δ < 0. (-4)^2 - 4(2)(k) < 0, so 16 - 8k < 0 and k > 2.",
+   "points": [
+    "M1: uses the discriminant < 0: (-4)^2 - 4(2)(k) < 0",
+    "A1: 16 - 8k < 0",
+    "A1: k > 2"
+   ],
+   "marks": 3,
+   "explain": "Dividing by -8 reverses the inequality: -8k < -16 gives k > 2.",
+   "source": "IB guide SL 2.7"
+  },
+  {
+   "id": "maths-quad-10",
+   "tile": "quadratics",
+   "type": "short",
+   "prompt": "Solve x^2 - x - 12 > 0. [3]",
+   "answer": "x^2 - x - 12 = (x - 4)(x + 3), so the critical values are x = -3 and x = 4. The parabola is U-shaped and lies above the x-axis outside the roots: x < -3 or x > 4.",
+   "points": [
+    "A1: critical values x = -3 and x = 4",
+    "M1: uses a sketch or sign diagram to choose the region where the graph is above the x-axis",
+    "A1: x < -3 or x > 4"
+   ],
+   "marks": 3,
+   "explain": "'> 0' means above the axis, which for a U-shape is the two outer regions, not the region between the roots.",
+   "source": "Revision notes 2.2"
+  },
+  {
+   "id": "maths-quad-11",
+   "tile": "quadratics",
+   "type": "calc",
+   "prompt": "A quadratic has vertex (1, -8) and passes through (3, 0). Writing it as y = a(x - 1)^2 - 8, find a (exact).",
+   "answer": "2",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Substitute (3, 0): 0 = a(3 - 1)^2 - 8 = 4a - 8, so a = 2.",
+   "source": "Revision notes 2.2"
+  },
+  {
+   "id": "maths-quad-12",
+   "tile": "quadratics",
+   "type": "calc",
+   "prompt": "Solve 2x^2 + 3x - 7 = 0. Give the positive root correct to 3 s.f.",
+   "answer": "1.27",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0.005,
+   "explain": "x = (-3 + sqrt(9 + 56))/4 = (-3 + sqrt 65)/4 = 1.2655... ≈ 1.27.",
+   "source": "IB guide SL 2.7"
+  },
+  {
+   "id": "maths-gdc-01",
+   "tile": "graph-solving",
+   "type": "flash",
+   "prompt": "What is the difference between 'sketch' and 'draw' a graph?",
+   "answer": "Sketch: the correct shape with key features labelled (intercepts, turning points, asymptotes), not to scale. Draw: accurately to scale on labelled axes, with plotted points joined by a ruler or a smooth curve.",
+   "explain": "Both need labelled axes and key points.",
+   "source": "IB guide SL 2.3"
+  },
+  {
+   "id": "maths-gdc-02",
+   "tile": "graph-solving",
+   "type": "flash",
+   "prompt": "How do you solve f(x) = g(x) with a GDC?",
+   "answer": "Graph y = f(x) and y = g(x) and use the intersect tool: the x-coordinates of the intersections are the solutions. Or find the zeros of y = f(x) - g(x).",
+   "explain": "Zoom out to check you have found every intersection.",
+   "source": "Revision notes 2.4"
+  },
+  {
+   "id": "maths-gdc-03",
+   "tile": "graph-solving",
+   "type": "calc",
+   "prompt": "Use technology to solve e^x = x + 3. Give the positive solution correct to 3 s.f.",
+   "answer": "1.51",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0.005,
+   "explain": "Graph y = e^x and y = x + 3 (or the zeros of y = e^x - x - 3). They meet at x = -2.95 and x = 1.505..., so the positive solution is 1.51.",
+   "source": "IB guide SL 2.10"
+  },
+  {
+   "id": "maths-gdc-04",
+   "tile": "graph-solving",
+   "type": "calc",
+   "prompt": "Use technology to solve x^3 - 2x - 5 = 0. Give the solution correct to 3 s.f.",
+   "answer": "2.09",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0.005,
+   "explain": "The graph of y = x^3 - 2x - 5 crosses the x-axis once, at x = 2.0945... ≈ 2.09.",
+   "source": "IB guide SL 2.10"
+  },
+  {
+   "id": "maths-gdc-05",
+   "tile": "graph-solving",
+   "type": "calc",
+   "prompt": "Use a graph to find how many real solutions x^3 - 3x + 1 = 0 has (exact).",
+   "answer": "3",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "The graph has a local maximum above the x-axis (3 at x = -1) and a local minimum below it (-1 at x = 1), so it crosses the axis 3 times.",
+   "source": "IB guide SL 2.4"
+  },
+  {
+   "id": "maths-gdc-06",
+   "tile": "graph-solving",
+   "type": "calc",
+   "prompt": "Use technology to find the y-coordinate of the local maximum point of y = x^3 - 6x^2 + 9x + 1 (exact).",
+   "answer": "5",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "The GDC maximum is at (1, 5): 1 - 6 + 9 + 1 = 5. The local minimum is at (3, 1).",
+   "source": "IB guide SL 2.4"
+  },
+  {
+   "id": "maths-gdc-07",
+   "tile": "graph-solving",
+   "type": "mcq",
+   "prompt": "The graphs of y = f(x) and y = g(x) meet at (-1, 4) and (2, 1). What are the solutions of f(x) - g(x) = 0?",
+   "options": [
+    "x = -1 and x = 2",
+    "x = 4 and x = 1",
+    "(-1, 4) and (2, 1)",
+    "x = 3"
+   ],
+   "answer": "x = -1 and x = 2",
+   "explain": "f(x) - g(x) = 0 is the same as f(x) = g(x), so read off the x-values where the two graphs cross.",
+   "source": "Revision notes 2.3"
+  },
+  {
+   "id": "maths-gdc-08",
+   "tile": "graph-solving",
+   "type": "mcq",
+   "prompt": "Which features should be labelled on a sketch of a function?",
+   "options": [
+    "Axis intercepts, turning points and asymptotes",
+    "Only the y-intercept",
+    "A table of values",
+    "Every point the GDC shows"
+   ],
+   "answer": "Axis intercepts, turning points and asymptotes",
+   "explain": "A sketch shows the shape and the key features with their coordinates or equations; it does not need to be to scale.",
+   "source": "IB guide SL 2.3"
+  },
+  {
+   "id": "maths-gdc-09",
+   "tile": "graph-solving",
+   "type": "short",
+   "prompt": "The height of a ball is h(t) = -4.9t^2 + 12t + 1.5 metres, t seconds after it is thrown. Find when the ball hits the ground. [2]",
+   "answer": "Set h(t) = 0 and use the GDC (or the quadratic formula): t = -0.119 or t = 2.568... Time cannot be negative, so the ball lands after 2.57 s.",
+   "points": [
+    "M1: sets h(t) = 0 (sketch, GDC zero or quadratic formula seen)",
+    "A1: t = 2.57 s, with the negative root rejected"
+   ],
+   "marks": 2,
+   "explain": "Write down the equation you solved; 'using GDC' on its own rarely earns the method mark.",
+   "source": "TSM 2023 (communication)"
+  },
+  {
+   "id": "maths-gdc-10",
+   "tile": "graph-solving",
+   "type": "short",
+   "prompt": "Explain why x + ln x = 3 cannot be solved by rearranging, and solve it. [2]",
+   "answer": "x appears both on its own and inside a logarithm, so no algebraic steps can isolate x. Graph y = x + ln x and y = 3 (or the zero of y = x + ln x - 3): x = 2.21.",
+   "points": [
+    "R1: x appears in two different types of function (polynomial and log), so it cannot be made the subject",
+    "A1: uses a graph or GDC solver: x = 2.21"
+   ],
+   "marks": 2,
+   "explain": "Equations that mix function types (e^x = x^2, ln x = 3 - x) are solved graphically.",
+   "source": "IB guide SL 2.10"
+  },
+  {
+   "id": "maths-gdc-11",
+   "tile": "graph-solving",
+   "type": "calc",
+   "prompt": "Find the x-coordinate of the intersection of y = 2^x and y = 5 - x. Give your answer correct to 3 s.f.",
+   "answer": "1.72",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0.005,
+   "explain": "Use the intersect tool (or the zero of y = 2^x + x - 5): x = 1.7156... ≈ 1.72.",
+   "source": "IB guide SL 2.4"
+  },
+  {
+   "id": "maths-gdc-12",
+   "tile": "graph-solving",
+   "type": "flash",
+   "prompt": "What working should you write when you solve an equation with a GDC on a calculator paper?",
+   "answer": "The equation you are solving, a sketch of the graph(s) with the intersection or zero marked, and the values found, before the rounded answer.",
+   "explain": "The method mark is for showing what was entered into the calculator.",
+   "source": "TSM 2023 (communication)"
+  },
+  {
+   "id": "maths-rat-01",
+   "tile": "rational",
+   "type": "flash",
+   "prompt": "For f(x) = (ax + b)/(cx + d), what are the equations of the asymptotes?",
+   "answer": "Vertical asymptote x = -d/c (where the denominator is zero). Horizontal asymptote y = a/c (the value f(x) approaches for large |x|).",
+   "explain": "Example: (3x - 1)/(x + 2) has asymptotes x = -2 and y = 3.",
+   "source": "IB guide SL 2.8"
+  },
+  {
+   "id": "maths-rat-02",
+   "tile": "rational",
+   "type": "flash",
+   "prompt": "List the key features of the graph of y = 1/x.",
+   "answer": "Asymptotes x = 0 and y = 0; no axis intercepts; domain and range are all reals except 0; symmetric in y = x and y = -x; self-inverse.",
+   "explain": "It has two separate branches, in the first and third quadrants.",
+   "source": "Revision notes 2.4"
+  },
+  {
+   "id": "maths-rat-03",
+   "tile": "rational",
+   "type": "calc",
+   "prompt": "f(x) = (3x - 1)/(x + 2). The vertical asymptote is x = k. Find k (exact).",
+   "answer": "-2",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "The denominator is zero when x + 2 = 0, so the vertical asymptote is x = -2.",
+   "source": "IB guide SL 2.8"
+  },
+  {
+   "id": "maths-rat-04",
+   "tile": "rational",
+   "type": "calc",
+   "prompt": "f(x) = (6x + 5)/(2x - 3). The horizontal asymptote is y = k. Find k (exact).",
+   "answer": "3",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "y = a/c = 6/2 = 3: for large |x|, f(x) behaves like 6x/(2x) = 3.",
+   "source": "IB guide SL 2.8"
+  },
+  {
+   "id": "maths-rat-05",
+   "tile": "rational",
+   "type": "calc",
+   "prompt": "Find the x-intercept of the graph of f(x) = (2x - 7)/(x + 1). Give your answer as an exact decimal.",
+   "answer": "3.5",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "f(x) = 0 when the numerator is zero: 2x - 7 = 0, x = 3.5.",
+   "source": "Revision notes 2.4"
+  },
+  {
+   "id": "maths-rat-06",
+   "tile": "rational",
+   "type": "calc",
+   "prompt": "Find the y-intercept of the graph of f(x) = (4x + 6)/(x - 3) (exact).",
+   "answer": "-2",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Put x = 0: f(0) = 6/(-3) = -2.",
+   "source": "Revision notes 2.4"
+  },
+  {
+   "id": "maths-rat-07",
+   "tile": "rational",
+   "type": "mcq",
+   "prompt": "What is the range of f(x) = (2x + 1)/(x - 4), x ≠ 4?",
+   "options": [
+    "f(x) ≠ 2",
+    "f(x) ≠ 4",
+    "f(x) ≠ -1/2",
+    "All real numbers"
+   ],
+   "answer": "f(x) ≠ 2",
+   "explain": "The horizontal asymptote y = 2 is the one value never reached. x ≠ 4 is the domain restriction, not the range.",
+   "source": "Revision notes 2.4"
+  },
+  {
+   "id": "maths-rat-08",
+   "tile": "rational",
+   "type": "mcq",
+   "prompt": "Why is f(x) = 1/x called self-inverse?",
+   "options": [
+    "f⁻¹(x) = f(x), so (f ∘ f)(x) = x",
+    "f(-x) = -f(x) for every x",
+    "Its graph has no axis intercepts",
+    "f(x) is never equal to 0"
+   ],
+   "answer": "f⁻¹(x) = f(x), so (f ∘ f)(x) = x",
+   "explain": "Swapping x and y in y = 1/x gives x = 1/y, i.e. y = 1/x again. The graph is symmetric in y = x.",
+   "source": "IB guide SL 2.8"
+  },
+  {
+   "id": "maths-rat-09",
+   "tile": "rational",
+   "type": "short",
+   "prompt": "f(x) = (2x - 4)/(x + 1). Write down the equations of the asymptotes and the coordinates of the axis intercepts of its graph. [4]",
+   "answer": "Vertical asymptote x = -1; horizontal asymptote y = 2; x-intercept (2, 0) from 2x - 4 = 0; y-intercept (0, -4) from f(0) = -4/1.",
+   "points": [
+    "A1: x = -1",
+    "A1: y = 2",
+    "A1: (2, 0)",
+    "A1: (0, -4)"
+   ],
+   "marks": 4,
+   "explain": "Asymptotes are lines, so give equations (x = ..., y = ...), not just numbers.",
+   "source": "N25 Paper 2 style"
+  },
+  {
+   "id": "maths-rat-10",
+   "tile": "rational",
+   "type": "short",
+   "prompt": "Show that g(x) = 3 + 5/(x - 2) can be written as (3x - 1)/(x - 2), and write down the equations of its asymptotes. [3]",
+   "answer": "3 + 5/(x - 2) = (3(x - 2) + 5)/(x - 2) = (3x - 6 + 5)/(x - 2) = (3x - 1)/(x - 2). Asymptotes: x = 2 and y = 3.",
+   "points": [
+    "M1: writes over a common denominator: (3(x - 2) + 5)/(x - 2)",
+    "A1: (3x - 1)/(x - 2) (AG)",
+    "A1: asymptotes x = 2 and y = 3"
+   ],
+   "marks": 3,
+   "explain": "The form 3 + 5/(x - 2) shows the transformations of 1/x: stretch by 5, translate 2 right and 3 up.",
+   "source": "IB guide SL 2.8"
+  },
+  {
+   "id": "maths-rat-11",
+   "tile": "rational",
+   "type": "calc",
+   "prompt": "The concentration of a drug in the blood is C(t) = 50t/(t + 4) mg per litre after t hours. Find the value that C approaches in the long term (exact).",
+   "answer": "50",
+   "marks": 2,
+   "unit": "mg per litre",
+   "tolerance": 0,
+   "explain": "For large t, 50t/(t + 4) gets close to 50t/t = 50, the horizontal asymptote C = 50.",
+   "source": "Revision notes 2.4 (modelling)"
+  },
+  {
+   "id": "maths-rat-12",
+   "tile": "rational",
+   "type": "mcq",
+   "prompt": "Which function has a vertical asymptote x = 3 and a horizontal asymptote y = -2?",
+   "options": [
+    "(-2x + 1)/(x - 3)",
+    "(3x + 1)/(x + 2)",
+    "(-2x + 1)/(x + 3)",
+    "(x - 3)/(-2x + 1)"
+   ],
+   "answer": "(-2x + 1)/(x - 3)",
+   "explain": "Denominator x - 3 gives x = 3; the ratio of x-coefficients -2/1 gives y = -2.",
+   "source": "IB guide SL 2.8"
+  },
+  {
+   "id": "maths-elg-01",
+   "tile": "exp-log-graphs",
+   "type": "flash",
+   "prompt": "Give the key features of y = a^x, where a > 0 and a ≠ 1.",
+   "answer": "Domain all real x; range y > 0; passes through (0, 1) and (1, a); horizontal asymptote y = 0. Increasing if a > 1, decreasing if 0 < a < 1.",
+   "explain": "It has no x-intercepts because a^x is never 0.",
+   "source": "Revision notes 2.4"
+  },
+  {
+   "id": "maths-elg-02",
+   "tile": "exp-log-graphs",
+   "type": "flash",
+   "prompt": "Give the key features of y = ln x.",
+   "answer": "Domain x > 0; range all real y; passes through (1, 0) and (e, 1); vertical asymptote x = 0. It is the inverse of e^x, so its graph is the reflection of y = e^x in y = x.",
+   "explain": "There is no y-intercept, because ln 0 is undefined.",
+   "source": "IB guide SL 2.9"
+  },
+  {
+   "id": "maths-elg-03",
+   "tile": "exp-log-graphs",
+   "type": "mcq",
+   "prompt": "What is the inverse of f(x) = log_3 x?",
+   "options": [
+    "f⁻¹(x) = 3^x",
+    "f⁻¹(x) = x^3",
+    "f⁻¹(x) = 1/log_3 x",
+    "f⁻¹(x) = e^(3x)"
+   ],
+   "answer": "f⁻¹(x) = 3^x",
+   "explain": "y = log_3 x means x = 3^y, so swapping gives y = 3^x. Exponential and log functions with the same base are inverses.",
+   "source": "IB guide SL 2.9"
+  },
+  {
+   "id": "maths-elg-04",
+   "tile": "exp-log-graphs",
+   "type": "calc",
+   "prompt": "f(x) = 5e^(-0.2x) + 3. Its graph has horizontal asymptote y = k. Find k (exact).",
+   "answer": "3",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "As x gets large, e^(-0.2x) approaches 0, so f(x) approaches 3.",
+   "source": "Revision notes 2.4"
+  },
+  {
+   "id": "maths-elg-05",
+   "tile": "exp-log-graphs",
+   "type": "calc",
+   "prompt": "g(x) = ln(x - 4) + 1. Its graph has vertical asymptote x = k. Find k (exact).",
+   "answer": "4",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "ln needs x - 4 > 0, and as x approaches 4 from above, ln(x - 4) falls without limit: asymptote x = 4.",
+   "source": "Revision notes 2.4"
+  },
+  {
+   "id": "maths-elg-06",
+   "tile": "exp-log-graphs",
+   "type": "calc",
+   "prompt": "Find the x-intercept of y = ln x - 2. Give your answer correct to 3 s.f.",
+   "answer": "7.39",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0.005,
+   "explain": "ln x = 2, so x = e^2 = 7.389... ≈ 7.39.",
+   "source": "IB guide SL 2.9"
+  },
+  {
+   "id": "maths-elg-07",
+   "tile": "exp-log-graphs",
+   "type": "calc",
+   "prompt": "A bacteria population is N(t) = 200e^(0.35t), t hours after the start. Find N after 6 hours, correct to 3 s.f.",
+   "answer": "1630",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 5.0,
+   "explain": "N(6) = 200e^(2.1) = 1633.2... ≈ 1630 bacteria.",
+   "source": "Revision notes 2.4 (modelling)"
+  },
+  {
+   "id": "maths-elg-08",
+   "tile": "exp-log-graphs",
+   "type": "calc",
+   "prompt": "For N(t) = 200e^(0.35t), find the time when N = 5000, in hours correct to 3 s.f.",
+   "answer": "9.20",
+   "marks": 2,
+   "unit": "hours",
+   "tolerance": 0.005,
+   "explain": "e^(0.35t) = 25, so 0.35t = ln 25 and t = ln 25 / 0.35 = 9.196... ≈ 9.20 hours.",
+   "source": "Revision notes 2.4 (modelling)"
+  },
+  {
+   "id": "maths-elg-09",
+   "tile": "exp-log-graphs",
+   "type": "mcq",
+   "prompt": "Which describes the graph of y = (0.5)^x?",
+   "options": [
+    "Decreasing, y-intercept 1, asymptote y = 0",
+    "Increasing, y-intercept 1, asymptote y = 0",
+    "Decreasing, y-intercept 0.5, asymptote x = 0",
+    "Increasing, y-intercept 0, asymptote y = 1"
+   ],
+   "answer": "Decreasing, y-intercept 1, asymptote y = 0",
+   "explain": "0 < a < 1 gives decay. a^0 = 1 for every base, and the x-axis is the asymptote as x gets large.",
+   "source": "Revision notes 2.4"
+  },
+  {
+   "id": "maths-elg-10",
+   "tile": "exp-log-graphs",
+   "type": "short",
+   "prompt": "Show that 2^x = e^(x ln 2). Hence write 5^(3x) in the form e^(kx), giving k correct to 3 s.f. [3]",
+   "answer": "2 = e^(ln 2), so 2^x = (e^(ln 2))^x = e^(x ln 2). Similarly 5^(3x) = e^(3x ln 5), so k = 3 ln 5 = 4.83.",
+   "points": [
+    "M1: uses 2 = e^(ln 2)",
+    "A1: (e^(ln 2))^x = e^(x ln 2) (AG)",
+    "A1: k = 3 ln 5 = 4.83"
+   ],
+   "marks": 3,
+   "explain": "The general result a^x = e^(x ln a) is in the formula booklet.",
+   "source": "IB guide SL 2.9"
+  },
+  {
+   "id": "maths-elg-11",
+   "tile": "exp-log-graphs",
+   "type": "short",
+   "prompt": "A metal rod cools so that its temperature is T(t) = 18 + 160e^(-0.05t) °C after t minutes. Find the initial temperature, and explain what happens to T in the long term. [3]",
+   "answer": "T(0) = 18 + 160 × 1 = 178 °C. As t increases, e^(-0.05t) gets closer to 0, so T approaches 18 °C, the room temperature (horizontal asymptote T = 18). It never falls below 18 °C.",
+   "points": [
+    "A1: T(0) = 178 °C",
+    "A1: e^(-0.05t) approaches 0 as t increases",
+    "R1: so T approaches 18 °C (asymptote T = 18), interpreted in context, e.g. room temperature"
+   ],
+   "marks": 3,
+   "explain": "'Initially' means t = 0; 'long term' means think about the asymptote.",
+   "source": "Revision notes 2.4 (modelling)"
+  },
+  {
+   "id": "maths-elg-12",
+   "tile": "exp-log-graphs",
+   "type": "mcq",
+   "prompt": "Which point lies on the graph of y = log_2 x?",
+   "options": [
+    "(8, 3)",
+    "(3, 8)",
+    "(0, 1)",
+    "(2, 0)"
+   ],
+   "answer": "(8, 3)",
+   "explain": "log_2 8 = 3 because 2^3 = 8. (3, 8) lies on y = 2^x instead; log graphs pass through (1, 0), not (0, 1).",
+   "source": "IB guide SL 2.9"
+  },
+  {
+   "id": "maths-trf-01",
+   "tile": "transformations",
+   "type": "flash",
+   "prompt": "Describe the transformations y = f(x) + b, y = f(x - a), y = p f(x) and y = f(qx).",
+   "answer": "f(x) + b: translation by the vector (0, b). f(x - a): translation by (a, 0). p f(x): vertical stretch, scale factor p. f(qx): horizontal stretch, scale factor 1/q.",
+   "explain": "Changes inside the bracket act on x and work 'the opposite way'; changes outside act on y as you would expect.",
+   "source": "IB guide SL 2.11"
+  },
+  {
+   "id": "maths-trf-02",
+   "tile": "transformations",
+   "type": "mcq",
+   "prompt": "Which transformation maps y = f(x) onto y = f(x + 3)?",
+   "options": [
+    "Translation by the vector (-3, 0)",
+    "Translation by the vector (3, 0)",
+    "Translation by the vector (0, 3)",
+    "Translation by the vector (0, -3)"
+   ],
+   "answer": "Translation by the vector (-3, 0)",
+   "explain": "f(x + 3) = f(x - (-3)), so the graph moves 3 units left.",
+   "source": "Revision notes 2.5"
+  },
+  {
+   "id": "maths-trf-03",
+   "tile": "transformations",
+   "type": "mcq",
+   "prompt": "Which transformation maps y = f(x) onto y = f(2x)?",
+   "options": [
+    "Horizontal stretch, scale factor 1/2",
+    "Horizontal stretch, scale factor 2",
+    "Vertical stretch, scale factor 2",
+    "Vertical stretch, scale factor 1/2"
+   ],
+   "answer": "Horizontal stretch, scale factor 1/2",
+   "explain": "f(qx) divides the x-coordinates by q. Use the word 'stretch' with scale factor 1/2, not 'compress'.",
+   "source": "Revision notes 2.5"
+  },
+  {
+   "id": "maths-trf-04",
+   "tile": "transformations",
+   "type": "calc",
+   "prompt": "The point (4, 6) lies on y = f(x). Find the y-coordinate of the corresponding point on y = 3f(x) - 2 (exact).",
+   "answer": "16",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Vertical changes act on y in order: stretch then translate. 3 × 6 - 2 = 16, giving (4, 16).",
+   "source": "Revision notes 2.5"
+  },
+  {
+   "id": "maths-trf-05",
+   "tile": "transformations",
+   "type": "calc",
+   "prompt": "The point (6, -2) lies on y = f(x). Find the x-coordinate of the corresponding point on y = f(3x) (exact).",
+   "answer": "2",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "f(3x) is a horizontal stretch with scale factor 1/3, so x-coordinates are divided by 3: 6/3 = 2, giving (2, -2).",
+   "source": "Revision notes 2.5"
+  },
+  {
+   "id": "maths-trf-06",
+   "tile": "transformations",
+   "type": "calc",
+   "prompt": "The point (-1, 5) lies on y = f(x). Find the x-coordinate of the corresponding point on y = -f(x - 4) (exact).",
+   "answer": "3",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "f(x - 4) moves the point 4 right to (3, 5); the minus outside reflects in the x-axis: (3, -5). The x-coordinate is 3.",
+   "source": "Revision notes 2.5"
+  },
+  {
+   "id": "maths-trf-07",
+   "tile": "transformations",
+   "type": "calc",
+   "prompt": "The graph of y = f(x) has vertical asymptote x = 2. Find the value of k if the graph of y = f(x + 5) has vertical asymptote x = k (exact).",
+   "answer": "-3",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "f(x + 5) is a translation by (-5, 0), so the asymptote moves 5 left: x = 2 - 5 = -3.",
+   "source": "Revision notes 2.5"
+  },
+  {
+   "id": "maths-trf-08",
+   "tile": "transformations",
+   "type": "mcq",
+   "prompt": "The graph of y = x^2 is stretched vertically by scale factor 4 and then translated by the vector (0, -1). What is the new equation?",
+   "options": [
+    "y = 4x^2 - 1",
+    "y = 4(x^2 - 1)",
+    "y = (4x)^2 - 1",
+    "y = 4x^2 - 4"
+   ],
+   "answer": "y = 4x^2 - 1",
+   "explain": "Stretch first: y = 4x^2. Then translate: y = 4x^2 - 1. Translating first would give 4(x^2 - 1) = 4x^2 - 4.",
+   "source": "IB guide SL 2.11"
+  },
+  {
+   "id": "maths-trf-09",
+   "tile": "transformations",
+   "type": "short",
+   "prompt": "Describe a sequence of transformations that maps y = f(x) onto y = 2f(x + 1) - 3. [3]",
+   "answer": "Translation by the vector (-1, 0); a vertical stretch with scale factor 2; then a translation by the vector (0, -3). The stretch must come before the vertical translation.",
+   "points": [
+    "A1: translation by the vector (-1, 0) (1 unit left)",
+    "A1: vertical stretch, scale factor 2",
+    "A1: translation by the vector (0, -3), after the vertical stretch"
+   ],
+   "marks": 3,
+   "explain": "Horizontal and vertical changes are independent, but the vertical stretch and the vertical translation must be in this order.",
+   "source": "Revision notes 2.5"
+  },
+  {
+   "id": "maths-trf-10",
+   "tile": "transformations",
+   "type": "short",
+   "prompt": "g(x) is the image of f(x) = x^2 - 2x after a translation by the vector (3, 1). Find g(x) in the form ax^2 + bx + c. [3]",
+   "answer": "g(x) = f(x - 3) + 1 = (x - 3)^2 - 2(x - 3) + 1 = x^2 - 6x + 9 - 2x + 6 + 1 = x^2 - 8x + 16.",
+   "points": [
+    "M1: g(x) = f(x - 3) + 1",
+    "A1: (x - 3)^2 - 2(x - 3) + 1",
+    "A1: x^2 - 8x + 16"
+   ],
+   "marks": 3,
+   "explain": "Replace every x in f by (x - 3). Check: the vertex of f is (1, -1) and of g is (4, 0).",
+   "source": "IB guide SL 2.11"
+  },
+  {
+   "id": "maths-trf-11",
+   "tile": "transformations",
+   "type": "flash",
+   "prompt": "Why does order matter for y = a f(x) + b?",
+   "answer": "Vertical transformations follow the order of operations: stretch by a first, then translate by b. Translating first and then stretching gives a(f(x) + b) = a f(x) + ab instead.",
+   "explain": "So y = 3f(x) - 2 is a stretch with scale factor 3 followed by a translation of 2 down.",
+   "source": "Revision notes 2.5"
+  },
+  {
+   "id": "maths-trf-12",
+   "tile": "transformations",
+   "type": "mcq",
+   "prompt": "Which transformation maps y = f(x) onto y = f(-x)?",
+   "options": [
+    "Reflection in the y-axis",
+    "Reflection in the x-axis",
+    "Reflection in the line y = x",
+    "Rotation through 180° about the origin"
+   ],
+   "answer": "Reflection in the y-axis",
+   "explain": "f(-x) changes the sign of x-coordinates. -f(x) would reflect in the x-axis; f⁻¹ reflects in y = x.",
+   "source": "IB guide SL 2.11"
+  }
+ ]
+}

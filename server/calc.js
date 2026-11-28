@@ -85,12 +85,16 @@ export function generate(name) {
   return g ? g() : null;
 }
 
-/** Parse a user's numeric answer ("12.5%", "€1,200", "-30"). */
+/** Parse a user's numeric answer: "12.5%", "€1,200", "12,5", "-30", "3/4", "4.99 × 10^2", "x = 7". */
 export function parseNumber(s) {
   if (s == null) return NaN;
-  const cleaned = String(s).replace(/[€$£%\s]/g, '').replace(/,(?=\d{3}\b)/g, '').replace(',', '.');
-  const m = cleaned.match(/^[-+−]?\d*\.?\d+(e[-+]?\d+)?$/i);
-  return m ? Number(cleaned.replace('−', '-')) : NaN;
+  let t = String(s).trim().replace(/^[a-z]\s*=\s*/i, '').replace(/[€$£%\s]/g, '').replace(/[−–]/g, '-');
+  t = t.replace(/,(?=\d{3}\b)/g, '').replace(',', '.');
+  const sci = t.match(/^([-+]?\d*\.?\d+)(?:[x×*·]10\^?\(?([-+]?\d+)\)?|e([-+]?\d+))$/i);
+  if (sci) return Number(sci[1]) * 10 ** Number(sci[2] ?? sci[3]);
+  const frac = t.match(/^([-+]?\d*\.?\d+)\/([-+]?\d*\.?\d+)$/);
+  if (frac) return Number(frac[2]) === 0 ? NaN : Number(frac[1]) / Number(frac[2]);
+  return /^[-+]?\d*\.?\d+$/.test(t) ? Number(t) : NaN;
 }
 
 export function checkNumber(given, answer, tolerance = 0.01) {

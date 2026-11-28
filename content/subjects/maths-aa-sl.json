@@ -1,0 +1,131 @@
+{
+  "id": "maths-aa-sl",
+  "name": "Maths AA SL",
+  "short": "Maths AA",
+  "exam": "2026-12-02T08:00:00+01:00",
+  "paper": {
+    "minutes": 90,
+    "marks": 80,
+    "note": "Math AA SL semester test (provisional topics: Number and algebra, Functions)"
+  },
+  "regions": [
+    {
+      "id": "n1",
+      "name": "1 Number and algebra"
+    },
+    {
+      "id": "f2",
+      "name": "2 Functions"
+    }
+  ],
+  "tiles": [
+    {
+      "id": "number-toolkit",
+      "region": "n1",
+      "name": "Standard form, approximation and laws of exponents",
+      "short": "Number toolkit"
+    },
+    {
+      "id": "logarithms",
+      "region": "n1",
+      "name": "Logarithms: definition, laws and change of base",
+      "short": "Log laws"
+    },
+    {
+      "id": "exp-equations",
+      "region": "n1",
+      "name": "Solving exponential and logarithmic equations",
+      "short": "Exp equations"
+    },
+    {
+      "id": "arithmetic",
+      "region": "n1",
+      "name": "Arithmetic sequences and series",
+      "short": "Arithmetic"
+    },
+    {
+      "id": "geometric",
+      "region": "n1",
+      "name": "Geometric sequences, series and sum to infinity",
+      "short": "Geometric"
+    },
+    {
+      "id": "sigma",
+      "region": "n1",
+      "name": "Sigma notation",
+      "short": "Sigma"
+    },
+    {
+      "id": "finance",
+      "region": "n1",
+      "name": "Compound interest and depreciation",
+      "short": "Interest"
+    },
+    {
+      "id": "binomial",
+      "region": "n1",
+      "name": "Binomial theorem, Pascal's triangle and nCr",
+      "short": "Binomial"
+    },
+    {
+      "id": "proof",
+      "region": "n1",
+      "name": "Simple deductive proof and identities",
+      "short": "Proof"
+    },
+    {
+      "id": "lines",
+      "region": "f2",
+      "name": "Equations of straight lines, parallel and perpendicular",
+      "short": "Straight lines"
+    },
+    {
+      "id": "functions",
+      "region": "f2",
+      "name": "Function notation, domain, range and models",
+      "short": "Domain & range"
+    },
+    {
+      "id": "composite",
+      "region": "f2",
+      "name": "Composite functions",
+      "short": "Composites"
+    },
+    {
+      "id": "inverse",
+      "region": "f2",
+      "name": "Inverse functions",
+      "short": "Inverses"
+    },
+    {
+      "id": "quadratics",
+      "region": "f2",
+      "name": "Quadratics: forms, vertex, discriminant and inequalities",
+      "short": "Quadratics"
+    },
+    {
+      "id": "graph-solving",
+      "region": "f2",
+      "name": "Key features of graphs and solving with technology",
+      "short": "GDC solving"
+    },
+    {
+      "id": "rational",
+      "region": "f2",
+      "name": "Reciprocal and rational functions, asymptotes",
+      "short": "Rational fns"
+    },
+    {
+      "id": "exp-log-graphs",
+      "region": "f2",
+      "name": "Exponential and logarithmic functions and graphs",
+      "short": "Exp/log graphs"
+    },
+    {
+      "id": "transformations",
+      "region": "f2",
+      "name": "Transformations of graphs",
+      "short": "Transforms"
+    }
+  ]
+}

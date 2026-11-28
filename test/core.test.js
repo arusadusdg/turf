@@ -32,6 +32,11 @@ test('numbers parse the way students type them', () => {
   assert.equal(parseNumber('12,5'), 12.5);
   assert.equal(parseNumber('-30'), -30);
   assert.ok(Number.isNaN(parseNumber('about 12')));
+  assert.equal(parseNumber('4.99 × 10^2'), 499);
+  assert.equal(parseNumber('6.32x10^4'), 63200);
+  assert.equal(parseNumber('2e-3'), 0.002);
+  assert.equal(parseNumber('3/4'), 0.75);
+  assert.equal(parseNumber('x = 7'), 7);
   assert.ok(checkNumber('3.50', '3.5', 0.01));
   assert.ok(!checkNumber('3.6', '3.5', 0.01));
 });

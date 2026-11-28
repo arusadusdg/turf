@@ -1,0 +1,1181 @@
+{
+ "subject": "maths-aa-sl",
+ "papers": [
+  {
+   "id": "maths-aa-sl-mock-a",
+   "title": "Practice paper A (non-calculator)",
+   "minutes": 90,
+   "total": 80,
+   "instructions": "Non-calculator paper: you may not use a calculator for any question. Answer all questions. Section A (questions 1 to 6, 40 marks) is short response: write your answers in the boxes. Section B (questions 7 to 9, 40 marks) is extended response. Suggested timing: 45 minutes for each section. Unless otherwise stated, give answers exactly or correct to three significant figures. Show all your working: a correct answer on its own may not earn full marks. You may use the Maths AA SL formula booklet. Topics: Number and algebra, Functions (provisional semester test topics).",
+   "sections": [
+    {
+     "title": "Section A: short response (40 marks)",
+     "cases": [
+      {
+       "title": "Question 1: Exponents and logarithms",
+       "text": "Do not use a calculator.",
+       "questions": [
+        {
+         "id": "1a",
+         "tile": "number-toolkit",
+         "type": "calc",
+         "prompt": "Find the value of 125^(2/3) × 4^(-1/2). Give your answer as an exact decimal.",
+         "marks": 2,
+         "markscheme": [
+          "(A1): 125^(2/3) = 25 or 4^(-1/2) = 1/2 seen [1]",
+          "A1: 12.5 (accept 25/2) [1]"
+         ],
+         "model": "125^(1/3) = 5, so 125^(2/3) = 5^2 = 25. 4^(1/2) = 2, so 4^(-1/2) = 1/2. The product is 25 × 1/2 = 12.5.",
+         "answer": "12.5",
+         "unit": ""
+        },
+        {
+         "id": "1b",
+         "tile": "logarithms",
+         "type": "calc",
+         "prompt": "Find the exact value of 2 log_5 10 - log_5 4.",
+         "marks": 2,
+         "markscheme": [
+          "M1: correct use of a law of logarithms, e.g. 2 log_5 10 = log_5 100 or log_5(100/4) [1]",
+          "A1: log_5 25 = 2 [1]",
+          "Note: award M0A0 for (2 × 10 - 4) or log_5 16."
+         ],
+         "model": "2 log_5 10 = log_5 10^2 = log_5 100. Then log_5 100 - log_5 4 = log_5(100/4) = log_5 25 = 2, because 5^2 = 25.",
+         "answer": "2",
+         "unit": ""
+        },
+        {
+         "id": "1c",
+         "tile": "exp-equations",
+         "type": "calc",
+         "prompt": "Solve the equation 9^x = 27^(x - 1).",
+         "marks": 2,
+         "markscheme": [
+          "M1: writes both sides as powers of 3: 3^(2x) = 3^(3(x - 1)) [1]",
+          "A1: 2x = 3x - 3, so x = 3 [1]"
+         ],
+         "model": "9 = 3^2 and 27 = 3^3, so the equation is 3^(2x) = 3^(3x - 3). Equating the powers: 2x = 3x - 3, so x = 3. Check: 9^3 = 729 and 27^2 = 729.",
+         "answer": "3",
+         "unit": ""
+        }
+       ]
+      },
+      {
+       "title": "Question 2: An arithmetic sequence",
+       "text": "The third term of an arithmetic sequence is 17 and the eighth term is 42.",
+       "questions": [
+        {
+         "id": "2a",
+         "tile": "arithmetic",
+         "type": "calc",
+         "prompt": "Find the common difference, d.",
+         "marks": 2,
+         "markscheme": [
+          "M1: attempt to use u_n = u_1 + (n - 1)d with both terms, e.g. 42 - 17 = 5d or u_1 + 2d = 17 and u_1 + 7d = 42 [1]",
+          "A1: d = 5 [1]",
+          "Note: award M1A0 for 42 - 17 = 6d (wrong number of steps)."
+         ],
+         "model": "From the 3rd to the 8th term there are 5 steps, so 5d = 42 - 17 = 25 and d = 5.",
+         "answer": "5",
+         "unit": ""
+        },
+        {
+         "id": "2b",
+         "tile": "arithmetic",
+         "type": "calc",
+         "prompt": "Find the first term, u_1.",
+         "marks": 1,
+         "markscheme": [
+          "A1: u_1 = 17 - 2(5) = 7 [1]",
+          "Note: FT from their d."
+         ],
+         "model": "u_3 = u_1 + 2d, so u_1 = 17 - 2 × 5 = 7.",
+         "answer": "7",
+         "unit": ""
+        },
+        {
+         "id": "2c",
+         "tile": "sigma",
+         "type": "calc",
+         "prompt": "Find the value of the sum from n=1 to 20 of u_n.",
+         "marks": 3,
+         "markscheme": [
+          "M1: recognises the sum as S_20, the sum of the first 20 terms [1]",
+          "A1: correct substitution, e.g. (20/2)(2 × 7 + 19 × 5) or 10(7 + 102) [1]",
+          "A1: 1090 [1]",
+          "Note: FT from their u_1 and d."
+         ],
+         "model": "The sum from n=1 to 20 of u_n is S_20. S_20 = (20/2)(2 × 7 + 19 × 5) = 10 × (14 + 95) = 10 × 109 = 1090. (Check: u_20 = 7 + 19 × 5 = 102 and 10 × (7 + 102) = 1090.)",
+         "answer": "1090",
+         "unit": ""
+        }
+       ]
+      },
+      {
+       "title": "Question 3: Composite and inverse functions",
+       "text": "Let f(x) = 3x - 5 and g(x) = x^2 + 1, for x ∈ ℝ.",
+       "questions": [
+        {
+         "id": "3a",
+         "tile": "composite",
+         "type": "calc",
+         "prompt": "Find (g ∘ f)(2).",
+         "marks": 2,
+         "markscheme": [
+          "(M1): f(2) = 1 seen, or g(f(2)) attempted in the correct order [1]",
+          "A1: (g ∘ f)(2) = g(1) = 2 [1]",
+          "Note: award M0A0 for (f ∘ g)(2) = 10."
+         ],
+         "model": "Apply f first: f(2) = 3 × 2 - 5 = 1. Then g(1) = 1^2 + 1 = 2. So (g ∘ f)(2) = 2.",
+         "answer": "2",
+         "unit": ""
+        },
+        {
+         "id": "3b",
+         "tile": "inverse",
+         "type": "short",
+         "prompt": "Find f⁻¹(x).",
+         "marks": 2,
+         "markscheme": [
+          "M1: interchanges x and y (x = 3y - 5), or rearranges y = 3x - 5 to make x the subject [1]",
+          "A1: f⁻¹(x) = (x + 5)/3 [1]"
+         ],
+         "model": "Let y = 3x - 5 and swap x and y: x = 3y - 5. Then 3y = x + 5, so f⁻¹(x) = (x + 5)/3."
+        },
+        {
+         "id": "3c",
+         "tile": "composite",
+         "type": "short",
+         "prompt": "Solve (f ∘ g)(x) = 25.",
+         "marks": 3,
+         "markscheme": [
+          "M1: forms f(g(x)) in the correct order: 3(x^2 + 1) - 5 [1]",
+          "A1: 3x^2 - 2 = 25, so x^2 = 9 [1]",
+          "A1: x = 3 or x = -3 [1]",
+          "Note: award A0 for the final mark if only x = 3 is given."
+         ],
+         "model": "(f ∘ g)(x) = f(x^2 + 1) = 3(x^2 + 1) - 5 = 3x^2 - 2. So 3x^2 - 2 = 25, 3x^2 = 27, x^2 = 9, and x = 3 or x = -3."
+        }
+       ]
+      },
+      {
+       "title": "Question 4: Using the discriminant",
+       "text": "Consider the equation kx^2 - 4x + (k - 3) = 0, where k ≠ 0. The equation has two distinct real roots.",
+       "questions": [
+        {
+         "id": "4a",
+         "tile": "quadratics",
+         "type": "short",
+         "prompt": "Show that k^2 - 3k - 4 < 0.",
+         "marks": 3,
+         "markscheme": [
+          "M1: recognises that the discriminant must be positive: b^2 - 4ac > 0 [1]",
+          "A1: correct substitution: (-4)^2 - 4k(k - 3) > 0 [1]",
+          "A1: 16 - 4k^2 + 12k > 0, leading to 4k^2 - 12k - 16 < 0 [1]",
+          "AG: dividing by 4 gives k^2 - 3k - 4 < 0 (no mark).",
+          "Note: award at most M1A1A0 if the inequality sign is not reversed correctly when rearranging."
+         ],
+         "model": "Two distinct real roots means Δ = b^2 - 4ac > 0, with a = k, b = -4 and c = k - 3. So (-4)^2 - 4k(k - 3) > 0, i.e. 16 - 4k^2 + 12k > 0. Rearranging, 4k^2 - 12k - 16 < 0, and dividing by 4 gives k^2 - 3k - 4 < 0, as required."
+        },
+        {
+         "id": "4b",
+         "tile": "quadratics",
+         "type": "short",
+         "prompt": "Find the possible values of k.",
+         "marks": 3,
+         "markscheme": [
+          "(M1): solves k^2 - 3k - 4 = 0: (k - 4)(k + 1) = 0, giving critical values k = -1 and k = 4 [1]",
+          "A1: -1 < k < 4 [1]",
+          "A1: k ≠ 0 stated (the equation must be quadratic) [1]",
+          "Note: award A0 for the second mark for k < -1 or k > 4 (wrong region)."
+         ],
+         "model": "k^2 - 3k - 4 = (k - 4)(k + 1), which is zero at k = -1 and k = 4. The graph of y = k^2 - 3k - 4 is U-shaped, so it is negative between the roots: -1 < k < 4. The question says k ≠ 0 (otherwise the equation is not quadratic), so the possible values are -1 < k < 4, k ≠ 0."
+        }
+       ]
+      },
+      {
+       "title": "Question 5: The binomial theorem",
+       "text": "Consider the expansion of (x^2 + 2/x)^6.",
+       "questions": [
+        {
+         "id": "5a",
+         "tile": "binomial",
+         "type": "calc",
+         "prompt": "Write down the number of terms in this expansion.",
+         "marks": 1,
+         "markscheme": [
+          "A1: 7 [1]"
+         ],
+         "model": "An expansion of (a + b)^n has n + 1 terms, so there are 6 + 1 = 7 terms.",
+         "answer": "7",
+         "unit": ""
+        },
+        {
+         "id": "5b",
+         "tile": "binomial",
+         "type": "calc",
+         "prompt": "Find the coefficient of x^3.",
+         "marks": 3,
+         "markscheme": [
+          "M1: valid approach, e.g. general term 6Cr (x^2)^(6 - r) (2/x)^r, or a list of terms with binomial coefficients [1]",
+          "(A1): identifies the correct term: r = 3 (from 12 - 3r = 3), i.e. 6C3 (x^2)^3 (2/x)^3 [1]",
+          "A1: 160 [1]",
+          "Note: accept 160x^3."
+         ],
+         "model": "The general term is 6Cr (x^2)^(6 - r) (2/x)^r = 6Cr × 2^r × x^(12 - 2r - r) = 6Cr × 2^r × x^(12 - 3r). For x^3, 12 - 3r = 3, so r = 3. The term is 6C3 × 2^3 × x^3 = 20 × 8 x^3 = 160x^3, so the coefficient is 160.",
+         "answer": "160",
+         "unit": ""
+        },
+        {
+         "id": "5c",
+         "tile": "binomial",
+         "type": "calc",
+         "prompt": "Find the constant term.",
+         "marks": 3,
+         "markscheme": [
+          "M1: sets the power of x equal to zero: 12 - 3r = 0 (or equivalent) [1]",
+          "(A1): r = 4, i.e. 6C4 (x^2)^2 (2/x)^4 [1]",
+          "A1: 240 [1]"
+         ],
+         "model": "The constant term has 12 - 3r = 0, so r = 4. The term is 6C4 × (x^2)^2 × (2/x)^4 = 15 × x^4 × 16/x^4 = 240.",
+         "answer": "240",
+         "unit": ""
+        }
+       ]
+      },
+      {
+       "title": "Question 6: A rational function",
+       "text": "The function f is defined by f(x) = (2x + 1)/(x - 3), for x ≠ 3.",
+       "questions": [
+        {
+         "id": "6a",
+         "tile": "rational",
+         "type": "short",
+         "prompt": "Write down the equation of (i) the vertical asymptote and (ii) the horizontal asymptote of the graph of f.",
+         "marks": 2,
+         "markscheme": [
+          "A1: (i) x = 3 [1]",
+          "A1: (ii) y = 2 [1]",
+          "Note: award A0 for answers given as numbers only (e.g. '3') rather than equations."
+         ],
+         "model": "(i) The denominator is zero when x = 3, so the vertical asymptote is x = 3. (ii) For f(x) = (ax + b)/(cx + d) the horizontal asymptote is y = a/c = 2/1, so y = 2."
+        },
+        {
+         "id": "6b",
+         "tile": "rational",
+         "type": "short",
+         "prompt": "Find the coordinates of the points where the graph of f meets the axes.",
+         "marks": 2,
+         "markscheme": [
+          "A1: x-intercept (-1/2, 0) [1]",
+          "A1: y-intercept (0, -1/3) [1]"
+         ],
+         "model": "f(x) = 0 when 2x + 1 = 0, so x = -1/2: the point (-1/2, 0). f(0) = 1/(-3) = -1/3: the point (0, -1/3)."
+        },
+        {
+         "id": "6c",
+         "tile": "transformations",
+         "type": "short",
+         "prompt": "The graph of g is obtained by translating the graph of f by the vector (2, -1). Write down the equations of the asymptotes of the graph of g.",
+         "marks": 2,
+         "markscheme": [
+          "A1: x = 5 [1]",
+          "A1: y = 1 [1]",
+          "Note: FT from their answers to part (a)."
+         ],
+         "model": "The translation moves everything 2 units right and 1 unit down. The vertical asymptote x = 3 becomes x = 5 and the horizontal asymptote y = 2 becomes y = 1."
+        },
+        {
+         "id": "6d",
+         "tile": "transformations",
+         "type": "short",
+         "prompt": "Show that g(x) = (x + 2)/(x - 5).",
+         "marks": 2,
+         "markscheme": [
+          "M1: uses g(x) = f(x - 2) - 1 with correct substitution: (2(x - 2) + 1)/((x - 2) - 3) - 1 [1]",
+          "A1: (2x - 3)/(x - 5) - 1 written over a common denominator: (2x - 3 - (x - 5))/(x - 5) [1]",
+          "AG: = (x + 2)/(x - 5) (no mark)."
+         ],
+         "model": "g(x) = f(x - 2) - 1 = (2(x - 2) + 1)/((x - 2) - 3) - 1 = (2x - 3)/(x - 5) - 1 = (2x - 3 - (x - 5))/(x - 5) = (x + 2)/(x - 5), as required."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Section B: extended response (40 marks)",
+     "cases": [
+      {
+       "title": "Question 7: Two pendulums",
+       "text": "The first swing of pendulum A is 50 cm long. Each swing after that is 80% of the length of the swing before it, so the lengths of the swings form a geometric sequence.",
+       "questions": [
+        {
+         "id": "7a",
+         "tile": "geometric",
+         "type": "calc",
+         "prompt": "Find the length of the third swing of pendulum A.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): uses u_3 = 50 × 0.8^2 (or 50 × 0.8 × 0.8) [1]",
+          "A1: 32 cm [1]"
+         ],
+         "model": "u_3 = u_1 r^2 = 50 × 0.8^2 = 50 × 0.64 = 32 cm.",
+         "answer": "32",
+         "unit": "cm"
+        },
+        {
+         "id": "7b",
+         "tile": "geometric",
+         "type": "calc",
+         "prompt": "Find the total distance pendulum A travels in its first three swings.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): adds three correct terms or uses S_3 = 50(1 - 0.8^3)/(1 - 0.8) [1]",
+          "A1: 122 cm [1]",
+          "Note: FT from their (a)."
+         ],
+         "model": "The first three swings are 50, 40 and 32 cm, so the total is 50 + 40 + 32 = 122 cm. (S_3 = 50(1 - 0.512)/0.2 = 122.)",
+         "answer": "122",
+         "unit": "cm"
+        },
+        {
+         "id": "7c",
+         "tile": "geometric",
+         "type": "short",
+         "prompt": "Show that the total distance pendulum A travels in its first n swings is 250(1 - 0.8^n) cm.",
+         "marks": 2,
+         "markscheme": [
+          "M1: substitutes u_1 = 50 and r = 0.8 into S_n = u_1(1 - r^n)/(1 - r): 50(1 - 0.8^n)/(1 - 0.8) [1]",
+          "A1: 1 - 0.8 = 0.2 and 50/0.2 = 250 seen [1]",
+          "AG: S_n = 250(1 - 0.8^n) (no mark)."
+         ],
+         "model": "S_n = u_1(1 - r^n)/(1 - r) = 50(1 - 0.8^n)/(1 - 0.8) = 50(1 - 0.8^n)/0.2. Since 50/0.2 = 250, S_n = 250(1 - 0.8^n), as required."
+        },
+        {
+         "id": "7d",
+         "tile": "geometric",
+         "type": "short",
+         "prompt": "Hence explain why pendulum A never travels a total distance of 250 cm.",
+         "marks": 2,
+         "markscheme": [
+          "R1: 0.8^n > 0 for every n, so 1 - 0.8^n < 1 [1]",
+          "R1: therefore S_n = 250(1 - 0.8^n) < 250 for all n; 250 cm is only the limit (the sum to infinity), never reached [1]"
+         ],
+         "model": "For every positive integer n, 0.8^n is positive, so 1 - 0.8^n is less than 1. Hence S_n = 250(1 - 0.8^n) is always less than 250. The total gets closer and closer to 250 cm (the sum to infinity 50/(1 - 0.8) = 250) but never reaches it."
+        },
+        {
+         "id": "7e",
+         "tile": "arithmetic",
+         "type": "calc",
+         "prompt": "The first swing of pendulum B is 45 cm. Each swing is 3 cm shorter than the swing before. Pendulum B stops when the next swing would have length 0 cm.\nFind the number of swings pendulum B makes.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): uses u_n = 45 + (n - 1)(-3) with u_n = 0 or u_n > 0, or lists terms [1]",
+          "A1: 15 swings [1]",
+          "Note: award A0 for 16 (the 16th 'swing' would have length 0 cm)."
+         ],
+         "model": "u_n = 45 - 3(n - 1) = 48 - 3n. u_n = 0 when n = 16, so the 16th swing would have length 0 cm and does not happen. The last swing is u_15 = 3 cm, so pendulum B makes 15 swings.",
+         "answer": "15",
+         "unit": "swings"
+        },
+        {
+         "id": "7f",
+         "tile": "arithmetic",
+         "type": "calc",
+         "prompt": "Find the total distance travelled by pendulum B.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): uses S_15 = (15/2)(45 + 3) or (15/2)(2 × 45 + 14 × (-3)) [1]",
+          "A1: 360 cm [1]",
+          "Note: FT from their (e)."
+         ],
+         "model": "S_15 = (15/2)(u_1 + u_15) = (15/2)(45 + 3) = 7.5 × 48 = 360 cm.",
+         "answer": "360",
+         "unit": "cm"
+        },
+        {
+         "id": "7g",
+         "tile": "arithmetic",
+         "type": "short",
+         "prompt": "Determine which pendulum travels further in total. Justify your answer.",
+         "marks": 1,
+         "markscheme": [
+          "R1: pendulum B, because it travels 360 cm while pendulum A always travels less than 250 cm [1]",
+          "Note: FT from their (f); a correct conclusion with no comparison earns R0."
+         ],
+         "model": "Pendulum B travels further: its total is 360 cm, while pendulum A's total is always less than 250 cm."
+        }
+       ]
+      },
+      {
+       "title": "Question 8: A quadratic function",
+       "text": "Let f(x) = 2x^2 - 12x + 10, for x ∈ ℝ.",
+       "questions": [
+        {
+         "id": "8a",
+         "tile": "quadratics",
+         "type": "short",
+         "prompt": "Write f(x) in the form a(x - h)^2 + k, where a, h, k ∈ ℤ.",
+         "marks": 3,
+         "markscheme": [
+          "M1: factorises 2 from the x terms, 2(x^2 - 6x) + 10, or expands a(x - h)^2 + k and equates coefficients [1]",
+          "A1: 2(x - 3)^2 (a = 2, h = 3) [1]",
+          "A1: 2(x - 3)^2 - 8 (k = -8) [1]"
+         ],
+         "model": "f(x) = 2(x^2 - 6x) + 10 = 2[(x - 3)^2 - 9] + 10 = 2(x - 3)^2 - 18 + 10 = 2(x - 3)^2 - 8. So a = 2, h = 3, k = -8."
+        },
+        {
+         "id": "8b",
+         "tile": "quadratics",
+         "type": "short",
+         "prompt": "Write down the coordinates of the vertex of the graph of f.",
+         "marks": 1,
+         "markscheme": [
+          "A1: (3, -8) [1]",
+          "Note: FT from their (a)."
+         ],
+         "model": "From a(x - h)^2 + k the vertex is (h, k) = (3, -8)."
+        },
+        {
+         "id": "8c",
+         "tile": "quadratics",
+         "type": "short",
+         "prompt": "Find the x-intercepts of the graph of f.",
+         "marks": 2,
+         "markscheme": [
+          "M1: valid method, e.g. 2(x - 1)(x - 5) = 0, or 2(x - 3)^2 = 8 [1]",
+          "A1: x = 1 and x = 5 [1]"
+         ],
+         "model": "2x^2 - 12x + 10 = 2(x^2 - 6x + 5) = 2(x - 1)(x - 5) = 0, so x = 1 or x = 5. The graph meets the x-axis at (1, 0) and (5, 0)."
+        },
+        {
+         "id": "8d",
+         "tile": "inverse",
+         "type": "short",
+         "prompt": "Explain why f does not have an inverse function.",
+         "marks": 1,
+         "markscheme": [
+          "R1: f is not one-to-one, e.g. f(1) = f(5) = 0, so a horizontal line meets the graph twice [1]"
+         ],
+         "model": "f is not one-to-one: for example f(1) = f(5) = 0, so two different inputs give the same output and a horizontal line meets the graph twice. Only one-to-one functions have inverses."
+        },
+        {
+         "id": "8e",
+         "tile": "inverse",
+         "type": "short",
+         "prompt": "Now let g(x) = f(x), but only for x ≥ 3. Find g⁻¹(x), stating its domain.",
+         "marks": 4,
+         "markscheme": [
+          "M1: interchanges x and y using the vertex form, x = 2(y - 3)^2 - 8 (or rearranges y = 2(x - 3)^2 - 8 for x) [1]",
+          "A1: (y - 3)^2 = (x + 8)/2 [1]",
+          "A1: g⁻¹(x) = 3 + sqrt((x + 8)/2), taking the positive root only [1]",
+          "A1: domain x ≥ -8 [1]",
+          "Note: award A0 for the third mark if ± appears in the final answer."
+         ],
+         "model": "Swap x and y in y = 2(x - 3)^2 - 8: x = 2(y - 3)^2 - 8, so (y - 3)^2 = (x + 8)/2 and y - 3 = ± sqrt((x + 8)/2). The range of g⁻¹ is the domain of g, y ≥ 3, so take the positive root: g⁻¹(x) = 3 + sqrt((x + 8)/2). The domain of g⁻¹ is the range of g: x ≥ -8."
+        },
+        {
+         "id": "8f",
+         "tile": "composite",
+         "type": "short",
+         "prompt": "Let h(x) = x + 3. Find (f ∘ h)(x) in the form ax^2 + b, and describe the transformation that maps the graph of f onto the graph of f ∘ h.",
+         "marks": 3,
+         "markscheme": [
+          "M1: substitutes h(x) into f: 2(x + 3)^2 - 12(x + 3) + 10, or 2((x + 3) - 3)^2 - 8 [1]",
+          "A1: (f ∘ h)(x) = 2x^2 - 8 [1]",
+          "A1: translation by the vector (-3, 0), i.e. 3 units to the left [1]",
+          "Note: accept 'horizontal translation of 3 units in the negative x-direction'; do not accept 'shift'."
+         ],
+         "model": "(f ∘ h)(x) = f(x + 3) = 2((x + 3) - 3)^2 - 8 = 2x^2 - 8. Since f(x + 3) replaces x by x + 3, the graph of f is translated by the vector (-3, 0): its vertex moves from (3, -8) to (0, -8)."
+        }
+       ]
+      },
+      {
+       "title": "Question 9: Fish in two lakes",
+       "text": "The number of fish in a lake t years after 1 January 2020 is modelled by P(t) = 400 × 2^(t/3), t ≥ 0.",
+       "questions": [
+        {
+         "id": "9a",
+         "tile": "exp-log-graphs",
+         "type": "calc",
+         "prompt": "Write down the number of fish in the lake on 1 January 2020.",
+         "marks": 1,
+         "markscheme": [
+          "A1: 400 [1]"
+         ],
+         "model": "At t = 0, P(0) = 400 × 2^0 = 400 fish.",
+         "answer": "400",
+         "unit": "fish"
+        },
+        {
+         "id": "9b",
+         "tile": "exp-log-graphs",
+         "type": "calc",
+         "prompt": "Find the number of fish after 6 years.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): substitutes t = 6: 400 × 2^(6/3) [1]",
+          "A1: 1600 [1]"
+         ],
+         "model": "P(6) = 400 × 2^(6/3) = 400 × 2^2 = 1600 fish.",
+         "answer": "1600",
+         "unit": "fish"
+        },
+        {
+         "id": "9c",
+         "tile": "exp-equations",
+         "type": "calc",
+         "prompt": "Find the value of t when P(t) = 12 800.",
+         "marks": 2,
+         "markscheme": [
+          "M1: 2^(t/3) = 12800/400 = 32 [1]",
+          "A1: t = 15 (since 32 = 2^5) [1]"
+         ],
+         "model": "400 × 2^(t/3) = 12 800, so 2^(t/3) = 32 = 2^5. Hence t/3 = 5 and t = 15.",
+         "answer": "15",
+         "unit": "years"
+        },
+        {
+         "id": "9d",
+         "tile": "exp-log-graphs",
+         "type": "short",
+         "prompt": "Show that P(t) can be written as 400e^(kt), where k = (ln 2)/3.",
+         "marks": 2,
+         "markscheme": [
+          "M1: writes 2 = e^(ln 2), or uses a^x = e^(x ln a) [1]",
+          "A1: 2^(t/3) = e^((t/3) ln 2) = e^(((ln 2)/3) t) [1]",
+          "AG: P(t) = 400e^(kt) with k = (ln 2)/3 (no mark)."
+         ],
+         "model": "Since 2 = e^(ln 2), 2^(t/3) = (e^(ln 2))^(t/3) = e^((ln 2) t/3). So P(t) = 400e^(kt) with k = (ln 2)/3."
+        },
+        {
+         "id": "9e",
+         "tile": "exp-equations",
+         "type": "calc",
+         "prompt": "In a second lake the number of fish is modelled by Q(t) = 25 × 4^(t/3), t ≥ 0.\nFind the value of t for which the two lakes contain the same number of fish.",
+         "marks": 4,
+         "markscheme": [
+          "M1: sets P(t) = Q(t): 400 × 2^(t/3) = 25 × 4^(t/3) [1]",
+          "M1: writes 4^(t/3) as 2^(2t/3) or (2^(t/3))^2 [1]",
+          "A1: 2^(t/3) = 16 (or 2^(t/3) = 2^4) [1]",
+          "A1: t = 12 [1]",
+          "Note: accept a solution by logarithms, e.g. ln 16 = (t/3) ln 2."
+         ],
+         "model": "400 × 2^(t/3) = 25 × 4^(t/3) = 25 × 2^(2t/3). Divide both sides by 25 × 2^(t/3): 16 = 2^(2t/3 - t/3) = 2^(t/3). Since 16 = 2^4, t/3 = 4 and t = 12.",
+         "answer": "12",
+         "unit": "years"
+        },
+        {
+         "id": "9f",
+         "tile": "logarithms",
+         "type": "short",
+         "prompt": "Find an expression for t in terms of P.",
+         "marks": 2,
+         "markscheme": [
+          "M1: rewrites as 2^(t/3) = P/400 and takes logarithms (base 2 or ln) [1]",
+          "A1: t = 3 log_2(P/400) (accept 3 ln(P/400)/ln 2) [1]"
+         ],
+         "model": "P = 400 × 2^(t/3), so 2^(t/3) = P/400. Taking log base 2: t/3 = log_2(P/400), so t = 3 log_2(P/400)."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maths-aa-sl-mock-b",
+   "title": "Practice paper B (calculator)",
+   "minutes": 90,
+   "total": 80,
+   "instructions": "Calculator paper: a graphic display calculator (GDC) is allowed. When you use it, write down what you entered (equation, graph sketch or solver values) as well as the answer. Answer all questions. Section A (questions 1 to 6, 40 marks) is short response: write your answers in the boxes. Section B (questions 7 to 9, 40 marks) is extended response. Suggested timing: 45 minutes for each section. Unless otherwise stated, give answers exactly or correct to three significant figures. Show all your working: a correct answer on its own may not earn full marks. You may use the Maths AA SL formula booklet. Topics: Number and algebra, Functions (provisional semester test topics).",
+   "sections": [
+    {
+     "title": "Section A: short response (40 marks)",
+     "cases": [
+      {
+       "title": "Question 1: Light from the Sun",
+       "text": "The mean distance from the Sun to the Earth is 1.496 × 10^8 km. Light travels at 3.00 × 10^5 km per second.",
+       "questions": [
+        {
+         "id": "1a",
+         "tile": "number-toolkit",
+         "type": "calc",
+         "prompt": "Find the time, in seconds, that light takes to travel from the Sun to the Earth. Give your answer in the form a × 10^k, where 1 ≤ a < 10 and k ∈ ℤ, correct to 3 significant figures.",
+         "marks": 3,
+         "markscheme": [
+          "(M1): divides distance by speed: 1.496 × 10^8 / (3.00 × 10^5) [1]",
+          "(A1): 498.666... [1]",
+          "A1: 4.99 × 10^2 (seconds) [1]",
+          "Note: do not award the final A1 for calculator notation such as 4.99E2, or for 499 not in the form a × 10^k."
+         ],
+         "model": "time = distance / speed = 1.496 × 10^8 / (3.00 × 10^5) = 498.666... seconds = 4.99 × 10^2 s (3 s.f.).",
+         "answer": "499",
+         "unit": "s"
+        },
+        {
+         "id": "1b",
+         "tile": "number-toolkit",
+         "type": "calc",
+         "prompt": "Convert your answer to part (a) to minutes, correct to 3 significant figures.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): divides their time by 60 [1]",
+          "A1: 8.31 minutes [1]",
+          "Note: FT from their (a). Accept use of 498.666... or 499."
+         ],
+         "model": "498.666... / 60 = 8.3111... ≈ 8.31 minutes.",
+         "answer": "8.31",
+         "unit": "min"
+        },
+        {
+         "id": "1c",
+         "tile": "number-toolkit",
+         "type": "calc",
+         "prompt": "One light-year is 9.46 × 10^12 km. Find how many Sun–Earth distances fit into one light-year. Give your answer in the form a × 10^k, correct to 3 significant figures.",
+         "marks": 1,
+         "markscheme": [
+          "A1: 6.32 × 10^4 [1]"
+         ],
+         "model": "9.46 × 10^12 / (1.496 × 10^8) = 63 235.29... ≈ 6.32 × 10^4.",
+         "answer": "63200",
+         "unit": ""
+        }
+       ]
+      },
+      {
+       "title": "Question 2: Savings",
+       "text": "Lukas invests €6000 in a savings account that pays a nominal annual interest rate of 3.6%, compounded monthly.",
+       "questions": [
+        {
+         "id": "2a",
+         "tile": "finance",
+         "type": "calc",
+         "prompt": "Find the value of Lukas's investment after 5 years. Give your answer correct to the nearest cent.",
+         "marks": 3,
+         "markscheme": [
+          "(M1): uses the compound interest formula with k = 12 (or a TVM solver with N = 60, I% = 3.6, PV = -6000, P/Y = C/Y = 12) [1]",
+          "(A1): 6000(1 + 3.6/1200)^60 [1]",
+          "A1: €7181.37 [1]",
+          "Note: award the final A0 for an answer not given to the nearest cent, e.g. 7181.4."
+         ],
+         "model": "FV = 6000 × (1 + 3.6/(100 × 12))^(12 × 5) = 6000 × 1.003^60 = €7181.37.",
+         "answer": "7181.37",
+         "unit": "€"
+        },
+        {
+         "id": "2b",
+         "tile": "finance",
+         "type": "calc",
+         "prompt": "Find the number of complete years until the value of the investment first exceeds €9000.",
+         "marks": 3,
+         "markscheme": [
+          "(M1): sets up 6000(1.003)^(12n) > 9000 (or = 9000), or uses a TVM solver with FV = 9000 [1]",
+          "(A1): n = 11.28... years (or 135.4 months) [1]",
+          "A1: 12 complete years [1]",
+          "Note: award A0 for 11."
+         ],
+         "model": "6000 × 1.003^(12n) = 9000 gives 1.003^(12n) = 1.5, so 12n = ln 1.5 / ln 1.003 = 135.4 and n = 11.28. After 11 years the value is €8909.93 (less than €9000); after 12 years it is €9236.04. So it first exceeds €9000 after 12 complete years.",
+         "answer": "12",
+         "unit": "years"
+        },
+        {
+         "id": "2c",
+         "tile": "finance",
+         "type": "calc",
+         "prompt": "Emma also invests €6000, in an account paying r% interest compounded annually. After 5 years she has the same amount as Lukas. Find r, correct to 3 significant figures.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): 6000(1 + r/100)^5 = their answer to (a), or (1 + r/100) = 1.003^12 [1]",
+          "A1: r = 3.66 [1]",
+          "Note: FT from their (a)."
+         ],
+         "model": "6000(1 + r/100)^5 = 7181.37, so 1 + r/100 = (7181.37/6000)^(1/5) = 1.003^12 = 1.0366. So r = 3.66 (3.660...).",
+         "answer": "3.66",
+         "unit": "%"
+        }
+       ]
+      },
+      {
+       "title": "Question 3: A perpendicular bisector",
+       "text": "Points A and B have coordinates (-2, 3) and (4, 12).",
+       "questions": [
+        {
+         "id": "3a",
+         "tile": "lines",
+         "type": "calc",
+         "prompt": "Find the gradient of the line AB.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): (12 - 3)/(4 - (-2)) [1]",
+          "A1: 1.5 (accept 3/2) [1]"
+         ],
+         "model": "Gradient = (12 - 3)/(4 - (-2)) = 9/6 = 1.5.",
+         "answer": "1.5",
+         "unit": ""
+        },
+        {
+         "id": "3b",
+         "tile": "lines",
+         "type": "short",
+         "prompt": "Find the coordinates of M, the midpoint of AB.",
+         "marks": 1,
+         "markscheme": [
+          "A1: (1, 7.5) [1]"
+         ],
+         "model": "M = ((-2 + 4)/2, (3 + 12)/2) = (1, 7.5)."
+        },
+        {
+         "id": "3c",
+         "tile": "lines",
+         "type": "short",
+         "prompt": "Find the equation of the perpendicular bisector of AB. Give your answer in the form ax + by + d = 0, where a, b, d ∈ ℤ.",
+         "marks": 3,
+         "markscheme": [
+          "(A1): perpendicular gradient -2/3 [1]",
+          "M1: substitutes their M and their perpendicular gradient into y - y_1 = m(x - x_1): y - 7.5 = -(2/3)(x - 1) [1]",
+          "A1: 4x + 6y - 49 = 0 (or any integer multiple) [1]",
+          "Note: FT from their (a) and (b)."
+         ],
+         "model": "The perpendicular bisector passes through M(1, 7.5) with gradient -1/1.5 = -2/3. y - 7.5 = -(2/3)(x - 1). Multiplying by 6: 6y - 45 = -4x + 4, so 4x + 6y - 49 = 0."
+        },
+        {
+         "id": "3d",
+         "tile": "lines",
+         "type": "calc",
+         "prompt": "The perpendicular bisector meets the x-axis at C. Find the x-coordinate of C.",
+         "marks": 1,
+         "markscheme": [
+          "A1: 12.25 (accept 49/4) [1]",
+          "Note: FT from their (c)."
+         ],
+         "model": "At C, y = 0: 4x - 49 = 0, so x = 49/4 = 12.25.",
+         "answer": "12.25",
+         "unit": ""
+        }
+       ]
+      },
+      {
+       "title": "Question 4: A cubic function",
+       "text": "Let f(x) = x^3 - 3x^2 - 9x + 2, for -2 ≤ x ≤ 5.",
+       "questions": [
+        {
+         "id": "4a",
+         "tile": "graph-solving",
+         "type": "short",
+         "prompt": "Use technology to find the coordinates of the local minimum point of the graph of f.",
+         "marks": 2,
+         "markscheme": [
+          "A1: x = 3 [1]",
+          "A1: y = -25 [1]"
+         ],
+         "model": "Graphing y = f(x) on -2 ≤ x ≤ 5, the GDC minimum tool gives the local minimum point (3, -25)."
+        },
+        {
+         "id": "4b",
+         "tile": "functions",
+         "type": "short",
+         "prompt": "Find the range of f.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): considers the local maximum (-1, 7) and/or the endpoint values f(-2) = 0 and f(5) = 7 [1]",
+          "A1: -25 ≤ f(x) ≤ 7 [1]",
+          "Note: award A0 for strict inequalities, or for a range in terms of x."
+         ],
+         "model": "The local maximum is (-1, 7), f(-2) = 0 and f(5) = 7. The lowest value is the local minimum -25 and the highest value is 7, so the range is -25 ≤ f(x) ≤ 7."
+        },
+        {
+         "id": "4c",
+         "tile": "graph-solving",
+         "type": "calc",
+         "prompt": "Find the largest solution of f(x) = 0, correct to 3 significant figures.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): uses the GDC zero (or a sketch showing the x-intercepts) [1]",
+          "A1: x = 4.79 [1]"
+         ],
+         "model": "The graph meets the x-axis at x = -2, 0.209 and 4.791... The largest solution is x = 4.79.",
+         "answer": "4.79",
+         "unit": ""
+        },
+        {
+         "id": "4d",
+         "tile": "graph-solving",
+         "type": "calc",
+         "prompt": "Write down the number of solutions of f(x) = 5 for -2 ≤ x ≤ 5.",
+         "marks": 1,
+         "markscheme": [
+          "A1: 3 [1]"
+         ],
+         "model": "The line y = 5 meets the graph three times: once between x = -2 and x = -1 (where f rises from 0 to 7), once between -1 and 3 (f falls from 7 to -25), and once between 3 and 5 (f rises from -25 to 7).",
+         "answer": "3",
+         "unit": ""
+        }
+       ]
+      },
+      {
+       "title": "Question 5: Consecutive cubes",
+       "text": "In this question, n is an integer.",
+       "questions": [
+        {
+         "id": "5a",
+         "tile": "proof",
+         "type": "short",
+         "prompt": "Show that (n + 1)^3 - n^3 ≡ 3n^2 + 3n + 1.",
+         "marks": 2,
+         "markscheme": [
+          "M1: expands (n + 1)^3 = n^3 + 3n^2 + 3n + 1 (e.g. by the binomial theorem or Pascal's triangle) [1]",
+          "A1: subtracts n^3, working from LHS to RHS, to obtain 3n^2 + 3n + 1 [1]",
+          "AG: LHS = RHS (no mark)."
+         ],
+         "model": "LHS = (n + 1)^3 - n^3 = (n^3 + 3n^2 + 3n + 1) - n^3 = 3n^2 + 3n + 1 = RHS."
+        },
+        {
+         "id": "5b",
+         "tile": "proof",
+         "type": "short",
+         "prompt": "Hence prove that the difference between the cubes of two consecutive integers is always odd.",
+         "marks": 3,
+         "markscheme": [
+          "M1: writes 3n^2 + 3n + 1 as 3n(n + 1) + 1 [1]",
+          "R1: n(n + 1) is a product of two consecutive integers, one of which is even, so n(n + 1) is even [1]",
+          "R1: so 3n(n + 1) is even and 3n(n + 1) + 1 is odd, for every integer n [1]",
+          "Note: checking particular values of n earns no marks."
+         ],
+         "model": "From (a), (n + 1)^3 - n^3 = 3n^2 + 3n + 1 = 3n(n + 1) + 1. Of the two consecutive integers n and n + 1, one is even, so n(n + 1) is even and 3n(n + 1) is even. An even number plus 1 is odd, so the difference between consecutive cubes is always odd."
+        }
+       ]
+      },
+      {
+       "title": "Question 6: A medicine in the blood",
+       "text": "The amount of a medicine in a patient's blood, A milligrams, t hours after an injection is modelled by A(t) = 80e^(-0.25t), t ≥ 0.",
+       "questions": [
+        {
+         "id": "6a",
+         "tile": "exp-log-graphs",
+         "type": "calc",
+         "prompt": "Write down the amount of medicine injected.",
+         "marks": 1,
+         "markscheme": [
+          "A1: 80 mg [1]"
+         ],
+         "model": "At t = 0, A(0) = 80e^0 = 80 mg.",
+         "answer": "80",
+         "unit": "mg"
+        },
+        {
+         "id": "6b",
+         "tile": "exp-log-graphs",
+         "type": "calc",
+         "prompt": "Find the amount of medicine in the blood after 3 hours.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): substitutes t = 3: 80e^(-0.25 × 3) [1]",
+          "A1: 37.8 mg (37.789...) [1]"
+         ],
+         "model": "A(3) = 80e^(-0.75) = 37.789... ≈ 37.8 mg.",
+         "answer": "37.8",
+         "unit": "mg"
+        },
+        {
+         "id": "6c",
+         "tile": "exp-equations",
+         "type": "calc",
+         "prompt": "The patient needs another dose when the amount falls to 10 mg. Find the time when this happens.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): 80e^(-0.25t) = 10, or a sketch / GDC intersection of y = A(t) and y = 10 [1]",
+          "A1: t = 8.32 hours (8.317...) [1]"
+         ],
+         "model": "80e^(-0.25t) = 10, so e^(-0.25t) = 1/8, -0.25t = ln(1/8) and t = 4 ln 8 = 8.317... ≈ 8.32 hours.",
+         "answer": "8.32",
+         "unit": "hours"
+        },
+        {
+         "id": "6d",
+         "tile": "exp-log-graphs",
+         "type": "short",
+         "prompt": "Write down the equation of the horizontal asymptote of the graph of A, and interpret it in context.",
+         "marks": 2,
+         "markscheme": [
+          "A1: A = 0 (or y = 0) [1]",
+          "R1: in the long run the amount of medicine in the blood approaches 0 mg (it never quite reaches zero in this model) [1]"
+         ],
+         "model": "As t increases, e^(-0.25t) approaches 0, so the asymptote is A = 0. This means that over a long time the amount of medicine left in the blood gets closer and closer to 0 mg, although the model never gives exactly zero."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Section B: extended response (40 marks)",
+     "cases": [
+      {
+       "title": "Question 7: Training plans",
+       "text": "Ana and Ben train for a cycling race. In week 1 each of them rides 20 km. Ana increases her distance by 3 km each week. Ben increases his distance by 8% each week.",
+       "questions": [
+        {
+         "id": "7a",
+         "tile": "arithmetic",
+         "type": "calc",
+         "prompt": "Find the distance Ana rides in week 10.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): u_10 = 20 + 9 × 3 [1]",
+          "A1: 47 km [1]"
+         ],
+         "model": "Ana's distances are arithmetic with u_1 = 20 and d = 3: u_10 = 20 + 9 × 3 = 47 km.",
+         "answer": "47",
+         "unit": "km"
+        },
+        {
+         "id": "7b",
+         "tile": "arithmetic",
+         "type": "calc",
+         "prompt": "Find the total distance Ana rides in the first 10 weeks.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): S_10 = (10/2)(20 + 47) or (10/2)(2 × 20 + 9 × 3) [1]",
+          "A1: 335 km [1]"
+         ],
+         "model": "S_10 = (10/2)(20 + 47) = 5 × 67 = 335 km.",
+         "answer": "335",
+         "unit": "km"
+        },
+        {
+         "id": "7c",
+         "tile": "geometric",
+         "type": "calc",
+         "prompt": "Find the distance Ben rides in week 10.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): u_10 = 20 × 1.08^9 [1]",
+          "A1: 40.0 km (39.98...) [1]",
+          "Note: award M0A0 for 20 × 1.08^10 = 43.2."
+         ],
+         "model": "Ben's distances are geometric with u_1 = 20 and r = 1.08: u_10 = 20 × 1.08^9 = 39.98... ≈ 40.0 km.",
+         "answer": "40.0",
+         "unit": "km"
+        },
+        {
+         "id": "7d",
+         "tile": "geometric",
+         "type": "calc",
+         "prompt": "Find the total distance Ben rides in the first 10 weeks.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): S_10 = 20(1.08^10 - 1)/(1.08 - 1) [1]",
+          "A1: 290 km (289.73...) [1]"
+         ],
+         "model": "S_10 = 20(1.08^10 - 1)/(1.08 - 1) = 289.73... ≈ 290 km.",
+         "answer": "290",
+         "unit": "km"
+        },
+        {
+         "id": "7e",
+         "tile": "geometric",
+         "type": "calc",
+         "prompt": "Find the first week in which Ben rides further than Ana.",
+         "marks": 3,
+         "markscheme": [
+          "(M1): sets up 20 × 1.08^(n - 1) > 20 + 3(n - 1) (inequality or equation), or compares a table of values [1]",
+          "(A1): n = 16.8 from the GDC, or week 16: 63.4 km < 65 km and week 17: 68.5 km > 68 km [1]",
+          "A1: week 17 [1]",
+          "Note: award A0 for 16.8 given as the final answer."
+         ],
+         "model": "Ben rides further when 20 × 1.08^(n - 1) > 20 + 3(n - 1). Graphing both sides, the curves cross at n = 16.8. Checking: in week 16 Ben rides 63.4 km and Ana 65 km; in week 17 Ben rides 68.5 km and Ana 68 km. So week 17 is the first week.",
+         "answer": "17",
+         "unit": ""
+        },
+        {
+         "id": "7f",
+         "tile": "sigma",
+         "type": "short",
+         "prompt": "Write down an expression, using sigma notation, for the total distance Ana rides in the first n weeks.",
+         "marks": 2,
+         "markscheme": [
+          "A1: correct limits: from k = 1 to n [1]",
+          "A1: correct expression, (17 + 3k), or equivalent such as 20 + 3(k - 1) [1]"
+         ],
+         "model": "Ana rides 20 + 3(k - 1) = 17 + 3k km in week k, so the total is the sum from k=1 to n of (17 + 3k)."
+        }
+       ]
+      },
+      {
+       "title": "Question 8: Learning to type",
+       "text": "The number of words per minute, W, that a student can type after t weeks of practice is modelled by W(t) = (60t + 20)/(t + 2), t ≥ 0.",
+       "questions": [
+        {
+         "id": "8a",
+         "tile": "functions",
+         "type": "calc",
+         "prompt": "Find W(0).",
+         "marks": 1,
+         "markscheme": [
+          "A1: 10 [1]"
+         ],
+         "model": "W(0) = 20/2 = 10 words per minute.",
+         "answer": "10",
+         "unit": "words per minute"
+        },
+        {
+         "id": "8b",
+         "tile": "functions",
+         "type": "calc",
+         "prompt": "Find the student's typing speed after 8 weeks.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): substitutes t = 8: (60 × 8 + 20)/(8 + 2) [1]",
+          "A1: 50 words per minute [1]"
+         ],
+         "model": "W(8) = (480 + 20)/10 = 50 words per minute.",
+         "answer": "50",
+         "unit": "words per minute"
+        },
+        {
+         "id": "8c",
+         "tile": "rational",
+         "type": "short",
+         "prompt": "Write down the equation of the horizontal asymptote of the graph of W, and interpret it in context.",
+         "marks": 2,
+         "markscheme": [
+          "A1: W = 60 (or y = 60) [1]",
+          "R1: the typing speed gets closer to 60 words per minute but never reaches it (an upper limit to the speed) [1]"
+         ],
+         "model": "The horizontal asymptote is W = 60/1 = 60. In context, however long the student practises, the speed approaches but never reaches 60 words per minute."
+        },
+        {
+         "id": "8d",
+         "tile": "rational",
+         "type": "calc",
+         "prompt": "Find the number of weeks needed to reach a speed of 45 words per minute.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): sets W(t) = 45, e.g. 60t + 20 = 45(t + 2), or GDC intersection [1]",
+          "A1: t = 4.67 weeks (14/3) [1]"
+         ],
+         "model": "(60t + 20)/(t + 2) = 45, so 60t + 20 = 45t + 90, 15t = 70 and t = 14/3 = 4.67 weeks.",
+         "answer": "4.67",
+         "unit": "weeks"
+        },
+        {
+         "id": "8e",
+         "tile": "inverse",
+         "type": "short",
+         "prompt": "Find an expression for t in terms of W.",
+         "marks": 3,
+         "markscheme": [
+          "M1: multiplies by (t + 2): W(t + 2) = 60t + 20 [1]",
+          "M1: collects the terms in t: Wt - 60t = 20 - 2W [1]",
+          "A1: t = (20 - 2W)/(W - 60), or equivalent such as (2W - 20)/(60 - W) [1]"
+         ],
+         "model": "W(t + 2) = 60t + 20, so Wt + 2W = 60t + 20. Then Wt - 60t = 20 - 2W, t(W - 60) = 20 - 2W and t = (20 - 2W)/(W - 60) = (2W - 20)/(60 - W)."
+        },
+        {
+         "id": "8f",
+         "tile": "rational",
+         "type": "short",
+         "prompt": "Show that W(t) = 60 - 100/(t + 2).",
+         "marks": 2,
+         "markscheme": [
+          "M1: writes 60 - 100/(t + 2) over a common denominator, (60(t + 2) - 100)/(t + 2), or splits the numerator 60t + 20 = 60(t + 2) - 100 [1]",
+          "A1: (60t + 120 - 100)/(t + 2) = (60t + 20)/(t + 2) [1]",
+          "AG: = W(t) (no mark)."
+         ],
+         "model": "60 - 100/(t + 2) = (60(t + 2) - 100)/(t + 2) = (60t + 120 - 100)/(t + 2) = (60t + 20)/(t + 2) = W(t)."
+        },
+        {
+         "id": "8g",
+         "tile": "transformations",
+         "type": "short",
+         "prompt": "Hence describe a sequence of transformations that maps the graph of y = 1/t onto the graph of y = W(t).",
+         "marks": 3,
+         "markscheme": [
+          "A1: horizontal translation by the vector (-2, 0) [1]",
+          "A1: vertical stretch with scale factor 100 and a reflection in the horizontal axis (in either order), or a vertical stretch with scale factor -100 [1]",
+          "A1: translation by the vector (0, 60), applied after the stretch and reflection [1]",
+          "Note: the horizontal translation may be done at any point; the vertical translation must come after the vertical stretch."
+         ],
+         "model": "Start with y = 1/t. A translation by (-2, 0) gives y = 1/(t + 2). A vertical stretch with scale factor 100 gives y = 100/(t + 2), and a reflection in the horizontal axis gives y = -100/(t + 2). Finally a translation by (0, 60) gives y = 60 - 100/(t + 2) = W(t)."
+        }
+       ]
+      },
+      {
+       "title": "Question 9: Kicking a ball",
+       "text": "A ball is kicked from a point 0.5 m above the ground. Its height, h metres, when it has travelled a horizontal distance of x metres is modelled by h(x) = -0.02x^2 + 0.8x + 0.5, x ≥ 0.",
+       "questions": [
+        {
+         "id": "9a",
+         "tile": "quadratics",
+         "type": "short",
+         "prompt": "Find the maximum height of the ball and the horizontal distance at which it occurs.",
+         "marks": 3,
+         "markscheme": [
+          "(M1): uses x = -b/(2a) = -0.8/(2 × -0.02), or the GDC maximum [1]",
+          "A1: x = 20 m [1]",
+          "A1: maximum height 8.5 m [1]"
+         ],
+         "model": "x = -b/(2a) = -0.8/(2 × -0.02) = 20 m. h(20) = -0.02 × 400 + 0.8 × 20 + 0.5 = -8 + 16 + 0.5 = 8.5 m. The maximum height is 8.5 m, 20 m from the kick."
+        },
+        {
+         "id": "9b",
+         "tile": "quadratics",
+         "type": "calc",
+         "prompt": "Find the horizontal distance the ball travels before it hits the ground.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): sets h(x) = 0 (GDC zero, sketch or quadratic formula) [1]",
+          "A1: 40.6 m (40.615...), rejecting the negative root [1]"
+         ],
+         "model": "-0.02x^2 + 0.8x + 0.5 = 0 gives x = -0.616 or x = 40.615... Distance cannot be negative, so the ball lands 40.6 m away.",
+         "answer": "40.6",
+         "unit": "m"
+        },
+        {
+         "id": "9c",
+         "tile": "quadratics",
+         "type": "short",
+         "prompt": "A wall 3 m high stands 36 m horizontally from the point where the ball is kicked. Determine whether the ball passes over the wall.",
+         "marks": 2,
+         "markscheme": [
+          "M1: evaluates h(36) [1]",
+          "A1: h(36) = 3.38 > 3, so the ball passes over the wall [1]"
+         ],
+         "model": "h(36) = -0.02 × 1296 + 0.8 × 36 + 0.5 = -25.92 + 28.8 + 0.5 = 3.38 m. Since 3.38 > 3, the ball passes over the wall."
+        },
+        {
+         "id": "9d",
+         "tile": "quadratics",
+         "type": "calc",
+         "prompt": "A straight cable is modelled by y = 0.4x + c. Find the value of c for which the cable touches the path of the ball at exactly one point.",
+         "marks": 3,
+         "markscheme": [
+          "M1: equates the two models and rearranges: -0.02x^2 + 0.4x + 0.5 - c = 0 [1]",
+          "M1: sets the discriminant equal to zero: 0.4^2 - 4(-0.02)(0.5 - c) = 0 [1]",
+          "A1: c = 2.5 [1]"
+         ],
+         "model": "-0.02x^2 + 0.8x + 0.5 = 0.4x + c gives -0.02x^2 + 0.4x + (0.5 - c) = 0. Exactly one point of contact means Δ = 0: 0.16 + 0.08(0.5 - c) = 0, so 0.5 - c = -2 and c = 2.5. (They touch at x = 10, height 6.5 m.)",
+         "answer": "2.5",
+         "unit": ""
+        },
+        {
+         "id": "9e",
+         "tile": "quadratics",
+         "type": "short",
+         "prompt": "Write h(x) in the form a(x - p)^2 + q.",
+         "marks": 2,
+         "markscheme": [
+          "A1: a = -0.02 [1]",
+          "A1: p = 20 and q = 8.5, i.e. -0.02(x - 20)^2 + 8.5 [1]",
+          "Note: FT from their (a)."
+         ],
+         "model": "The vertex is (20, 8.5) and a = -0.02, so h(x) = -0.02(x - 20)^2 + 8.5. (Check: expanding gives -0.02x^2 + 0.8x - 8 + 8.5.)"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
