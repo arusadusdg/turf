@@ -123,7 +123,7 @@ async function runMarking(attemptId) {
   const answers = JSON.parse(a.answers || '{}');
   const subject = subjectRow(mock.subject_id);
   try {
-    const out = await markMock({ subject, paper: p, answers, source: sourceText(mock.subject_id, 60000), userId: a.user_id });
+    const out = await markMock({ subject, paper: p, answers, source: sourceText(mock.subject_id, 100000), userId: a.user_id });
     const perQ = {};
     for (const q of out.questions || []) perQ[q.id] = q;
     // Calculations: trust an exact final answer even if the AI was stingy.

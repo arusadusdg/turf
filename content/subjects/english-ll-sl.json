@@ -10,154 +10,180 @@
   },
   "regions": [
     {
-      "id": "types",
-      "name": "Text types"
+      "id": "dg",
+      "name": "Dorian Gray ch. 1-2"
     },
     {
-      "id": "techniques",
-      "name": "Techniques"
+      "id": "lt",
+      "name": "Literary techniques"
     },
     {
-      "id": "writing",
+      "id": "wa",
       "name": "Writing the analysis"
-    },
-    {
-      "id": "concepts",
-      "name": "Concepts and context"
     }
   ],
   "tiles": [
     {
-      "id": "advertisement",
-      "region": "types",
-      "name": "Advertisements and advertorials",
-      "short": "Adverts"
+      "id": "dg-ch1",
+      "region": "dg",
+      "name": "Chapter 1: Basil’s studio and garden",
+      "short": "Ch. 1 events"
     },
     {
-      "id": "magazine-cover",
-      "region": "types",
-      "name": "Magazine covers",
-      "short": "Mag covers"
+      "id": "dg-ch2",
+      "region": "dg",
+      "name": "Chapter 2: Dorian meets Lord Henry; the wish",
+      "short": "Ch. 2 events"
     },
     {
-      "id": "opinion-piece",
-      "region": "types",
-      "name": "Opinion pieces and columns",
-      "short": "Opinion piece"
+      "id": "basil",
+      "region": "dg",
+      "name": "Basil Hallward",
+      "short": "Basil"
     },
     {
-      "id": "speech",
-      "region": "types",
-      "name": "Speeches and manifestos",
-      "short": "Speeches"
+      "id": "lord-henry",
+      "region": "dg",
+      "name": "Lord Henry Wotton",
+      "short": "Lord Henry"
     },
     {
-      "id": "infographic",
-      "region": "types",
-      "name": "Infographics and fact sheets",
-      "short": "Infographics"
+      "id": "dorian",
+      "region": "dg",
+      "name": "Dorian Gray",
+      "short": "Dorian"
     },
     {
-      "id": "website-blog",
-      "region": "types",
-      "name": "Websites and blogs",
-      "short": "Web & blogs"
+      "id": "portrait",
+      "region": "dg",
+      "name": "The portrait as symbol",
+      "short": "The portrait"
     },
     {
-      "id": "cartoon",
-      "region": "types",
-      "name": "Cartoons and comics",
-      "short": "Cartoons"
+      "id": "youth-beauty",
+      "region": "dg",
+      "name": "Youth and beauty",
+      "short": "Youth & beauty"
     },
     {
-      "id": "rhetorical-devices",
-      "region": "techniques",
-      "name": "Rhetorical and figurative devices",
-      "short": "Devices"
+      "id": "influence",
+      "region": "dg",
+      "name": "Influence and corruption",
+      "short": "Influence"
     },
     {
-      "id": "persuasive-appeals",
-      "region": "techniques",
-      "name": "Persuasive appeals: ethos, pathos, logos",
-      "short": "Appeals"
+      "id": "art-life",
+      "region": "dg",
+      "name": "Art and life: aestheticism",
+      "short": "Art & life"
     },
     {
-      "id": "visual-layout",
-      "region": "techniques",
-      "name": "Visual and layout features",
-      "short": "Visuals"
+      "id": "quotes-ch1",
+      "region": "dg",
+      "name": "Key quotations: chapter 1",
+      "short": "Quotes ch. 1"
     },
     {
-      "id": "tone-register",
-      "region": "techniques",
-      "name": "Tone, diction and register",
-      "short": "Tone & diction"
+      "id": "quotes-ch2",
+      "region": "dg",
+      "name": "Key quotations: chapter 2",
+      "short": "Quotes ch. 2"
+    },
+    {
+      "id": "wilde-style",
+      "region": "dg",
+      "name": "Wilde’s style: epigram, paradox, wit",
+      "short": "Wilde’s style"
+    },
+    {
+      "id": "context",
+      "region": "dg",
+      "name": "Context: Aestheticism, Victorian society, Wilde",
+      "short": "Context"
+    },
+    {
+      "id": "imagery",
+      "region": "lt",
+      "name": "Imagery and symbolism",
+      "short": "Imagery"
+    },
+    {
+      "id": "characterisation",
+      "region": "lt",
+      "name": "Characterisation",
+      "short": "Characters"
+    },
+    {
+      "id": "dialogue",
+      "region": "lt",
+      "name": "Dialogue",
+      "short": "Dialogue"
     },
     {
       "id": "voice-perspective",
-      "region": "techniques",
+      "region": "lt",
       "name": "Narrative voice and perspective",
       "short": "Voice"
     },
     {
+      "id": "setting",
+      "region": "lt",
+      "name": "Setting and atmosphere",
+      "short": "Setting"
+    },
+    {
+      "id": "tone-register",
+      "region": "lt",
+      "name": "Diction and tone",
+      "short": "Diction & tone"
+    },
+    {
+      "id": "irony",
+      "region": "lt",
+      "name": "Irony and foreshadowing",
+      "short": "Irony & omens"
+    },
+    {
       "id": "structure",
-      "region": "techniques",
-      "name": "Structure and sequencing",
+      "region": "lt",
+      "name": "Syntax and structure",
       "short": "Structure"
     },
     {
       "id": "guiding-thesis",
-      "region": "writing",
+      "region": "wa",
       "name": "Guiding question and thesis",
       "short": "Thesis"
     },
     {
       "id": "paragraph-method",
-      "region": "writing",
+      "region": "wa",
       "name": "Paragraph method: point, evidence, analysis, link",
       "short": "Paragraphs"
     },
     {
       "id": "embedding-evidence",
-      "region": "writing",
+      "region": "wa",
       "name": "Embedding evidence and quotations",
       "short": "Quotations"
     },
     {
       "id": "audience-effect",
-      "region": "writing",
-      "name": "Analysing effect on the audience",
+      "region": "wa",
+      "name": "Analysing effect on the reader",
       "short": "Effect"
     },
     {
       "id": "criteria",
-      "region": "writing",
+      "region": "wa",
       "name": "Paper 1 criteria A to D",
       "short": "Criteria A-D"
     },
     {
       "id": "timing-planning",
-      "region": "writing",
+      "region": "wa",
       "name": "Timing, annotating and planning",
       "short": "Timing & plan"
-    },
-    {
-      "id": "seven-concepts",
-      "region": "concepts",
-      "name": "The seven course concepts",
-      "short": "7 concepts"
-    },
-    {
-      "id": "audience-purpose",
-      "region": "concepts",
-      "name": "Audience and purpose",
-      "short": "Audience"
-    },
-    {
-      "id": "context",
-      "region": "concepts",
-      "name": "Context of production and reception",
-      "short": "Context"
     }
   ]
 }
