@@ -153,7 +153,8 @@ a { color: inherit; text-underline-offset: 3px; }
 .chart .tile-label.on-ink { fill: var(--paper); }
 .chart .tile-label.on-ochre { fill: var(--ink); }
 .chart .monogram { font: 800 15px var(--f-stamp); text-anchor: middle; pointer-events: none; }
-.chart .tile { cursor: pointer; }
+.chart .tile { cursor: pointer; outline: none; }
+.chart .tile:focus-visible .hex { stroke: var(--ink); stroke-width: 2.4; }
 .chart .tile .hex { stroke: var(--contour); stroke-width: 1.2; }
 .chart .tile.held .hex { stroke: var(--ink); stroke-width: 1; }
 .chart .tile.selected .hex-outline { stroke: var(--ink); stroke-width: 2.6; fill: none; }
