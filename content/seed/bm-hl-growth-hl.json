@@ -3067,6 +3067,56 @@
       "marks": 4,
       "explain": "Keep both points about the estate agent, not VR in general.",
       "source": "IB syllabus"
+    },
+    {
+      "id": "bm-eos-15",
+      "tile": "economies-of-scale",
+      "type": "flash",
+      "prompt": "Exam tip: what must every answer about an economy of scale include to get full marks?",
+      "answer": "Name the specific type (e.g. purchasing, technical, financial, managerial, marketing, risk-bearing) and explain how it lowers average (unit) cost as output rises. \"Costs fall\" alone does not score.",
+      "explain": "Your teacher flagged this after the November summative: state the type and refer to average costs.",
+      "source": "Teacher tip (Toddle, 27 Nov)"
+    },
+    {
+      "id": "bm-organic-11",
+      "tile": "internal-growth",
+      "type": "flash",
+      "prompt": "Exam tip: a 10-mark question says \"use financial data in your answer\". What should you do?",
+      "answer": "Calculate with the case figures, e.g. work out monthly or annual profit, the cost of the growth option, or percentage changes, and use those numbers as evidence for and against before your judgement.",
+      "explain": "Your teacher: many answers needed to use much more data, e.g. working out monthly profits.",
+      "source": "Teacher tip (Toddle, 27 Nov)"
+    },
+    {
+      "id": "bm-qcqa-14",
+      "tile": "quality-control-assurance",
+      "type": "short",
+      "prompt": "Explain one advantage and one disadvantage for a manufacturer of gaining ISO 9001 accreditation. [4]",
+      "answer": "Advantage: ISO 9001 shows customers and buyers that the firm has a recognised quality management system, which builds trust and can win contracts, since some buyers only use accredited suppliers. Disadvantage: getting and keeping accreditation is expensive and time-consuming (consultants, staff training, documentation, regular audits), which raises costs and may not guarantee product quality itself.",
+      "points": [
+        "Identifies an advantage, e.g. recognised mark of quality / access to buyers that require ISO",
+        "Explains it, e.g. builds customer confidence so sales or contracts rise",
+        "Identifies a disadvantage, e.g. cost and time of certification and audits",
+        "Explains it, e.g. raises costs / bureaucracy, and the standard covers processes rather than guaranteeing the product"
+      ],
+      "marks": 4,
+      "explain": "International standards such as ISO 9001 certify the quality management process, not each product.",
+      "source": "IB syllabus (teacher list: international standards)"
+    },
+    {
+      "id": "bm-defect-19",
+      "tile": "defect-capacity",
+      "type": "short",
+      "prompt": "Explain one advantage and one disadvantage of a factory operating at full (100%) capacity utilisation. [4]",
+      "answer": "Advantage: fixed costs are spread over the maximum output, so average cost per unit is as low as it can be and profit per unit rises. Disadvantage: there is no spare capacity, so machines get no time for maintenance and staff are under pressure, which can raise defects and breakdowns, and the firm cannot accept extra or urgent orders.",
+      "points": [
+        "Identifies an advantage, e.g. lowest average cost",
+        "Explains it, e.g. fixed costs spread over more units, so higher profit margins",
+        "Identifies a disadvantage, e.g. no slack for maintenance / extra orders",
+        "Explains it, e.g. more breakdowns, defects, staff stress or lost sales"
+      ],
+      "marks": 4,
+      "explain": "The teacher list asks for full capacity utilisation advantages and disadvantages specifically.",
+      "source": "IB syllabus (teacher list: full capacity utilisation)"
     }
   ]
 }

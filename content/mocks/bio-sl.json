@@ -744,40 +744,40 @@
                 },
                 {
                   "id": "18",
-                  "tile": "chromosomes",
+                  "tile": "species-concepts",
                   "type": "short",
-                  "prompt": "Humans have 46 chromosomes and chimpanzees have 48. Which hypothesis is supported by evidence from karyograms of the two species?\nA. Two chromosomes of a shared ancestor fused to form human chromosome 2\nB. Humans evolved from chimpanzees by losing one pair of chromosomes\nC. Humans and chimpanzees do not share a common ancestor\nD. Banding patterns are identical in all primate chromosomes",
+                  "prompt": "Which observation is the best evidence that two organisms belong to the same species according to the biological species concept?\nA. They have the same body shape and colour\nB. They can interbreed and produce fertile offspring\nC. They live in the same habitat\nD. They share the same common name",
                   "marks": 1,
                   "markscheme": [
-                    "A"
+                    "B"
                   ],
-                  "model": "A, because the banding pattern of human chromosome 2 matches two chimpanzee chromosomes placed end to end, which supports the fusion of two ancestral chromosomes. Humans did not evolve from chimpanzees: both descend from a common ancestor.",
+                  "model": "B, because the biological species concept defines a species as a group of organisms that can interbreed and produce fertile offspring. Shared appearance (A) is the morphological concept, and habitat or common names say nothing about reproduction.",
                   "answer": "",
                   "unit": ""
                 },
                 {
                   "id": "19",
-                  "tile": "chromosomes",
+                  "tile": "binomial-system",
                   "type": "short",
-                  "prompt": "Which features are used to arrange chromosomes into pairs in a karyogram?\nI. Length\nII. Position of the centromere\nIII. Banding pattern\nA. I and II only\nB. I and III only\nC. II and III only\nD. I, II and III",
+                  "prompt": "Which name is written correctly according to the binomial system (ignoring italics)?\nA. homo Sapiens\nB. Homo Sapiens\nC. Sapiens homo\nD. Homo sapiens",
                   "marks": 1,
                   "markscheme": [
                     "D"
                   ],
-                  "model": "D, because homologous chromosomes are matched and ordered by size (length), centromere position and banding pattern.",
+                  "model": "D, because the genus name comes first with a capital letter and the species name second in lower case; in print both are in italics, and handwritten they are underlined.",
                   "answer": "",
                   "unit": ""
                 },
                 {
                   "id": "20",
-                  "tile": "genomes",
+                  "tile": "speciation",
                   "type": "short",
-                  "prompt": "The table shows approximate genome sizes.\n    Organism | Genome size / million base pairs\n    Escherichia coli (bacterium) | 4.6\n    Drosophila melanogaster (fruit fly) | 140\n    Homo sapiens (human) | 3 100\n    Allium cepa (onion) | 16 000\nWhich conclusion is supported by the data?\nA. Onions are more complex organisms than humans\nB. Prokaryotes have larger genomes than eukaryotes\nC. Larger organisms always have larger genomes\nD. Genome size is not a reliable guide to complexity",
+                  "prompt": "Two populations of a beetle species have been geographically separated for thousands of years and now differ slightly in colour. Why is it difficult to decide whether they are separate species?\nA. Beetles reproduce asexually, so no species concept can be applied\nB. A difference in colour always means the populations are separate species\nC. Populations that are geographically separated are always separate species\nD. Divergence is gradual, so there is no clear point at which populations become separate species",
                   "marks": 1,
                   "markscheme": [
                     "D"
                   ],
-                  "model": "D, because the onion genome is about five times larger than the human genome, yet an onion is not usually thought of as more complex. Genome size reflects the total amount of DNA, including non-coding DNA, rather than complexity.",
+                  "model": "D, because populations that stop interbreeding diverge gradually; at intermediate stages it is a matter of judgement whether they are still one species or have become two.",
                   "answer": "",
                   "unit": ""
                 }
@@ -970,48 +970,48 @@
               ]
             },
             {
-              "title": "Question 24: Whole genome sequencing and species",
-              "text": "Table 1 shows the approximate cost of sequencing one human genome (values rounded).\n\nYear | Approximate cost / US$\n2001 | 100 000 000\n2007 | 10 000 000\n2011 | 8 000\n2015 | 1 300\n2021 | 600\n\nIn a separate study, scientists sequenced the genomes of frogs from two populations that look identical. Where the ranges of the two populations meet, the frogs do not interbreed. The genomes of frogs from different populations differ at about 2 % of base positions, while frogs from the same population differ at less than 0.2 %.",
+              "title": "Question 24: Two frog populations",
+              "text": "Scientists studied frogs from two populations that look identical. Where the ranges of the two populations meet, the frogs do not interbreed.\n\nMale frogs attract females with a mating call made of short pulses of sound. Table 1 shows the mean pulse rate of the calls recorded in each population.\n\nPopulation | Mean pulse rate / pulses per second\nA | 42\nB | 31\n\nIn playback experiments, females from each population moved towards recorded calls from their own population but not towards calls from the other population.\n\nThe genomes of frogs from different populations differ at about 2 % of base positions, while frogs from the same population differ at less than 0.2 %.",
               "questions": [
                 {
                   "id": "24a",
-                  "tile": "genomes",
+                  "tile": "speciation",
                   "type": "calc",
-                  "prompt": "Calculate the percentage decrease in cost between 2015 and 2021.",
+                  "prompt": "Calculate the percentage difference in mean pulse rate of population B compared with population A.",
                   "marks": 1,
                   "markscheme": [
-                    "54 %;",
-                    "Accept answers from 53 % to 54 %, e.g. 53.8 %."
+                    "26 %;",
+                    "Accept answers from 26 % to 26.2 %. Accept a negative value (−26 %) if described as a decrease."
                   ],
-                  "model": "Decrease = 1 300 − 600 = 700. Percentage decrease = 700 ÷ 1 300 × 100 = 53.8 %, about 54 %.",
-                  "answer": "53.8",
+                  "model": "Difference = 42 − 31 = 11 pulses per second. Percentage difference = 11 ÷ 42 × 100 = 26.2 %.",
+                  "answer": "26.2",
                   "unit": "%"
                 },
                 {
                   "id": "24b",
-                  "tile": "genomes",
+                  "tile": "species-concepts",
                   "type": "short",
-                  "prompt": "Suggest how the fall in cost has made whole genome sequencing more useful for research into evolutionary relationships.",
+                  "prompt": "State the species concept under which the two populations would be classified as one species.",
                   "marks": 1,
                   "markscheme": [
-                    "many more species / individuals / populations can be sequenced and compared, so relationships / common ancestry can be worked out from more data;",
-                    "OWTTE. Do not accept naming or identifying species on its own."
+                    "morphological (species concept);",
+                    "Accept 'based on appearance / shared observable traits'. Do not accept biological species concept."
                   ],
-                  "model": "Because sequencing is now cheap and fast, the genomes of many more species and individuals can be sequenced and compared, giving much more data for working out how closely species are related.",
+                  "model": "The morphological species concept, because the frogs from the two populations look identical.",
                   "answer": "",
                   "unit": ""
                 },
                 {
                   "id": "24c",
-                  "tile": "genomes",
+                  "tile": "speciation",
                   "type": "short",
-                  "prompt": "Outline one potential future use of whole genome sequencing in medicine.",
+                  "prompt": "Suggest how the difference in mating calls could keep the two populations apart.",
                   "marks": 1,
                   "markscheme": [
-                    "personalised medicine: choosing treatments / drugs / doses to suit an individual patient's genome OR identifying an individual's risk of / predisposition to a disease so it can be prevented or detected early;",
-                    "Do not accept 'personalised medicine' without a reference to the individual patient. Do not accept paternity testing, forensic investigation or cloning."
+                    "females only respond to / mate with males of their own population, so there is no interbreeding / gene flow between the populations;",
+                    "OWTTE. Accept 'acts as a barrier to interbreeding (behavioural isolation)'."
                   ],
-                  "model": "Personalised medicine: a patient's own genome could be sequenced so that doctors choose the drug and dose most likely to work for that individual, or identify their risk of a disease early.",
+                  "model": "Females only move towards calls from their own population, so they only mate with males from it. This stops interbreeding between the populations, so they can keep diverging.",
                   "answer": "",
                   "unit": ""
                 },

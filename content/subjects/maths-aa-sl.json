@@ -2,11 +2,11 @@
   "id": "maths-aa-sl",
   "name": "Maths AA SL",
   "short": "Maths AA",
-  "exam": "2026-12-02T08:00:00+01:00",
+  "exam": "2026-12-02T09:30:00+01:00",
   "paper": {
     "minutes": 90,
-    "marks": 80,
-    "note": "Math AA SL semester test (provisional topics: Number and algebra, Functions)"
+    "marks": 61,
+    "note": "Math AA SL semester test: paper 2 style (GDC allowed), Topic 1 Number and algebra, out of 61."
   },
   "regions": [
     {

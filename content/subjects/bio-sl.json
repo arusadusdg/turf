@@ -2,11 +2,11 @@
   "id": "bio-sl",
   "name": "Biology SL",
   "short": "Bio SL",
-  "exam": "2026-12-01T08:00:00+01:00",
+  "exam": "2026-12-01T09:30:00+01:00",
   "paper": {
     "minutes": 60,
     "marks": 43,
-    "note": "Semester test_Biology_SL (provisional topics until the test instructions arrive)"
+    "note": "Semester test_Biology_SL: A1.1 Water, A1.2 Nucleic acids, A2.2 Cell structure, A3.1.1-A3.1.5."
   },
   "regions": [
     {
@@ -146,18 +146,6 @@
       "region": "a31",
       "name": "Populations, species and speciation",
       "short": "Speciation"
-    },
-    {
-      "id": "chromosomes",
-      "region": "a31",
-      "name": "Chromosome numbers and karyograms",
-      "short": "Karyograms"
-    },
-    {
-      "id": "genomes",
-      "region": "a31",
-      "name": "Genomes, SNPs and genome sequencing",
-      "short": "Genomes"
     }
   ]
 }

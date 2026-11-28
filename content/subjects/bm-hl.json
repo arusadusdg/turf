@@ -2,61 +2,282 @@
   "id": "bm-hl",
   "name": "Business Management HL",
   "short": "BM HL",
-  "exam": "2026-11-30T08:00:00+01:00",
-  "paper": { "minutes": 90, "marks": 50, "note": "HL Business Management Semester Test, out of 50" },
+  "exam": "2026-11-30T09:30:00+01:00",
+  "paper": {
+    "minutes": 90,
+    "marks": 50,
+    "note": "HL Business Management Semester Test, out of 50"
+  },
   "regions": [
-    { "id": "u11", "name": "1.1 Introduction to business" },
-    { "id": "u12", "name": "1.2 Types of organisation" },
-    { "id": "u13", "name": "1.3 Organisational objectives" },
-    { "id": "u14", "name": "1.4 Stakeholders" },
-    { "id": "u15", "name": "1.5 Growth and evolution" },
-    { "id": "hl5", "name": "HL Operations" },
-    { "id": "mis", "name": "HL Information systems" }
+    {
+      "id": "u11",
+      "name": "1.1 Introduction to business"
+    },
+    {
+      "id": "u12",
+      "name": "1.2 Types of organisation"
+    },
+    {
+      "id": "u13",
+      "name": "1.3 Organisational objectives"
+    },
+    {
+      "id": "u14",
+      "name": "1.4 Stakeholders"
+    },
+    {
+      "id": "u15",
+      "name": "1.5 Growth and evolution"
+    },
+    {
+      "id": "hl5",
+      "name": "HL Operations"
+    },
+    {
+      "id": "mis",
+      "name": "HL Information systems"
+    }
   ],
   "tiles": [
-    { "id": "goods-services", "region": "u11", "name": "Goods, services and added value", "short": "Goods & value" },
-    { "id": "factors-of-production", "region": "u11", "name": "Factors of production", "short": "Factors" },
-    { "id": "entrepreneurs", "region": "u11", "name": "Entrepreneurs and intrapreneurs", "short": "Entrepreneurs" },
-    { "id": "business-sectors", "region": "u11", "name": "Business sectors and sectoral change", "short": "Sectors" },
-
-    { "id": "public-private", "region": "u12", "name": "Public and private sector", "short": "Public/private" },
-    { "id": "sole-traders", "region": "u12", "name": "Sole traders", "short": "Sole trader" },
-    { "id": "partnerships", "region": "u12", "name": "Partnerships", "short": "Partnership" },
-    { "id": "private-companies", "region": "u12", "name": "Privately held companies (Ltd / GmbH)", "short": "Private co." },
-    { "id": "public-companies", "region": "u12", "name": "Publicly held companies, shares and takeovers", "short": "Public co." },
-    { "id": "social-enterprises", "region": "u12", "name": "For-profit social enterprises and cooperatives", "short": "Co-ops" },
-    { "id": "ngos", "region": "u12", "name": "Non-profit social enterprises and NGOs", "short": "NGOs" },
-
-    { "id": "vision-mission", "region": "u13", "name": "Vision and mission statements", "short": "Vision/mission" },
-    { "id": "objectives", "region": "u13", "name": "Aims, objectives, strategies and tactics", "short": "Objectives" },
-    { "id": "ethics-csr", "region": "u13", "name": "Ethics and corporate social responsibility", "short": "Ethics & CSR" },
-    { "id": "sustainability", "region": "u13", "name": "Sustainability and the triple bottom line", "short": "Sustainability" },
-
-    { "id": "stakeholder-types", "region": "u14", "name": "Internal and external stakeholders", "short": "Stakeholders" },
-    { "id": "stakeholder-conflict", "region": "u14", "name": "Stakeholder conflict and mapping", "short": "Conflict" },
-
-    { "id": "economies-of-scale", "region": "u15", "name": "Economies of scale", "short": "Economies" },
-    { "id": "diseconomies-of-scale", "region": "u15", "name": "Diseconomies of scale", "short": "Diseconomies" },
-    { "id": "internal-growth", "region": "u15", "name": "Internal growth and staying small", "short": "Organic growth" },
-    { "id": "mergers-integration", "region": "u15", "name": "Mergers, acquisitions and integration", "short": "M&A" },
-    { "id": "franchising", "region": "u15", "name": "Franchising", "short": "Franchising" },
-    { "id": "alliances-jv", "region": "u15", "name": "Strategic alliances and joint ventures", "short": "Alliances & JV" },
-    { "id": "ansoff", "region": "u15", "name": "Ansoff matrix", "short": "Ansoff" },
-    { "id": "segmentation", "region": "u15", "name": "Market segmentation and targeting", "short": "Segmentation" },
-
-    { "id": "lean-kaizen", "region": "hl5", "name": "Lean production and Kaizen", "short": "Lean & Kaizen", "hl": true },
-    { "id": "jit", "region": "hl5", "name": "Just-in-time and stock control", "short": "JIT", "hl": true },
-    { "id": "quality-control-assurance", "region": "hl5", "name": "Quality control and quality assurance", "short": "QC vs QA", "hl": true },
-    { "id": "quality-circles-benchmarking", "region": "hl5", "name": "Quality circles and benchmarking", "short": "Circles & bench", "hl": true },
-    { "id": "tqm", "region": "hl5", "name": "Total quality management", "short": "TQM", "hl": true },
-    { "id": "defect-capacity", "region": "hl5", "name": "Defect rate and capacity utilisation", "short": "Defect & capacity", "hl": true },
-    { "id": "cradle-to-cradle", "region": "hl5", "name": "Cradle-to-cradle design", "short": "Cradle-to-cradle", "hl": true },
-    { "id": "outsourcing", "region": "hl5", "name": "Outsourcing, offshoring and reshoring", "short": "Outsourcing" },
-
-    { "id": "data-mining", "region": "mis", "name": "Data mining and data analytics", "short": "Data mining", "hl": true },
-    { "id": "databases", "region": "mis", "name": "Databases", "short": "Databases", "hl": true },
-    { "id": "cybersecurity", "region": "mis", "name": "Cybersecurity and cybercrime", "short": "Cybersecurity", "hl": true },
-    { "id": "digital-taylorism", "region": "mis", "name": "Digital Taylorism", "short": "Digital Taylorism", "hl": true },
-    { "id": "virtual-reality", "region": "mis", "name": "Virtual reality and the IoT in business", "short": "VR", "hl": true }
+    {
+      "id": "goods-services",
+      "region": "u11",
+      "name": "Goods, services and added value",
+      "short": "Goods & value"
+    },
+    {
+      "id": "factors-of-production",
+      "region": "u11",
+      "name": "Factors of production",
+      "short": "Factors"
+    },
+    {
+      "id": "entrepreneurs",
+      "region": "u11",
+      "name": "Entrepreneurs and intrapreneurs",
+      "short": "Entrepreneurs"
+    },
+    {
+      "id": "business-sectors",
+      "region": "u11",
+      "name": "Business sectors and sectoral change",
+      "short": "Sectors"
+    },
+    {
+      "id": "public-private",
+      "region": "u12",
+      "name": "Public and private sector",
+      "short": "Public/private"
+    },
+    {
+      "id": "sole-traders",
+      "region": "u12",
+      "name": "Sole traders",
+      "short": "Sole trader"
+    },
+    {
+      "id": "partnerships",
+      "region": "u12",
+      "name": "Partnerships",
+      "short": "Partnership"
+    },
+    {
+      "id": "private-companies",
+      "region": "u12",
+      "name": "Privately held companies (Ltd / GmbH)",
+      "short": "Private co."
+    },
+    {
+      "id": "public-companies",
+      "region": "u12",
+      "name": "Publicly held companies, shares and takeovers",
+      "short": "Public co."
+    },
+    {
+      "id": "social-enterprises",
+      "region": "u12",
+      "name": "For-profit social enterprises and cooperatives",
+      "short": "Co-ops"
+    },
+    {
+      "id": "ngos",
+      "region": "u12",
+      "name": "Non-profit social enterprises and NGOs",
+      "short": "NGOs"
+    },
+    {
+      "id": "vision-mission",
+      "region": "u13",
+      "name": "Vision and mission statements",
+      "short": "Vision/mission"
+    },
+    {
+      "id": "objectives",
+      "region": "u13",
+      "name": "Aims, objectives, strategies and tactics",
+      "short": "Objectives"
+    },
+    {
+      "id": "ethics-csr",
+      "region": "u13",
+      "name": "Ethics and corporate social responsibility",
+      "short": "Ethics & CSR"
+    },
+    {
+      "id": "sustainability",
+      "region": "u13",
+      "name": "Sustainability and the triple bottom line",
+      "short": "Sustainability"
+    },
+    {
+      "id": "stakeholder-types",
+      "region": "u14",
+      "name": "Internal and external stakeholders",
+      "short": "Stakeholders"
+    },
+    {
+      "id": "stakeholder-conflict",
+      "region": "u14",
+      "name": "Stakeholder conflict and mapping",
+      "short": "Conflict"
+    },
+    {
+      "id": "economies-of-scale",
+      "region": "u15",
+      "name": "Economies of scale",
+      "short": "Economies"
+    },
+    {
+      "id": "diseconomies-of-scale",
+      "region": "u15",
+      "name": "Diseconomies of scale",
+      "short": "Diseconomies"
+    },
+    {
+      "id": "internal-growth",
+      "region": "u15",
+      "name": "Internal growth and staying small",
+      "short": "Organic growth"
+    },
+    {
+      "id": "mergers-integration",
+      "region": "u15",
+      "name": "Mergers, acquisitions and integration",
+      "short": "M&A"
+    },
+    {
+      "id": "franchising",
+      "region": "u15",
+      "name": "Franchising",
+      "short": "Franchising"
+    },
+    {
+      "id": "alliances-jv",
+      "region": "u15",
+      "name": "Strategic alliances and joint ventures",
+      "short": "Alliances & JV"
+    },
+    {
+      "id": "ansoff",
+      "region": "u15",
+      "name": "Ansoff matrix",
+      "short": "Ansoff"
+    },
+    {
+      "id": "segmentation",
+      "region": "u15",
+      "name": "Market segmentation and targeting",
+      "short": "Segmentation"
+    },
+    {
+      "id": "lean-kaizen",
+      "region": "hl5",
+      "name": "Lean production and Kaizen",
+      "short": "Lean & Kaizen",
+      "hl": true
+    },
+    {
+      "id": "jit",
+      "region": "hl5",
+      "name": "Just-in-time and stock control",
+      "short": "JIT",
+      "hl": true
+    },
+    {
+      "id": "quality-control-assurance",
+      "region": "hl5",
+      "name": "Quality control and quality assurance",
+      "short": "QC vs QA",
+      "hl": true
+    },
+    {
+      "id": "quality-circles-benchmarking",
+      "region": "hl5",
+      "name": "Quality circles and benchmarking",
+      "short": "Circles & bench",
+      "hl": true
+    },
+    {
+      "id": "tqm",
+      "region": "hl5",
+      "name": "Total quality management",
+      "short": "TQM",
+      "hl": true
+    },
+    {
+      "id": "defect-capacity",
+      "region": "hl5",
+      "name": "Defect rate and capacity utilisation",
+      "short": "Defect & capacity",
+      "hl": true
+    },
+    {
+      "id": "cradle-to-cradle",
+      "region": "hl5",
+      "name": "Cradle-to-cradle design",
+      "short": "Cradle-to-cradle",
+      "hl": true
+    },
+    {
+      "id": "outsourcing",
+      "region": "hl5",
+      "name": "Outsourcing, offshoring and reshoring",
+      "short": "Outsourcing"
+    },
+    {
+      "id": "data-mining",
+      "region": "mis",
+      "name": "Data mining and data analytics",
+      "short": "Data mining",
+      "hl": true
+    },
+    {
+      "id": "databases",
+      "region": "mis",
+      "name": "Databases",
+      "short": "Databases",
+      "hl": true
+    },
+    {
+      "id": "cybersecurity",
+      "region": "mis",
+      "name": "Cybersecurity and cybercrime",
+      "short": "Cybersecurity",
+      "hl": true
+    },
+    {
+      "id": "digital-taylorism",
+      "region": "mis",
+      "name": "Digital Taylorism",
+      "short": "Digital Taylorism",
+      "hl": true
+    },
+    {
+      "id": "virtual-reality",
+      "region": "mis",
+      "name": "Virtual reality and the IoT in business",
+      "short": "VR",
+      "hl": true
+    }
   ]
 }

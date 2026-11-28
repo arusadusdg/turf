@@ -51,7 +51,12 @@
       "tile": "goods-services",
       "type": "mcq",
       "prompt": "A brewery buys ingredients and bottles for €12 per crate and sells each crate for €30. What does the €18 difference represent?",
-      "options": ["Profit per crate", "Added value per crate", "Revenue per crate", "Fixed cost per crate"],
+      "options": [
+        "Profit per crate",
+        "Added value per crate",
+        "Revenue per crate",
+        "Fixed cost per crate"
+      ],
       "answer": "Added value per crate",
       "explain": "Only bought-in materials have been subtracted. Profit would also subtract wages, rent and other costs.",
       "source": "October mock style"
@@ -61,7 +66,12 @@
       "tile": "goods-services",
       "type": "mcq",
       "prompt": "Which of these is a service rather than a good?",
-      "options": ["A bottle of craft beer", "A pair of running shoes", "A box of fresh pastries", "A car insurance policy"],
+      "options": [
+        "A bottle of craft beer",
+        "A pair of running shoes",
+        "A box of fresh pastries",
+        "A car insurance policy"
+      ],
       "answer": "A car insurance policy",
       "explain": "Insurance is intangible: the customer buys protection, not a physical item.",
       "source": "IB syllabus"
@@ -71,7 +81,12 @@
       "tile": "goods-services",
       "type": "mcq",
       "prompt": "Which change would reduce a café's added value per coffee, if nothing else changes?",
-      "options": ["It raises the price of a coffee by 20 cents", "Its coffee bean supplier raises its prices", "It switches to a cheaper milk of equal quality", "It adds latte art and charges a premium"],
+      "options": [
+        "It raises the price of a coffee by 20 cents",
+        "Its coffee bean supplier raises its prices",
+        "It switches to a cheaper milk of equal quality",
+        "It adds latte art and charges a premium"
+      ],
       "answer": "Its coffee bean supplier raises its prices",
       "explain": "Added value = selling price − cost of bought-in materials. Dearer beans raise input costs, so the gap shrinks.",
       "source": "IB syllabus"
@@ -128,7 +143,6 @@
       "explain": "Revenue = 1,800 × 3.50 + 900 × 2.60 = €8,640; costs = 1,200 + 3,100 + 1,900 + 432 (5% advertising) = €6,632. Profit = 8,640 − 6,632 = €2,008.",
       "source": "October mock style"
     },
-
     {
       "id": "bm-fop-01",
       "tile": "factors-of-production",
@@ -179,7 +193,12 @@
       "tile": "factors-of-production",
       "type": "mcq",
       "prompt": "A craft brewery buys a second, larger brewing tank to meet rising orders. Which factor of production is it increasing?",
-      "options": ["Land", "Labour", "Capital", "Enterprise"],
+      "options": [
+        "Land",
+        "Labour",
+        "Capital",
+        "Enterprise"
+      ],
       "answer": "Capital",
       "explain": "A brewing tank is a man-made resource used to make other products, so it is capital.",
       "source": "October mock style"
@@ -189,7 +208,12 @@
       "tile": "factors-of-production",
       "type": "mcq",
       "prompt": "For a brewery, which of these is an example of 'land'?",
-      "options": ["The bottling machine on site", "The brewers who run each batch", "Barley and spring water used in brewing", "The owner's plan to launch a new beer"],
+      "options": [
+        "The bottling machine on site",
+        "The brewers who run each batch",
+        "Barley and spring water used in brewing",
+        "The owner's plan to launch a new beer"
+      ],
       "answer": "Barley and spring water used in brewing",
       "explain": "Land means natural resources. The machine is capital, the brewers are labour and the owner's plan is enterprise.",
       "source": "IB syllabus"
@@ -199,7 +223,12 @@
       "tile": "factors-of-production",
       "type": "mcq",
       "prompt": "The IB syllabus says businesses combine human, physical and financial resources. Which of these is a financial resource?",
-      "options": ["A bank loan to buy new equipment", "A warehouse used to store stock", "A team of trained sales staff", "Raw materials bought from suppliers"],
+      "options": [
+        "A bank loan to buy new equipment",
+        "A warehouse used to store stock",
+        "A team of trained sales staff",
+        "Raw materials bought from suppliers"
+      ],
       "answer": "A bank loan to buy new equipment",
       "explain": "Financial resources are money and sources of finance. The warehouse and raw materials are physical resources; staff are human resources.",
       "source": "IB syllabus"
@@ -243,7 +272,6 @@
       "explain": "Mia cutting hair is labour; her decision to start and run the salon is enterprise.",
       "source": "October mock style"
     },
-
     {
       "id": "bm-entr-01",
       "tile": "entrepreneurs",
@@ -300,7 +328,12 @@
       "tile": "entrepreneurs",
       "type": "mcq",
       "prompt": "A new catering business is busy, but it cannot pay its suppliers because its corporate clients pay 60 days after each event. Which start-up problem is this?",
-      "options": ["Lack of a customer base", "Cash-flow problems", "High legal costs", "Too much competition"],
+      "options": [
+        "Lack of a customer base",
+        "Cash-flow problems",
+        "High legal costs",
+        "Too much competition"
+      ],
       "answer": "Cash-flow problems",
       "explain": "The business has customers and sales, but cash comes in later than it must go out. Being profitable on paper does not mean having cash.",
       "source": "IB syllabus"
@@ -399,7 +432,6 @@
       "explain": "A plan is only as good as its assumptions: a cash-flow forecast built on over-optimistic sales can mislead both the owner and the bank.",
       "source": "1.1 revision notes; IB guide toolkit (business plan)"
     },
-
     {
       "id": "bm-sect-01",
       "tile": "business-sectors",
@@ -450,7 +482,12 @@
       "tile": "business-sectors",
       "type": "mcq",
       "prompt": "NordBrew buys barley from local farms, brews beer on site and serves it in its own tap room. Which sector is the brewing itself in?",
-      "options": ["Primary", "Tertiary", "Secondary", "Quaternary"],
+      "options": [
+        "Primary",
+        "Tertiary",
+        "Secondary",
+        "Quaternary"
+      ],
       "answer": "Secondary",
       "explain": "The farms are primary and the tap room is tertiary: one chain of production can cross several sectors.",
       "source": "October mock style"
@@ -515,7 +552,6 @@
       "explain": "Sectoral change also brings threats, such as structural unemployment for workers in declining industries.",
       "source": "IB syllabus"
     },
-
     {
       "id": "bm-pubpriv-01",
       "tile": "public-private",
@@ -634,7 +670,6 @@
       "explain": "It runs commercially but serves a public aim (tourism and jobs), so it is also an example of a public sector social enterprise.",
       "source": "BM_HL_1_2_and_1_4_Full_Notes"
     },
-
     {
       "id": "bm-sole-01",
       "tile": "sole-traders",
@@ -755,7 +790,6 @@
       "explain": "Other valid implications: she pays income tax on the profits, and the business may not continue if she stops working.",
       "source": "October mock style"
     },
-
     {
       "id": "bm-part-01",
       "tile": "partnerships",
@@ -896,7 +930,6 @@
       "explain": "The maximum number of partners differs between countries, so it is not a general feature. Also avoid saying profits or debts are split 50:50: a partnership can have more than two partners.",
       "source": "2025 IB markscheme conventions; IB TSM glossary (partnership)"
     },
-
     {
       "id": "bm-privco-01",
       "tile": "private-companies",
@@ -1022,7 +1055,6 @@
       "explain": "Another valid answer: the former owner now shares profits and decisions with other shareholders.",
       "source": "BM_HL_1_2_and_1_4_Full_Notes"
     },
-
     {
       "id": "bm-pubco-01",
       "tile": "public-companies",
@@ -1166,7 +1198,6 @@
       "explain": "'State' needs no explanation or application. Trap: 'it can raise a lot of money' on its own is not credited as a feature; say how (by selling shares to the public).",
       "source": "IB TSM glossary (publicly held company); 2025 IB markscheme conventions"
     },
-
     {
       "id": "bm-socent-01",
       "tile": "social-enterprises",
@@ -1247,7 +1278,12 @@
       "tile": "social-enterprises",
       "type": "mcq",
       "prompt": "Small dairy farmers in India pool their milk, process it and sell it under one brand, sharing the profit. What type of organisation is this?",
-      "options": ["A producer cooperative", "A consumer cooperative", "A public sector company", "A non-governmental organisation"],
+      "options": [
+        "A producer cooperative",
+        "A consumer cooperative",
+        "A public sector company",
+        "A non-governmental organisation"
+      ],
       "answer": "A producer cooperative",
       "explain": "This is how Amul works: the members are the producers (farmers), who get fairer prices by working together.",
       "source": "BM_HL_1_2_and_1_4_Full_Notes"
@@ -1306,7 +1342,6 @@
       "explain": "Example from your notes: Hong Kong Disneyland, part-owned by the Hong Kong government to promote tourism and jobs. The other for-profit types in the syllabus are private sector social enterprises and cooperatives.",
       "source": "IB guide 1.2; BM_HL_1_2_and_1_4_Full_Notes"
     },
-
     {
       "id": "bm-ngo-01",
       "tile": "ngos",
@@ -1363,7 +1398,12 @@
       "tile": "ngos",
       "type": "mcq",
       "prompt": "Amnesty International campaigns for governments and firms to stop human rights abuses. When it targets a business, which stakeholder group is it acting as?",
-      "options": ["A supplier", "A lender", "A pressure group", "An internal stakeholder"],
+      "options": [
+        "A supplier",
+        "A lender",
+        "A pressure group",
+        "An internal stakeholder"
+      ],
       "answer": "A pressure group",
       "explain": "NGOs often act as external pressure groups, using campaigns to change how businesses behave.",
       "source": "BM_HL_1_2_and_1_4_Full_Notes"
@@ -1435,7 +1475,6 @@
       "explain": "The IB syllabus names NGOs as its non-profit social enterprise, so use the term NGO in exam answers.",
       "source": "1.2 revision notes; IB guide 1.2"
     },
-
     {
       "id": "bm-vm-01",
       "tile": "vision-mission",
@@ -1477,7 +1516,12 @@
       "tile": "vision-mission",
       "type": "mcq",
       "prompt": "'By 2040, to be the world's most trusted name in clean energy.' Which type of statement is this?",
-      "options": ["Mission statement", "Vision statement", "Tactical objective", "Operational objective"],
+      "options": [
+        "Mission statement",
+        "Vision statement",
+        "Tactical objective",
+        "Operational objective"
+      ],
       "answer": "Vision statement",
       "explain": "It describes a long-term aspiration for the future. It is not specific or measurable enough to be an objective.",
       "source": "IB syllabus"
@@ -1487,7 +1531,12 @@
       "tile": "vision-mission",
       "type": "mcq",
       "prompt": "'We make durable, affordable bags from recycled clothing and train long-term unemployed people in Berlin.' Which type of statement is this?",
-      "options": ["Mission statement", "Vision statement", "SMART objective", "Strategic objective"],
+      "options": [
+        "Mission statement",
+        "Vision statement",
+        "SMART objective",
+        "Strategic objective"
+      ],
       "answer": "Mission statement",
       "explain": "It describes what the organisation does now, for whom and why. There is no measurable target or deadline, so it is not an objective.",
       "source": "October mock style"
@@ -1544,7 +1593,6 @@
       "explain": "Hierarchy: vision → mission → aims → objectives → strategies → tactics.",
       "source": "IB syllabus"
     },
-
     {
       "id": "bm-obj-01",
       "tile": "objectives",
@@ -1619,7 +1667,12 @@
       "tile": "objectives",
       "type": "mcq",
       "prompt": "A car maker's board aims for 50% of its sales to be electric by 2030. The marketing department then aims to raise test drives of electric models by 20% this year. What type of objective is the marketing department's?",
-      "options": ["Strategic objective", "Mission statement", "Tactical objective", "Operational objective"],
+      "options": [
+        "Strategic objective",
+        "Mission statement",
+        "Tactical objective",
+        "Operational objective"
+      ],
       "answer": "Tactical objective",
       "explain": "It is a shorter-term departmental target that supports the board's long-term strategic objective.",
       "source": "IB syllabus"
@@ -1684,7 +1737,6 @@
       "explain": "One internal and one external reason is the safest structure for a [4].",
       "source": "IB syllabus"
     },
-
     {
       "id": "bm-csr-01",
       "tile": "ethics-csr",
@@ -1805,7 +1857,6 @@
       "explain": "Use the case: name Klarwasser's campaign and the shareholder split to show application.",
       "source": "October mock style"
     },
-
     {
       "id": "bm-sust-01",
       "tile": "sustainability",
@@ -1856,7 +1907,12 @@
       "tile": "sustainability",
       "type": "mcq",
       "prompt": "ReThread makes bags from recycled clothing, trains long-term unemployed people and sells at prices similar to big brands. Training unemployed people mainly addresses which part of the triple bottom line?",
-      "options": ["Planet", "Profit", "People", "Product"],
+      "options": [
+        "Planet",
+        "Profit",
+        "People",
+        "Product"
+      ],
       "answer": "People",
       "explain": "People is the social dimension. Recycled clothing addresses planet, and selling at brand-level prices addresses profit.",
       "source": "October mock style"
@@ -1921,7 +1977,6 @@
       "explain": "Use the 25% figure from the case in your disadvantage to show application.",
       "source": "BM_HL_1_2_and_1_4_Full_Notes"
     },
-
     {
       "id": "bm-stake-01",
       "tile": "stakeholder-types",
@@ -1972,7 +2027,12 @@
       "tile": "stakeholder-types",
       "type": "mcq",
       "prompt": "Which stakeholder's main interest is being paid on time and fairly by the business?",
-      "options": ["Customers", "Competitors", "Government", "Suppliers"],
+      "options": [
+        "Customers",
+        "Competitors",
+        "Government",
+        "Suppliers"
+      ],
       "answer": "Suppliers",
       "explain": "Suppliers want a good relationship, fair prices and prompt payment; late payment hurts their own cash flow.",
       "source": "BM_HL_1_2_and_1_4_Full_Notes"
@@ -1997,7 +2057,12 @@
       "tile": "stakeholder-types",
       "type": "mcq",
       "prompt": "Environmental group Klarwasser runs a social-media campaign claiming Velora AG's factory pollutes a river. Which stakeholder group is Klarwasser?",
-      "options": ["Pressure group", "Competitor", "Supplier", "Local government"],
+      "options": [
+        "Pressure group",
+        "Competitor",
+        "Supplier",
+        "Local government"
+      ],
       "answer": "Pressure group",
       "explain": "Pressure groups try to change how a business behaves by raising public awareness.",
       "source": "October mock style"
@@ -2050,7 +2115,6 @@
       "explain": "In the exam, avoid the risk: use employees or managers as your internal example, and customers, suppliers or the local community as your external example.",
       "source": "BM_HL_1_2_and_1_4_Full_Notes; 1.4 revision notes"
     },
-
     {
       "id": "bm-conf-01",
       "tile": "stakeholder-conflict",
@@ -2101,7 +2165,12 @@
       "tile": "stakeholder-conflict",
       "type": "mcq",
       "prompt": "On a power/interest grid, how should a stakeholder with low power but high interest be treated?",
-      "options": ["Managed closely", "Kept informed", "Kept satisfied", "Monitored only"],
+      "options": [
+        "Managed closely",
+        "Kept informed",
+        "Kept satisfied",
+        "Monitored only"
+      ],
       "answer": "Kept informed",
       "explain": "They care a lot but cannot force change, so the business shows consideration by keeping them informed.",
       "source": "BM_HL_1_2_and_1_4_Full_Notes"
@@ -2194,6 +2263,24 @@
       "marks": 2,
       "explain": "Revenue = 2,500 × 3.20 + 1,500 × 2.80 = €12,200; costs = 1,100 + 2,900 + 2,300 + 1,220 (10% advertising) = €7,520. Profit = 12,200 − 7,520 = €4,680.",
       "source": "October mock style"
+    },
+    {
+      "id": "bm-vm-11",
+      "tile": "vision-mission",
+      "type": "flash",
+      "prompt": "Exam tip: how do you score full marks when explaining how a mission or vision statement affects a stakeholder?",
+      "answer": "Pick out the exact words or part of the statement and explain how that part motivates or affects one named stakeholder (e.g. \"to be the greenest airline\" could motivate environmentally minded employees).",
+      "explain": "Your teacher: refer to the exact part of the statement that is motivational or affects a certain stakeholder.",
+      "source": "Teacher tip (Toddle, 27 Nov)"
+    },
+    {
+      "id": "bm-csr-11",
+      "tile": "ethics-csr",
+      "type": "flash",
+      "prompt": "Exam tip: what must a CSR answer include?",
+      "answer": "The actual CSR activities you mean, e.g. paying suppliers a fair price, using recycled packaging, funding local schools or cutting emissions, applied to the business in the case. \"Being socially responsible\" on its own is too vague.",
+      "explain": "Your teacher: say which CSR activities you are actually referring to.",
+      "source": "Teacher tip (Toddle, 27 Nov)"
     }
   ]
 }

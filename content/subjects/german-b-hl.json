@@ -2,45 +2,174 @@
   "id": "german-b-hl",
   "name": "German B HL",
   "short": "German B",
-  "exam": "2026-12-04T08:00:00+01:00",
+  "exam": "2026-12-04T09:30:00+01:00",
   "paper": {
-    "minutes": 90,
-    "marks": 60,
-    "note": "Semester Test (German B) (provisional: reading, writing, grammar, vocabulary)"
+    "minutes": 60,
+    "marks": 30,
+    "note": "Semester Test (German B): one blog post, HL 450-600 words, 60 minutes. The teacher scores out of 50; Turf marks with the IB Paper 1 HL criteria (30)."
   },
   "regions": [
-    { "id": "grammatik", "name": "Grammatik" },
-    { "id": "textsorten", "name": "Textsorten" },
-    { "id": "wortschatz", "name": "Wortschatz" },
-    { "id": "leseverstehen", "name": "Leseverstehen" }
+    {
+      "id": "grammatik",
+      "name": "Grammatik"
+    },
+    {
+      "id": "textsorten",
+      "name": "Textsorten"
+    },
+    {
+      "id": "wortschatz",
+      "name": "Wortschatz"
+    },
+    {
+      "id": "leseverstehen",
+      "name": "Leseverstehen"
+    }
   ],
   "tiles": [
-    { "id": "faelle-praepositionen", "region": "grammatik", "name": "Fälle und Präpositionen", "short": "Fälle/Präp." },
-    { "id": "adjektivendungen", "region": "grammatik", "name": "Adjektivendungen", "short": "Adjektive" },
-    { "id": "zeiten", "region": "grammatik", "name": "Zeiten: Perfekt, Präteritum, Plusquamperfekt", "short": "Zeiten" },
-    { "id": "konjunktiv-2", "region": "grammatik", "name": "Konjunktiv II", "short": "Konjunktiv II" },
-    { "id": "konjunktiv-1", "region": "grammatik", "name": "Konjunktiv I für indirekte Rede", "short": "Konjunktiv I" },
-    { "id": "passiv", "region": "grammatik", "name": "Passiv und Ersatzformen", "short": "Passiv" },
-    { "id": "relativsaetze", "region": "grammatik", "name": "Relativsätze", "short": "Relativsätze" },
-    { "id": "konnektoren-wortstellung", "region": "grammatik", "name": "Konnektoren und Wortstellung", "short": "Wortstellung" },
-    { "id": "nominalisierung", "region": "grammatik", "name": "Nominalisierung und Nominalstil", "short": "Nominalstil" },
-
-    { "id": "email-brief", "region": "textsorten", "name": "E-Mail und Brief, formell und informell: Anrede, Register, Schlussformel", "short": "E-Mail/Brief" },
-    { "id": "blog-artikel", "region": "textsorten", "name": "Blogeintrag und Artikel: Struktur und Leseransprache", "short": "Blog/Artikel" },
-    { "id": "rede-interview-bericht", "region": "textsorten", "name": "Rede, Interview und Bericht", "short": "Rede/Interview" },
-    { "id": "broschuere-rezension", "region": "textsorten", "name": "Broschüre/Flyer, Empfehlung und Rezension", "short": "Broschüre/Rez." },
-
-    { "id": "wortschatz-identitaeten", "region": "wortschatz", "name": "Wortschatz: Identitäten", "short": "Identitäten" },
-    { "id": "wortschatz-erfahrungen", "region": "wortschatz", "name": "Wortschatz: Erfahrungen", "short": "Erfahrungen" },
-    { "id": "wortschatz-erfindungsgabe", "region": "wortschatz", "name": "Wortschatz: Menschliche Erfindungsgabe", "short": "Erfindungsgabe" },
-    { "id": "wortschatz-soziale-org", "region": "wortschatz", "name": "Wortschatz: Soziale Organisation", "short": "Soziale Org." },
-    { "id": "wortschatz-planet", "region": "wortschatz", "name": "Wortschatz: Ein Planet für alle", "short": "Ein Planet" },
-
-    { "id": "lesen-richtig-falsch", "region": "leseverstehen", "name": "Richtig/falsch mit Begründung", "short": "Richtig/Falsch" },
-    { "id": "lesen-synonyme", "region": "leseverstehen", "name": "Wortschatz im Kontext und Synonyme", "short": "Synonyme" },
-    { "id": "lesen-bezuege", "region": "leseverstehen", "name": "Bezüge: Worauf bezieht sich …?", "short": "Bezüge" },
-    { "id": "lesen-lueckentext", "region": "leseverstehen", "name": "Lückentext mit Konnektoren", "short": "Lückentext" },
-    { "id": "lesen-zuordnen", "region": "leseverstehen", "name": "Überschriften und Satzenden zuordnen", "short": "Zuordnen" },
-    { "id": "lesen-kurzantworten", "region": "leseverstehen", "name": "Kurze Antworten", "short": "Kurzantworten" }
+    {
+      "id": "faelle-praepositionen",
+      "region": "grammatik",
+      "name": "Fälle und Präpositionen",
+      "short": "Fälle/Präp."
+    },
+    {
+      "id": "adjektivendungen",
+      "region": "grammatik",
+      "name": "Adjektivendungen",
+      "short": "Adjektive"
+    },
+    {
+      "id": "zeiten",
+      "region": "grammatik",
+      "name": "Zeiten: Perfekt, Präteritum, Plusquamperfekt",
+      "short": "Zeiten"
+    },
+    {
+      "id": "konjunktiv-2",
+      "region": "grammatik",
+      "name": "Konjunktiv II",
+      "short": "Konjunktiv II"
+    },
+    {
+      "id": "konjunktiv-1",
+      "region": "grammatik",
+      "name": "Konjunktiv I für indirekte Rede",
+      "short": "Konjunktiv I"
+    },
+    {
+      "id": "passiv",
+      "region": "grammatik",
+      "name": "Passiv und Ersatzformen",
+      "short": "Passiv"
+    },
+    {
+      "id": "relativsaetze",
+      "region": "grammatik",
+      "name": "Relativsätze",
+      "short": "Relativsätze"
+    },
+    {
+      "id": "konnektoren-wortstellung",
+      "region": "grammatik",
+      "name": "Konnektoren und Wortstellung",
+      "short": "Wortstellung"
+    },
+    {
+      "id": "nominalisierung",
+      "region": "grammatik",
+      "name": "Nominalisierung und Nominalstil",
+      "short": "Nominalstil"
+    },
+    {
+      "id": "email-brief",
+      "region": "textsorten",
+      "name": "E-Mail und Brief, formell und informell: Anrede, Register, Schlussformel",
+      "short": "E-Mail/Brief"
+    },
+    {
+      "id": "blog-artikel",
+      "region": "textsorten",
+      "name": "Blogeintrag und Artikel: Struktur und Leseransprache",
+      "short": "Blog/Artikel"
+    },
+    {
+      "id": "rede-interview-bericht",
+      "region": "textsorten",
+      "name": "Rede, Interview und Bericht",
+      "short": "Rede/Interview"
+    },
+    {
+      "id": "broschuere-rezension",
+      "region": "textsorten",
+      "name": "Broschüre/Flyer, Empfehlung und Rezension",
+      "short": "Broschüre/Rez."
+    },
+    {
+      "id": "wortschatz-identitaeten",
+      "region": "wortschatz",
+      "name": "Wortschatz: Identitäten",
+      "short": "Identitäten"
+    },
+    {
+      "id": "wortschatz-erfahrungen",
+      "region": "wortschatz",
+      "name": "Wortschatz: Erfahrungen",
+      "short": "Erfahrungen"
+    },
+    {
+      "id": "wortschatz-erfindungsgabe",
+      "region": "wortschatz",
+      "name": "Wortschatz: Menschliche Erfindungsgabe",
+      "short": "Erfindungsgabe"
+    },
+    {
+      "id": "wortschatz-soziale-org",
+      "region": "wortschatz",
+      "name": "Wortschatz: Soziale Organisation",
+      "short": "Soziale Org."
+    },
+    {
+      "id": "wortschatz-planet",
+      "region": "wortschatz",
+      "name": "Wortschatz: Ein Planet für alle",
+      "short": "Ein Planet"
+    },
+    {
+      "id": "lesen-richtig-falsch",
+      "region": "leseverstehen",
+      "name": "Richtig/falsch mit Begründung",
+      "short": "Richtig/Falsch"
+    },
+    {
+      "id": "lesen-synonyme",
+      "region": "leseverstehen",
+      "name": "Wortschatz im Kontext und Synonyme",
+      "short": "Synonyme"
+    },
+    {
+      "id": "lesen-bezuege",
+      "region": "leseverstehen",
+      "name": "Bezüge: Worauf bezieht sich …?",
+      "short": "Bezüge"
+    },
+    {
+      "id": "lesen-lueckentext",
+      "region": "leseverstehen",
+      "name": "Lückentext mit Konnektoren",
+      "short": "Lückentext"
+    },
+    {
+      "id": "lesen-zuordnen",
+      "region": "leseverstehen",
+      "name": "Überschriften und Satzenden zuordnen",
+      "short": "Zuordnen"
+    },
+    {
+      "id": "lesen-kurzantworten",
+      "region": "leseverstehen",
+      "name": "Kurze Antworten",
+      "short": "Kurzantworten"
+    }
   ]
 }
