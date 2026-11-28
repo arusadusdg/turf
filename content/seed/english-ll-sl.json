@@ -1,0 +1,2560 @@
+{
+ "subject": "english-ll-sl",
+ "cards": [
+  {
+   "id": "eng-adv-01",
+   "tile": "advertisement",
+   "type": "flash",
+   "prompt": "What are the key conventions of a print advertisement?",
+   "answer": "A salient image (often the product or someone enjoying it), a short headline or slogan, body copy, a logo or brand name, and a call to action such as “Book now”. Each part aims to catch attention fast and move the viewer towards buying or acting.",
+   "explain": "In Paper 1, name the convention and then say what it does for the target audience. Listing conventions on their own is description, not analysis.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-adv-02",
+   "tile": "advertisement",
+   "type": "flash",
+   "prompt": "What is an advertorial?",
+   "answer": "An advert written to look like an editorial article or a personal review, for example a blogger’s story about a product. It borrows the trust readers give to journalism or to a friend’s recommendation.",
+   "explain": "Spotting the disguise is itself analysis: ask why the advertiser hides the sales purpose behind a personal or journalistic voice.",
+   "source": "IB Paper 1 markschemes (May 2025)"
+  },
+  {
+   "id": "eng-adv-03",
+   "tile": "advertisement",
+   "type": "flash",
+   "prompt": "What is a call to action?",
+   "answer": "An imperative phrase, often on a button or in the footer, that tells the audience exactly what to do next, e.g. “Order yours today” or “Book your seat”. It turns interest into action.",
+   "explain": "Link it to urgency or convenience: a call to action often sits next to a deadline, a price or a free offer.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-adv-04",
+   "tile": "advertisement",
+   "type": "flash",
+   "prompt": "What is synthetic personalisation?",
+   "answer": "Addressing a mass audience as if speaking to one person, usually through “you” and a friendly, intimate tone, e.g. “You’ve earned this.” Every reader feels personally spoken to.",
+   "explain": "The term comes from the linguist Norman Fairclough. It is a sharper label than just “direct address” when a brand fakes a one-to-one relationship.",
+   "source": "IB Paper 1 markschemes (May 2025)"
+  },
+  {
+   "id": "eng-adv-05",
+   "tile": "advertisement",
+   "type": "flash",
+   "prompt": "Why do advertisers use a celebrity endorser?",
+   "answer": "To transfer the celebrity’s status, attractiveness or expertise (ethos) onto the product, so buyers feel they can share part of that identity by owning it.",
+   "explain": "Evaluate it: the celebrity is paid, so a sceptical reader may see the endorsement as borrowed glamour rather than proof of quality.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-adv-06",
+   "tile": "advertisement",
+   "type": "mcq",
+   "prompt": "“As soft as a Sunday morning.” (slogan for a towel brand)\nWhich technique is used?",
+   "options": [
+    "Simile with comforting connotations",
+    "Hyperbole used for comic effect",
+    "Oxymoron that creates tension",
+    "Personification of the product"
+   ],
+   "answer": "Simile with comforting connotations",
+   "explain": "“As soft as” compares the towel to a Sunday morning, borrowing the relaxed, cosy associations of a weekend lie-in.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-adv-07",
+   "tile": "advertisement",
+   "type": "mcq",
+   "prompt": "An advert for running shoes shows an athlete mid-stride. The shoes are in sharp focus and the background is blurred. What is the main effect of the focus?",
+   "options": [
+    "It makes the shoes the salient element, so the product is noticed first",
+    "It suggests the athlete is unreliable and should not be trusted",
+    "It hides the product so that viewers must search the image",
+    "It creates a demand gaze that challenges the viewer directly"
+   ],
+   "answer": "It makes the shoes the salient element, so the product is noticed first",
+   "explain": "Adverts usually make the product the salient element. Selective focus is one way of doing it; a demand gaze needs a person looking at the viewer.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-adv-08",
+   "tile": "advertisement",
+   "type": "mcq",
+   "prompt": "Choose the strongest analytical sentence about the slogan “Taste the summer.” (for a fruit drink).",
+   "options": [
+    "The imperative “Taste” turns a drink into an experience, inviting buyers to consume a season of freedom rather than a product.",
+    "The slogan uses an imperative, which is a command that tells the reader to do something in particular.",
+    "The slogan is short and catchy, so readers will easily remember it and then go and buy the drink.",
+    "The writer uses the word “summer”, which is a season of the year that many people really enjoy."
+   ],
+   "answer": "The imperative “Taste” turns a drink into an experience, inviting buyers to consume a season of freedom rather than a product.",
+   "explain": "The best sentence names the technique, quotes precisely and explains the effect and purpose. The others define, generalise or describe.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-adv-09",
+   "tile": "advertisement",
+   "type": "short",
+   "prompt": "Analyse how this advert persuades its audience. [4]\n\n[Photograph: a smiling grandmother and a young girl kneading dough together in a sunlit kitchen, flour on their hands.]\nSome recipes aren’t written down. They’re handed down.\nBrackenmill Flour. Since 1921.",
+   "answer": "The slogan uses parallel structure, moving from recipes “written down” to recipes “handed down”, so that one changed word shifts the meaning from instructions to inheritance. The photograph of a grandmother and granddaughter kneading dough in a sunlit kitchen makes that inheritance visible, and the warm light and smiles create nostalgia and love. “Since 1921” adds a sense of tradition and reliability. Together, text and image link the flour with family memory rather than with a cheap ingredient, persuading parents and grandparents that buying Brackenmill keeps a family tradition alive, which justifies staying loyal to the brand.",
+   "points": [
+    "Identifies a relevant technique, e.g. parallel structure / antithesis in “written down” and “handed down”, or the image of two generations baking together.",
+    "Supports with precise evidence from the copy or image, e.g. the single-word change to “handed”, “Since 1921”, the sunlit kitchen and flour-covered hands.",
+    "Explains the effect: flour is linked with love, inheritance and nostalgia rather than with a commodity; warmth and smiles create a comforting mood.",
+    "Links to audience and purpose: aimed at parents or grandparents who value tradition; buying this brand is presented as keeping family memories alive, encouraging loyalty."
+   ],
+   "marks": 4,
+   "explain": "Full marks need the effect tied to a specific audience. “It makes people want to buy flour” is too general.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-adv-10",
+   "tile": "advertisement",
+   "type": "short",
+   "prompt": "Analyse how the writer of this advertorial builds trust in the product. [4]\n\n“Confession: I was the mum who swore she’d never pay forty euros for a lunchbox. Then my twins got their hands on the LunchLoop. Three weeks later: no squashed sandwiches, no leaks and – honestly? – no more lunchtime battles.”",
+   "answer": "The writer adopts a confessional first-person voice, opening with “Confession: I was the mum who swore she’d never pay forty euros”. Presenting herself as a sceptical, cost-conscious parent makes her conversion seem honest rather than paid for. The list of three negatives, “no squashed sandwiches, no leaks and […] no more lunchtime battles”, builds to an emotional benefit, while the aside “honestly?” creates a chatty, intimate tone as if she were talking to a friend. The advertorial therefore disguises its sales purpose as a peer recommendation, which busy parents are more likely to trust than an obvious advert.",
+   "points": [
+    "Identifies a technique, e.g. confessional first-person voice / anecdote, tricolon of negatives, or conversational aside.",
+    "Uses precise evidence, e.g. “Confession: I was the mum who swore…”, “no squashed sandwiches, no leaks…”, “honestly?”.",
+    "Explains the effect: the writer seems a sceptical, ordinary parent, so her change of mind feels genuine; the list builds to the emotional pay-off.",
+    "Links to audience and purpose: busy, cost-conscious parents; the sales purpose is hidden behind a friend-like recommendation that they trust more than an advert."
+   ],
+   "marks": 4,
+   "explain": "Name the text type’s trick: an advertorial borrows the voice of a personal story. Saying this shows understanding of how the text works.",
+   "source": "IB Paper 1 markschemes (May 2025)"
+  },
+  {
+   "id": "eng-mag-01",
+   "tile": "magazine-cover",
+   "type": "flash",
+   "prompt": "What is the masthead of a magazine cover?",
+   "answer": "The magazine’s title in large, distinctive type across the top. It works as the brand logo, so a well-known magazine can let the cover star overlap it and still be recognised.",
+   "explain": "On the Men’s Health cover, Beckham’s head covers part of the red masthead: the brand is so established that readers still recognise it.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-mag-02",
+   "tile": "magazine-cover",
+   "type": "flash",
+   "prompt": "What are cover lines (teasers) and what do they do?",
+   "answer": "Short headlines around the cover image that preview articles inside. They promise value, such as numbers, free gifts and quick results, to persuade a browser to pick up the issue.",
+   "explain": "e.g. ‘792 COOL NEW HEALTH, FITNESS, SEX & STYLE TIPS’ and ‘Free Workout Poster!’ make the issue feel like a bargain.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-mag-03",
+   "tile": "magazine-cover",
+   "type": "flash",
+   "prompt": "What is a demand image (Kress and van Leeuwen)?",
+   "answer": "An image in which the person looks straight at the viewer, demanding a response and creating a direct relationship. In an offer image the person looks away, so they are offered to us to look at.",
+   "explain": "Elliot’s draft first called Sam Pinto’s look an offer image. She looks into the lens, so it is a demand image, just warmer and more inviting than Beckham’s.",
+   "source": "English_final_GDOC"
+  },
+  {
+   "id": "eng-mag-04",
+   "tile": "magazine-cover",
+   "type": "flash",
+   "prompt": "Why do covers use exact numbers such as ‘27 FLAT-BELLY POWERFOODS’ or ‘78 WAYS to cut 100 CALORIES’?",
+   "answer": "Precise numbers make the advice sound scientific, measurable and complete, and they promise plenty of value, even though the cover gives no evidence for them.",
+   "explain": "Good evaluation points out the gap between the promise of precision and the lack of proof.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-mag-05",
+   "tile": "magazine-cover",
+   "type": "mcq",
+   "prompt": "On a Men’s Health cover, David Beckham looks straight into the lens with a closed-lipped half-smile. Which description is most accurate?",
+   "options": [
+    "A demand image that is confident but slightly approachable",
+    "An offer image that invites the reader to look at him",
+    "A high-angle shot that makes him look small and vulnerable",
+    "A long shot that keeps him distant from the reader"
+   ],
+   "answer": "A demand image that is confident but slightly approachable",
+   "explain": "Eye contact makes it a demand image; the controlled half-smile adds a little warmth without losing authority.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-mag-06",
+   "tile": "magazine-cover",
+   "type": "mcq",
+   "prompt": "A women’s fitness cover has the strapline ‘Look Great, Feel Great!’. What does the order of the two phrases suggest?",
+   "options": [
+    "Looking good comes first and feeling good follows from it",
+    "Feeling healthy matters far more than appearance",
+    "The magazine is mainly about mental health",
+    "Readers already look great and need no advice"
+   ],
+   "answer": "Looking good comes first and feeling good follows from it",
+   "explain": "Word order creates priority: appearance is placed before wellbeing, so health is framed through looks.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-mag-07",
+   "tile": "magazine-cover",
+   "type": "mcq",
+   "prompt": "Which claim about the Men’s Health and Women’s Health covers is the most accurate, well-qualified one?",
+   "options": [
+    "Both sell weight loss, but the men’s stresses strength and money and the women’s slimness and youth.",
+    "Men are only encouraged to gain muscle, while women are only told to lose weight.",
+    "The covers are identical, so they send exactly the same message to both genders.",
+    "The men’s cover never mentions the body, so it is not about appearance at all."
+   ],
+   "answer": "Both sell weight loss, but the men’s stresses strength and money and the women’s slimness and youth.",
+   "explain": "The men’s cover also offers a ‘24-HOUR FAT BURN’ and ‘27 FLAT-BELLY POWERFOODS’, so an absolute claim would be an overclaim. A difference of emphasis is more accurate.",
+   "source": "English_final_GDOC"
+  },
+  {
+   "id": "eng-mag-08",
+   "tile": "magazine-cover",
+   "type": "mcq",
+   "prompt": "On a weekend magazine cover, Australian politician Julia Gillard sits on the floor in a white shirt and jeans under the cover line “This time it’s personal”. What is the most likely purpose of this representation?",
+   "options": [
+    "To present a politician as relaxed and relatable rather than formal",
+    "To show that she is stern, distant and powerful",
+    "To criticise her policies through visual irony",
+    "To suggest that she is unprepared for her job"
+   ],
+   "answer": "To present a politician as relaxed and relatable rather than formal",
+   "explain": "Everyday clothes, a casual pose and the word “personal” promise her private side rather than her policies.",
+   "source": "Text 1.13 Julia Gillard Magazine Cover"
+  },
+  {
+   "id": "eng-mag-09",
+   "tile": "magazine-cover",
+   "type": "short",
+   "prompt": "Analyse how this cover appeals to its target audience. [4]\n\n[Cover of a teen gaming magazine. A boy in a headset leans towards the camera, eyes narrowed, lit by blue and red screen light.]\nLEVEL UP YOUR LIFE\n50 PRO SECRETS THEY DON’T WANT YOU TO KNOW\nFREE INSIDE: 3 EXCLUSIVE SKINS!",
+   "answer": "The main cover line borrows gaming jargon in the imperative “LEVEL UP YOUR LIFE”, so ordinary life is reframed as a game the reader can win. “50 PRO SECRETS THEY DON’T WANT YOU TO KNOW” uses a precise number and a vague, conspiratorial “they” to make the reader feel like an insider gaining forbidden knowledge. The boy’s narrowed eyes and direct gaze create a demand image that challenges the viewer, and the blue and red screen light signals intense, late-night play. Together with the free “EXCLUSIVE” skins, the cover flatters teenage gamers’ desire for status and skill, persuading them that buying the issue will give them an edge.",
+   "points": [
+    "Identifies a technique, e.g. gaming jargon in an imperative, conspiratorial “they”, precise number, demand gaze, or the free offer.",
+    "Supports with precise evidence from the cover lines or image, e.g. “LEVEL UP YOUR LIFE”, “THEY DON’T WANT YOU TO KNOW”, the narrowed eyes, the screen light.",
+    "Explains the effect: life reframed as a game; the reader feels like an insider; the gaze challenges; value and exclusivity are promised.",
+    "Links to audience and purpose: teenage gamers who want status and skill; the cover persuades them that buying the issue gives them an advantage."
+   ],
+   "marks": 4,
+   "explain": "Name the audience precisely (teenage gamers) and say what they want; that is what turns a feature into an argument.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-mag-10",
+   "tile": "magazine-cover",
+   "type": "short",
+   "prompt": "Analyse how this image constructs an ideal of masculinity. [4]\n\n[Men’s fitness magazine cover. Mid-shot of a famous footballer against a plain white background: plain white T-shirt, tattooed forearms, arms folded high with one fist tucked under the opposite arm, eyes straight into the lens, closed-lipped half-smile.]\nCaption: THE MEN’S HEALTH GUY",
+   "answer": "The footballer’s body language constructs strength and control: his arms are folded high with a fist tucked under the opposite arm, which makes his tattooed forearms look bigger and suggests readiness. His direct gaze makes this a demand image, challenging the male reader to match up to him, while the half-smile keeps him approachable. Because his torso is covered by a plain T-shirt, his strength is implied rather than shown, as if power came naturally. The caption “THE MEN’S HEALTH GUY” names him as the brand’s ideal, so the cover positions male readers to aspire to his confident, controlled masculinity and to buy the magazine as the route there.",
+   "points": [
+    "Identifies a visual technique, e.g. body language (folded arms, clenched fist), demand gaze, mid-shot on a blank background, or the anchoring caption.",
+    "Supports with precise visual evidence, e.g. the fist under the opposite arm, the tattoos, the eye contact, the covered torso, the caption.",
+    "Explains the effect: strength, readiness and control are suggested; the gaze challenges the reader; strength is implied as natural.",
+    "Links to audience and purpose: male readers are positioned to aspire to this ideal, which the magazine sells as achievable by buying it."
+   ],
+   "marks": 4,
+   "explain": "Describe visual evidence precisely, as Elliot’s corrected notes do: one fist tucked under the opposite arm, not fists pressed under both biceps.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-opn-01",
+   "tile": "opinion-piece",
+   "type": "flash",
+   "prompt": "What are the conventions of an opinion column?",
+   "answer": "A headline (often provocative), a byline and often a photo of the columnist, sometimes a standfirst, a first-person voice, a clear stance backed by anecdote, examples and evidence, and an ending that drives the point home.",
+   "explain": "The byline and photo build the columnist’s persona, which is part of the persuasion.",
+   "source": "IB Paper 1 markschemes (Nov 2025)"
+  },
+  {
+   "id": "eng-opn-02",
+   "tile": "opinion-piece",
+   "type": "flash",
+   "prompt": "What is a standfirst?",
+   "answer": "The short introductory paragraph between a headline and an article, often in bold, that sums up the angle and hooks the reader.",
+   "explain": "A standfirst often reveals the writer’s stance before the article begins, so it is worth analysing.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-opn-03",
+   "tile": "opinion-piece",
+   "type": "flash",
+   "prompt": "What is a concession (counter-argument) in persuasive writing?",
+   "answer": "The writer admits a point against their own view, e.g. “Of course, not every family can afford this…”, before rebutting it. It makes the writer seem fair and reasonable, which strengthens ethos.",
+   "explain": "A concession looks like weakness but usually makes the final argument harder to dismiss.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-opn-04",
+   "tile": "opinion-piece",
+   "type": "flash",
+   "prompt": "Why do columnists often open with a personal anecdote?",
+   "answer": "A short story from their own life grabs attention, makes an abstract issue concrete and builds a bond with readers, who see the writer as someone like them.",
+   "explain": "Check whether the anecdote returns at the end: a cyclical structure often shows how the writer wants the reader’s view to change.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-opn-05",
+   "tile": "opinion-piece",
+   "type": "flash",
+   "prompt": "How does an opinion piece differ from a news report?",
+   "answer": "A news report aims to inform in a neutral, third-person voice. An opinion piece openly argues a view, uses a personal voice and selects evidence to persuade.",
+   "explain": "Because an opinion piece is openly one-sided, evaluate what evidence it leaves out.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-opn-06",
+   "tile": "opinion-piece",
+   "type": "mcq",
+   "prompt": "“Ah yes, another ‘consultation’. Because nothing says ‘we value your views’ like a form you can only fill in on paper, on a Tuesday, in person.”\nWhich tone is created?",
+   "options": [
+    "Sarcastic and mocking",
+    "Neutral and informative",
+    "Nostalgic and wistful",
+    "Apologetic and humble"
+   ],
+   "answer": "Sarcastic and mocking",
+   "explain": "The scare quotes around ‘consultation’ and the absurd list of restrictions say the opposite of what they mean.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-opn-07",
+   "tile": "opinion-piece",
+   "type": "mcq",
+   "prompt": "A columnist describes “our town’s slow, quiet death”. Which is the strongest analytical sentence?",
+   "options": [
+    "Personifying the town as a dying body turns shop closures into a tragedy, urging readers to act before it is too late.",
+    "The writer uses personification, a technique where something non-human is given human qualities.",
+    "This phrase shows that the writer is very sad about the town and wants readers to feel sad too.",
+    "The writer says that the town is dying, which means that a lot of its shops are closing down."
+   ],
+   "answer": "Personifying the town as a dying body turns shop closures into a tragedy, urging readers to act before it is too late.",
+   "explain": "It links technique, effect and purpose. The others define, paraphrase or stay vague.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-opn-08",
+   "tile": "opinion-piece",
+   "type": "mcq",
+   "prompt": "A columnist writes “Studies show that…” but names no study. How should you evaluate this?",
+   "options": [
+    "It sounds like logos but is unsupported, so the appeal weakens on closer reading",
+    "It proves the claim, because studies are always reliable evidence",
+    "It is a form of pathos because it makes readers feel guilty",
+    "It is irrelevant, so it should not be mentioned in an analysis"
+   ],
+   "answer": "It sounds like logos but is unsupported, so the appeal weakens on closer reading",
+   "explain": "Evaluation means judging how well a feature works, including its limits for a critical reader.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-opn-09",
+   "tile": "opinion-piece",
+   "type": "short",
+   "prompt": "Analyse how the writer expresses her opinion in this opening of a column. [4]\n\n“I have nothing against electric scooters. I have something against tripping over one at 7 a.m. outside my front door, for the third time this week, while it beeps at me as if I were the one in the way.”",
+   "answer": "The writer opens with an antithesis, “I have nothing against electric scooters. I have something against tripping over one”, which presents her as reasonable rather than against progress: her target is careless parking, not the technology. The accumulating details “at 7 a.m.”, “outside my front door” and “for the third time this week” build comic exasperation, and the personification of the scooter that “beeps at me as if I were the one in the way” turns the machine into a rude intruder. The humour makes her frustration relatable, so readers who share the pavement are more willing to accept her call for stricter rules.",
+   "points": [
+    "Identifies a technique, e.g. antithesis / parallel structure, accumulation of detail, humorous personification.",
+    "Uses precise evidence, e.g. “nothing against… something against”, “for the third time this week”, “beeps at me as if I were the one in the way”.",
+    "Explains the effect: she seems fair-minded, not anti-progress; the details build comic exasperation; the scooter becomes a rude intruder.",
+    "Links to audience and purpose: humour and a relatable annoyance win over local readers, making her criticism of scooter parking seem reasonable."
+   ],
+   "marks": 4,
+   "explain": "Opinion pieces often persuade through persona. Say what kind of person the writer presents herself as, and why that helps.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-opn-10",
+   "tile": "opinion-piece",
+   "type": "short",
+   "prompt": "Analyse how this columnist uses an extended metaphor to persuade. [4]\n\n“Our high street is a patient on life support. Every empty shop is another failing organ, and the council’s answer is to repaint the hospital corridors.”",
+   "answer": "The columnist develops an extended medical metaphor, presenting the high street as “a patient on life support” and each empty shop as “another failing organ”. This turns economic decline into a life-or-death emergency, creating urgency and alarm. The metaphor then becomes satire: the council’s response is to “repaint the hospital corridors”, a cosmetic gesture that ignores the dying patient, which mocks its priorities as absurd. Local readers are pushed to see the closures as a crisis that demands real action and to direct their frustration at the council.",
+   "points": [
+    "Identifies the technique: an extended metaphor of illness / hospital care.",
+    "Uses precise evidence, e.g. “patient on life support”, “failing organ”, “repaint the hospital corridors”.",
+    "Explains the effect: decline becomes an emergency, creating urgency; the final image mocks the council’s cosmetic response as absurd.",
+    "Links to audience and purpose: local residents are pushed to treat the closures as a crisis and to pressure the council for real action."
+   ],
+   "marks": 4,
+   "explain": "Follow the metaphor to its end: the last image usually carries the argument.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-spc-01",
+   "tile": "speech",
+   "type": "flash",
+   "prompt": "What are the conventions of a speech transcript?",
+   "answer": "Direct address to a live audience, a greeting or acknowledgement, signposting, repetition and patterns of three that are easy to follow by ear, inclusive “we”, and a memorable ending or call to action.",
+   "explain": "Always remember the text was written to be heard: features that help listeners follow and remember are deliberate.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-spc-02",
+   "tile": "speech",
+   "type": "flash",
+   "prompt": "Why do speeches repeat key phrases more than written texts do?",
+   "answer": "Listeners cannot reread, so repetition helps them follow and remember the argument. It also creates rhythm and builds emotional intensity towards a climax.",
+   "explain": "Link the repetition to the live occasion: applause points, chanting, a shared mood.",
+   "source": "IB L&L teacher support material"
+  },
+  {
+   "id": "eng-spc-03",
+   "tile": "speech",
+   "type": "flash",
+   "prompt": "What is a manifesto?",
+   "answer": "A public declaration of a group’s or person’s beliefs and aims, usually in short, confident statements such as “We believe…” and “We will…”, inviting readers to join a cause.",
+   "explain": "Look for high modality, a collective voice, declaratives and imperatives.",
+   "source": "IB Paper 1 markschemes (May 2025)"
+  },
+  {
+   "id": "eng-spc-04",
+   "tile": "speech",
+   "type": "flash",
+   "prompt": "Why might a speaker refer to the place or occasion of the speech?",
+   "answer": "References such as “Here, in this square, fifty years ago…” root the speech in a shared moment, flatter the audience and give the message symbolic weight.",
+   "explain": "This is the context of production showing inside the text.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-spc-05",
+   "tile": "speech",
+   "type": "mcq",
+   "prompt": "“We came as strangers. We worked as neighbours. We leave as friends.”\nWhich technique is most prominent?",
+   "options": [
+    "Tricolon with parallel structure",
+    "Rhetorical question",
+    "Oxymoron",
+    "Understatement"
+   ],
+   "answer": "Tricolon with parallel structure",
+   "explain": "Three clauses with the same shape (“We… as…”) trace a journey from distance to closeness and make it memorable.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-spc-06",
+   "tile": "speech",
+   "type": "mcq",
+   "prompt": "From a head teacher’s graduation speech: “Some of you will be doctors. Some of you will be artists. All of you will be needed.”\nWhat is the main effect of the final sentence?",
+   "options": [
+    "It widens the praise to include everyone, uniting the audience",
+    "It criticises the students who will not become doctors",
+    "It creates doubt about the students’ future careers",
+    "It shifts the speech into a neutral, informative register"
+   ],
+   "answer": "It widens the praise to include everyone, uniting the audience",
+   "explain": "The pattern breaks from “Some” to “All”, so the climax includes every listener.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-spc-07",
+   "tile": "speech",
+   "type": "mcq",
+   "prompt": "Which feature most clearly signals that a text was written to be heard rather than read?",
+   "options": [
+    "Signposting such as “Let me tell you three things”",
+    "Footnotes that cite academic sources",
+    "Headings, subheadings and bullet points",
+    "A detailed table of statistics"
+   ],
+   "answer": "Signposting such as “Let me tell you three things”",
+   "explain": "Spoken signposts guide listeners who cannot see the structure on a page.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-spc-08",
+   "tile": "speech",
+   "type": "short",
+   "prompt": "Analyse how the speaker tries to inspire action in this extract from a speech at a youth climate rally. [4]\n\n“They told us we were too young to understand. We understood. They told us we were too young to vote. We will be voting soon. And they told us to wait. Friends, we have waited long enough.”",
+   "answer": "The speaker uses anaphora, repeating “They told us”, each time followed by a short, defiant reply such as “We understood.” The contrast between “they” and “we” sets the young audience against dismissive adults and turns each put-down into proof of the protesters’ maturity. The pattern builds rhythm towards a climax, where “Friends, we have waited long enough” breaks the structure and addresses the crowd warmly and directly. The inclusive voice unites listeners and turns their frustration into collective resolve, while “We will be voting soon” warns politicians that the movement will have real power.",
+   "points": [
+    "Identifies a technique, e.g. anaphora of “They told us”, antithesis of “they” and “we”, inclusive address “Friends”, climax.",
+    "Uses precise evidence, e.g. “They told us we were too young…”, “We understood.”, “we have waited long enough”.",
+    "Explains the effect: rhythm and defiance build; dismissals become proof of maturity; the break in the pattern marks a climax.",
+    "Links to audience and purpose: unites young protesters and turns frustration into collective action; warns politicians of future voting power."
+   ],
+   "marks": 4,
+   "explain": "Comment on how the pattern changes at the end; a broken pattern is often where the meaning peaks.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-spc-09",
+   "tile": "speech",
+   "type": "short",
+   "prompt": "Analyse how this extract from a community garden’s manifesto persuades readers to join. [4]\n\n“We believe a city should feed its people. We believe concrete is not a destiny. We will plant on every roof that lets us, and on a few that don’t. Bring gloves. Bring friends. Bring seeds.”",
+   "answer": "The manifesto uses anaphora in “We believe”, giving a collective voice high-modality conviction, and the metaphor “concrete is not a destiny” presents the grey city as something that can be changed. The promise to plant “on a few that don’t” adds playful rebellion, making the group sound bold but good-humoured rather than preachy. It ends with a tricolon of imperatives, “Bring gloves. Bring friends. Bring seeds.”, which turns belief into simple, practical steps. City residents are invited to see themselves as part of a confident movement that is easy to join.",
+   "points": [
+    "Identifies a technique, e.g. anaphora of “We believe”, high modality, metaphor, humour, tricolon of imperatives.",
+    "Uses precise evidence, e.g. “We believe…”, “concrete is not a destiny”, “a few that don’t”, “Bring gloves. Bring friends. Bring seeds.”",
+    "Explains the effect: a confident, idealistic yet friendly tone; the city is shown as changeable; the imperatives make joining feel simple.",
+    "Links to audience and purpose: urban residents are drawn from shared belief into concrete action, joining the garden."
+   ],
+   "marks": 4,
+   "explain": "A manifesto often moves from belief to action. Say where that shift happens and why it matters.",
+   "source": "IB Paper 1 markschemes (May 2025)"
+  },
+  {
+   "id": "eng-inf-01",
+   "tile": "infographic",
+   "type": "flash",
+   "prompt": "What are the conventions of an infographic?",
+   "answer": "Data presented visually: a bold title, statistics in large type, icons, charts or maps, colour coding, short chunks of text and a source line or logo. It makes information quick to scan and memorable.",
+   "explain": "Analyse how the visual design guides the reader’s interpretation of the data, not just what the data says.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-inf-02",
+   "tile": "infographic",
+   "type": "flash",
+   "prompt": "Why does colour coding matter in an infographic?",
+   "answer": "Colours signal values: red often means danger or loss, green safety or gain. Colour sorts the data into “bad” and “good” before the reader has read a single number.",
+   "explain": "Comment on what the colour scheme makes the reader feel about each side of the data.",
+   "source": "IB Paper 1 markschemes (Nov 2025)"
+  },
+  {
+   "id": "eng-inf-03",
+   "tile": "infographic",
+   "type": "flash",
+   "prompt": "What is a fact sheet?",
+   "answer": "A one- or two-page document setting out key facts and advice on a topic, often with headings, boxes, icons and a clear call to action. It informs, but usually also aims to change behaviour.",
+   "explain": "A fact sheet’s neutral look can make its persuasive purpose easy to miss.",
+   "source": "IB Paper 1 markschemes (Nov 2025)"
+  },
+  {
+   "id": "eng-inf-04",
+   "tile": "infographic",
+   "type": "flash",
+   "prompt": "Why should you check the source line and logo of an infographic?",
+   "answer": "They show who produced it and why. Data from a charity or a company may be selected to support its cause or product, so the infographic can persuade while looking neutral.",
+   "explain": "Named sources add credibility; the producer’s interest is a reason to evaluate it critically.",
+   "source": "IB Paper 1 markschemes (May 2025)"
+  },
+  {
+   "id": "eng-inf-05",
+   "tile": "infographic",
+   "type": "mcq",
+   "prompt": "An infographic shows ‘1 in 3’ in huge type beside an icon of three people, one of them coloured red. What is the main effect?",
+   "options": [
+    "It makes the statistic personal and easy to grasp at a glance",
+    "It hides the statistic so that readers must work it out",
+    "It shows that the data is uncertain and unreliable",
+    "It creates a humorous tone to entertain readers"
+   ],
+   "answer": "It makes the statistic personal and easy to grasp at a glance",
+   "explain": "The icon turns an abstract fraction into people, and the red figure invites the reader to imagine being that one.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-inf-06",
+   "tile": "infographic",
+   "type": "mcq",
+   "prompt": "An infographic is split down the middle: on the left, grey skies and frowning figures; on the right, sunshine and smiling figures. Which technique is this?",
+   "options": [
+    "Visual juxtaposition",
+    "Demand gaze",
+    "Synthetic personalisation",
+    "Hyperbole"
+   ],
+   "answer": "Visual juxtaposition",
+   "explain": "Placing opposites side by side makes the difference, and the route from one side to the other, the message.",
+   "source": "IB Paper 1 markschemes (May 2025)"
+  },
+  {
+   "id": "eng-inf-07",
+   "tile": "infographic",
+   "type": "mcq",
+   "prompt": "Which is the best evaluation of the statistics in a charity’s infographic?",
+   "options": [
+    "Precise figures and named sources lend authority, though the charity selects data that suits its cause.",
+    "The statistics are numbers, so they are facts that cannot be questioned by readers.",
+    "The infographic has a lot of statistics in different colours, sizes and positions.",
+    "Statistics are boring, so the designer added pictures to make the page more fun."
+   ],
+   "answer": "Precise figures and named sources lend authority, though the charity selects data that suits its cause.",
+   "explain": "Evaluation weighs strengths and limits; the others accept, describe or dismiss.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-inf-08",
+   "tile": "infographic",
+   "type": "short",
+   "prompt": "Analyse how this section of a road safety infographic tries to change drivers’ behaviour. [4]\n\n[A large red phone icon with a crack across its screen.]\nLOOK AWAY FOR 2 SECONDS = DRIVE 28 METRES BLIND\n[Below: a row of small grey car icons, one of them red.]",
+   "answer": "The infographic presents its statistic as an equation, “LOOK AWAY FOR 2 SECONDS = DRIVE 28 METRES BLIND”, converting a tiny glance into a long, frightening distance, and the capitals make it sound like a warning sign. The cracked red phone works as a symbol: the broken screen foreshadows a crash, and red connotes danger. In the row of grey cars, the single red car singles out one driver, inviting the reader to picture themselves as the one who crashes. Together, image and text make a habit that feels harmless seem deadly, aiming to stop drivers, especially young phone users, from checking their phones at the wheel.",
+   "points": [
+    "Identifies a technique, e.g. statistic set out as an equation, capitals, symbolism of the cracked phone, colour coding of the red car.",
+    "Uses precise evidence, e.g. “2 SECONDS = … 28 METRES BLIND”, the crack across the screen, the one red car among grey ones.",
+    "Explains the effect: a tiny action is made to feel dangerous; the crack foreshadows a crash; the red car makes the risk personal.",
+    "Links to audience and purpose: drivers who use phones, especially young drivers, are shocked into leaving the phone alone while driving."
+   ],
+   "marks": 4,
+   "explain": "In infographics, analyse how the numbers are presented (layout, size, symbols), not just the numbers themselves.",
+   "source": "IB Paper 1 markschemes (Nov 2025)"
+  },
+  {
+   "id": "eng-inf-09",
+   "tile": "infographic",
+   "type": "short",
+   "prompt": "Analyse how the words and the image combine in this panel from a library campaign. [4]\n\n[An open book drawn as a door, with warm yellow light spilling out onto a dark blue background.]\nMembers borrowed 2.1 million books last year.\nEvery one of them was free.\nJoin today: your card is waiting.",
+   "answer": "The panel uses a visual metaphor, drawing an open book as a door with warm yellow light spilling into darkness, so reading becomes a way into somewhere welcoming and bright. The statistic “2.1 million books” gives the library scale and popularity, and the short sentence that follows, “Every one of them was free”, isolates the key benefit for emphasis. The final personification, “your card is waiting”, makes the library sound expectant and friendly, as if a place were already kept for the reader. Image and text together present membership as both generous and inviting, persuading non-members, especially families on tight budgets, to join.",
+   "points": [
+    "Identifies a technique, e.g. visual metaphor of book as door, light/dark contrast, statistic, short emphatic sentence, personification.",
+    "Uses precise evidence, e.g. the warm light spilling out, “2.1 million books”, “Every one of them was free”, “your card is waiting”.",
+    "Explains the effect: reading is shown as entering a warm, open world; value is emphasised; the library feels welcoming and expectant.",
+    "Links to audience and purpose: non-members, e.g. families on a budget, are persuaded to sign up."
+   ],
+   "marks": 4,
+   "explain": "For “text and image” questions, show the link between them; analysing each separately only half answers the question.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-web-01",
+   "tile": "website-blog",
+   "type": "flash",
+   "prompt": "What are the conventions of a website’s home page?",
+   "answer": "A logo and navigation bar, a large banner image or video, a headline, short blocks of text, buttons with calls to action, and links or tabs that let users choose what to explore.",
+   "explain": "Websites appeared in two of the three May 2025 Paper 1s, so know these conventions well.",
+   "source": "IB Paper 1 markschemes (May 2025)"
+  },
+  {
+   "id": "eng-web-02",
+   "tile": "website-blog",
+   "type": "flash",
+   "prompt": "What is a blog and how does it usually sound?",
+   "answer": "An online, journal-style post, usually by one person, with a personal first-person voice, an informal register, dated entries, images and a comments section that invites readers to respond.",
+   "explain": "Bloggers build a persona and a community; analyse how the voice creates trust.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-web-03",
+   "tile": "website-blog",
+   "type": "flash",
+   "prompt": "Why do websites use navigation tabs and buttons?",
+   "answer": "They give users a sense of control and choice, but they also steer them towards what the organisation wants, such as “Donate” or “Book now”, often highlighted in a contrasting colour.",
+   "explain": "The layout of choices is itself persuasive: notice which option is the most salient.",
+   "source": "IB Paper 1 markschemes (May 2025)"
+  },
+  {
+   "id": "eng-web-04",
+   "tile": "website-blog",
+   "type": "flash",
+   "prompt": "What is interactivity in an electronic text?",
+   "answer": "Features that invite the reader to act or respond, such as links, buttons, comment boxes, share icons or sign-up forms. They turn readers into participants and build a community.",
+   "explain": "Link interactivity to purpose: a sign-up box turns interest into a commitment.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-web-05",
+   "tile": "website-blog",
+   "type": "mcq",
+   "prompt": "On a charity’s website, the ‘Donate’ button is bright orange and every other button is grey. What is the effect?",
+   "options": [
+    "It makes donating the salient action that the eye is drawn to",
+    "It suggests donating is risky and should be avoided",
+    "It balances the page so that no element stands out",
+    "It shows that the charity has no clear purpose"
+   ],
+   "answer": "It makes donating the salient action that the eye is drawn to",
+   "explain": "Colour contrast creates salience; the one bright element is the action the charity most wants.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-web-06",
+   "tile": "website-blog",
+   "type": "mcq",
+   "prompt": "A travel blogger writes: “Honestly? I nearly cancelled. So glad I didn’t.”\nWhich register is this?",
+   "options": [
+    "Informal and conversational",
+    "Formal and academic",
+    "Technical and specialist",
+    "Ceremonial and elevated"
+   ],
+   "answer": "Informal and conversational",
+   "explain": "The one-word question, contraction and fragment imitate speech, building intimacy with followers.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-web-07",
+   "tile": "website-blog",
+   "type": "mcq",
+   "prompt": "A ski resort’s home page opens with a banner video of a lone skier carving through untouched snow under a clear blue sky. Which is the strongest analytical sentence?",
+   "options": [
+    "The single skier on untouched snow sells exclusivity and freedom, inviting viewers to imagine the mountain as theirs alone.",
+    "The video shows a person skiing down a mountain covered in snow on a day with very good weather.",
+    "The website uses a video because videos are one of the conventions of a website home page.",
+    "The sky is blue, which is a nice colour that makes the reader feel happy and relaxed."
+   ],
+   "answer": "The single skier on untouched snow sells exclusivity and freedom, inviting viewers to imagine the mountain as theirs alone.",
+   "explain": "It interprets the image (lone figure, untouched snow) and links it to what the resort promises its audience.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-web-08",
+   "tile": "website-blog",
+   "type": "short",
+   "prompt": "Analyse how this blog post builds a relationship with its readers. [4]\n\n“Okay, confession time. Last week I tried to make sourdough. It did not go well. (RIP, Doughy McDoughface.) But here’s the thing: you don’t learn to bake by getting it right. You learn by getting it wrong in a warm kitchen. So – who’s with me for round two?”",
+   "answer": "The blogger uses a confessional, self-deprecating voice, opening with “Okay, confession time” and admitting that “It did not go well”. The comic aside “(RIP, Doughy McDoughface.)” jokes about the failure, making her seem human and relatable rather than an expert lecturing from above. She then turns the failure into reassurance with the parallel sentences “you don’t learn… by getting it right. You learn by getting it wrong”, and the final question, “who’s with me for round two?”, directly invites readers to join in. The post builds a friendly community of amateur bakers who feel safe to try and fail, which keeps them reading and commenting.",
+   "points": [
+    "Identifies a technique, e.g. confessional first-person voice, self-deprecating humour, parallelism, direct address / rhetorical question.",
+    "Uses precise evidence, e.g. “confession time”, “(RIP, Doughy McDoughface.)”, “you don’t learn… You learn…”, “who’s with me for round two?”.",
+    "Explains the effect: the blogger seems relatable and human; failure is reframed as part of learning; readers feel invited in.",
+    "Links to audience and purpose: amateur bakers feel encouraged and part of a community, so they keep following and responding."
+   ],
+   "marks": 4,
+   "explain": "For blogs, analyse the persona and the relationship it builds, not just individual devices.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-web-09",
+   "tile": "website-blog",
+   "type": "short",
+   "prompt": "Analyse how this museum’s home page encourages a visit. [4]\n\n[Banner photo: a small girl presses her face to a glass case while a dinosaur skeleton, lit from below, looms over her.]\nHEADLINE: Come face to face with 70 million years.\nButtons: Plan your visit | What’s on | Free entry for under-18s",
+   "answer": "The banner photo contrasts the small girl with the huge skeleton looming above her, and the lighting from below makes the dinosaur dramatic, so the museum promises awe and wonder through a child’s eyes. The headline “Come face to face with 70 million years” echoes the image: the imperative invites the viewer, and the pun on “face to face” turns a vast stretch of time into a personal encounter. The buttons then move from wonder to practical help, and “Free entry for under-18s” removes a key barrier. The page persuades families that a visit will be thrilling, easy to plan and affordable.",
+   "points": [
+    "Identifies a technique, e.g. contrast of scale, dramatic lighting, imperative, wordplay on “face to face”, navigation buttons.",
+    "Uses precise evidence, e.g. the girl pressed against the glass, the skeleton lit from below, “Come face to face with 70 million years”, “Free entry for under-18s”.",
+    "Explains the effect: awe and curiosity; deep time becomes a personal encounter; the practical buttons make a visit feel easy.",
+    "Links to audience and purpose: families with children are encouraged to plan a visit, with cost removed as an obstacle."
+   ],
+   "marks": 4,
+   "explain": "Notice the sequence from emotional hook (image, headline) to practical action (buttons); that is the page’s structure.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-car-01",
+   "tile": "cartoon",
+   "type": "flash",
+   "prompt": "What are the conventions of an editorial (political) cartoon?",
+   "answer": "One panel or a short strip with caricature, symbols, labels, a caption or speech bubble, and exaggeration, used to comment on a current issue, usually through humour or irony.",
+   "explain": "A cartoon nearly always has a target; identify who or what is being criticised.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-car-02",
+   "tile": "cartoon",
+   "type": "flash",
+   "prompt": "What is caricature?",
+   "answer": "Exaggerating a person’s distinctive features, such as huge ears, a scowl or a tiny head, to mock them or to make a point about their character or behaviour.",
+   "explain": "Ask what the exaggerated feature suggests about the person, e.g. a huge mouth for someone who talks too much.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-car-03",
+   "tile": "cartoon",
+   "type": "flash",
+   "prompt": "What are emanata in cartoons and comics?",
+   "answer": "Lines or symbols drawn around a character to show emotion or state, such as sweat drops for anxiety, steam for anger or stars for pain.",
+   "explain": "Emanata exaggerate feelings, which often adds humour or helps the audience read the mood instantly.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-car-04",
+   "tile": "cartoon",
+   "type": "flash",
+   "prompt": "Why are captions and labels important in a cartoon?",
+   "answer": "They anchor the meaning of the image, telling the reader who or what a symbol stands for, and they often deliver the punchline or the ironic twist.",
+   "explain": "Analyse the gap between caption and image: irony usually lives there.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-car-05",
+   "tile": "cartoon",
+   "type": "mcq",
+   "prompt": "A cartoon shows a giant oil executive watering a tiny potted tree labelled ‘Our green pledge’ while factory chimneys smoke behind him. What does the cartoonist mainly use?",
+   "options": [
+    "Visual irony and contrast of scale",
+    "Demand gaze and extreme close-up",
+    "Alliteration and rhyme",
+    "Inclusive first-person language"
+   ],
+   "answer": "Visual irony and contrast of scale",
+   "explain": "The tiny tree against the huge executive and smoking chimneys exposes the pledge as a token gesture.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-car-06",
+   "tile": "cartoon",
+   "type": "mcq",
+   "prompt": "In a four-panel comic strip, a character’s expression changes from a wide smile to a blank stare. What should your analysis focus on?",
+   "options": [
+    "How the change in expression shifts the mood across the panels",
+    "Counting the number of panels in the strip",
+    "The colour of the panel borders on their own",
+    "Whether the cartoonist is famous or not"
+   ],
+   "answer": "How the change in expression shifts the mood across the panels",
+   "explain": "In comics, track how facial expressions and gestures develop from frame to frame.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-car-07",
+   "tile": "cartoon",
+   "type": "mcq",
+   "prompt": "A cartoon shows a student buried under a mountain of exam papers, with a banner above reading ‘Wellbeing Week’. What is the tone?",
+   "options": [
+    "Satirical",
+    "Celebratory",
+    "Neutral",
+    "Reverent"
+   ],
+   "answer": "Satirical",
+   "explain": "The banner contradicts the image, mocking a school that talks about wellbeing while overloading students.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-car-08",
+   "tile": "cartoon",
+   "type": "short",
+   "prompt": "Analyse how this cartoon criticises its target. [4]\n\n[Single panel. A smiling politician in a suit stands on a stage holding up a huge cardboard cheque labelled ‘£1 MILLION FOR LIBRARIES’. Behind the stage curtain, out of the audience’s view, a worker quietly nails a ‘CLOSED’ sign to a library door.]\nCaption: “Photo opportunity.”",
+   "answer": "The cartoonist juxtaposes foreground and background: on stage, the smiling politician holds a huge cheque for libraries, while behind the curtain a worker nails a ‘CLOSED’ sign to a library door. The oversized cheque is a symbol of public relations rather than real funding, and the hidden scene exposes the gap between image and reality. The dry caption “Photo opportunity.” adds irony, suggesting that the event exists only to be photographed. The cartoon mocks political publicity stunts, encouraging readers and voters to look behind the staged image and judge politicians by what they actually do.",
+   "points": [
+    "Identifies a technique, e.g. juxtaposition of foreground and background, symbolism of the giant cheque, ironic caption.",
+    "Uses precise visual evidence, e.g. the smiling politician, the ‘£1 MILLION FOR LIBRARIES’ cheque, the hidden worker with the ‘CLOSED’ sign, “Photo opportunity.”",
+    "Explains the effect: the gap between public image and reality is exposed; the caption makes the event seem staged and hypocritical.",
+    "Links to audience and purpose: readers and voters are urged to distrust publicity stunts and judge politicians by their actions."
+   ],
+   "marks": 4,
+   "explain": "Name the target (the politician’s hypocrisy) early; a cartoon analysis without a target misses the purpose.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-car-09",
+   "tile": "cartoon",
+   "type": "short",
+   "prompt": "Analyse how the cartoonist uses exaggeration to make a point. [4]\n\n[A family of four sits around a dinner table. Where each person’s face should be, there is an enormous, glowing phone screen. Under the table, the family dog stares up at them with sad, droopy eyes.]\nCaption: “Family time.”",
+   "answer": "The cartoonist uses visual hyperbole: each family member’s face is replaced by an enormous, glowing phone, suggesting that their screens have literally taken over their identities and their attention. The dog under the table, with its sad, droopy eyes, is the only character who looks at anyone, so its expression invites the reader’s sympathy and highlights the loneliness of the scene. The caption “Family time.” is ironic, since nothing in the picture shows a family together. The humour makes the criticism gentle, so readers can laugh while recognising their own habits and reflecting on how phones affect family life.",
+   "points": [
+    "Identifies a technique, e.g. visual hyperbole / caricature, facial expression of the dog, ironic caption.",
+    "Uses precise visual evidence, e.g. glowing phones in place of faces, the dog’s sad, droopy eyes, “Family time.”",
+    "Explains the effect: phones are shown replacing identity and connection; the dog creates sympathy; the caption creates irony and humour.",
+    "Links to audience and purpose: readers recognise their own behaviour and are prompted to reflect on, or change, screen habits at home."
+   ],
+   "marks": 4,
+   "explain": "Say why humour suits the purpose: it lets the cartoonist criticise readers without alienating them.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-dev-01",
+   "tile": "rhetorical-devices",
+   "type": "flash",
+   "prompt": "What is anaphora? Give an example.",
+   "answer": "Starting several sentences or clauses in a row with the same word or phrase, e.g. “We will rebuild. We will recover. We will return.” It builds rhythm, emphasis and determination.",
+   "explain": "Quote only the repeated words when you analyse it, e.g. the anaphora of “We will”.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-dev-02",
+   "tile": "rhetorical-devices",
+   "type": "flash",
+   "prompt": "What is a tricolon (rule of three)?",
+   "answer": "A list or pattern of three parallel words, phrases or clauses, e.g. “Fast, fair, free.” Three feels complete and memorable, so it is common in slogans and speeches.",
+   "explain": "If the items grow in length or intensity, it is a rising tricolon that builds to a climax.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-dev-03",
+   "tile": "rhetorical-devices",
+   "type": "flash",
+   "prompt": "What is hypophora?",
+   "answer": "A question the writer asks and then immediately answers, e.g. “Is it worth the price? Absolutely.” It anticipates the reader’s doubt and keeps the writer in control of the argument.",
+   "explain": "A rhetorical question expects no answer; hypophora supplies one straight away.",
+   "source": "IB Paper 1 markschemes (Nov 2025)"
+  },
+  {
+   "id": "eng-dev-04",
+   "tile": "rhetorical-devices",
+   "type": "flash",
+   "prompt": "What is antithesis?",
+   "answer": "Placing opposite ideas side by side in a balanced structure, e.g. “Easy to start, impossible to stop.” The contrast sharpens both ideas and makes the line memorable.",
+   "explain": "Often combined with parallelism: the matching structure makes the opposition stand out.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-dev-05",
+   "tile": "rhetorical-devices",
+   "type": "flash",
+   "prompt": "What is a pun and why do advertisers like puns?",
+   "answer": "A play on a word with two meanings, e.g. a bakery called “Rise and Shine”, which suits both dough and mornings. Puns reward readers for spotting the double meaning, so the brand feels witty and memorable.",
+   "explain": "Explain both meanings and why the overlap suits the product.",
+   "source": "IB Paper 1 markschemes (May 2025)"
+  },
+  {
+   "id": "eng-dev-06",
+   "tile": "rhetorical-devices",
+   "type": "mcq",
+   "prompt": "“Is this the future we want for our children? Of course not.”\nWhich device is this?",
+   "options": [
+    "Hypophora",
+    "Anaphora",
+    "Oxymoron",
+    "Alliteration"
+   ],
+   "answer": "Hypophora",
+   "explain": "The writer asks the question and answers it at once, closing down any other answer.",
+   "source": "IB Paper 1 markschemes (Nov 2025)"
+  },
+  {
+   "id": "eng-dev-07",
+   "tile": "rhetorical-devices",
+   "type": "mcq",
+   "prompt": "“Our river has become a sewer with a view.”\nWhich device is used?",
+   "options": [
+    "Metaphor",
+    "Simile",
+    "Onomatopoeia",
+    "Euphemism"
+   ],
+   "answer": "Metaphor",
+   "explain": "The river is said to be a sewer, with no “like” or “as”; “with a view” adds bitter irony.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-dev-08",
+   "tile": "rhetorical-devices",
+   "type": "mcq",
+   "prompt": "“A deafening silence followed the minister’s promise.”\nWhat is “deafening silence”?",
+   "options": [
+    "An oxymoron stressing how noticeable the lack of response was",
+    "A simile comparing the silence to a loud noise",
+    "Alliteration that creates a harsh, aggressive sound",
+    "Hyperbole showing that the minister spoke too loudly"
+   ],
+   "answer": "An oxymoron stressing how noticeable the lack of response was",
+   "explain": "Two contradictory words are joined; the silence is so complete that it becomes a statement in itself.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-dev-09",
+   "tile": "rhetorical-devices",
+   "type": "mcq",
+   "prompt": "“Crisp, clean, cool.” (slogan for bottled water)\nWhich two features combine here?",
+   "options": [
+    "Tricolon and alliteration",
+    "Anaphora and hypophora",
+    "Antithesis and metaphor",
+    "Personification and pun"
+   ],
+   "answer": "Tricolon and alliteration",
+   "explain": "Three adjectives share the hard “c” sound, so the slogan sounds as crisp as it claims the water is.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-dev-10",
+   "tile": "rhetorical-devices",
+   "type": "short",
+   "prompt": "Analyse how the writer uses figurative language in this extract from a tourist brochure. [4]\n\n“The old town is a pocket of slow time. Its lanes curl like sleeping cats, and every doorway seems to be holding its breath, waiting for you to knock.”",
+   "answer": "The brochure opens with the metaphor “a pocket of slow time”, presenting the old town as a hidden, sheltered place where the rush of modern life stops. The simile “curl like sleeping cats” gives the winding lanes a soft, drowsy, domestic quality, and the personification of doorways “holding [their] breath, waiting for you to knock” makes the town seem alive and expectant. Because the final image addresses “you” directly, the reader becomes the guest the town is waiting for. The figurative language creates a calm, cosy and slightly magical mood that appeals to stressed tourists looking for escape, persuading them to visit.",
+   "points": [
+    "Identifies a technique, e.g. metaphor “pocket of slow time”, simile “like sleeping cats”, personification of doorways, direct address.",
+    "Uses precise evidence from the extract, quoted briefly and accurately.",
+    "Explains the effect: a calm, cosy, magical mood; the town seems alive and expectant; the reader becomes the awaited guest.",
+    "Links to audience and purpose: appeals to tourists seeking escape from busy lives and persuades them to visit."
+   ],
+   "marks": 4,
+   "explain": "When several devices work together, say how they combine to build one mood rather than analysing each in isolation.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-app-01",
+   "tile": "persuasive-appeals",
+   "type": "flash",
+   "prompt": "What is ethos?",
+   "answer": "An appeal to the credibility or character of the speaker or source, e.g. “As a nurse for twenty years, I have seen…”. We trust the message because we trust the messenger.",
+   "explain": "Logos, awards, expert quotations and a well-known brand can all build ethos.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-app-02",
+   "tile": "persuasive-appeals",
+   "type": "flash",
+   "prompt": "What is pathos?",
+   "answer": "An appeal to the audience’s emotions, such as pity, fear, pride, guilt or hope, e.g. a photograph of a shivering puppy in a rescue-shelter appeal.",
+   "explain": "Name the specific emotion; “it uses pathos” on its own is too vague.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-app-03",
+   "tile": "persuasive-appeals",
+   "type": "flash",
+   "prompt": "What is logos?",
+   "answer": "An appeal to logic and evidence: statistics, facts, expert data and reasoned argument, e.g. “Cycling to school three times a week saves a family €400 a year.”",
+   "explain": "Evaluate logos: is the source named, and is the comparison fair?",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-app-04",
+   "tile": "persuasive-appeals",
+   "type": "flash",
+   "prompt": "What is kairos?",
+   "answer": "An appeal to timeliness: presenting this moment as the right or last chance to act, e.g. “Offer ends Sunday” or “Now, before it is too late.” It creates urgency.",
+   "explain": "Look for deadlines, “now”, countdowns and references to a current crisis.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-app-05",
+   "tile": "persuasive-appeals",
+   "type": "flash",
+   "prompt": "Why should you evaluate an appeal, not just identify it?",
+   "answer": "Criterion B rewards judging how well features work. Ask whether the evidence is sourced, whether the emotion feels earned or manipulative, and which readers might resist the appeal.",
+   "explain": "A sentence such as “The statistic impresses, but its source is the company itself” is evaluation.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-app-06",
+   "tile": "persuasive-appeals",
+   "type": "mcq",
+   "prompt": "“Nine out of ten dentists recommend Glintwell.”\nWhich appeals combine here?",
+   "options": [
+    "Logos and ethos",
+    "Pathos and kairos",
+    "Pathos only",
+    "Kairos and logos"
+   ],
+   "answer": "Logos and ethos",
+   "explain": "A statistic (logos) about experts (ethos). Note that “nine out of ten” of which dentists is never said.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-app-07",
+   "tile": "persuasive-appeals",
+   "type": "mcq",
+   "prompt": "A charity appeal shows a child staring into the camera beside the words “She can’t wait for you to decide.”\nWhich appeals dominate?",
+   "options": [
+    "Pathos and kairos",
+    "Ethos and logos",
+    "Logos only",
+    "Ethos only"
+   ],
+   "answer": "Pathos and kairos",
+   "explain": "The child’s gaze creates guilt and pity (pathos); “can’t wait” creates urgency (kairos).",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-app-08",
+   "tile": "persuasive-appeals",
+   "type": "mcq",
+   "prompt": "Which sentence analyses an appeal rather than just naming it?",
+   "options": [
+    "By citing thirty years as a mountain guide, the writer builds ethos, so his winter warning feels earned, not preachy.",
+    "The writer uses ethos, logos and pathos in the text in order to persuade the reader of his argument.",
+    "The writer uses ethos because he talks about himself and his job as a mountain guide in the text.",
+    "This is an example of ethos, which is one of the three appeals described by the philosopher Aristotle."
+   ],
+   "answer": "By citing thirty years as a mountain guide, the writer builds ethos, so his winter warning feels earned, not preachy.",
+   "explain": "It gives evidence, the appeal and its effect on how the audience receives the message.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-app-09",
+   "tile": "persuasive-appeals",
+   "type": "short",
+   "prompt": "Analyse how this extract from a fundraising letter appeals to its readers. [4]\n\n“Last winter, Amira, aged seven, did her homework by torchlight because her family could not afford heating. For the price of one cinema ticket a month, you can keep a family like hers warm. Our medical director, Dr Lena Hoffmann, puts it simply: ‘Cold homes make children ill.’”",
+   "answer": "The letter opens with pathos: naming “Amira, aged seven” and the concrete detail of homework “by torchlight” turn poverty into one child’s experience, creating pity. It then switches to logos with a cost comparison, “the price of one cinema ticket a month”, which makes the gift seem small and reasonable next to the reader’s own comforts. Finally, the quotation from the medical director adds ethos, giving medical authority to the blunt claim “Cold homes make children ill.” The combination moves comfortable readers emotionally, reassures them that giving is affordable and sensible, and persuades them to set up a monthly donation.",
+   "points": [
+    "Identifies at least one appeal precisely, e.g. pathos through the named child, logos through the cost comparison, ethos through the medical director.",
+    "Uses precise evidence, e.g. “Amira, aged seven”, “by torchlight”, “the price of one cinema ticket a month”, “Cold homes make children ill.”",
+    "Explains the effect: pity and guilt; the gift seems small and sensible; the claim gains authority; the appeals reinforce one another.",
+    "Links to audience and purpose: comfortable readers are made to feel responsible and persuaded to give monthly."
+   ],
+   "marks": 4,
+   "explain": "The strongest answers show how the appeals work together in sequence: feel, then reason, then trust.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-app-10",
+   "tile": "persuasive-appeals",
+   "type": "short",
+   "prompt": "Analyse how this advert for a language-learning app uses persuasive appeals. [4]\n\n“Ten minutes a day. That’s all. 87% of our learners hold a basic conversation within three months.* Imagine ordering your first coffee in Madrid without pointing at the menu.”\n*Based on a survey of 2,000 of our users.",
+   "answer": "The advert opens with minimising fragments, “Ten minutes a day. That’s all.”, which make learning seem effortless for busy adults. The statistic “87% of our learners” is an appeal to logos, but the asterisk reveals it comes from the company’s own survey of its users, so a critical reader may doubt it. The final sentence switches to pathos and imagination: “Imagine ordering your first coffee in Madrid without pointing at the menu” lets the reader picture a small moment of confidence and the end of embarrassment. The advert therefore sells a feeling of capability more than proven results, persuading busy, travel-minded adults to download the app.",
+   "points": [
+    "Identifies an appeal or technique, e.g. logos through the statistic, pathos / imagined scenario, minimising sentence fragments.",
+    "Uses precise evidence, e.g. “Ten minutes a day. That’s all.”, “87% of our learners”, the asterisked survey, “Imagine ordering your first coffee…”.",
+    "Explains or evaluates the effect: learning seems effortless; the statistic sounds convincing but is self-reported; the scenario creates confidence and removes embarrassment.",
+    "Links to audience and purpose: busy adults who want to travel with confidence are persuaded to sign up."
+   ],
+   "marks": 4,
+   "explain": "The small print is evidence too. Using it to evaluate the statistic shows insight.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-vis-01",
+   "tile": "visual-layout",
+   "type": "flash",
+   "prompt": "What is salience in a visual text?",
+   "answer": "The element that draws the eye first, made prominent by size, colour, contrast, position, focus or gaze. It usually signals what the creator thinks matters most.",
+   "explain": "Start a visual analysis with the salient element and follow the viewer’s path from there.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-vis-02",
+   "tile": "visual-layout",
+   "type": "flash",
+   "prompt": "What do camera angles suggest?",
+   "answer": "A low angle (camera looking up) makes the subject seem powerful or impressive; a high angle (looking down) makes it seem small or vulnerable; eye level feels equal and personal.",
+   "explain": "Always link the angle to how the viewer is positioned in relation to the subject.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-vis-03",
+   "tile": "visual-layout",
+   "type": "flash",
+   "prompt": "What does shot distance (framing) suggest?",
+   "answer": "A close-up creates intimacy or intensity and shows emotion; a mid-shot feels social and conversational; a long shot shows the setting and can create distance or isolation.",
+   "explain": "Elliot’s cover notes compare a mid-shot of Beckham with a three-quarter-length shot of Pinto that shows more of her body.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-vis-04",
+   "tile": "visual-layout",
+   "type": "flash",
+   "prompt": "What are vectors (lines of direction) in an image?",
+   "answer": "Lines formed by gazes, pointing arms, roads or edges that lead the viewer’s eye across the image, often towards the product, the slogan or the call to action.",
+   "explain": "If a model looks at the product, the viewer’s eye follows the look.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-vis-05",
+   "tile": "visual-layout",
+   "type": "flash",
+   "prompt": "What can typography tell you?",
+   "answer": "Fonts carry connotations: bold sans-serif capitals feel loud, modern and urgent; serif fonts feel traditional or trustworthy; italic or handwritten fonts feel personal and softer.",
+   "explain": "Elliot contrasts the men’s bold capitals with the women’s italic serif lines, which feel softer but still pressure the reader.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-vis-06",
+   "tile": "visual-layout",
+   "type": "mcq",
+   "prompt": "A poster shows a lone figure in the bottom corner of a vast, empty grey landscape. What does this use of space most likely suggest?",
+   "options": [
+    "Isolation and vulnerability",
+    "Power and dominance",
+    "Crowded excitement",
+    "Luxury and wealth"
+   ],
+   "answer": "Isolation and vulnerability",
+   "explain": "Large negative space around a small figure makes them seem alone and exposed.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-vis-07",
+   "tile": "visual-layout",
+   "type": "mcq",
+   "prompt": "An advert surrounds its product with a warm amber glow against a cold blue background. What is this?",
+   "options": [
+    "Colour contrast that makes the product the salient, inviting element",
+    "Symmetrical balance that removes any salient element",
+    "A demand gaze that confronts the viewer directly",
+    "A long shot that keeps the product at a distance"
+   ],
+   "answer": "Colour contrast that makes the product the salient, inviting element",
+   "explain": "Warm against cool colours separates the product and gives it connotations of comfort.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-vis-08",
+   "tile": "visual-layout",
+   "type": "mcq",
+   "prompt": "A model on a poster looks away from the camera at something off-frame. In Kress and van Leeuwen’s terms, this is:",
+   "options": [
+    "An offer image: the viewer observes her without being addressed",
+    "A demand image: she directly challenges the viewer",
+    "A high-angle shot that makes her look powerless",
+    "Salience created only by colour contrast"
+   ],
+   "answer": "An offer image: the viewer observes her without being addressed",
+   "explain": "No eye contact means she is offered to us to look at; we watch rather than interact.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-vis-09",
+   "tile": "visual-layout",
+   "type": "short",
+   "prompt": "Analyse how the visual features of this poster create its message. [4]\n\n[A close-up, black-and-white photograph of an elderly man’s hands holding a single steaming cup of tea. The background is dark and out of focus. In the bottom corner, in small white type: “For some people, this is the only warm thing all day.” A small orange logo for a winter fuel charity sits beneath.]",
+   "answer": "The close-up framing of the elderly man’s hands around a steaming cup creates intimacy and makes a small, ordinary moment the salient focus. The black-and-white palette and the dark, blurred background suggest cold and loneliness, so the steam becomes the only sign of warmth in the image. The small caption anchors this reading, revealing that the tea is “the only warm thing all day”, and its quiet size mirrors the man’s unseen hardship. The orange logo is the only colour, so the charity is visually presented as the source of warmth and hope, moving viewers to pity and persuading them to donate.",
+   "points": [
+    "Identifies a visual technique, e.g. close-up framing, black-and-white palette, dark blurred background, colour contrast of the orange logo, anchoring caption.",
+    "Uses precise visual evidence, e.g. the hands around the steaming cup, the blurred dark background, the small white caption, the orange logo.",
+    "Explains the effect: intimacy, cold and loneliness; the steam and the orange logo stand out as warmth; the caption anchors the meaning.",
+    "Links to audience and purpose: viewers feel pity and are persuaded to donate to the charity, which is presented as the source of warmth."
+   ],
+   "marks": 4,
+   "explain": "Colour used in only one place is almost always significant; ask why that element was chosen.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-vis-10",
+   "tile": "visual-layout",
+   "type": "short",
+   "prompt": "Analyse how the layout of this event flyer guides the reader. [4]\n\n[Top third: “SUMMER NIGHT MARKET” in huge, hand-drawn yellow letters. Middle: a photograph of crowds laughing under strings of lights. Bottom: a bright pink strip reading “Friday 8 pm – Free entry – Bring your friends”.]",
+   "answer": "The flyer is arranged as a top-to-bottom reading path. The huge, hand-drawn yellow title is the salient element, and its handmade style connotes fun, creativity and a relaxed, independent event. The middle photograph of laughing crowds under strings of lights acts as social proof, showing the market as busy, warm and sociable. The bright pink strip at the bottom then delivers practical information and a call to action, “Bring your friends”, with “Free entry” removing any barrier. The layout moves young local readers from excitement to reassurance to action, persuading them to attend with friends.",
+   "points": [
+    "Identifies a layout technique, e.g. top-to-bottom reading path, salience of the title, connotations of the hand-drawn font, photograph as social proof, colour-blocked call to action.",
+    "Uses precise evidence, e.g. the huge yellow hand-drawn letters, crowds under strings of lights, the pink strip with “Free entry” and “Bring your friends”.",
+    "Explains the effect: excitement first, then a sociable mood, then practical reassurance; the reader’s eye is guided to the action.",
+    "Links to audience and purpose: young locals are persuaded to attend the market and bring friends."
+   ],
+   "marks": 4,
+   "explain": "Layout analysis works best in the order the eye travels; say so explicitly.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-ton-01",
+   "tile": "tone-register",
+   "type": "flash",
+   "prompt": "What is the difference between tone and mood?",
+   "answer": "Tone is the writer’s attitude towards the subject or reader (e.g. mocking, earnest). Mood is the feeling the text creates in the reader (e.g. unease, hope).",
+   "explain": "Diction is the best clue to tone: ask what the writer’s word choices suggest beyond their literal meaning.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-ton-02",
+   "tile": "tone-register",
+   "type": "flash",
+   "prompt": "What is register?",
+   "answer": "The level of formality of language, chosen to suit the audience and situation: formal (“We regret to inform you”), informal (“Bad news, folks”) or specialist (jargon).",
+   "explain": "A shift in register often signals a shift in purpose, e.g. from chatting to giving facts.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-ton-03",
+   "tile": "tone-register",
+   "type": "flash",
+   "prompt": "What is connotation?",
+   "answer": "The associations a word carries beyond its literal meaning. “Home” and “house” can name the same building, but “home” connotes warmth, family and belonging.",
+   "explain": "In analysis, quote the single word and unpack its connotations.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-ton-04",
+   "tile": "tone-register",
+   "type": "flash",
+   "prompt": "What is modality and how does it affect tone?",
+   "answer": "The degree of certainty in language. High modality (“must”, “will”, “certainly”) creates an authoritative, confident tone; low modality (“might”, “perhaps”) sounds tentative, cautious or polite.",
+   "explain": "Always say “high” or “low” modality, never just “modality”.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-ton-05",
+   "tile": "tone-register",
+   "type": "flash",
+   "prompt": "Why should you use a precise adjective when you name a tone?",
+   "answer": "“Tone” on its own says nothing. Precise words such as wry, defiant, earnest, nostalgic, condescending or urgent show your understanding and sharpen your analysis.",
+   "explain": "Tone is a means, not the purpose: say what the tone achieves for the writer.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-ton-06",
+   "tile": "tone-register",
+   "type": "mcq",
+   "prompt": "“Kindly note that late submissions will not, under any circumstances, be accepted.”\nWhich tone fits best?",
+   "options": [
+    "Formal and uncompromising",
+    "Casual and friendly",
+    "Playful and ironic",
+    "Uncertain and apologetic"
+   ],
+   "answer": "Formal and uncompromising",
+   "explain": "Polite formality (“Kindly note”) plus high modality (“will not, under any circumstances”) makes the rule absolute.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-ton-07",
+   "tile": "tone-register",
+   "type": "mcq",
+   "prompt": "A food blog describes a cake as “gooey, molten, outrageously rich”. Which feature creates the indulgent tone?",
+   "options": [
+    "Sensory diction with positive connotations",
+    "Low modality and hedging",
+    "Formal register and jargon",
+    "Neutral, factual description"
+   ],
+   "answer": "Sensory diction with positive connotations",
+   "explain": "Texture and taste words appeal to the senses, and “outrageously” makes excess sound delightful.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-ton-08",
+   "tile": "tone-register",
+   "type": "mcq",
+   "prompt": "A post shifts from “lol, total disaster” to “The data, however, suggests a deeper problem.” What is happening?",
+   "options": [
+    "A shift from informal to formal register, signalling a serious turn",
+    "A consistently informal register throughout the post",
+    "A shift from formal to informal register",
+    "The use of a rhetorical question for emphasis"
+   ],
+   "answer": "A shift from informal to formal register, signalling a serious turn",
+   "explain": "The change from slang to “however” and “data” tells the reader the joking is over.",
+   "source": "IB Paper 1 markschemes (Nov 2025)"
+  },
+  {
+   "id": "eng-ton-09",
+   "tile": "tone-register",
+   "type": "short",
+   "prompt": "Analyse how diction creates tone in this extract from a restaurant review. [4]\n\n“The ‘artisan’ burger arrived on a slab of slate, alone and apologetic, accompanied by seven chips arranged like a crime scene. For €24, I had hoped for more than seven.”",
+   "answer": "The reviewer’s diction creates a sardonic, mocking tone. The scare quotes around “‘artisan’” suggest the label is pretentious and undeserved, and personifying the burger as “alone and apologetic” makes it seem embarrassed by its own smallness. The simile “arranged like a crime scene” ridicules the fussy presentation, and the precise count of “seven chips”, repeated in the final sentence beside the price “€24”, turns disappointment into deadpan humour. The witty tone entertains readers while warning them that the restaurant is overpriced, and it builds the reviewer’s persona as sharp and trustworthy.",
+   "points": [
+    "Identifies a technique, e.g. ironic scare quotes, personification, simile, precise detail and repetition, deadpan understatement.",
+    "Uses precise evidence, e.g. “‘artisan’”, “alone and apologetic”, “like a crime scene”, “For €24, I had hoped for more than seven.”",
+    "Explains the effect: a sardonic, mocking tone; the dish seems pretentious and mean; humour comes from deadpan detail.",
+    "Links to audience and purpose: entertains readers and warns them off an overpriced restaurant; builds the reviewer’s witty, trustworthy persona."
+   ],
+   "marks": 4,
+   "explain": "Name the tone with a precise adjective (sardonic, mocking) and show which words create it.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-ton-10",
+   "tile": "tone-register",
+   "type": "short",
+   "prompt": "Analyse how the register of this message from a school sports club suits its audience. [4]\n\n“Hey legends! Massive thanks for smashing it at Saturday’s tournament. Next up: training Thursday, 4 pm sharp. No boots, no game – you know the drill!”",
+   "answer": "The message uses an informal, energetic register, with slang such as “legends” and “smashing it” and frequent exclamation marks, which sounds like a coach talking to the team rather than a school notice. This flattering, upbeat tone builds team spirit and rewards the players’ effort. Within the casual style, however, the writer slips in firm rules: “4 pm sharp” and the clipped, rule-like “No boots, no game” keep authority, while “you know the drill” assumes shared team knowledge. The mix of warmth and firmness suits teenage club members, motivating them while making sure they turn up on time and prepared.",
+   "points": [
+    "Identifies the register and a technique, e.g. informal slang, exclamatives, clipped rule-like phrasing, assumed shared knowledge.",
+    "Uses precise evidence, e.g. “Hey legends!”, “smashing it”, “4 pm sharp”, “No boots, no game”, “you know the drill”.",
+    "Explains the effect: an upbeat, flattering tone builds team spirit, while the clipped phrases keep authority.",
+    "Links to audience and purpose: teenage club members are motivated and informed, so they attend on time with the right kit."
+   ],
+   "marks": 4,
+   "explain": "Register analysis should always end with the audience: why is this level of formality right for these readers?",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-voi-01",
+   "tile": "voice-perspective",
+   "type": "flash",
+   "prompt": "What does a first-person voice do in non-literary texts?",
+   "answer": "The writer speaks as “I” or “we”. It makes a text personal and authentic, as in a blog, testimony or opinion piece, so readers trust lived experience.",
+   "explain": "“We” can also be inclusive language, putting writer and reader on the same side.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-voi-02",
+   "tile": "voice-perspective",
+   "type": "flash",
+   "prompt": "What is second-person voice (direct address)?",
+   "answer": "Speaking to the reader as “you”. It grabs attention and makes the reader feel personally involved; it can be friendly (“You deserve this”) or accusatory (“You could have stopped it”).",
+   "explain": "In visuals, a demand gaze works like the visual equivalent of “you”.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-voi-03",
+   "tile": "voice-perspective",
+   "type": "flash",
+   "prompt": "What effect does a third-person voice usually have?",
+   "answer": "Writing about others as “he”, “she” or “they” creates distance and an air of objectivity, as in a news report, so the text sounds factual and authoritative.",
+   "explain": "Watch for “they” used to create an opposing group, as in “They told us to wait.”",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-voi-04",
+   "tile": "voice-perspective",
+   "type": "flash",
+   "prompt": "What is a persona?",
+   "answer": "The character or identity a writer adopts in a text, e.g. a brand speaking as a cheerful friend or a columnist playing the grumpy neighbour. Analyse how it is built and why it suits the audience.",
+   "explain": "In advertorials and brand posts the persona is often the main persuasive device.",
+   "source": "IB Paper 1 markschemes (May 2025)"
+  },
+  {
+   "id": "eng-voi-05",
+   "tile": "voice-perspective",
+   "type": "flash",
+   "prompt": "What is a shift in voice or perspective, and why look for it?",
+   "answer": "A change, e.g. from “I” to “we”, or from a personal story to an expert quotation. Shifts often mark a turn in the argument, from private experience to a wider claim.",
+   "explain": "Say what the shift achieves: credibility, universality, a change of tone.",
+   "source": "IB Paper 1 markschemes (Nov 2025)"
+  },
+  {
+   "id": "eng-voi-06",
+   "tile": "voice-perspective",
+   "type": "mcq",
+   "prompt": "A coffee brand posts: “We get it. Mornings are hard. That’s why we made coffee that does the hard part for you.”\nWhat persona is created?",
+   "options": [
+    "A sympathetic friend who understands the reader",
+    "A neutral expert reporting the facts",
+    "An authority figure giving strict orders",
+    "A critic mocking the reader’s habits"
+   ],
+   "answer": "A sympathetic friend who understands the reader",
+   "explain": "“We get it” shows empathy, and the brand presents itself as being on the reader’s side.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-voi-07",
+   "tile": "voice-perspective",
+   "type": "mcq",
+   "prompt": "An article moves from “My grandfather fished this river every morning” to “Fish numbers here have fallen by 60% since 1990.” What does this shift achieve?",
+   "options": [
+    "It moves from personal memory to wider evidence, so one story stands for a bigger problem",
+    "It moves from evidence to memory, making the argument less reliable",
+    "It shows that the writer has no personal link to the issue",
+    "It keeps the same narrow focus throughout the article"
+   ],
+   "answer": "It moves from personal memory to wider evidence, so one story stands for a bigger problem",
+   "explain": "The anecdote creates emotion; the statistic proves that it is not just one family’s loss.",
+   "source": "IB Paper 1 markschemes (Nov 2025)"
+  },
+  {
+   "id": "eng-voi-08",
+   "tile": "voice-perspective",
+   "type": "mcq",
+   "prompt": "Which sentence most clearly uses inclusive language?",
+   "options": [
+    "“Together, we can make our town safer.”",
+    "“You must make your town safer.”",
+    "“They should make the town safer.”",
+    "“I will make the town safer.”"
+   ],
+   "answer": "“Together, we can make our town safer.”",
+   "explain": "“Together”, “we” and “our” place writer and reader on the same side and share responsibility.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-voi-09",
+   "tile": "voice-perspective",
+   "type": "short",
+   "prompt": "Analyse how voice is used to persuade in this extract from a homelessness charity’s web page. [4]\n\n“My name is Tomás. I was fourteen when I slept in a bus station for the first time. I’m twenty now, and I have keys to my own flat. You can’t see it, but I’m holding them up as you read this.”",
+   "answer": "The page uses a first-person testimony voice, beginning “My name is Tomás”, so the reader hears from someone who lived through homelessness rather than from the charity. The contrast between “fourteen” in “a bus station” and “twenty” with “keys to my own flat” compresses his transformation, and the keys become a symbol of safety and independence. The final direct address, “I’m holding them up as you read this”, creates intimacy, as though he were speaking to the reader in real time. The authentic, hopeful voice shows donors what their support achieves, persuading them that giving works.",
+   "points": [
+    "Identifies a technique, e.g. first-person testimony, contrast of past and present, symbolism of the keys, direct address.",
+    "Uses precise evidence, e.g. “My name is Tomás”, “fourteen… bus station”, “keys to my own flat”, “as you read this”.",
+    "Explains the effect: authenticity and intimacy; a clear story of transformation; hope rather than pity.",
+    "Links to audience and purpose: potential donors see the impact of the charity’s work and are persuaded to give."
+   ],
+   "marks": 4,
+   "explain": "Ask why the charity lets the beneficiary speak instead of speaking itself: authenticity is the point.",
+   "source": "IB Paper 1 markschemes (Nov 2025)"
+  },
+  {
+   "id": "eng-voi-10",
+   "tile": "voice-perspective",
+   "type": "short",
+   "prompt": "Analyse the effect of the shift in pronouns in this extract from a council leaflet. [4]\n\n“You may have noticed more litter in the park this summer. We have too. Together, we can keep our green spaces green.”",
+   "answer": "The leaflet shifts from the second person, “You may have noticed”, to the first-person plural, “We have too”, and then to the inclusive “Together, we”. Opening with “you” acknowledges the residents’ experience, and the low modality of “may” avoids blaming them. “We have too” places the council beside residents as fellow observers, and “Together, we can” turns a complaint into a shared mission. The repetition in “keep our green spaces green” makes the goal simple and memorable. The shift builds partnership rather than accusation, encouraging residents to help keep the park clean.",
+   "points": [
+    "Identifies the technique: the shift from “you” to “we” to inclusive “together, we” (plus low modality or repetition).",
+    "Uses precise evidence, e.g. “You may have noticed”, “We have too”, “Together, we can keep our green spaces green”.",
+    "Explains the effect: the residents’ view is acknowledged without blame; the council becomes a partner; the goal feels shared and simple.",
+    "Links to audience and purpose: residents are persuaded to take shared responsibility for litter."
+   ],
+   "marks": 4,
+   "explain": "Track pronouns through a text: who is “you”, who is “we” and who is left out?",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-str-01",
+   "tile": "structure",
+   "type": "flash",
+   "prompt": "What does ‘structure’ mean in Paper 1 analysis?",
+   "answer": "How the text is organised and sequenced: its opening, sections, order of ideas, shifts in tone, sentence and paragraph length, and ending. Structure controls how the reader’s response develops.",
+   "explain": "For visual texts, structure includes layout and the order in which the eye moves.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-str-02",
+   "tile": "structure",
+   "type": "flash",
+   "prompt": "What is a cyclical structure?",
+   "answer": "Ending by returning to an image, phrase or idea from the opening. It creates closure and shows how the meaning has changed, e.g. an opening anecdote revisited in the final line.",
+   "explain": "Analyse what is different the second time: that difference is the argument.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-str-03",
+   "tile": "structure",
+   "type": "flash",
+   "prompt": "What is a problem–solution structure?",
+   "answer": "The text first sets out a problem, often emotively, and then presents a product, service or action as the answer. It is common in adverts, charity appeals and fact sheets.",
+   "explain": "The bigger the problem is made to seem, the more the solution looks essential.",
+   "source": "IB Paper 1 markschemes (Nov 2025)"
+  },
+  {
+   "id": "eng-str-04",
+   "tile": "structure",
+   "type": "flash",
+   "prompt": "Why analyse sentence length?",
+   "answer": "Short sentences or fragments create emphasis, punch or tension; long, flowing sentences can build momentum, detail or calm. A short sentence after long ones often marks a key point.",
+   "explain": "Quote the short sentence and say what it isolates for emphasis.",
+   "source": "IB Paper 1 markschemes (Nov 2025)"
+  },
+  {
+   "id": "eng-str-05",
+   "tile": "structure",
+   "type": "mcq",
+   "prompt": "An advert begins with three photos of a messy kitchen and ends with one large photo of a spotless kitchen beside the product. Which structure is used?",
+   "options": [
+    "Problem–solution",
+    "Cyclical",
+    "Chronological narrative",
+    "Question and answer"
+   ],
+   "answer": "Problem–solution",
+   "explain": "The mess is the problem; the product is placed beside the result as the solution.",
+   "source": "IB Paper 1 markschemes (Nov 2025)"
+  },
+  {
+   "id": "eng-str-06",
+   "tile": "structure",
+   "type": "mcq",
+   "prompt": "“The phone buzzed. Then again. Then it stopped. Forever.”\nWhat is the main effect of the short sentences?",
+   "options": [
+    "They slow the pace and build tension towards a shocking end",
+    "They create a relaxed, conversational mood",
+    "They give the reader detailed factual information",
+    "They make the text sound formal and official"
+   ],
+   "answer": "They slow the pace and build tension towards a shocking end",
+   "explain": "Each fragment isolates a moment; the one-word final sentence lands like a blow.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-str-07",
+   "tile": "structure",
+   "type": "mcq",
+   "prompt": "Why do fact sheets often use numbered steps?",
+   "options": [
+    "They break advice into a clear, manageable sequence the reader can follow",
+    "They make the text more emotional and dramatic",
+    "They hide the most important information from readers",
+    "They add humour to a serious topic"
+   ],
+   "answer": "They break advice into a clear, manageable sequence the reader can follow",
+   "explain": "A step-by-step structure makes changing behaviour feel achievable.",
+   "source": "IB Paper 1 markschemes (Nov 2025)"
+  },
+  {
+   "id": "eng-str-08",
+   "tile": "structure",
+   "type": "short",
+   "prompt": "Analyse how the structure of this charity text guides the reader’s response. [4]\n\n“Monday: no breakfast.\nTuesday: no breakfast.\nWednesday: no breakfast.\nThursday: a hot bowl of porridge at our school club.\n€5 feeds a child for a week. Make every day a Thursday.”",
+   "answer": "The text is structured as a list of days, and the repetition of “no breakfast” three times makes hunger feel relentless and monotonous, as the reader is forced through the same empty mornings. The pattern breaks on “Thursday”, which is longer and full of sensory warmth in “a hot bowl of porridge”, so relief arrives through the structure itself. The text then moves to logos, “€5 feeds a child for a week”, and closes with the imperative “Make every day a Thursday”, which turns the day into a symbol of the charity’s help. The structure moves donors from discomfort to relief to action, showing what a small gift achieves.",
+   "points": [
+    "Identifies the structural technique, e.g. list / repetition, a broken pattern, a turning point, problem–solution, closing imperative.",
+    "Uses precise evidence, e.g. the triple “no breakfast”, “Thursday: a hot bowl of porridge”, “Make every day a Thursday”.",
+    "Explains the effect: monotony of hunger, then relief at the break in the pattern; Thursday becomes a symbol of help.",
+    "Links to audience and purpose: donors are shown a concrete outcome for €5 and persuaded to give."
+   ],
+   "marks": 4,
+   "explain": "Structural analysis should describe the movement of the reader’s feelings, not just the order of the lines.",
+   "source": "IB Paper 1 markschemes (Nov 2025)"
+  },
+  {
+   "id": "eng-str-09",
+   "tile": "structure",
+   "type": "short",
+   "prompt": "Analyse how the writer structures this opening of a travel article. [4]\n\n“Rain. Then more rain. By the third day in the Highlands, I had stopped expecting the sun. And then, on the fourth morning, the clouds tore open, and the whole valley burst into gold.”",
+   "answer": "The opening begins with fragments, “Rain. Then more rain.”, whose flat repetition mirrors the writer’s gloom and the dragging days. The sentences then lengthen, and the turning point “And then” signals a change, delaying the reward until the final, long sentence. The violent verbs “tore open” and “burst” and the metaphor of the valley turning “gold” create a sudden, joyful climax that contrasts sharply with the grey beginning. By making readers wait alongside the writer, the structure makes the moment of beauty feel earned, presenting the Highlands as a place worth visiting despite the weather.",
+   "points": [
+    "Identifies the structural technique, e.g. fragments that lengthen into a long sentence, a turning point, delayed climax, contrast between opening and ending.",
+    "Uses precise evidence, e.g. “Rain. Then more rain.”, “And then”, “the clouds tore open”, “burst into gold”.",
+    "Explains the effect: gloom and frustration, then a sudden, joyful release; the reward feels earned.",
+    "Links to audience and purpose: entertains readers and presents the Highlands as worth visiting despite the rain."
+   ],
+   "marks": 4,
+   "explain": "Point to where the turn happens and explain what changes at that point.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-the-01",
+   "tile": "guiding-thesis",
+   "type": "flash",
+   "prompt": "What is the guiding question in Paper 1?",
+   "answer": "A question printed under each text that points to a technical or formal aspect worth analysing, e.g. how image and text work together. You may use it or propose your own formal or technical focus.",
+   "explain": "The question was written for that text, so it usually signals a productive way in.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-the-02",
+   "tile": "guiding-thesis",
+   "type": "flash",
+   "prompt": "Can you ignore the guiding question?",
+   "answer": "Yes, but only if you replace it with another clear formal or technical focus. Most students should use it, because it points to a productive way into the text.",
+   "explain": "Without a focus, the essay drifts into a general commentary on everything, which wastes time and costs Criterion C marks.",
+   "source": "IB L&L teacher support material"
+  },
+  {
+   "id": "eng-the-03",
+   "tile": "guiding-thesis",
+   "type": "flash",
+   "prompt": "What should a Paper 1 thesis contain?",
+   "answer": "One clear sentence that answers the guiding question: what the writer does (key techniques or ideas) and why (the purpose or effect on the audience), using the question’s key words.",
+   "explain": "Keep it to about 30 words so the examiner can spot it instantly.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-the-04",
+   "tile": "guiding-thesis",
+   "type": "flash",
+   "prompt": "Give a simple thesis template for Paper 1.",
+   "answer": "In the [text type], [writer or organisation] uses [main features] to [present / promote / criticise] [idea] in order to [purpose for the audience].",
+   "explain": "Use the template as stabilisers at first; once fluent, vary the phrasing.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-the-05",
+   "tile": "guiding-thesis",
+   "type": "mcq",
+   "prompt": "Guiding question: “How do the words and pictures combine to promote the festival?”\nWhich thesis is strongest?",
+   "options": [
+    "The poster pairs crowded, sunlit images with inclusive slogans to present the festival as a joyful escape no young local should miss.",
+    "The poster has text and images that are used together in order to promote the festival to the people who see it.",
+    "In this essay I will analyse the text and the images of the festival poster and explain how they promote it.",
+    "The poster is very colourful and the writer uses many techniques such as imperatives to promote the festival."
+   ],
+   "answer": "The poster pairs crowded, sunlit images with inclusive slogans to present the festival as a joyful escape no young local should miss.",
+   "explain": "It answers the question, names specific features of text and image, and states an idea and an audience.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-the-06",
+   "tile": "guiding-thesis",
+   "type": "mcq",
+   "prompt": "Why is “The writer uses tone to create a sad mood” a weak thesis?",
+   "options": [
+    "It names a technique and an effect but gives no idea or purpose",
+    "It is too long and detailed for an introduction",
+    "It mentions tone, which is never allowed in an essay",
+    "It answers a different question from the one set"
+   ],
+   "answer": "It names a technique and an effect but gives no idea or purpose",
+   "explain": "Tone is a means, not the purpose. Ask why the writer wants the reader to feel sad.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-the-07",
+   "tile": "guiding-thesis",
+   "type": "mcq",
+   "prompt": "What is wrong with this thesis? “The leaflet persuades readers by using lots of techniques such as rhetorical questions, statistics, imperatives, colour and images.”",
+   "options": [
+    "It lists features without saying what idea or purpose they serve",
+    "It is far too short to count as a thesis",
+    "It should not mention any techniques at all",
+    "It is written in a formal register"
+   ],
+   "answer": "It lists features without saying what idea or purpose they serve",
+   "explain": "A thesis is an argument about meaning, not a shopping list of devices.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-the-08",
+   "tile": "guiding-thesis",
+   "type": "short",
+   "prompt": "Write a thesis that answers the guiding question for this text. [3]\n\nText: a gym’s flyer reads “New year. New you. First month free.” above a photo of a smiling woman crossing a finish line.\nGuiding question: How does the flyer present exercise as appealing?",
+   "answer": "The gym’s flyer presents exercise as an easy, triumphant reinvention by pairing the repeated promise of a “New you” and a free first month with an image of a smiling runner crossing a finish line, persuading people making New Year resolutions that joining will bring instant success.",
+   "points": [
+    "Answers the guiding question directly, using its key words (how exercise is presented as appealing).",
+    "Identifies the main features of text and image, e.g. repetition of “New”, the free offer, the smiling runner at the finish line.",
+    "States an idea or purpose for an audience, e.g. exercise as easy reinvention or achievement, aimed at people making New Year resolutions."
+   ],
+   "marks": 3,
+   "explain": "A strong thesis is one sentence: features plus idea plus audience, in the question’s own terms.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-the-09",
+   "tile": "guiding-thesis",
+   "type": "short",
+   "prompt": "Improve this weak thesis. [3]\n\nText: a column by a resident of a seaside town who complains, using sarcasm and statistics, that cruise-ship tourists crowd the harbour but spend very little.\nGuiding question: How does the writer’s language convey her view of cruise tourism, and with what effect?\nWeak thesis: “The writer talks about tourists and says that she does not like them.”",
+   "answer": "In the opinion column, the writer combines sarcasm with pointed statistics to criticise cruise tourism as a crowd that takes over the harbour but gives little back, persuading local readers that the town is paying for visitors who do not support it.",
+   "points": [
+    "Uses the text type and a precise analytical verb, e.g. “In the opinion column, the writer criticises…”, instead of “talks about”.",
+    "Names the language features that answer “how”, e.g. sarcasm and statistics.",
+    "States the opinion precisely and its effect or purpose, e.g. cruise tourism crowds the harbour but spends little; persuades local readers."
+   ],
+   "marks": 3,
+   "explain": "Replace vague verbs (talks about, says) with analytical ones (criticises, presents, ridicules).",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-par-01",
+   "tile": "paragraph-method",
+   "type": "flash",
+   "prompt": "What are the three parts of a Paper 1 body paragraph?",
+   "answer": "1) A topic sentence stating the point and the writer’s purpose; 2) analysis of two or three short, embedded pieces of evidence; 3) a link back to the thesis or guiding question.",
+   "explain": "The link should add insight, not repeat the topic sentence word for word.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-par-02",
+   "tile": "paragraph-method",
+   "type": "flash",
+   "prompt": "What makes a strong topic sentence?",
+   "answer": "It is analytical, not descriptive: it says what the writer does and why, e.g. “The advert’s opening idealises family meals to sell convenience as love.” Not: “The first section is about food.”",
+   "explain": "Phrases such as “in order to” build the purpose into the topic sentence.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-par-03",
+   "tile": "paragraph-method",
+   "type": "flash",
+   "prompt": "What is the technique–evidence–effect–purpose chain?",
+   "answer": "For each piece of evidence: name the technique, quote or describe the evidence, explain the effect on meaning and on the audience, and link it to the writer’s purpose. Blend the steps into flowing sentences.",
+   "explain": "Four robotic sentences per quote sound mechanical; combine steps where they fit naturally.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-par-04",
+   "tile": "paragraph-method",
+   "type": "flash",
+   "prompt": "Should you organise body paragraphs by technique?",
+   "answer": "Usually not. Organising by idea or by section of the text lets you show how several techniques work together; paragraphs built on single techniques (e.g. “Paragraph 2: imperatives”) tend to become feature-spotting.",
+   "explain": "Structuring by technique only works when the whole text explores one main idea.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-par-05",
+   "tile": "paragraph-method",
+   "type": "mcq",
+   "prompt": "Which topic sentence is the most analytical?",
+   "options": [
+    "The leaflet’s opening presents the countryside as fragile to make walkers feel responsible for protecting it.",
+    "The leaflet’s opening has a large picture of a field and some text written underneath the picture.",
+    "Next, I am going to talk about all of the imperatives that are used in the leaflet’s opening.",
+    "The writer uses a lot of interesting and effective techniques in the opening of the leaflet."
+   ],
+   "answer": "The leaflet’s opening presents the countryside as fragile to make walkers feel responsible for protecting it.",
+   "explain": "It makes a claim about meaning and purpose that the paragraph can then prove.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-par-06",
+   "tile": "paragraph-method",
+   "type": "mcq",
+   "prompt": "A paragraph ends: “Therefore the writer uses imagery and imperatives.” What is the weakness?",
+   "options": [
+    "It repeats the techniques without adding insight about their combined effect",
+    "It is far too analytical and detailed for the end of a paragraph",
+    "It introduces brand-new evidence right at the end of the paragraph",
+    "It quotes the text incorrectly and should use square brackets instead"
+   ],
+   "answer": "It repeats the techniques without adding insight about their combined effect",
+   "explain": "A good link explains how the evidence together answers the guiding question.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-par-07",
+   "tile": "paragraph-method",
+   "type": "mcq",
+   "prompt": "Which is the best order for a paragraph about an advert’s use of colour?",
+   "options": [
+    "Claim about colour and purpose → visual evidence → effect on the viewer → link to the question",
+    "Visual evidence → summary of the whole advert → definition of colour → new point",
+    "Link to the question → list of colours → quotation from another text → conclusion",
+    "Definition of colour → personal opinion of the advert → evidence → no link"
+   ],
+   "answer": "Claim about colour and purpose → visual evidence → effect on the viewer → link to the question",
+   "explain": "Claim first, then prove it, then show how it answers the question.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-par-08",
+   "tile": "paragraph-method",
+   "type": "short",
+   "prompt": "Rewrite this descriptive sentence from a response on an animal shelter advert as analysis. [3]\n\n“In the advert there is a picture of a dog looking at the camera with sad eyes, and the words ‘Adopt, don’t shop’.”",
+   "answer": "The shelter confronts viewers with a demand image: the dog’s sad eyes stare straight out, so the viewer feels personally responsible for its fate. The slogan “Adopt, don’t shop” uses a crisp antithesis and imperatives to recast buying a puppy as a selfish choice, turning the viewer’s pity into pressure to adopt a rescue animal instead.",
+   "points": [
+    "Names the techniques precisely, e.g. demand gaze / facial expression, and the imperative antithesis or rhyme in “Adopt, don’t shop”.",
+    "Explains the effect on the viewer, e.g. pity and guilt; the viewer feels personally addressed and responsible.",
+    "Links to the purpose, e.g. persuading would-be pet owners to adopt from shelters rather than buy."
+   ],
+   "marks": 3,
+   "explain": "Description says what is there; analysis says what it does and why.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-par-09",
+   "tile": "paragraph-method",
+   "type": "short",
+   "prompt": "Analyse how the city is presented in this extract from a travel website, as you would in one body paragraph. [4]\n\n“Berlin doesn’t do polished. It does paint-splattered courtyards, techno at breakfast and a rooftop bar that used to be a car park. Come for the history. Stay for the chaos.”",
+   "answer": "The website presents Berlin as an authentically rebellious city. It opens with a negation, “Berlin doesn’t do polished”, personifying the city as having attitude and rejecting the glossy image of rival destinations. The list that follows, “paint-splattered courtyards, techno at breakfast and a rooftop bar that used to be a car park”, piles up quirky, unexpected details that turn mess and reinvention into attractions. The parallel imperatives “Come for the history. Stay for the chaos.” acknowledge the city’s serious past but sell its disorder as the real reward. Together these choices appeal to young travellers looking for an alternative experience, persuading them that Berlin offers something more exciting than a postcard.",
+   "points": [
+    "Identifies a technique, e.g. negation / personification (“doesn’t do polished”), listing of quirky details, parallel imperatives.",
+    "Uses precise, embedded evidence, e.g. “paint-splattered courtyards”, “techno at breakfast”, “Come for the history. Stay for the chaos.”",
+    "Explains the effect: the city seems rebellious and authentic; mess and reinvention become attractions.",
+    "Links to audience and purpose: young travellers seeking an alternative experience are persuaded to visit."
+   ],
+   "marks": 4,
+   "explain": "Notice the paragraph shape in the model: claim, evidence with analysis, combined effect and audience.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-quo-01",
+   "tile": "embedding-evidence",
+   "type": "flash",
+   "prompt": "What does it mean to embed a quotation?",
+   "answer": "To weave a short quotation into your own sentence so it reads smoothly, e.g. The brochure promises “a pocket of slow time”, inviting stressed readers to escape. Not: The brochure says: “The old town is a pocket of slow time.”",
+   "explain": "Embedding lets you analyse in the same sentence instead of stopping after the quotation.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-quo-02",
+   "tile": "embedding-evidence",
+   "type": "flash",
+   "prompt": "How long should Paper 1 quotations be?",
+   "answer": "Usually one to about ten words: quote only the words you are going to analyse. Long quotations waste time and show less careful selection.",
+   "explain": "Selecting the exact words is part of the analysis.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-quo-03",
+   "tile": "embedding-evidence",
+   "type": "flash",
+   "prompt": "How do you show you have changed or cut words in a quotation?",
+   "answer": "Use square brackets for added or changed words and an ellipsis in brackets for cut words, e.g. the group promises to “plant on every roof that lets [them]”, or “Bring gloves. […] Bring seeds.”",
+   "explain": "Small adjustments let a quotation fit your grammar without misquoting.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-quo-04",
+   "tile": "embedding-evidence",
+   "type": "flash",
+   "prompt": "How do you give evidence from a visual element when there is nothing to quote?",
+   "answer": "Describe the feature precisely and say where it is, e.g. the large red headline at the top, the child’s direct gaze in the centre, the small grey footnote. Precise description is your evidence.",
+   "explain": "Vague description (“there is a picture”) is not evidence; specific detail is.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-quo-05",
+   "tile": "embedding-evidence",
+   "type": "mcq",
+   "prompt": "Which sentence embeds evidence most effectively?",
+   "options": [
+    "The mattress advert’s promise of “sleep that feels like Sunday” links its product to rest without obligation.",
+    "The advert says this quote: “Sleep that feels like Sunday.” This is a nice line in the advert.",
+    "“Sleep that feels like Sunday.” This quotation shows that the advert is about sleep.",
+    "The advert has a slogan (line 1) which is about Sunday and also about sleeping well."
+   ],
+   "answer": "The mattress advert’s promise of “sleep that feels like Sunday” links its product to rest without obligation.",
+   "explain": "The quotation sits inside the writer’s own sentence, which goes straight on to analyse it.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-quo-06",
+   "tile": "embedding-evidence",
+   "type": "mcq",
+   "prompt": "A student quotes a 35-word sentence and then writes one line of comment. What is the main problem?",
+   "options": [
+    "Too little selection and analysis: the quotation should be cut to the key words",
+    "Nothing: longer quotations always show better understanding",
+    "The quotation needs a footnote with its source",
+    "It should have been paraphrased instead of quoted"
+   ],
+   "answer": "Too little selection and analysis: the quotation should be cut to the key words",
+   "explain": "Quote less, analyse more: the balance should favour your own analysis.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-quo-07",
+   "tile": "embedding-evidence",
+   "type": "mcq",
+   "prompt": "Why should you contextualise a quotation (say briefly where it comes from or who is speaking)?",
+   "options": [
+    "So the examiner knows its place in the text before you analyse it",
+    "So you can use longer quotations without losing marks",
+    "Because the examiner has not read the text before",
+    "Because every quotation must have a footnote"
+   ],
+   "answer": "So the examiner knows its place in the text before you analyse it",
+   "explain": "e.g. “In the closing call to action, the charity urges…” makes the evidence clear and shows understanding.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-quo-08",
+   "tile": "embedding-evidence",
+   "type": "short",
+   "prompt": "Rewrite this student sentence so the evidence is embedded and analysed. [3]\n\nContext: a newspaper column complaining about the decline of a town’s high street.\nStudent sentence: The text says: “Every empty shop is another failing organ.” This is a metaphor. It is effective.",
+   "answer": "By describing each closure as “another failing organ”, the columnist extends a medical metaphor in which the high street is a dying patient, so every empty shop brings the town closer to death and readers feel the urgency of saving it before it is too late.",
+   "points": [
+    "Shortens and embeds the quotation within the student’s own sentence.",
+    "Names the technique precisely, e.g. an extended medical / illness metaphor.",
+    "Explains the effect or purpose instead of saying “it is effective”, e.g. urgency; decline as a life-or-death emergency; readers pushed to act."
+   ],
+   "marks": 3,
+   "explain": "“It is effective” is never analysis. Say what effect, on whom, and why.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-quo-09",
+   "tile": "embedding-evidence",
+   "type": "short",
+   "prompt": "Analyse this image in two or three sentences, using precise visual evidence instead of quotations. [3]\n\n[A recruitment poster for a volunteer fire brigade: a young woman in a helmet looks straight at the viewer, soot on her cheek, smiling slightly. Behind her, a fire engine’s lights blur red. Text at the bottom: “Your town. Your call.”]",
+   "answer": "The young firefighter’s direct gaze makes this a demand image, so she seems to ask the viewer personally to join her. The soot on her cheek and her slight smile combine courage with quiet pride, and the blurred red lights behind her suggest urgency and danger, challenging the stereotype of who a firefighter is. The slogan “Your town. Your call.” puns on an emergency call and a personal decision, urging local readers to volunteer.",
+   "points": [
+    "Uses precise visual evidence, e.g. the direct gaze, the soot on her cheek, the slight smile, the blurred red lights.",
+    "Explains the effect, e.g. the demand gaze addresses the viewer; courage and pride; urgency; a challenged stereotype.",
+    "Links image and text to purpose, e.g. the pun on “call” and recruitment of local volunteers."
+   ],
+   "marks": 3,
+   "explain": "Precise visual detail plays the same role as a short quotation.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-eff-01",
+   "tile": "audience-effect",
+   "type": "flash",
+   "prompt": "Why is “this makes the reader want to read on” a weak comment on effect?",
+   "answer": "It could be said about almost any text. An effect comment must be specific to the feature and the audience: what exactly does the reader feel, think or do, and why does that serve the writer’s purpose?",
+   "explain": "Replace it with a precise verb: the headline unsettles, flatters, provokes, reassures…",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-eff-02",
+   "tile": "audience-effect",
+   "type": "flash",
+   "prompt": "Give five precise verbs for describing an effect on an audience.",
+   "answer": "For example: reassures, unsettles, flatters, shames, provokes, unites, alarms, entices. Precise verbs make analysis sharper than “makes them feel emotions”.",
+   "explain": "Pair the verb with a reason: “flatters readers as insiders, so they trust the advice”.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-eff-03",
+   "tile": "audience-effect",
+   "type": "flash",
+   "prompt": "What does ‘positioning the reader’ mean?",
+   "answer": "How a text pushes the reader to take a particular view or role, e.g. guilty bystander, fellow insider or smart consumer. Ask: who does this text want me to be?",
+   "explain": "Elliot’s cover analysis argues that the women’s cover positions female readers to look at the model through a male gaze.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-eff-04",
+   "tile": "audience-effect",
+   "type": "flash",
+   "prompt": "Should you consider how different readers might respond?",
+   "answer": "Yes. Noting that a sceptical or older reader might resist an appeal (e.g. see a statistic as unsupported) shows evaluation and insight into the text’s implications.",
+   "explain": "Keep it grounded in the text; one well-supported alternative reading is enough.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-eff-05",
+   "tile": "audience-effect",
+   "type": "mcq",
+   "prompt": "Which comment on effect is the most precise?",
+   "options": [
+    "The cracked screen unsettles young drivers by making one glance at a phone feel like a crash already happening.",
+    "The image is very effective and has a really big impact on the reader of the road safety text.",
+    "This makes the reader feel lots of different emotions and think more deeply about the topic.",
+    "The reader will want to read on to find out what happens next in the road safety campaign."
+   ],
+   "answer": "The cracked screen unsettles young drivers by making one glance at a phone feel like a crash already happening.",
+   "explain": "It names the audience, a specific feeling and how the feature produces it.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-eff-06",
+   "tile": "audience-effect",
+   "type": "mcq",
+   "prompt": "An advert for a luxury watch shows it on the wrist of a famous sailor gripping a ship’s wheel in a storm. How is the target reader positioned?",
+   "options": [
+    "As someone who can share the sailor’s courage and status by owning the watch",
+    "As someone who should feel sorry for the sailor in the storm",
+    "As a neutral observer of a news event at sea",
+    "As someone criticised for spending money on luxury goods"
+   ],
+   "answer": "As someone who can share the sailor’s courage and status by owning the watch",
+   "explain": "The advert invites identification: buy the object, borrow the identity.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-eff-07",
+   "tile": "audience-effect",
+   "type": "mcq",
+   "prompt": "A text addresses its reader as “a smart shopper like you”. What is the technique and its effect?",
+   "options": [
+    "Flattery that makes buying feel like a clever choice",
+    "A rhetorical question that creates doubt",
+    "An insult that provokes guilt in the reader",
+    "Hyperbole that creates humour"
+   ],
+   "answer": "Flattery that makes buying feel like a clever choice",
+   "explain": "The reader is positioned as intelligent, so agreeing with the text confirms that self-image.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-eff-08",
+   "tile": "audience-effect",
+   "type": "short",
+   "prompt": "Analyse the effect of this public health poster on its intended audience. [4]\n\n[Two drawings of a teenager’s lungs shaped like trees, side by side: on the left, full green leaves; on the right, bare, grey branches.]\nCaption: “Vaping doesn’t just change your breath.”",
+   "answer": "The poster uses a visual metaphor and juxtaposition: drawing the lungs as trees and placing full green leaves beside bare, grey branches makes invisible internal damage visible and shocking. The green tree connotes health and growth, while the bare one suggests decay and death. The caption’s understatement, “doesn’t just change your breath”, mimics the idea that vaping is harmless or even fresh-smelling and then leaves the reader to fill in the far worse consequence shown in the image. Teenagers who think of vaping as safe are unsettled and made to see long-term harm, which aims to deter them from starting or continuing.",
+   "points": [
+    "Identifies a technique, e.g. visual metaphor of lungs as trees, juxtaposition, colour connotations, understatement in the caption.",
+    "Uses precise evidence, e.g. full green leaves versus bare grey branches, “doesn’t just change your breath”.",
+    "Explains the effect: invisible damage is made visible and shocking; the reader fills in the worse consequence; fear and unease.",
+    "Links to audience and purpose: teenagers who see vaping as harmless are deterred."
+   ],
+   "marks": 4,
+   "explain": "Effect answers must name who is affected. Here, the teenage target audience matters to every point.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-eff-09",
+   "tile": "audience-effect",
+   "type": "short",
+   "prompt": "Explain how two different readers might respond to this charity slogan. [3]\n\n“Just €2 a day. Or you could keep scrolling.”",
+   "answer": "The slogan sets the small cost “Just €2 a day” against the challenge “Or you could keep scrolling”, using second-person address to make doing nothing feel like a lazy, selfish choice. A sympathetic reader may feel guilty and recognise how easily they ignore such appeals, so they donate. A sceptical reader, however, may feel judged and manipulated by the guilt trip and resist the appeal, perhaps scrolling on precisely because they resent being shamed.",
+   "points": [
+    "Identifies the technique, e.g. the contrast between a small cost and “keep scrolling”, second-person challenge, guilt.",
+    "Explains one reader’s response with a reason, e.g. a sympathetic reader feels guilty and donates.",
+    "Explains a contrasting response with a reason, e.g. a sceptical reader feels manipulated or shamed and resists."
+   ],
+   "marks": 3,
+   "explain": "Considering readers who resist a text is a quick way to show evaluation.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-cri-01",
+   "tile": "criteria",
+   "type": "flash",
+   "prompt": "What are the four Paper 1 criteria and their marks?",
+   "answer": "A Understanding and interpretation (5), B Analysis and evaluation (5), C Focus and organisation (5), D Language (5): 20 marks in total.",
+   "explain": "Each criterion is marked separately, so a weak area cannot be hidden by a strong one.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-cri-02",
+   "tile": "criteria",
+   "type": "flash",
+   "prompt": "What does Criterion A (Understanding and interpretation) reward?",
+   "answer": "Understanding of what the text literally says, interpretation of its implications (what it suggests beyond the surface), and well-chosen references to the text that support your ideas.",
+   "explain": "Top marks need insight into the text’s bigger implications and subtler details, not just its surface message.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-cri-03",
+   "tile": "criteria",
+   "type": "flash",
+   "prompt": "What does Criterion B (Analysis and evaluation) reward?",
+   "answer": "Analysis of how textual features and the writer’s choices shape meaning, and evaluation of how well they work. A response that mainly describes stays in the low bands.",
+   "explain": "Evaluation means judging effectiveness, e.g. how features combine, or where an appeal is weaker.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-cri-04",
+   "tile": "criteria",
+   "type": "flash",
+   "prompt": "What does Criterion C (Focus and organisation) reward?",
+   "answer": "A well-organised, coherent response that stays focused on the guiding question or your chosen aspect, with paragraphs that build a clear line of argument.",
+   "explain": "A clear thesis, topic sentences and linking phrases are the easiest Criterion C wins.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-cri-05",
+   "tile": "criteria",
+   "type": "flash",
+   "prompt": "What does Criterion D (Language) reward?",
+   "answer": "Clear, varied and accurate language, and a register suited to formal analysis: precise vocabulary, correct grammar and punctuation, and confident use of terminology.",
+   "explain": "Avoid abbreviations and slang in the essay; errors in grammar and punctuation cost Criterion D marks.",
+   "source": "IB L&L teacher support material"
+  },
+  {
+   "id": "eng-cri-06",
+   "tile": "criteria",
+   "type": "mcq",
+   "prompt": "“The analysis is relevant and sometimes insightful, and it judges well how the features create meaning.”\nWhich criterion and mark does this describe?",
+   "options": [
+    "B, 4 marks",
+    "A, 4 marks",
+    "C, 3 marks",
+    "B, 2 marks"
+   ],
+   "answer": "B, 4 marks",
+   "explain": "Sometimes-insightful analysis with good evaluation is the B4 level; B5 is consistently perceptive with very good evaluation.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-cri-07",
+   "tile": "criteria",
+   "type": "mcq",
+   "prompt": "“The essay has some visible structure, but it keeps losing sight of the question.”\nWhich criterion and mark does this describe?",
+   "options": [
+    "C, 2 marks",
+    "C, 4 marks",
+    "D, 2 marks",
+    "A, 2 marks"
+   ],
+   "answer": "C, 2 marks",
+   "explain": "Structure and focus belong to Criterion C; some structure with weak focus is the second level.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-cri-08",
+   "tile": "criteria",
+   "type": "mcq",
+   "prompt": "A student writes accurate, formal English but mostly retells what the advert shows. Which criterion suffers most?",
+   "options": [
+    "B: Analysis and evaluation",
+    "D: Language",
+    "C: Focus and organisation",
+    "All four criteria equally"
+   ],
+   "answer": "B: Analysis and evaluation",
+   "explain": "Retelling is description; Criterion B needs analysis of how choices create meaning.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-cri-09",
+   "tile": "criteria",
+   "type": "mcq",
+   "prompt": "Which improvement would most directly raise a Criterion A mark?",
+   "options": [
+    "Interpreting what the text implies, not just what it says",
+    "Using more semicolons and longer sentences",
+    "Adding a longer introduction about the topic",
+    "Writing a separate paragraph for every technique"
+   ],
+   "answer": "Interpreting what the text implies, not just what it says",
+   "explain": "Criterion A moves up from literal understanding to convincing interpretation of implications.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-cri-10",
+   "tile": "criteria",
+   "type": "short",
+   "prompt": "Read this paragraph from a student response on a mobile phone advert. Identify the criterion it would score lowest on, explain why, and suggest one specific improvement. [3]\n\n“In the advert there is a girl. She is holding a phone and the background is blue. The text says ‘Stay connected’. Then there is a logo in the corner.”",
+   "answer": "It would score lowest on Criterion B, because it only describes what is in the advert (the girl, the phone, the blue background, the slogan, the logo) without explaining any effect or purpose. To improve it, the student should analyse a feature, for example arguing that the calm blue background and the imperative “Stay connected” present the phone as a source of safety and belonging for young users.",
+   "points": [
+    "Identifies Criterion B (Analysis and evaluation) as the weakest.",
+    "Explains why with reference to the paragraph: it lists or describes features with no analysis of effect or purpose.",
+    "Suggests a specific improvement, e.g. analysing how the blue background and the imperative “Stay connected” present the phone as safe and essential for its audience."
+   ],
+   "marks": 3,
+   "explain": "Description of features without effect is the classic B1–B2 response.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-tim-01",
+   "tile": "timing-planning",
+   "type": "flash",
+   "prompt": "How should you divide 75 minutes in an SL Paper 1?",
+   "answer": "Roughly 15–20 minutes reading, annotating and planning, about 50 minutes writing and 5 minutes checking. A good plan saves time later.",
+   "explain": "Keep the introduction quick (under 5 minutes) and never skip the conclusion.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-tim-02",
+   "tile": "timing-planning",
+   "type": "flash",
+   "prompt": "What should you work out before you annotate techniques?",
+   "answer": "The basics: text type, audience, purpose, context (who produced it, where, when) and the literal message. These stop you analysing techniques in a vacuum.",
+   "explain": "The context line above the text often gives you most of these.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-tim-03",
+   "tile": "timing-planning",
+   "type": "flash",
+   "prompt": "How should you annotate an unseen text?",
+   "answer": "Read the guiding question first. Break the text into sections; for each, note the main idea, the tone and the key techniques, with a few words on their effect. Avoid circling every device without a purpose.",
+   "explain": "Annotations should already point towards your thesis.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-tim-04",
+   "tile": "timing-planning",
+   "type": "flash",
+   "prompt": "How long should an SL Paper 1 response be?",
+   "answer": "There is no word limit. LitLearn suggests about 800–1,000 words, with balanced body paragraphs; depth of analysis matters more than length.",
+   "explain": "A common mistake is a huge first paragraph and rushed final points.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-tim-05",
+   "tile": "timing-planning",
+   "type": "flash",
+   "prompt": "In which order should you analyse a visual text?",
+   "answer": "Follow the viewer’s path: start with the most salient element, then move through the elements in the order the eye takes them. This gives the analysis a natural, logical flow.",
+   "explain": "Finish with a second look at small details such as the logo or footer, which often reveal the producer’s purpose.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-tim-06",
+   "tile": "timing-planning",
+   "type": "mcq",
+   "prompt": "You have 75 minutes for one guided analysis. Which plan is most sensible?",
+   "options": [
+    "15 min annotate and plan, 55 min write, 5 min check",
+    "5 min read, 70 min write, no time for checking",
+    "40 min annotate, 30 min write, 5 min check",
+    "Start writing straight away and plan as you go"
+   ],
+   "answer": "15 min annotate and plan, 55 min write, 5 min check",
+   "explain": "Enough planning for a focused thesis, enough writing time for depth, and time to fix errors for Criterion D.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-tim-07",
+   "tile": "timing-planning",
+   "type": "mcq",
+   "prompt": "Halfway through, you realise you have written 500 words on your first body paragraph. What should you do?",
+   "options": [
+    "Close the point with a link and move on, so later points are not rushed",
+    "Keep going, because one long paragraph shows depth",
+    "Cross everything out and start the essay again",
+    "Plan to skip the conclusion entirely to save time"
+   ],
+   "answer": "Close the point with a link and move on, so later points are not rushed",
+   "explain": "Balanced paragraphs and a finished essay with a conclusion help Criterion C.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-tim-08",
+   "tile": "timing-planning",
+   "type": "mcq",
+   "prompt": "Which annotation is the most useful?",
+   "options": [
+    "“Rule of three: builds urgency → act now”",
+    "“Rule of three is used here in the text”",
+    "“Interesting language in this section”",
+    "“Important part, read again later”"
+   ],
+   "answer": "“Rule of three: builds urgency → act now”",
+   "explain": "A useful annotation names the technique and its effect or purpose in a few words.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-tim-09",
+   "tile": "timing-planning",
+   "type": "short",
+   "prompt": "Write a brief plan (a thesis plus three paragraph points) for this text and guiding question. [4]\n\nText: a council road-safety poster. [A cartoon hedgehog wearing a tiny high-visibility vest waits at the edge of a road at night.] “Slow down. Some of our neighbours are very small.” Small print: 20 mph zone. 300 hedgehogs were killed on local roads last year.\nGuiding question: How do the words and the picture combine to change drivers’ behaviour?",
+   "answer": "Thesis: The council combines a cute, humanised hedgehog with gentle, inclusive copy and hard facts to make drivers see wildlife as vulnerable neighbours and to persuade them to slow down.\n1. Image: the cartoon hedgehog in a tiny high-visibility vest is personified as a pedestrian, so its smallness and cuteness create empathy and a little humour.\n2. Text: the imperative “Slow down” is softened by the inclusive, understated “Some of our neighbours are very small”, which treats animals as part of the community.\n3. Small print: the statistic of 300 deaths and the 20 mph limit add logos and the council’s authority, turning feeling into a clear, practical rule for drivers.",
+   "points": [
+    "Gives a thesis that answers the guiding question, linking text and image to the aim of making drivers slow down.",
+    "Plans a point on the image, e.g. personified cartoon hedgehog, the vest, cuteness creating empathy or humour.",
+    "Plans a point on the text, e.g. imperative “Slow down”, inclusive “our neighbours”, understatement.",
+    "Plans a point on the small print, e.g. the statistic and 20 mph limit as logos or authority; each point linked to drivers."
+   ],
+   "marks": 4,
+   "explain": "A plan is short notes, not full sentences; but each point should already contain an effect and a link to the question.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-con-01",
+   "tile": "seven-concepts",
+   "type": "flash",
+   "prompt": "What are the seven central concepts of the Language and Literature course?",
+   "answer": "Identity, culture, creativity, communication, perspective, transformation and representation.",
+   "explain": "They are not assessed directly in Paper 1, but using them sharpens interpretation, e.g. what a text represents and from whose perspective.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-con-02",
+   "tile": "seven-concepts",
+   "type": "flash",
+   "prompt": "Concept: identity. What does it ask about a text?",
+   "answer": "How a text constructs and expresses who people are, and how the identities of writer and reader shape meaning, e.g. a magazine cover building an ideal of masculinity.",
+   "explain": "Elliot’s cover comparison argues that both covers teach readers what it means to be a man or a woman.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-con-03",
+   "tile": "seven-concepts",
+   "type": "flash",
+   "prompt": "Concept: representation. What does it ask about a text?",
+   "answer": "How a text portrays people, groups and reality. A representation is always a construction, never a neutral copy, e.g. a fitness cover representing health as slimness and youth.",
+   "explain": "Ask what is shown, what is left out, and what the choices suggest is normal.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-con-04",
+   "tile": "seven-concepts",
+   "type": "flash",
+   "prompt": "Concept: perspective. What does it ask about a text?",
+   "answer": "Which viewpoints a text presents or leaves out, and how the reader’s own viewpoint affects the reading. Ask whose voice is heard, whose is missing and how context shapes both.",
+   "explain": "A charity text that lets the person helped speak, instead of the charity, is a perspective choice.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-con-05",
+   "tile": "seven-concepts",
+   "type": "flash",
+   "prompt": "Concept: transformation. What does it ask about a text?",
+   "answer": "How texts borrow from and rework other texts (e.g. an advert parodying a fairy tale), and how reading can change the reader or prompt action in the real world, e.g. a campaign that changes behaviour.",
+   "explain": "Intertextual references and calls to action are both ways into this concept.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-con-06",
+   "tile": "seven-concepts",
+   "type": "flash",
+   "prompt": "Concept: communication. What does it ask about a text?",
+   "answer": "How a text connects writer and reader: whether its style and structure make the message easy or hard to grasp, and what it takes for granted about what the audience already knows or believes.",
+   "explain": "e.g. jargon that only insiders understand includes some readers and excludes others.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-con-07",
+   "tile": "seven-concepts",
+   "type": "flash",
+   "prompt": "Concept: culture. What does it ask about a text?",
+   "answer": "How a text reflects or challenges what people believe and value, both where and when it was made and where and when it is read, e.g. a 1950s advert reflecting the gender roles of its time.",
+   "explain": "Culture also covers how a text fits a tradition, such as the conventions of its text type.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-con-08",
+   "tile": "seven-concepts",
+   "type": "flash",
+   "prompt": "Concept: creativity. What does it ask about a text?",
+   "answer": "The inventiveness behind a text, such as an unexpected visual metaphor in an advert, and the reader’s own imaginative work in finding meanings the writer may not have planned.",
+   "explain": "Original, surprising choices are often the most rewarding features to analyse.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-con-09",
+   "tile": "seven-concepts",
+   "type": "mcq",
+   "prompt": "A charity reworks a well-known fairy tale into an advert about homelessness. Which concept is most clearly involved?",
+   "options": [
+    "Transformation",
+    "Communication",
+    "Identity",
+    "Perspective"
+   ],
+   "answer": "Transformation",
+   "explain": "Reworking an existing text for a new purpose is intertextual transformation.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-con-10",
+   "tile": "seven-concepts",
+   "type": "mcq",
+   "prompt": "An essay asks how a magazine cover portrays women as passive and decorative. Which concept is central?",
+   "options": [
+    "Representation",
+    "Transformation",
+    "Creativity",
+    "Communication"
+   ],
+   "answer": "Representation",
+   "explain": "The question is about how a group is portrayed, which is representation.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-con-11",
+   "tile": "seven-concepts",
+   "type": "short",
+   "prompt": "Analyse how this advert constructs an identity for its buyer. [4]\n\n[A man in a tailored suit steps out of a black car onto a rain-soaked city street at night, adjusting his cufflinks. He does not look at the camera.]\nSlogan: “Some men wait for the moment. Others are the moment.”\nProduct: NOIR 9 aftershave.",
+   "answer": "The image constructs an identity of wealth, control and confidence: the tailored suit, the black car and the night-time city signal status, and adjusting his cufflinks suggests calm self-assurance. Because he does not look at the camera, this is an offer image, so the viewer watches him as an aspirational figure rather than an equal. The slogan uses antithesis, “Some men wait for the moment. Others are the moment”, dividing men into passive and powerful types. The male buyer is positioned to want to belong to the second group, so the aftershave is sold not as a scent but as membership of a decisive, admired masculine identity.",
+   "points": [
+    "Identifies a technique, e.g. costume and setting as symbols of status, offer image, antithesis in the slogan.",
+    "Uses precise evidence, e.g. the tailored suit, black car, cufflinks, no eye contact, “Some men wait… Others are the moment.”",
+    "Explains the effect: an identity of wealth, control and confidence is constructed; men are divided into passive and powerful types.",
+    "Links to audience and purpose: male buyers are positioned to aspire to this identity and buy the product as a way of joining it."
+   ],
+   "marks": 4,
+   "explain": "Using a course concept (identity) as your lens helps you argue about meaning rather than list features.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-aud-01",
+   "tile": "audience-purpose",
+   "type": "flash",
+   "prompt": "What are the main purposes of non-literary texts?",
+   "answer": "To inform, persuade, entertain, instruct, advise or criticise, often several at once, e.g. an infographic that informs in order to persuade.",
+   "explain": "Name the main purpose and any secondary one; the mix is often the insight.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-aud-02",
+   "tile": "audience-purpose",
+   "type": "flash",
+   "prompt": "What is a target audience?",
+   "answer": "The specific group a text is designed for, defined by age, interests, values, income or situation. Every choice of language and image can be linked to what this group wants or fears.",
+   "explain": "“Everyone” is never a useful target audience in an analysis.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-aud-03",
+   "tile": "audience-purpose",
+   "type": "flash",
+   "prompt": "What is the difference between a primary and a secondary audience?",
+   "answer": "The primary audience is the group the text mainly targets; a secondary audience also receives it, e.g. a toy advert targets children but must also persuade the parents who pay.",
+   "explain": "Texts sometimes speak to both at once, with different features for each.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-aud-04",
+   "tile": "audience-purpose",
+   "type": "flash",
+   "prompt": "How can you work out the target audience of an unseen text?",
+   "answer": "Look at the source line or publication, the register and vocabulary, the people shown in images, the products or causes mentioned, the price and the values the text takes for granted.",
+   "explain": "Give a reason: “aimed at retired readers, as the opening questions ‘Retired? Restless?’ show”.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-aud-05",
+   "tile": "audience-purpose",
+   "type": "flash",
+   "prompt": "What is a mixed or hidden purpose?",
+   "answer": "A text that seems to do one thing while also doing another, e.g. a car maker’s road-safety poster that informs about seat belts but also builds the brand as caring. Spotting this shows insight.",
+   "explain": "Always ask: who made this, and what else do they gain from it?",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-aud-06",
+   "tile": "audience-purpose",
+   "type": "mcq",
+   "prompt": "A nursery brochure uses phrases like “your child’s future” and shows parents with toddlers. Who is the primary target audience?",
+   "options": [
+    "Parents of young children",
+    "The toddlers themselves",
+    "Nursery teachers",
+    "Grandparents only"
+   ],
+   "answer": "Parents of young children",
+   "explain": "“Your child’s” addresses the parent, and the images mirror the reader the brochure hopes to reach.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-aud-07",
+   "tile": "audience-purpose",
+   "type": "mcq",
+   "prompt": "A bank’s infographic about saving money ends with “Open an account in 5 minutes.” What is its main purpose?",
+   "options": [
+    "To persuade readers to open an account, using information as the hook",
+    "Only to inform readers about ways of saving",
+    "To entertain readers with humour about money",
+    "To criticise other banks directly"
+   ],
+   "answer": "To persuade readers to open an account, using information as the hook",
+   "explain": "The call to action reveals the commercial purpose behind the helpful information.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-aud-08",
+   "tile": "audience-purpose",
+   "type": "mcq",
+   "prompt": "Which sentence links a technique to audience and purpose most effectively?",
+   "options": [
+    "The slang “no cap” speaks to teenage followers in their own idiom, so the health advice feels like a friend’s tip, not a lecture.",
+    "The writer uses slang, which is a kind of informal language that is often used by teenagers.",
+    "The audience of this health advice is teenagers, because the text uses some slang words.",
+    "The slang in the text is used by the writer in order to persuade the audience of the text."
+   ],
+   "answer": "The slang “no cap” speaks to teenage followers in their own idiom, so the health advice feels like a friend’s tip, not a lecture.",
+   "explain": "It names the audience and explains why the feature works on them.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-aud-09",
+   "tile": "audience-purpose",
+   "type": "short",
+   "prompt": "Analyse how this text is shaped for its target audience. [4]\n\n“Retired? Restless? The River Trust needs volunteers who know a thing or two. Lead a guided walk, share your stories and enjoy tea and cake with people who love this valley as much as you do.”",
+   "answer": "The text opens with two alliterative one-word questions, “Retired? Restless?”, which pick out its audience instantly and suggest that retirement can leave people with energy to spare. The idiom “volunteers who know a thing or two” flatters older readers by valuing their experience rather than seeing them as past their best. The list “Lead a guided walk, share your stories and enjoy tea and cake” offers purpose, recognition and comfortable social contact, and “people who love this valley as much as you do” promises a community of like-minded locals. The text persuades retired people who may feel undervalued to volunteer for the trust.",
+   "points": [
+    "Identifies a technique, e.g. alliterative rhetorical questions, flattering idiom, list of activities, inclusive promise of community.",
+    "Uses precise evidence, e.g. “Retired? Restless?”, “know a thing or two”, “tea and cake”, “as much as you do”.",
+    "Explains the effect: the audience is singled out; their experience is valued; volunteering is offered as purpose and belonging.",
+    "Links to audience and purpose: retired people who may feel undervalued are persuaded to volunteer."
+   ],
+   "marks": 4,
+   "explain": "Show the evidence that tells you who the audience is, then show how the text serves their needs.",
+   "source": "LitLearn Paper 1 guide"
+  },
+  {
+   "id": "eng-ctx-01",
+   "tile": "context",
+   "type": "flash",
+   "prompt": "What is the context of production?",
+   "answer": "The circumstances in which a text was made: who created it, when, where, for which publication or platform and why, e.g. a charity campaign launched during a fuel crisis.",
+   "explain": "Use it to explain choices, not as a history lesson.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-ctx-02",
+   "tile": "context",
+   "type": "flash",
+   "prompt": "What is the context of reception?",
+   "answer": "The circumstances in which a text is read: who reads it, when and where. A modern reader may respond differently from the original audience, e.g. find an old advert sexist.",
+   "explain": "Your own context as a reader counts too, if you can support your reading from the text.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-ctx-03",
+   "tile": "context",
+   "type": "flash",
+   "prompt": "How should you use the introductory line printed above a Paper 1 text?",
+   "answer": "Read it carefully: it gives the source, the producer and often the purpose. Use it to identify audience and purpose, but do not invent outside facts that you cannot support.",
+   "explain": "e.g. “taken from the website of a charity” tells you the text is likely to be persuasive, even if it looks informative.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-ctx-04",
+   "tile": "context",
+   "type": "flash",
+   "prompt": "Why does the medium matter (print, website, social media, poster)?",
+   "answer": "The medium shapes the conventions and the reader’s experience: a web page invites clicks and scrolling, a poster must work in seconds, a print column can develop an argument at length.",
+   "explain": "Elliot notes that a magazine’s message may seem calmer than an influencer video partly because of the medium: print cannot shout like a video can.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-ctx-05",
+   "tile": "context",
+   "type": "mcq",
+   "prompt": "An advert from 1960 shows a woman delighted by her husband’s gift of a new iron. How is a reader today likely to receive it?",
+   "options": [
+    "As revealing outdated gender roles that its first audience saw as normal",
+    "Exactly as its first audience did, since adverts do not change",
+    "As a neutral piece of technical product information",
+    "As a modern parody of gender stereotypes"
+   ],
+   "answer": "As revealing outdated gender roles that its first audience saw as normal",
+   "explain": "The text has not changed, but the context of reception has.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-ctx-06",
+   "tile": "context",
+   "type": "mcq",
+   "prompt": "The introductory line says a road-safety fact sheet was produced by a car insurance company. What should this make you consider?",
+   "options": [
+    "That the safety advice may also serve the company’s commercial interests",
+    "That all of the information must be false",
+    "That the text must be aimed at young children",
+    "That the text is a work of literary fiction"
+   ],
+   "answer": "That the safety advice may also serve the company’s commercial interests",
+   "explain": "Fewer accidents mean fewer claims, and a caring image helps the brand: a mixed purpose.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-ctx-07",
+   "tile": "context",
+   "type": "mcq",
+   "prompt": "Elliot links the Men’s Health cover lines to the influencers in the documentary Inside the Manosphere. What kind of connection is this?",
+   "options": [
+    "Linking the text to a wider cultural context of reception",
+    "Analysing the magazine’s typography",
+    "Identifying the text’s primary audience only",
+    "Describing the colour of the masthead"
+   ],
+   "answer": "Linking the text to a wider cultural context of reception",
+   "explain": "He reads the cover in the light of current online culture around masculinity, which a reader today brings to it.",
+   "source": "englishs"
+  },
+  {
+   "id": "eng-ctx-08",
+   "tile": "context",
+   "type": "short",
+   "prompt": "Analyse how context shapes the meaning of this text. [4]\n\nContext: a poster displayed at train stations during a summer heatwave by a city’s water company.\n[A cartoon ice cube with a melting smile.]\n“Every drop counts. Showers under 4 minutes keep the taps flowing for everyone.”",
+   "answer": "The context of a heatwave and a water company explains the poster’s urgency: supplies are under pressure, and commuters at stations are a large, captive audience. The personified ice cube with a melting smile adds gentle humour while visually echoing the heat, so a request for sacrifice feels light rather than preachy. The slogan “Every drop counts” makes tiny individual actions feel significant, and the inclusive “for everyone” frames shorter showers as a shared civic duty. The poster aims to cut demand during the crisis while presenting the company as reasonable and community-minded.",
+   "points": [
+    "Identifies a relevant contextual factor, e.g. the heatwave, the water company as producer, train stations and commuters as the setting of reception.",
+    "Identifies a technique with evidence, e.g. the personified melting ice cube, “Every drop counts”, inclusive “for everyone”.",
+    "Explains the effect: humour softens a request for sacrifice; small actions feel significant; urgency fits the heatwave.",
+    "Links to audience and purpose: commuters are encouraged to take shorter showers; the company reduces demand and protects its image."
+   ],
+   "marks": 4,
+   "explain": "Context earns marks only when it explains a choice in the text.",
+   "source": "IB L&L guide"
+  },
+  {
+   "id": "eng-ctx-09",
+   "tile": "context",
+   "type": "short",
+   "prompt": "Analyse how the medium shapes this post from a museum’s social media account. [4]\n\n[Photo of a cat mummy in a glass case, lit dramatically from above.]\n“POV: you’re a 3,000-year-old cat mummy and someone just called you ‘cute’. #MuseumMonday”",
+   "answer": "The post adopts social media conventions: the “POV” meme format, informal register and the hashtag #MuseumMonday. The meme imagines the mummy’s point of view, and the comic contrast between its age, “3,000-year-old”, and the casual compliment “cute” makes an ancient artefact funny and relatable. The dramatic lighting in the photo still signals the object’s value, so humour and respect sit side by side. Because the medium rewards shareable, light content, the post reaches young social media users who might not visit museums and presents the museum as fun and approachable, encouraging engagement and visits.",
+   "points": [
+    "Identifies a convention of the medium or a technique, e.g. the “POV” meme format, hashtag, informal register, comic contrast.",
+    "Uses precise evidence, e.g. “POV: you’re a 3,000-year-old cat mummy”, “‘cute’”, “#MuseumMonday”, the dramatic lighting.",
+    "Explains the effect: humour makes the artefact relatable and shareable; the lighting keeps a sense of value and awe.",
+    "Links to audience and purpose: young social media users are engaged and encouraged to see the museum as approachable and to visit."
+   ],
+   "marks": 4,
+   "explain": "Say why this message would be written differently on a museum poster or in a guidebook.",
+   "source": "IB L&L guide"
+  }
+ ]
+}

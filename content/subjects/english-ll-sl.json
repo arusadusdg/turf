@@ -1,0 +1,44 @@
+{
+  "id": "english-ll-sl",
+  "name": "English A: Lang & Lit SL",
+  "short": "English L&L",
+  "exam": "2026-12-03T08:00:00+01:00",
+  "paper": {
+    "minutes": 75,
+    "marks": 20,
+    "note": "English L&L - Semester Test (provisional: Paper 1 style guided analysis)"
+  },
+  "regions": [
+    { "id": "types", "name": "Text types" },
+    { "id": "techniques", "name": "Techniques" },
+    { "id": "writing", "name": "Writing the analysis" },
+    { "id": "concepts", "name": "Concepts and context" }
+  ],
+  "tiles": [
+    { "id": "advertisement", "region": "types", "name": "Advertisements and advertorials", "short": "Adverts" },
+    { "id": "magazine-cover", "region": "types", "name": "Magazine covers", "short": "Mag covers" },
+    { "id": "opinion-piece", "region": "types", "name": "Opinion pieces and columns", "short": "Opinion piece" },
+    { "id": "speech", "region": "types", "name": "Speeches and manifestos", "short": "Speeches" },
+    { "id": "infographic", "region": "types", "name": "Infographics and fact sheets", "short": "Infographics" },
+    { "id": "website-blog", "region": "types", "name": "Websites and blogs", "short": "Web & blogs" },
+    { "id": "cartoon", "region": "types", "name": "Cartoons and comics", "short": "Cartoons" },
+
+    { "id": "rhetorical-devices", "region": "techniques", "name": "Rhetorical and figurative devices", "short": "Devices" },
+    { "id": "persuasive-appeals", "region": "techniques", "name": "Persuasive appeals: ethos, pathos, logos", "short": "Appeals" },
+    { "id": "visual-layout", "region": "techniques", "name": "Visual and layout features", "short": "Visuals" },
+    { "id": "tone-register", "region": "techniques", "name": "Tone, diction and register", "short": "Tone & diction" },
+    { "id": "voice-perspective", "region": "techniques", "name": "Narrative voice and perspective", "short": "Voice" },
+    { "id": "structure", "region": "techniques", "name": "Structure and sequencing", "short": "Structure" },
+
+    { "id": "guiding-thesis", "region": "writing", "name": "Guiding question and thesis", "short": "Thesis" },
+    { "id": "paragraph-method", "region": "writing", "name": "Paragraph method: point, evidence, analysis, link", "short": "Paragraphs" },
+    { "id": "embedding-evidence", "region": "writing", "name": "Embedding evidence and quotations", "short": "Quotations" },
+    { "id": "audience-effect", "region": "writing", "name": "Analysing effect on the audience", "short": "Effect" },
+    { "id": "criteria", "region": "writing", "name": "Paper 1 criteria A to D", "short": "Criteria A-D" },
+    { "id": "timing-planning", "region": "writing", "name": "Timing, annotating and planning", "short": "Timing & plan" },
+
+    { "id": "seven-concepts", "region": "concepts", "name": "The seven course concepts", "short": "7 concepts" },
+    { "id": "audience-purpose", "region": "concepts", "name": "Audience and purpose", "short": "Audience" },
+    { "id": "context", "region": "concepts", "name": "Context of production and reception", "short": "Context" }
+  ]
+}
