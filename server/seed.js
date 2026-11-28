@@ -65,7 +65,10 @@ export function seedAll() {
       }
     });
 
+    const present = new Map(); // subjectId -> Set of seed ids in the files
     for (const { file, data } of readJsonDir('seed')) {
+      if (!present.has(data.subject)) present.set(data.subject, new Set());
+      for (const c of data.cards || []) if (c?.id) present.get(data.subject).add(c.id);
       const subjectId = data.subject;
       const tileIds = new Map(db.prepare('SELECT slug, id FROM tiles WHERE subject_id = ?').all(subjectId).map((r) => [r.slug, r.id]));
       for (const c of data.cards || []) {
@@ -85,6 +88,13 @@ export function seedAll() {
           .run(c.id, subjectId, tileId, c.type, c.prompt || `[${c.gen}]`, String(c.answer ?? ''),
             JSON.stringify(cardData(c)), c.explain || null, c.source || null, t, t);
         nCards++;
+      }
+    }
+
+    // Seed cards removed from the content files are retired in the database too.
+    for (const [subjectId, ids] of present) {
+      for (const row of db.prepare("SELECT id, seed_id FROM cards WHERE subject_id = ? AND seed_id IS NOT NULL AND status != 'deleted'").all(subjectId)) {
+        if (!ids.has(row.seed_id)) db.prepare("UPDATE cards SET status = 'deleted' WHERE id = ?").run(row.id);
       }
     }
 

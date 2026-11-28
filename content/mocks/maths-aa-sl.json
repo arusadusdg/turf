@@ -3,579 +3,431 @@
  "papers": [
   {
    "id": "maths-aa-sl-mock-a",
-   "title": "Practice paper A (non-calculator)",
+   "title": "Practice paper A (paper 2, calculator)",
    "minutes": 90,
-   "total": 80,
-   "instructions": "Non-calculator paper: you may not use a calculator for any question. Answer all questions. Section A (questions 1 to 6, 40 marks) is short response: write your answers in the boxes. Section B (questions 7 to 9, 40 marks) is extended response. Suggested timing: 45 minutes for each section. Unless otherwise stated, give answers exactly or correct to three significant figures. Show all your working: a correct answer on its own may not earn full marks. You may use the Maths AA SL formula booklet. Topics: Number and algebra, Functions (provisional semester test topics).",
+   "total": 61,
+   "instructions": "Paper 2 style: a graphic display calculator (GDC) is allowed, and you are expected to use it. Answer all questions. Section A (questions 1 to 5, 30 marks) is short response. Section B (questions 6 and 7, 31 marks) is extended response. Suggested timing: about 40 minutes for Section A and 45 minutes for Section B, leaving 5 minutes to check. Unless otherwise stated, give answers exactly or correct to three significant figures. Do not write a final answer in calculator notation: write 2.5 × 10^6, not 2.5E6. Show your working. When you use your GDC, write down the equation you solved, the table values you compared or the finance solver entries you used. You may use the Maths AA SL formula booklet. Content: Topic 1 Number and algebra only (scientific notation, exponents and logarithms, sequences and series, financial applications).",
    "sections": [
     {
-     "title": "Section A: short response (40 marks)",
+     "title": "Section A: short response (30 marks)",
      "cases": [
       {
-       "title": "Question 1: Exponents and logarithms",
-       "text": "Do not use a calculator.",
+       "title": "Question 1 (5 marks): Light from Andromeda",
+       "text": "The Andromeda galaxy is approximately 2.40 × 10^19 km from the Earth. Light travels at 3.00 × 10^5 km per second.",
        "questions": [
         {
          "id": "1a",
          "tile": "number-toolkit",
          "type": "calc",
-         "prompt": "Find the value of 125^(2/3) × 4^(-1/2). Give your answer as an exact decimal.",
+         "prompt": "Find the time, in seconds, that light takes to travel from the Andromeda galaxy to the Earth. Give your answer in the form a × 10^k, where 1 ≤ a < 10 and k ∈ ℤ.",
          "marks": 2,
          "markscheme": [
-          "(A1): 125^(2/3) = 25 or 4^(-1/2) = 1/2 seen [1]",
-          "A1: 12.5 (accept 25/2) [1]"
+          "(M1): divides distance by speed: (2.40 × 10^19) ÷ (3.00 × 10^5) [1]",
+          "A1: 8.00 × 10^13 seconds (accept 8 × 10^13; award A0 for calculator notation such as 8E13, or for 80 000 000 000 000 since the form is required) [1]"
          ],
-         "model": "125^(1/3) = 5, so 125^(2/3) = 5^2 = 25. 4^(1/2) = 2, so 4^(-1/2) = 1/2. The product is 25 × 1/2 = 12.5.",
-         "answer": "12.5",
-         "unit": ""
+         "model": "time = distance ÷ speed = (2.40 × 10^19) ÷ (3.00 × 10^5) = (2.40 ÷ 3.00) × 10^(19 - 5) = 0.8 × 10^14 = 8.00 × 10^13 seconds.",
+         "answer": "8.00 × 10^13",
+         "unit": "s"
         },
         {
          "id": "1b",
-         "tile": "logarithms",
+         "tile": "number-toolkit",
          "type": "calc",
-         "prompt": "Find the exact value of 2 log_5 10 - log_5 4.",
-         "marks": 2,
+         "prompt": "Taking one year as 3.16 × 10^7 seconds, find this time in years. Give your answer in the form a × 10^k, where 1 ≤ a < 10 and k ∈ ℤ, with a correct to three significant figures.",
+         "marks": 3,
          "markscheme": [
-          "M1: correct use of a law of logarithms, e.g. 2 log_5 10 = log_5 100 or log_5(100/4) [1]",
-          "A1: log_5 25 = 2 [1]",
-          "Note: award M0A0 for (2 × 10 - 4) or log_5 16."
+          "(M1): divides their answer to (a) by 3.16 × 10^7 [1]",
+          "(A1): 2 531 645.5... (or 2.5316... × 10^6) seen [1]",
+          "A1: 2.53 × 10^6 years (FT from their (a); award A0 for calculator notation such as 2.53E6) [1]"
          ],
-         "model": "2 log_5 10 = log_5 10^2 = log_5 100. Then log_5 100 - log_5 4 = log_5(100/4) = log_5 25 = 2, because 5^2 = 25.",
-         "answer": "2",
-         "unit": ""
-        },
-        {
-         "id": "1c",
-         "tile": "exp-equations",
-         "type": "calc",
-         "prompt": "Solve the equation 9^x = 27^(x - 1).",
-         "marks": 2,
-         "markscheme": [
-          "M1: writes both sides as powers of 3: 3^(2x) = 3^(3(x - 1)) [1]",
-          "A1: 2x = 3x - 3, so x = 3 [1]"
-         ],
-         "model": "9 = 3^2 and 27 = 3^3, so the equation is 3^(2x) = 3^(3x - 3). Equating the powers: 2x = 3x - 3, so x = 3. Check: 9^3 = 729 and 27^2 = 729.",
-         "answer": "3",
-         "unit": ""
+         "model": "(8.00 × 10^13) ÷ (3.16 × 10^7) = 2 531 645.56... years. In the required form, with a correct to 3 s.f., this is 2.53 × 10^6 years.",
+         "answer": "2.53 × 10^6",
+         "unit": "years"
         }
        ]
       },
       {
-       "title": "Question 2: An arithmetic sequence",
-       "text": "The third term of an arithmetic sequence is 17 and the eighth term is 42.",
+       "title": "Question 2 (6 marks): Acids and bases",
+       "text": "The pH of a solution is given by pH = -log_10[H+], where [H+] is the concentration of hydrogen ions in mol dm^-3.",
        "questions": [
         {
          "id": "2a",
-         "tile": "arithmetic",
+         "tile": "logarithms",
          "type": "calc",
-         "prompt": "Find the common difference, d.",
+         "prompt": "A sample of black coffee has [H+] = 7.9 × 10^-6 mol dm^-3. Find the pH of the coffee.",
          "marks": 2,
          "markscheme": [
-          "M1: attempt to use u_n = u_1 + (n - 1)d with both terms, e.g. 42 - 17 = 5d or u_1 + 2d = 17 and u_1 + 7d = 42 [1]",
-          "A1: d = 5 [1]",
-          "Note: award M1A0 for 42 - 17 = 6d (wrong number of steps)."
+          "(M1): substitutes into the formula: -log_10(7.9 × 10^-6) [1]",
+          "A1: 5.10 (5.1023...) [1]"
          ],
-         "model": "From the 3rd to the 8th term there are 5 steps, so 5d = 42 - 17 = 25 and d = 5.",
-         "answer": "5",
+         "model": "pH = -log_10(7.9 × 10^-6) = -(-5.1023...) = 5.1023... = 5.10 (3 s.f.).",
+         "answer": "5.10",
          "unit": ""
         },
         {
          "id": "2b",
-         "tile": "arithmetic",
+         "tile": "log-equations",
          "type": "calc",
-         "prompt": "Find the first term, u_1.",
-         "marks": 1,
+         "prompt": "Seawater has a pH of 8.1. Find [H+] for seawater. Give your answer in the form a × 10^k, where 1 ≤ a < 10 and k ∈ ℤ.",
+         "marks": 2,
          "markscheme": [
-          "A1: u_1 = 17 - 2(5) = 7 [1]",
-          "Note: FT from their d."
+          "(M1): rewrites in exponential form: [H+] = 10^(-8.1) [1]",
+          "A1: 7.94 × 10^-9 mol dm^-3 (7.9432... × 10^-9) [1]"
          ],
-         "model": "u_3 = u_1 + 2d, so u_1 = 17 - 2 × 5 = 7.",
-         "answer": "7",
-         "unit": ""
+         "model": "-log_10[H+] = 8.1, so log_10[H+] = -8.1 and [H+] = 10^(-8.1) = 7.9432... × 10^-9 = 7.94 × 10^-9 mol dm^-3 (3 s.f.).",
+         "answer": "7.94 × 10^-9",
+         "unit": "mol dm^-3"
         },
         {
          "id": "2c",
-         "tile": "sigma",
-         "type": "calc",
-         "prompt": "Find the value of the sum from n=1 to 20 of u_n.",
-         "marks": 3,
+         "tile": "logarithms",
+         "type": "short",
+         "prompt": "A solution is diluted so that its hydrogen ion concentration is divided by 100. Show that its pH increases by exactly 2.",
+         "marks": 2,
          "markscheme": [
-          "M1: recognises the sum as S_20, the sum of the first 20 terms [1]",
-          "A1: correct substitution, e.g. (20/2)(2 × 7 + 19 × 5) or 10(7 + 102) [1]",
-          "A1: 1090 [1]",
-          "Note: FT from their u_1 and d."
+          "M1: uses the quotient law: -log_10([H+]/100) = -(log_10[H+] - log_10 100) [1]",
+          "A1: log_10 100 = 2 seen, giving -log_10[H+] + 2, which is the original pH + 2 (AG) [1]"
          ],
-         "model": "The sum from n=1 to 20 of u_n is S_20. S_20 = (20/2)(2 × 7 + 19 × 5) = 10 × (14 + 95) = 10 × 109 = 1090. (Check: u_20 = 7 + 19 × 5 = 102 and 10 × (7 + 102) = 1090.)",
-         "answer": "1090",
+         "model": "The new pH is -log_10([H+]/100) = -(log_10[H+] - log_10 100) = -log_10[H+] + log_10 100. Since 10^2 = 100, log_10 100 = 2, so the new pH = (original pH) + 2. The pH increases by exactly 2.",
+         "answer": "",
          "unit": ""
         }
        ]
       },
       {
-       "title": "Question 3: Composite and inverse functions",
-       "text": "Let f(x) = 3x - 5 and g(x) = x^2 + 1, for x ∈ ℝ.",
+       "title": "Question 3 (6 marks): Training for a long swim",
+       "text": "Mira trains for a long-distance swim. She swims 1200 m on day 1, and on each day after that she swims 150 m more than on the day before.",
        "questions": [
         {
          "id": "3a",
-         "tile": "composite",
+         "tile": "arithmetic",
          "type": "calc",
-         "prompt": "Find (g ∘ f)(2).",
+         "prompt": "Find the distance Mira swims on day 15.",
          "marks": 2,
          "markscheme": [
-          "(M1): f(2) = 1 seen, or g(f(2)) attempted in the correct order [1]",
-          "A1: (g ∘ f)(2) = g(1) = 2 [1]",
-          "Note: award M0A0 for (f ∘ g)(2) = 10."
+          "(M1): uses u_n = u_1 + (n - 1)d with u_1 = 1200, d = 150 and n = 15: 1200 + 14 × 150 [1]",
+          "A1: 3300 m [1]"
          ],
-         "model": "Apply f first: f(2) = 3 × 2 - 5 = 1. Then g(1) = 1^2 + 1 = 2. So (g ∘ f)(2) = 2.",
-         "answer": "2",
-         "unit": ""
+         "model": "The distances are arithmetic with u_1 = 1200 and d = 150. u_15 = 1200 + (15 - 1) × 150 = 1200 + 2100 = 3300 m.",
+         "answer": "3300",
+         "unit": "m"
         },
         {
          "id": "3b",
-         "tile": "inverse",
+         "tile": "sigma",
          "type": "short",
-         "prompt": "Find f⁻¹(x).",
-         "marks": 2,
+         "prompt": "Write down an expression, using sigma notation, for the total distance Mira swims in the first n days.",
+         "marks": 1,
          "markscheme": [
-          "M1: interchanges x and y (x = 3y - 5), or rearranges y = 3x - 5 to make x the subject [1]",
-          "A1: f⁻¹(x) = (x + 5)/3 [1]"
+          "A1: sum from k=1 to n of (1050 + 150k), or an equivalent such as sum from k=1 to n of (1200 + 150(k - 1)) [1]"
          ],
-         "model": "Let y = 3x - 5 and swap x and y: x = 3y - 5. Then 3y = x + 5, so f⁻¹(x) = (x + 5)/3."
+         "model": "The distance on day k is u_k = 1200 + 150(k - 1) = 1050 + 150k, so the total for the first n days is the sum from k=1 to n of (1050 + 150k).",
+         "answer": "",
+         "unit": ""
         },
         {
          "id": "3c",
-         "tile": "composite",
-         "type": "short",
-         "prompt": "Solve (f ∘ g)(x) = 25.",
+         "tile": "arithmetic",
+         "type": "calc",
+         "prompt": "Find the number of days it takes for Mira's total distance to first exceed 50 km.",
          "marks": 3,
          "markscheme": [
-          "M1: forms f(g(x)) in the correct order: 3(x^2 + 1) - 5 [1]",
-          "A1: 3x^2 - 2 = 25, so x^2 = 9 [1]",
-          "A1: x = 3 or x = -3 [1]",
-          "Note: award A0 for the final mark if only x = 3 is given."
+          "(M1): sets up (n/2)(2 × 1200 + (n - 1) × 150) > 50 000 with consistent units (accept = 50 000) [1]",
+          "(A1): n = 19.387..., or S_19 = 48 450 and S_20 = 52 500 seen [1]",
+          "A1: 20 days [1]"
          ],
-         "model": "(f ∘ g)(x) = f(x^2 + 1) = 3(x^2 + 1) - 5 = 3x^2 - 2. So 3x^2 - 2 = 25, 3x^2 = 27, x^2 = 9, and x = 3 or x = -3."
+         "model": "50 km = 50 000 m. S_n = (n/2)(2400 + 150(n - 1)) = 75n^2 + 1125n. Solving 75n^2 + 1125n = 50 000 on the GDC gives n = 19.387... (the other root is negative). A table confirms it: S_19 = 48 450 m < 50 000 m and S_20 = 52 500 m > 50 000 m. Her total first exceeds 50 km on day 20.",
+         "answer": "20",
+         "unit": "days"
         }
        ]
       },
       {
-       "title": "Question 4: Using the discriminant",
-       "text": "Consider the equation kx^2 - 4x + (k - 3) = 0, where k ≠ 0. The equation has two distinct real roots.",
+       "title": "Question 4 (6 marks): Logarithms with different bases",
+       "text": "This question uses logarithms with base 2 and base 4.",
        "questions": [
         {
          "id": "4a",
-         "tile": "quadratics",
+         "tile": "change-of-base",
          "type": "short",
-         "prompt": "Show that k^2 - 3k - 4 < 0.",
-         "marks": 3,
+         "prompt": "Use the change of base formula to show that log_4 y = (1/2) log_2 y, for y > 0.",
+         "marks": 2,
          "markscheme": [
-          "M1: recognises that the discriminant must be positive: b^2 - 4ac > 0 [1]",
-          "A1: correct substitution: (-4)^2 - 4k(k - 3) > 0 [1]",
-          "A1: 16 - 4k^2 + 12k > 0, leading to 4k^2 - 12k - 16 < 0 [1]",
-          "AG: dividing by 4 gives k^2 - 3k - 4 < 0 (no mark).",
-          "Note: award at most M1A1A0 if the inequality sign is not reversed correctly when rearranging."
+          "M1: applies the change of base formula with base 2: log_4 y = log_2 y / log_2 4 [1]",
+          "A1: log_2 4 = 2 seen, so log_4 y = (log_2 y)/2 = (1/2) log_2 y (AG) [1]"
          ],
-         "model": "Two distinct real roots means Δ = b^2 - 4ac > 0, with a = k, b = -4 and c = k - 3. So (-4)^2 - 4k(k - 3) > 0, i.e. 16 - 4k^2 + 12k > 0. Rearranging, 4k^2 - 12k - 16 < 0, and dividing by 4 gives k^2 - 3k - 4 < 0, as required."
+         "model": "By the change of base formula, log_4 y = log_2 y / log_2 4. Since 2^2 = 4, log_2 4 = 2, so log_4 y = (log_2 y)/2 = (1/2) log_2 y.",
+         "answer": "",
+         "unit": ""
         },
         {
          "id": "4b",
-         "tile": "quadratics",
-         "type": "short",
-         "prompt": "Find the possible values of k.",
-         "marks": 3,
+         "tile": "log-equations",
+         "type": "calc",
+         "prompt": "Hence solve the equation log_2 x + log_4(x + 6) = 3, where x > 0.",
+         "marks": 4,
          "markscheme": [
-          "(M1): solves k^2 - 3k - 4 = 0: (k - 4)(k + 1) = 0, giving critical values k = -1 and k = 4 [1]",
-          "A1: -1 < k < 4 [1]",
-          "A1: k ≠ 0 stated (the equation must be quadratic) [1]",
-          "Note: award A0 for the second mark for k < -1 or k > 4 (wrong region)."
+          "M1: uses part (a): log_2 x + (1/2) log_2(x + 6) = 3 [1]",
+          "M1: uses the laws of logarithms to form a single logarithm, e.g. log_2(x^2(x + 6)) = 6 or log_2(x sqrt(x + 6)) = 3 [1]",
+          "A1: x^2(x + 6) = 64 (or x^3 + 6x^2 - 64 = 0, or x sqrt(x + 6) = 8) [1]",
+          "A1: x = 2.71 (2.7106...) [1]"
          ],
-         "model": "k^2 - 3k - 4 = (k - 4)(k + 1), which is zero at k = -1 and k = 4. The graph of y = k^2 - 3k - 4 is U-shaped, so it is negative between the roots: -1 < k < 4. The question says k ≠ 0 (otherwise the equation is not quadratic), so the possible values are -1 < k < 4, k ≠ 0."
+         "model": "By (a), log_4(x + 6) = (1/2) log_2(x + 6), so log_2 x + (1/2) log_2(x + 6) = 3. Multiplying by 2: 2 log_2 x + log_2(x + 6) = 6, so log_2(x^2(x + 6)) = 6 and x^2(x + 6) = 2^6 = 64, i.e. x^3 + 6x^2 - 64 = 0. The GDC (polynomial solver or graph) gives a single real root, x = 2.7106..., which is positive, so both logarithms are defined. x = 2.71 (3 s.f.).",
+         "answer": "2.71",
+         "unit": ""
         }
        ]
       },
       {
-       "title": "Question 5: The binomial theorem",
-       "text": "Consider the expansion of (x^2 + 2/x)^6.",
+       "title": "Question 5 (7 marks): Depreciation of electric cars",
+       "text": "A new electric car costs €42 000. Its value decreases by 14% each year.",
        "questions": [
         {
          "id": "5a",
-         "tile": "binomial",
+         "tile": "finance",
          "type": "calc",
-         "prompt": "Write down the number of terms in this expansion.",
-         "marks": 1,
+         "prompt": "Find the value of the car after 5 years. Give your answer correct to the nearest euro.",
+         "marks": 2,
          "markscheme": [
-          "A1: 7 [1]"
+          "(M1): 42 000 × (1 - 0.14)^5 or 42 000 × 0.86^5 (or finance solver entries with I% = -14) [1]",
+          "A1: €19 758 [1]"
          ],
-         "model": "An expansion of (a + b)^n has n + 1 terms, so there are 6 + 1 = 7 terms.",
-         "answer": "7",
-         "unit": ""
+         "model": "Value = 42 000 × (1 - 14/100)^5 = 42 000 × 0.86^5 = 19 757.93... ≈ €19 758.",
+         "answer": "19758",
+         "unit": "€"
         },
         {
          "id": "5b",
-         "tile": "binomial",
+         "tile": "exp-equations",
          "type": "calc",
-         "prompt": "Find the coefficient of x^3.",
+         "prompt": "Find the number of complete years after which the value of the car is first less than €10 000.",
          "marks": 3,
          "markscheme": [
-          "M1: valid approach, e.g. general term 6Cr (x^2)^(6 - r) (2/x)^r, or a list of terms with binomial coefficients [1]",
-          "(A1): identifies the correct term: r = 3 (from 12 - 3r = 3), i.e. 6C3 (x^2)^3 (2/x)^3 [1]",
-          "A1: 160 [1]",
-          "Note: accept 160x^3."
+          "(M1): sets up 42 000 × 0.86^n < 10 000 (accept =) [1]",
+          "(A1): n = 9.515..., or values €10 807.75 after 9 years and €9294.67 after 10 years seen [1]",
+          "A1: 10 years [1]"
          ],
-         "model": "The general term is 6Cr (x^2)^(6 - r) (2/x)^r = 6Cr × 2^r × x^(12 - 2r - r) = 6Cr × 2^r × x^(12 - 3r). For x^3, 12 - 3r = 3, so r = 3. The term is 6C3 × 2^3 × x^3 = 20 × 8 x^3 = 160x^3, so the coefficient is 160.",
-         "answer": "160",
-         "unit": ""
+         "model": "42 000 × 0.86^n = 10 000 gives 0.86^n = 0.238095..., so n = ln(0.238095...) / ln 0.86 = 9.515.... After 9 years the value is €10 807.75 (still above €10 000) and after 10 years it is €9294.67. The value is first below €10 000 after 10 complete years.",
+         "answer": "10",
+         "unit": "years"
         },
         {
          "id": "5c",
-         "tile": "binomial",
+         "tile": "finance",
          "type": "calc",
-         "prompt": "Find the constant term.",
-         "marks": 3,
-         "markscheme": [
-          "M1: sets the power of x equal to zero: 12 - 3r = 0 (or equivalent) [1]",
-          "(A1): r = 4, i.e. 6C4 (x^2)^2 (2/x)^4 [1]",
-          "A1: 240 [1]"
-         ],
-         "model": "The constant term has 12 - 3r = 0, so r = 4. The term is 6C4 × (x^2)^2 × (2/x)^4 = 15 × x^4 × 16/x^4 = 240.",
-         "answer": "240",
-         "unit": ""
-        }
-       ]
-      },
-      {
-       "title": "Question 6: A rational function",
-       "text": "The function f is defined by f(x) = (2x + 1)/(x - 3), for x ≠ 3.",
-       "questions": [
-        {
-         "id": "6a",
-         "tile": "rational",
-         "type": "short",
-         "prompt": "Write down the equation of (i) the vertical asymptote and (ii) the horizontal asymptote of the graph of f.",
+         "prompt": "A second car costs €35 000 when new and loses 9% of its value each year. Find the number of complete years after which the second car is first worth more than the first car.",
          "marks": 2,
          "markscheme": [
-          "A1: (i) x = 3 [1]",
-          "A1: (ii) y = 2 [1]",
-          "Note: award A0 for answers given as numbers only (e.g. '3') rather than equations."
+          "(M1): sets up 35 000 × 0.91^n > 42 000 × 0.86^n (accept =; or GDC tables of both values) [1]",
+          "A1: 4 years (n = 3.226...) [1]"
          ],
-         "model": "(i) The denominator is zero when x = 3, so the vertical asymptote is x = 3. (ii) For f(x) = (ax + b)/(cx + d) the horizontal asymptote is y = a/c = 2/1, so y = 2."
-        },
-        {
-         "id": "6b",
-         "tile": "rational",
-         "type": "short",
-         "prompt": "Find the coordinates of the points where the graph of f meets the axes.",
-         "marks": 2,
-         "markscheme": [
-          "A1: x-intercept (-1/2, 0) [1]",
-          "A1: y-intercept (0, -1/3) [1]"
-         ],
-         "model": "f(x) = 0 when 2x + 1 = 0, so x = -1/2: the point (-1/2, 0). f(0) = 1/(-3) = -1/3: the point (0, -1/3)."
-        },
-        {
-         "id": "6c",
-         "tile": "transformations",
-         "type": "short",
-         "prompt": "The graph of g is obtained by translating the graph of f by the vector (2, -1). Write down the equations of the asymptotes of the graph of g.",
-         "marks": 2,
-         "markscheme": [
-          "A1: x = 5 [1]",
-          "A1: y = 1 [1]",
-          "Note: FT from their answers to part (a)."
-         ],
-         "model": "The translation moves everything 2 units right and 1 unit down. The vertical asymptote x = 3 becomes x = 5 and the horizontal asymptote y = 2 becomes y = 1."
-        },
-        {
-         "id": "6d",
-         "tile": "transformations",
-         "type": "short",
-         "prompt": "Show that g(x) = (x + 2)/(x - 5).",
-         "marks": 2,
-         "markscheme": [
-          "M1: uses g(x) = f(x - 2) - 1 with correct substitution: (2(x - 2) + 1)/((x - 2) - 3) - 1 [1]",
-          "A1: (2x - 3)/(x - 5) - 1 written over a common denominator: (2x - 3 - (x - 5))/(x - 5) [1]",
-          "AG: = (x + 2)/(x - 5) (no mark)."
-         ],
-         "model": "g(x) = f(x - 2) - 1 = (2(x - 2) + 1)/((x - 2) - 3) - 1 = (2x - 3)/(x - 5) - 1 = (2x - 3 - (x - 5))/(x - 5) = (x + 2)/(x - 5), as required."
+         "model": "35 000 × 0.91^n > 42 000 × 0.86^n gives (0.91/0.86)^n > 42 000/35 000 = 1.2, so n > ln 1.2 / ln(0.91/0.86) = 3.226.... Check with tables: after 3 years the second car is worth €26 374.99 and the first €26 714.35; after 4 years €24 001.24 and €22 974.34. The second car is first worth more after 4 years.",
+         "answer": "4",
+         "unit": "years"
         }
        ]
       }
      ]
     },
     {
-     "title": "Section B: extended response (40 marks)",
+     "title": "Section B: extended response (31 marks)",
      "cases": [
       {
-       "title": "Question 7: Two pendulums",
-       "text": "The first swing of pendulum A is 50 cm long. Each swing after that is 80% of the length of the swing before it, so the lengths of the swings form a geometric sequence.",
+       "title": "Question 6 (15 marks): Saving for university",
+       "text": "Sofia and Mateo are both saving for university.\nSofia saves €80 in month 1. In each month after that she saves €6 more than in the month before. She keeps her savings at home, so they earn no interest.",
+       "questions": [
+        {
+         "id": "6a",
+         "tile": "arithmetic",
+         "type": "calc",
+         "prompt": "Find the amount Sofia saves in month 24.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): 80 + 23 × 6 (u_24 with u_1 = 80 and d = 6) [1]",
+          "A1: €218 [1]"
+         ],
+         "model": "The monthly amounts are arithmetic with u_1 = 80 and d = 6. u_24 = 80 + (24 - 1) × 6 = 80 + 138 = €218.",
+         "answer": "218",
+         "unit": "€"
+        },
+        {
+         "id": "6b",
+         "tile": "arithmetic",
+         "type": "calc",
+         "prompt": "Find Sofia's total savings at the end of month 24.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): S_24 = (24/2)(2 × 80 + 23 × 6) or (24/2)(80 + 218) [1]",
+          "A1: €3576 (FT from their (a) if (24/2)(80 + u_24) is used) [1]"
+         ],
+         "model": "S_24 = (24/2)(80 + 218) = 12 × 298 = €3576.",
+         "answer": "3576",
+         "unit": "€"
+        },
+        {
+         "id": "6c",
+         "tile": "arithmetic",
+         "type": "calc",
+         "prompt": "Find the first month in which Sofia's total savings exceed €6000.",
+         "marks": 3,
+         "markscheme": [
+          "(M1): sets up (n/2)(2 × 80 + 6(n - 1)) > 6000 (accept =) [1]",
+          "(A1): n = 33.69..., or S_33 = 5808 and S_34 = 6086 seen [1]",
+          "A1: month 34 [1]"
+         ],
+         "model": "S_n = (n/2)(160 + 6(n - 1)) = 3n^2 + 77n. Solving 3n^2 + 77n = 6000 on the GDC gives n = 33.69... (the other root is negative). S_33 = €5808 < €6000 and S_34 = €6086 > €6000, so her savings first exceed €6000 in month 34.",
+         "answer": "34",
+         "unit": "month"
+        },
+        {
+         "id": "6d",
+         "tile": "finance",
+         "type": "calc",
+         "prompt": "Mateo puts €2500 into a savings account that pays a nominal annual interest rate of 4.2%, compounded monthly. He makes no further deposits.\nFind the value of Mateo's investment after 3 years. Give your answer correct to the nearest euro.",
+         "marks": 3,
+         "markscheme": [
+          "(M1): attempts FV = PV × (1 + r/(100k))^(kn) with k = 12 (or finance solver with at least two correct entries, e.g. N = 36, I% = 4.2, PV = -2500, P/Y = C/Y = 12) [1]",
+          "(A1): 2500 × (1 + 4.2/1200)^36 or 2500 × 1.0035^36 [1]",
+          "A1: €2835 (2835.08...) [1]"
+         ],
+         "model": "k = 12 and n = 3, so kn = 36 and the monthly rate is 4.2/12 = 0.35%. FV = 2500 × (1 + 4.2/1200)^36 = 2500 × 1.0035^36 = 2500 × 1.13403... = 2835.08... ≈ €2835.",
+         "answer": "2835",
+         "unit": "€"
+        },
+        {
+         "id": "6e",
+         "tile": "geometric",
+         "type": "short",
+         "prompt": "The values of Mateo's account at the end of months 1, 2, 3, ... form a geometric sequence. Explain why, and write down the common ratio.",
+         "marks": 2,
+         "markscheme": [
+          "R1: each month the value is multiplied by the same factor (0.35% of the current value is added), so the ratio of consecutive terms is constant [1]",
+          "A1: r = 1.0035 [1]"
+         ],
+         "model": "Each month 0.35% of the current balance is added, so each month's value is the previous value multiplied by 1 + 0.35/100. A constant multiplier between consecutive terms means the values form a geometric sequence, with common ratio r = 1.0035.",
+         "answer": "",
+         "unit": ""
+        },
+        {
+         "id": "6f",
+         "tile": "exp-equations",
+         "type": "calc",
+         "prompt": "Find the least number of complete months after which Mateo's account is worth more than €3000.",
+         "marks": 3,
+         "markscheme": [
+          "(M1): sets up 2500 × 1.0035^m > 3000 (accept =; or finance solver with FV = 3000 to find N) [1]",
+          "(A1): m = 52.18..., or €2998.08 after 52 months and €3008.58 after 53 months seen [1]",
+          "A1: 53 months [1]"
+         ],
+         "model": "2500 × 1.0035^m = 3000 gives 1.0035^m = 1.2, so m = ln 1.2 / ln 1.0035 = 52.18.... After 52 months the account holds €2998.08 and after 53 months €3008.58. Interest is only added at the end of each month, so the least number of complete months is 53.",
+         "answer": "53",
+         "unit": "months"
+        }
+       ]
+      },
+      {
+       "title": "Question 7 (16 marks): A medicine in the body",
+       "text": "A patient is given a 200 mg dose of a medicine. The amount of this dose left in the body t hours later is modelled by A = 200 × 0.4^(t/8) mg.",
        "questions": [
         {
          "id": "7a",
-         "tile": "geometric",
+         "tile": "exponent-laws",
          "type": "calc",
-         "prompt": "Find the length of the third swing of pendulum A.",
+         "prompt": "Find the amount of the dose left in the body after 3 hours.",
          "marks": 2,
          "markscheme": [
-          "(M1): uses u_3 = 50 × 0.8^2 (or 50 × 0.8 × 0.8) [1]",
-          "A1: 32 cm [1]"
+          "(M1): substitutes t = 3: 200 × 0.4^(3/8) [1]",
+          "A1: 142 mg (141.84...) [1]"
          ],
-         "model": "u_3 = u_1 r^2 = 50 × 0.8^2 = 50 × 0.64 = 32 cm.",
-         "answer": "32",
-         "unit": "cm"
+         "model": "A = 200 × 0.4^(3/8) = 200 × 0.70920... = 141.84... ≈ 142 mg.",
+         "answer": "142",
+         "unit": "mg"
         },
         {
          "id": "7b",
-         "tile": "geometric",
+         "tile": "exp-equations",
          "type": "calc",
-         "prompt": "Find the total distance pendulum A travels in its first three swings.",
-         "marks": 2,
+         "prompt": "Find the time it takes for the amount of the dose in the body to fall to 10 mg.",
+         "marks": 3,
          "markscheme": [
-          "(M1): adds three correct terms or uses S_3 = 50(1 - 0.8^3)/(1 - 0.8) [1]",
-          "A1: 122 cm [1]",
-          "Note: FT from their (a)."
+          "(M1): sets 200 × 0.4^(t/8) = 10 [1]",
+          "(M1): takes logarithms, e.g. (t/8) ln 0.4 = ln 0.05, or uses a GDC graph or solver [1]",
+          "A1: 26.2 hours (26.155...) [1]"
          ],
-         "model": "The first three swings are 50, 40 and 32 cm, so the total is 50 + 40 + 32 = 122 cm. (S_3 = 50(1 - 0.512)/0.2 = 122.)",
-         "answer": "122",
-         "unit": "cm"
+         "model": "200 × 0.4^(t/8) = 10, so 0.4^(t/8) = 0.05. Taking ln of both sides: (t/8) ln 0.4 = ln 0.05, so t = 8 ln 0.05 / ln 0.4 = 8 × 3.2694... = 26.155... ≈ 26.2 hours.",
+         "answer": "26.2",
+         "unit": "hours"
         },
         {
          "id": "7c",
          "tile": "geometric",
          "type": "short",
-         "prompt": "Show that the total distance pendulum A travels in its first n swings is 250(1 - 0.8^n) cm.",
+         "prompt": "The patient now takes a 200 mg dose every 8 hours. By the model, 40% of the medicine in the body is still there 8 hours later, so just after the nth dose the amount in the body is D_n = 200 + 200(0.4) + 200(0.4)^2 + ... + 200(0.4)^(n - 1) mg.\nShow that D_3 = 312.",
          "marks": 2,
          "markscheme": [
-          "M1: substitutes u_1 = 50 and r = 0.8 into S_n = u_1(1 - r^n)/(1 - r): 50(1 - 0.8^n)/(1 - 0.8) [1]",
-          "A1: 1 - 0.8 = 0.2 and 50/0.2 = 250 seen [1]",
-          "AG: S_n = 250(1 - 0.8^n) (no mark)."
+          "M1: identifies the terms 200, 200 × 0.4 and 200 × 0.4^2 (or uses S_3 = 200(1 - 0.4^3)/(1 - 0.4)) [1]",
+          "A1: 200 + 80 + 32 = 312 (or 200 × 0.936 / 0.6 = 312) (AG) [1]"
          ],
-         "model": "S_n = u_1(1 - r^n)/(1 - r) = 50(1 - 0.8^n)/(1 - 0.8) = 50(1 - 0.8^n)/0.2. Since 50/0.2 = 250, S_n = 250(1 - 0.8^n), as required."
+         "model": "Just after the 3rd dose the body holds the new 200 mg, 40% of the 2nd dose and 40% of 40% of the 1st dose: D_3 = 200 + 200(0.4) + 200(0.4)^2 = 200 + 80 + 32 = 312 mg.",
+         "answer": "",
+         "unit": ""
         },
         {
          "id": "7d",
          "tile": "geometric",
          "type": "short",
-         "prompt": "Hence explain why pendulum A never travels a total distance of 250 cm.",
+         "prompt": "Show that D_n = (1000/3)(1 - 0.4^n).",
          "marks": 2,
          "markscheme": [
-          "R1: 0.8^n > 0 for every n, so 1 - 0.8^n < 1 [1]",
-          "R1: therefore S_n = 250(1 - 0.8^n) < 250 for all n; 250 cm is only the limit (the sum to infinity), never reached [1]"
+          "M1: uses S_n = u_1(1 - r^n)/(1 - r) with u_1 = 200 and r = 0.4: 200(1 - 0.4^n)/(1 - 0.4) [1]",
+          "A1: 200/0.6 = 1000/3 seen, giving D_n = (1000/3)(1 - 0.4^n) (AG) [1]"
          ],
-         "model": "For every positive integer n, 0.8^n is positive, so 1 - 0.8^n is less than 1. Hence S_n = 250(1 - 0.8^n) is always less than 250. The total gets closer and closer to 250 cm (the sum to infinity 50/(1 - 0.8) = 250) but never reaches it."
+         "model": "D_n is a geometric series with u_1 = 200, r = 0.4 and n terms. D_n = 200(1 - 0.4^n)/(1 - 0.4) = (200/0.6)(1 - 0.4^n) = (1000/3)(1 - 0.4^n).",
+         "answer": "",
+         "unit": ""
         },
         {
          "id": "7e",
-         "tile": "arithmetic",
+         "tile": "infinite-geometric",
          "type": "calc",
-         "prompt": "The first swing of pendulum B is 45 cm. Each swing is 3 cm shorter than the swing before. Pendulum B stops when the next swing would have length 0 cm.\nFind the number of swings pendulum B makes.",
+         "prompt": "Find the long-term amount of medicine in the body just after a dose, as n becomes very large.",
          "marks": 2,
          "markscheme": [
-          "(M1): uses u_n = 45 + (n - 1)(-3) with u_n = 0 or u_n > 0, or lists terms [1]",
-          "A1: 15 swings [1]",
-          "Note: award A0 for 16 (the 16th 'swing' would have length 0 cm)."
+          "(M1): uses S_infinity = 200/(1 - 0.4), or states that 0.4^n → 0 because |r| < 1 [1]",
+          "A1: 333 mg (1000/3, 333.33...) [1]"
          ],
-         "model": "u_n = 45 - 3(n - 1) = 48 - 3n. u_n = 0 when n = 16, so the 16th swing would have length 0 cm and does not happen. The last swing is u_15 = 3 cm, so pendulum B makes 15 swings.",
-         "answer": "15",
-         "unit": "swings"
+         "model": "Because |0.4| < 1, 0.4^n → 0 as n increases, so D_n approaches S_infinity = 200/(1 - 0.4) = 1000/3 = 333.33... ≈ 333 mg.",
+         "answer": "333",
+         "unit": "mg"
         },
         {
          "id": "7f",
-         "tile": "arithmetic",
+         "tile": "geometric",
          "type": "calc",
-         "prompt": "Find the total distance travelled by pendulum B.",
-         "marks": 2,
+         "prompt": "The amount in the body just after a dose should not be more than 330 mg. Find the number of the first dose after which the amount in the body is more than 330 mg.",
+         "marks": 3,
          "markscheme": [
-          "(M1): uses S_15 = (15/2)(45 + 3) or (15/2)(2 × 45 + 14 × (-3)) [1]",
-          "A1: 360 cm [1]",
-          "Note: FT from their (e)."
+          "(M1): sets up (1000/3)(1 - 0.4^n) > 330 (accept =; or a GDC table of D_n) [1]",
+          "(A1): n = 5.025..., or D_5 = 329.92 and D_6 = 331.97 seen [1]",
+          "A1: the 6th dose [1]"
          ],
-         "model": "S_15 = (15/2)(u_1 + u_15) = (15/2)(45 + 3) = 7.5 × 48 = 360 cm.",
-         "answer": "360",
-         "unit": "cm"
+         "model": "(1000/3)(1 - 0.4^n) > 330 gives 1 - 0.4^n > 0.99, so 0.4^n < 0.01 and n > ln 0.01 / ln 0.4 = 5.025.... Check: D_5 = 329.92 mg (not more than 330) and D_6 = 331.97 mg (more than 330). The amount first exceeds 330 mg just after the 6th dose.",
+         "answer": "6",
+         "unit": ""
         },
         {
          "id": "7g",
-         "tile": "arithmetic",
-         "type": "short",
-         "prompt": "Determine which pendulum travels further in total. Justify your answer.",
-         "marks": 1,
-         "markscheme": [
-          "R1: pendulum B, because it travels 360 cm while pendulum A always travels less than 250 cm [1]",
-          "Note: FT from their (f); a correct conclusion with no comparison earns R0."
-         ],
-         "model": "Pendulum B travels further: its total is 360 cm, while pendulum A's total is always less than 250 cm."
-        }
-       ]
-      },
-      {
-       "title": "Question 8: A quadratic function",
-       "text": "Let f(x) = 2x^2 - 12x + 10, for x ∈ ℝ.",
-       "questions": [
-        {
-         "id": "8a",
-         "tile": "quadratics",
-         "type": "short",
-         "prompt": "Write f(x) in the form a(x - h)^2 + k, where a, h, k ∈ ℤ.",
-         "marks": 3,
-         "markscheme": [
-          "M1: factorises 2 from the x terms, 2(x^2 - 6x) + 10, or expands a(x - h)^2 + k and equates coefficients [1]",
-          "A1: 2(x - 3)^2 (a = 2, h = 3) [1]",
-          "A1: 2(x - 3)^2 - 8 (k = -8) [1]"
-         ],
-         "model": "f(x) = 2(x^2 - 6x) + 10 = 2[(x - 3)^2 - 9] + 10 = 2(x - 3)^2 - 18 + 10 = 2(x - 3)^2 - 8. So a = 2, h = 3, k = -8."
-        },
-        {
-         "id": "8b",
-         "tile": "quadratics",
-         "type": "short",
-         "prompt": "Write down the coordinates of the vertex of the graph of f.",
-         "marks": 1,
-         "markscheme": [
-          "A1: (3, -8) [1]",
-          "Note: FT from their (a)."
-         ],
-         "model": "From a(x - h)^2 + k the vertex is (h, k) = (3, -8)."
-        },
-        {
-         "id": "8c",
-         "tile": "quadratics",
-         "type": "short",
-         "prompt": "Find the x-intercepts of the graph of f.",
-         "marks": 2,
-         "markscheme": [
-          "M1: valid method, e.g. 2(x - 1)(x - 5) = 0, or 2(x - 3)^2 = 8 [1]",
-          "A1: x = 1 and x = 5 [1]"
-         ],
-         "model": "2x^2 - 12x + 10 = 2(x^2 - 6x + 5) = 2(x - 1)(x - 5) = 0, so x = 1 or x = 5. The graph meets the x-axis at (1, 0) and (5, 0)."
-        },
-        {
-         "id": "8d",
-         "tile": "inverse",
-         "type": "short",
-         "prompt": "Explain why f does not have an inverse function.",
-         "marks": 1,
-         "markscheme": [
-          "R1: f is not one-to-one, e.g. f(1) = f(5) = 0, so a horizontal line meets the graph twice [1]"
-         ],
-         "model": "f is not one-to-one: for example f(1) = f(5) = 0, so two different inputs give the same output and a horizontal line meets the graph twice. Only one-to-one functions have inverses."
-        },
-        {
-         "id": "8e",
-         "tile": "inverse",
-         "type": "short",
-         "prompt": "Now let g(x) = f(x), but only for x ≥ 3. Find g⁻¹(x), stating its domain.",
-         "marks": 4,
-         "markscheme": [
-          "M1: interchanges x and y using the vertex form, x = 2(y - 3)^2 - 8 (or rearranges y = 2(x - 3)^2 - 8 for x) [1]",
-          "A1: (y - 3)^2 = (x + 8)/2 [1]",
-          "A1: g⁻¹(x) = 3 + sqrt((x + 8)/2), taking the positive root only [1]",
-          "A1: domain x ≥ -8 [1]",
-          "Note: award A0 for the third mark if ± appears in the final answer."
-         ],
-         "model": "Swap x and y in y = 2(x - 3)^2 - 8: x = 2(y - 3)^2 - 8, so (y - 3)^2 = (x + 8)/2 and y - 3 = ± sqrt((x + 8)/2). The range of g⁻¹ is the domain of g, y ≥ 3, so take the positive root: g⁻¹(x) = 3 + sqrt((x + 8)/2). The domain of g⁻¹ is the range of g: x ≥ -8."
-        },
-        {
-         "id": "8f",
-         "tile": "composite",
-         "type": "short",
-         "prompt": "Let h(x) = x + 3. Find (f ∘ h)(x) in the form ax^2 + b, and describe the transformation that maps the graph of f onto the graph of f ∘ h.",
-         "marks": 3,
-         "markscheme": [
-          "M1: substitutes h(x) into f: 2(x + 3)^2 - 12(x + 3) + 10, or 2((x + 3) - 3)^2 - 8 [1]",
-          "A1: (f ∘ h)(x) = 2x^2 - 8 [1]",
-          "A1: translation by the vector (-3, 0), i.e. 3 units to the left [1]",
-          "Note: accept 'horizontal translation of 3 units in the negative x-direction'; do not accept 'shift'."
-         ],
-         "model": "(f ∘ h)(x) = f(x + 3) = 2((x + 3) - 3)^2 - 8 = 2x^2 - 8. Since f(x + 3) replaces x by x + 3, the graph of f is translated by the vector (-3, 0): its vertex moves from (3, -8) to (0, -8)."
-        }
-       ]
-      },
-      {
-       "title": "Question 9: Fish in two lakes",
-       "text": "The number of fish in a lake t years after 1 January 2020 is modelled by P(t) = 400 × 2^(t/3), t ≥ 0.",
-       "questions": [
-        {
-         "id": "9a",
-         "tile": "exp-log-graphs",
+         "tile": "infinite-geometric",
          "type": "calc",
-         "prompt": "Write down the number of fish in the lake on 1 January 2020.",
-         "marks": 1,
-         "markscheme": [
-          "A1: 400 [1]"
-         ],
-         "model": "At t = 0, P(0) = 400 × 2^0 = 400 fish.",
-         "answer": "400",
-         "unit": "fish"
-        },
-        {
-         "id": "9b",
-         "tile": "exp-log-graphs",
-         "type": "calc",
-         "prompt": "Find the number of fish after 6 years.",
+         "prompt": "The doctor changes the regular dose to d mg every 8 hours, so that the long-term amount just after a dose is 250 mg. Find d.",
          "marks": 2,
          "markscheme": [
-          "(M1): substitutes t = 6: 400 × 2^(6/3) [1]",
-          "A1: 1600 [1]"
+          "(M1): sets d/(1 - 0.4) = 250 [1]",
+          "A1: d = 150 mg [1]"
          ],
-         "model": "P(6) = 400 × 2^(6/3) = 400 × 2^2 = 1600 fish.",
-         "answer": "1600",
-         "unit": "fish"
-        },
-        {
-         "id": "9c",
-         "tile": "exp-equations",
-         "type": "calc",
-         "prompt": "Find the value of t when P(t) = 12 800.",
-         "marks": 2,
-         "markscheme": [
-          "M1: 2^(t/3) = 12800/400 = 32 [1]",
-          "A1: t = 15 (since 32 = 2^5) [1]"
-         ],
-         "model": "400 × 2^(t/3) = 12 800, so 2^(t/3) = 32 = 2^5. Hence t/3 = 5 and t = 15.",
-         "answer": "15",
-         "unit": "years"
-        },
-        {
-         "id": "9d",
-         "tile": "exp-log-graphs",
-         "type": "short",
-         "prompt": "Show that P(t) can be written as 400e^(kt), where k = (ln 2)/3.",
-         "marks": 2,
-         "markscheme": [
-          "M1: writes 2 = e^(ln 2), or uses a^x = e^(x ln a) [1]",
-          "A1: 2^(t/3) = e^((t/3) ln 2) = e^(((ln 2)/3) t) [1]",
-          "AG: P(t) = 400e^(kt) with k = (ln 2)/3 (no mark)."
-         ],
-         "model": "Since 2 = e^(ln 2), 2^(t/3) = (e^(ln 2))^(t/3) = e^((ln 2) t/3). So P(t) = 400e^(kt) with k = (ln 2)/3."
-        },
-        {
-         "id": "9e",
-         "tile": "exp-equations",
-         "type": "calc",
-         "prompt": "In a second lake the number of fish is modelled by Q(t) = 25 × 4^(t/3), t ≥ 0.\nFind the value of t for which the two lakes contain the same number of fish.",
-         "marks": 4,
-         "markscheme": [
-          "M1: sets P(t) = Q(t): 400 × 2^(t/3) = 25 × 4^(t/3) [1]",
-          "M1: writes 4^(t/3) as 2^(2t/3) or (2^(t/3))^2 [1]",
-          "A1: 2^(t/3) = 16 (or 2^(t/3) = 2^4) [1]",
-          "A1: t = 12 [1]",
-          "Note: accept a solution by logarithms, e.g. ln 16 = (t/3) ln 2."
-         ],
-         "model": "400 × 2^(t/3) = 25 × 4^(t/3) = 25 × 2^(2t/3). Divide both sides by 25 × 2^(t/3): 16 = 2^(2t/3 - t/3) = 2^(t/3). Since 16 = 2^4, t/3 = 4 and t = 12.",
-         "answer": "12",
-         "unit": "years"
-        },
-        {
-         "id": "9f",
-         "tile": "logarithms",
-         "type": "short",
-         "prompt": "Find an expression for t in terms of P.",
-         "marks": 2,
-         "markscheme": [
-          "M1: rewrites as 2^(t/3) = P/400 and takes logarithms (base 2 or ln) [1]",
-          "A1: t = 3 log_2(P/400) (accept 3 ln(P/400)/ln 2) [1]"
-         ],
-         "model": "P = 400 × 2^(t/3), so 2^(t/3) = P/400. Taking log base 2: t/3 = log_2(P/400), so t = 3 log_2(P/400)."
+         "model": "With first term d and r = 0.4, the long-term amount is S_infinity = d/(1 - 0.4) = d/0.6. Setting d/0.6 = 250 gives d = 150 mg.",
+         "answer": "150",
+         "unit": "mg"
         }
        ]
       }
@@ -585,591 +437,455 @@
   },
   {
    "id": "maths-aa-sl-mock-b",
-   "title": "Practice paper B (calculator)",
+   "title": "Practice paper B (paper 2, calculator)",
    "minutes": 90,
-   "total": 80,
-   "instructions": "Calculator paper: a graphic display calculator (GDC) is allowed. When you use it, write down what you entered (equation, graph sketch or solver values) as well as the answer. Answer all questions. Section A (questions 1 to 6, 40 marks) is short response: write your answers in the boxes. Section B (questions 7 to 9, 40 marks) is extended response. Suggested timing: 45 minutes for each section. Unless otherwise stated, give answers exactly or correct to three significant figures. Show all your working: a correct answer on its own may not earn full marks. You may use the Maths AA SL formula booklet. Topics: Number and algebra, Functions (provisional semester test topics).",
+   "total": 61,
+   "instructions": "Paper 2 style: a graphic display calculator (GDC) is allowed, and you are expected to use it. Answer all questions. Section A (questions 1 to 5, 30 marks) is short response. Section B (questions 6 and 7, 31 marks) is extended response. Suggested timing: about 40 minutes for Section A and 45 minutes for Section B, leaving 5 minutes to check. Unless otherwise stated, give answers exactly or correct to three significant figures. Do not write a final answer in calculator notation: write 2.5 × 10^6, not 2.5E6. Show your working. When you use your GDC, write down the equation you solved, the table values you compared or the finance solver entries you used. You may use the Maths AA SL formula booklet. Content: Topic 1 Number and algebra only (scientific notation, exponents and logarithms, sequences and series, financial applications).",
    "sections": [
     {
-     "title": "Section A: short response (40 marks)",
+     "title": "Section A: short response (30 marks)",
      "cases": [
       {
-       "title": "Question 1: Light from the Sun",
-       "text": "The mean distance from the Sun to the Earth is 1.496 × 10^8 km. Light travels at 3.00 × 10^5 km per second.",
+       "title": "Question 1 (5 marks): Red blood cells",
+       "text": "An adult has about 5.0 litres of blood. One microlitre (1 × 10^-6 litres) of blood contains about 5.2 × 10^6 red blood cells.",
        "questions": [
         {
          "id": "1a",
          "tile": "number-toolkit",
          "type": "calc",
-         "prompt": "Find the time, in seconds, that light takes to travel from the Sun to the Earth. Give your answer in the form a × 10^k, where 1 ≤ a < 10 and k ∈ ℤ, correct to 3 significant figures.",
-         "marks": 3,
+         "prompt": "Find the number of red blood cells in 5.0 litres of blood. Give your answer in the form a × 10^k, where 1 ≤ a < 10 and k ∈ ℤ.",
+         "marks": 2,
          "markscheme": [
-          "(M1): divides distance by speed: 1.496 × 10^8 / (3.00 × 10^5) [1]",
-          "(A1): 498.666... [1]",
-          "A1: 4.99 × 10^2 (seconds) [1]",
-          "Note: do not award the final A1 for calculator notation such as 4.99E2, or for 499 not in the form a × 10^k."
+          "(M1): finds the number of microlitres, 5.0 ÷ (1 × 10^-6) = 5.0 × 10^6, and multiplies by 5.2 × 10^6 [1]",
+          "A1: 2.6 × 10^13 (accept 2.60 × 10^13; award A0 for 26 × 10^12 or for calculator notation) [1]"
          ],
-         "model": "time = distance / speed = 1.496 × 10^8 / (3.00 × 10^5) = 498.666... seconds = 4.99 × 10^2 s (3 s.f.).",
-         "answer": "499",
-         "unit": "s"
+         "model": "5.0 litres = 5.0 ÷ 10^-6 = 5.0 × 10^6 microlitres. Number of cells = (5.2 × 10^6) × (5.0 × 10^6) = 26 × 10^12 = 2.6 × 10^13.",
+         "answer": "2.6 × 10^13",
+         "unit": "cells"
         },
         {
          "id": "1b",
          "tile": "number-toolkit",
          "type": "calc",
-         "prompt": "Convert your answer to part (a) to minutes, correct to 3 significant figures.",
-         "marks": 2,
+         "prompt": "Each red blood cell has a diameter of 7.8 × 10^-6 m. The cells are placed in a straight line, each touching the next. Find the length of the line in kilometres. Give your answer in the form a × 10^k, where 1 ≤ a < 10 and k ∈ ℤ, with a correct to three significant figures.",
+         "marks": 3,
          "markscheme": [
-          "(M1): divides their time by 60 [1]",
-          "A1: 8.31 minutes [1]",
-          "Note: FT from their (a). Accept use of 498.666... or 499."
+          "(M1): multiplies their (a) by 7.8 × 10^-6 [1]",
+          "(A1): 2.028 × 10^8 m (or 202 800 000 m) seen [1]",
+          "A1: 2.03 × 10^5 km (FT from their (a)) [1]"
          ],
-         "model": "498.666... / 60 = 8.3111... ≈ 8.31 minutes.",
-         "answer": "8.31",
-         "unit": "min"
-        },
-        {
-         "id": "1c",
-         "tile": "number-toolkit",
-         "type": "calc",
-         "prompt": "One light-year is 9.46 × 10^12 km. Find how many Sun–Earth distances fit into one light-year. Give your answer in the form a × 10^k, correct to 3 significant figures.",
-         "marks": 1,
-         "markscheme": [
-          "A1: 6.32 × 10^4 [1]"
-         ],
-         "model": "9.46 × 10^12 / (1.496 × 10^8) = 63 235.29... ≈ 6.32 × 10^4.",
-         "answer": "63200",
-         "unit": ""
+         "model": "Length = (2.6 × 10^13) × (7.8 × 10^-6) = 20.28 × 10^7 = 2.028 × 10^8 m. Dividing by 10^3 converts metres to kilometres: 2.028 × 10^5 km = 2.03 × 10^5 km (3 s.f.).",
+         "answer": "2.03 × 10^5",
+         "unit": "km"
         }
        ]
       },
       {
-       "title": "Question 2: Savings",
-       "text": "Lukas invests €6000 in a savings account that pays a nominal annual interest rate of 3.6%, compounded monthly.",
+       "title": "Question 2 (6 marks): Laws of logarithms",
+       "text": "Let a = log_3 x and b = log_3 y, where x, y > 0.",
        "questions": [
         {
          "id": "2a",
-         "tile": "finance",
-         "type": "calc",
-         "prompt": "Find the value of Lukas's investment after 5 years. Give your answer correct to the nearest cent.",
-         "marks": 3,
+         "tile": "logarithms",
+         "type": "short",
+         "prompt": "Write log_3(9x^2 / y) in terms of a and b.",
+         "marks": 2,
          "markscheme": [
-          "(M1): uses the compound interest formula with k = 12 (or a TVM solver with N = 60, I% = 3.6, PV = -6000, P/Y = C/Y = 12) [1]",
-          "(A1): 6000(1 + 3.6/1200)^60 [1]",
-          "A1: €7181.37 [1]",
-          "Note: award the final A0 for an answer not given to the nearest cent, e.g. 7181.4."
+          "M1: uses the laws of logarithms correctly at least once, e.g. log_3 9 + log_3 x^2 - log_3 y [1]",
+          "A1: 2 + 2a - b [1]"
          ],
-         "model": "FV = 6000 × (1 + 3.6/(100 × 12))^(12 × 5) = 6000 × 1.003^60 = €7181.37.",
-         "answer": "7181.37",
-         "unit": "€"
+         "model": "log_3(9x^2 / y) = log_3 9 + log_3 x^2 - log_3 y = 2 + 2 log_3 x - log_3 y = 2 + 2a - b.",
+         "answer": "",
+         "unit": ""
         },
         {
          "id": "2b",
-         "tile": "finance",
-         "type": "calc",
-         "prompt": "Find the number of complete years until the value of the investment first exceeds €9000.",
-         "marks": 3,
+         "tile": "change-of-base",
+         "type": "short",
+         "prompt": "Write log_9(xy) in terms of a and b.",
+         "marks": 2,
          "markscheme": [
-          "(M1): sets up 6000(1.003)^(12n) > 9000 (or = 9000), or uses a TVM solver with FV = 9000 [1]",
-          "(A1): n = 11.28... years (or 135.4 months) [1]",
-          "A1: 12 complete years [1]",
-          "Note: award A0 for 11."
+          "M1: changes the base to 3: log_3(xy) / log_3 9 [1]",
+          "A1: (a + b)/2 [1]"
          ],
-         "model": "6000 × 1.003^(12n) = 9000 gives 1.003^(12n) = 1.5, so 12n = ln 1.5 / ln 1.003 = 135.4 and n = 11.28. After 11 years the value is €8909.93 (less than €9000); after 12 years it is €9236.04. So it first exceeds €9000 after 12 complete years.",
-         "answer": "12",
-         "unit": "years"
+         "model": "log_9(xy) = log_3(xy) / log_3 9 = (log_3 x + log_3 y)/2 = (a + b)/2.",
+         "answer": "",
+         "unit": ""
         },
         {
          "id": "2c",
-         "tile": "finance",
+         "tile": "log-equations",
          "type": "calc",
-         "prompt": "Emma also invests €6000, in an account paying r% interest compounded annually. After 5 years she has the same amount as Lukas. Find r, correct to 3 significant figures.",
+         "prompt": "Given that log_3(9x^2 / y) = 8 and y = 9, find the value of x.",
          "marks": 2,
          "markscheme": [
-          "(M1): 6000(1 + r/100)^5 = their answer to (a), or (1 + r/100) = 1.003^12 [1]",
-          "A1: r = 3.66 [1]",
-          "Note: FT from their (a)."
+          "(M1): substitutes b = 2 into their (a): 2 + 2a - 2 = 8 (or 9x^2/9 = 3^8) [1]",
+          "A1: x = 81 (FT from their (a)) [1]"
          ],
-         "model": "6000(1 + r/100)^5 = 7181.37, so 1 + r/100 = (7181.37/6000)^(1/5) = 1.003^12 = 1.0366. So r = 3.66 (3.660...).",
-         "answer": "3.66",
-         "unit": "%"
+         "model": "y = 9 gives b = log_3 9 = 2. Then 2 + 2a - 2 = 8, so a = 4 and x = 3^4 = 81. Check: 9 × 81^2 / 9 = 6561 = 3^8.",
+         "answer": "81",
+         "unit": ""
         }
        ]
       },
       {
-       "title": "Question 3: A perpendicular bisector",
-       "text": "Points A and B have coordinates (-2, 3) and (4, 12).",
+       "title": "Question 3 (7 marks): A growing video channel",
+       "text": "A new video channel gains 1500 subscribers in week 1. In each week after that, it gains 12% more new subscribers than in the week before.",
        "questions": [
         {
          "id": "3a",
-         "tile": "lines",
+         "tile": "geometric",
          "type": "calc",
-         "prompt": "Find the gradient of the line AB.",
+         "prompt": "Find the number of new subscribers the channel gains in week 10. Give your answer correct to the nearest whole number.",
          "marks": 2,
          "markscheme": [
-          "(M1): (12 - 3)/(4 - (-2)) [1]",
-          "A1: 1.5 (accept 3/2) [1]"
+          "(M1): u_10 = 1500 × 1.12^9 [1]",
+          "A1: 4160 (4159.6...) [1]"
          ],
-         "model": "Gradient = (12 - 3)/(4 - (-2)) = 9/6 = 1.5.",
-         "answer": "1.5",
-         "unit": ""
+         "model": "The weekly gains are geometric with u_1 = 1500 and r = 1.12. u_10 = 1500 × 1.12^(10 - 1) = 1500 × 1.12^9 = 4159.6... ≈ 4160 new subscribers.",
+         "answer": "4160",
+         "unit": "subscribers"
         },
         {
          "id": "3b",
-         "tile": "lines",
-         "type": "short",
-         "prompt": "Find the coordinates of M, the midpoint of AB.",
-         "marks": 1,
+         "tile": "sigma",
+         "type": "calc",
+         "prompt": "Find the value of the sum from k=1 to 15 of 1500(1.12)^(k - 1), giving your answer correct to the nearest whole number, and state what it represents in this context.",
+         "marks": 2,
          "markscheme": [
-          "A1: (1, 7.5) [1]"
+          "(M1): recognises a geometric series with u_1 = 1500, r = 1.12 and 15 terms: 1500(1.12^15 - 1)/(1.12 - 1) [1]",
+          "A1: 55 920, the total number of subscribers gained in the first 15 weeks [1]"
          ],
-         "model": "M = ((-2 + 4)/2, (3 + 12)/2) = (1, 7.5)."
+         "model": "The sum is S_15 for the geometric sequence with u_1 = 1500 and r = 1.12: S_15 = 1500(1.12^15 - 1)/(1.12 - 1) = 55 919.57... ≈ 55 920. It is the total number of subscribers the channel gains in the first 15 weeks.",
+         "answer": "55920",
+         "unit": "subscribers"
         },
         {
          "id": "3c",
-         "tile": "lines",
-         "type": "short",
-         "prompt": "Find the equation of the perpendicular bisector of AB. Give your answer in the form ax + by + d = 0, where a, b, d ∈ ℤ.",
+         "tile": "geometric",
+         "type": "calc",
+         "prompt": "The owner wants the channel to have more than 100 000 subscribers in total. Find the number of weeks needed.",
          "marks": 3,
          "markscheme": [
-          "(A1): perpendicular gradient -2/3 [1]",
-          "M1: substitutes their M and their perpendicular gradient into y - y_1 = m(x - x_1): y - 7.5 = -(2/3)(x - 1) [1]",
-          "A1: 4x + 6y - 49 = 0 (or any integer multiple) [1]",
-          "Note: FT from their (a) and (b)."
+          "(M1): sets up 1500(1.12^n - 1)/(1.12 - 1) > 100 000 (accept =) [1]",
+          "(A1): n = 19.38..., or S_19 = 95 160 and S_20 = 108 079 seen [1]",
+          "A1: 20 weeks [1]"
          ],
-         "model": "The perpendicular bisector passes through M(1, 7.5) with gradient -1/1.5 = -2/3. y - 7.5 = -(2/3)(x - 1). Multiplying by 6: 6y - 45 = -4x + 4, so 4x + 6y - 49 = 0."
-        },
-        {
-         "id": "3d",
-         "tile": "lines",
-         "type": "calc",
-         "prompt": "The perpendicular bisector meets the x-axis at C. Find the x-coordinate of C.",
-         "marks": 1,
-         "markscheme": [
-          "A1: 12.25 (accept 49/4) [1]",
-          "Note: FT from their (c)."
-         ],
-         "model": "At C, y = 0: 4x - 49 = 0, so x = 49/4 = 12.25.",
-         "answer": "12.25",
-         "unit": ""
+         "model": "1500(1.12^n - 1)/0.12 > 100 000 gives 1.12^n - 1 > 8, so 1.12^n > 9 and n > ln 9 / ln 1.12 = 19.38.... S_19 = 95 160 (not enough) and S_20 = 108 079, so 20 weeks are needed.",
+         "answer": "20",
+         "unit": "weeks"
         }
        ]
       },
       {
-       "title": "Question 4: A cubic function",
-       "text": "Let f(x) = x^3 - 3x^2 - 9x + 2, for -2 ≤ x ≤ 5.",
+       "title": "Question 4 (6 marks): Energy use of animals",
+       "text": "Kleiber's law models the resting energy use of an animal as B = 70m^(3/4), where B is measured in kcal per day and m is the animal's mass in kg.",
        "questions": [
         {
          "id": "4a",
-         "tile": "graph-solving",
-         "type": "short",
-         "prompt": "Use technology to find the coordinates of the local minimum point of the graph of f.",
+         "tile": "exponent-laws",
+         "type": "calc",
+         "prompt": "Find B for a person of mass 64 kg.",
          "marks": 2,
          "markscheme": [
-          "A1: x = 3 [1]",
-          "A1: y = -25 [1]"
+          "(M1): substitutes m = 64: 70 × 64^(3/4) [1]",
+          "A1: 1580 kcal per day (1583.9...; accept 1120 sqrt(2)) [1]"
          ],
-         "model": "Graphing y = f(x) on -2 ≤ x ≤ 5, the GDC minimum tool gives the local minimum point (3, -25)."
+         "model": "64^(3/4) = (2^6)^(3/4) = 2^4.5 = 22.627..., so B = 70 × 22.627... = 1583.9... ≈ 1580 kcal per day.",
+         "answer": "1580",
+         "unit": "kcal per day"
         },
         {
          "id": "4b",
-         "tile": "functions",
+         "tile": "exponent-laws",
          "type": "short",
-         "prompt": "Find the range of f.",
+         "prompt": "Show that if the mass of an animal is multiplied by 16, its value of B is multiplied by 8.",
          "marks": 2,
          "markscheme": [
-          "(M1): considers the local maximum (-1, 7) and/or the endpoint values f(-2) = 0 and f(5) = 7 [1]",
-          "A1: -25 ≤ f(x) ≤ 7 [1]",
-          "Note: award A0 for strict inequalities, or for a range in terms of x."
+          "M1: substitutes 16m: 70(16m)^(3/4) = 70 × 16^(3/4) × m^(3/4) [1]",
+          "A1: 16^(3/4) = (fourth root of 16)^3 = 2^3 = 8 seen, so the new value is 8 × 70m^(3/4) = 8B (AG) [1]"
          ],
-         "model": "The local maximum is (-1, 7), f(-2) = 0 and f(5) = 7. The lowest value is the local minimum -25 and the highest value is 7, so the range is -25 ≤ f(x) ≤ 7."
+         "model": "New B = 70(16m)^(3/4) = 70 × 16^(3/4) × m^(3/4), because (xy)^n = x^n y^n. Since 16^(3/4) = (16^(1/4))^3 = 2^3 = 8, the new B = 8 × 70m^(3/4) = 8B.",
+         "answer": "",
+         "unit": ""
         },
         {
          "id": "4c",
-         "tile": "graph-solving",
+         "tile": "exponent-laws",
          "type": "calc",
-         "prompt": "Find the largest solution of f(x) = 0, correct to 3 significant figures.",
+         "prompt": "An animal uses 5000 kcal per day at rest. Find its mass.",
          "marks": 2,
          "markscheme": [
-          "(M1): uses the GDC zero (or a sketch showing the x-intercepts) [1]",
-          "A1: x = 4.79 [1]"
+          "(M1): 70m^(3/4) = 5000, so m = (5000/70)^(4/3) (or a GDC intersection) [1]",
+          "A1: 296 kg (296.36...) [1]"
          ],
-         "model": "The graph meets the x-axis at x = -2, 0.209 and 4.791... The largest solution is x = 4.79.",
-         "answer": "4.79",
-         "unit": ""
-        },
-        {
-         "id": "4d",
-         "tile": "graph-solving",
-         "type": "calc",
-         "prompt": "Write down the number of solutions of f(x) = 5 for -2 ≤ x ≤ 5.",
-         "marks": 1,
-         "markscheme": [
-          "A1: 3 [1]"
-         ],
-         "model": "The line y = 5 meets the graph three times: once between x = -2 and x = -1 (where f rises from 0 to 7), once between -1 and 3 (f falls from 7 to -25), and once between 3 and 5 (f rises from -25 to 7).",
-         "answer": "3",
-         "unit": ""
+         "model": "m^(3/4) = 5000/70 = 71.428..., so m = 71.428...^(4/3) = 296.36... ≈ 296 kg. Raising to the power 4/3 undoes the power 3/4.",
+         "answer": "296",
+         "unit": "kg"
         }
        ]
       },
       {
-       "title": "Question 5: Consecutive cubes",
-       "text": "In this question, n is an integer.",
+       "title": "Question 5 (6 marks): Choosing a bank",
+       "text": "Liam has €8000 to invest for 5 years. Bank X offers a nominal annual interest rate of 3.9%, compounded quarterly. Bank Y offers a nominal annual interest rate of 3.85%, compounded monthly.",
        "questions": [
         {
          "id": "5a",
-         "tile": "proof",
-         "type": "short",
-         "prompt": "Show that (n + 1)^3 - n^3 ≡ 3n^2 + 3n + 1.",
+         "tile": "finance",
+         "type": "calc",
+         "prompt": "Find the value of Liam's investment after 5 years with Bank X. Give your answer correct to the nearest cent.",
          "marks": 2,
          "markscheme": [
-          "M1: expands (n + 1)^3 = n^3 + 3n^2 + 3n + 1 (e.g. by the binomial theorem or Pascal's triangle) [1]",
-          "A1: subtracts n^3, working from LHS to RHS, to obtain 3n^2 + 3n + 1 [1]",
-          "AG: LHS = RHS (no mark)."
+          "(M1): 8000 × (1 + 3.9/400)^20 (or finance solver: N = 20, I% = 3.9, PV = -8000, P/Y = C/Y = 4) [1]",
+          "A1: €9713.31 [1]"
          ],
-         "model": "LHS = (n + 1)^3 - n^3 = (n^3 + 3n^2 + 3n + 1) - n^3 = 3n^2 + 3n + 1 = RHS."
+         "model": "k = 4, so the quarterly rate is 3.9/4 = 0.975% and there are 4 × 5 = 20 quarters. FV = 8000 × (1 + 3.9/400)^20 = 8000 × 1.00975^20 = €9713.31.",
+         "answer": "9713.31",
+         "unit": "€"
         },
         {
          "id": "5b",
-         "tile": "proof",
-         "type": "short",
-         "prompt": "Hence prove that the difference between the cubes of two consecutive integers is always odd.",
-         "marks": 3,
-         "markscheme": [
-          "M1: writes 3n^2 + 3n + 1 as 3n(n + 1) + 1 [1]",
-          "R1: n(n + 1) is a product of two consecutive integers, one of which is even, so n(n + 1) is even [1]",
-          "R1: so 3n(n + 1) is even and 3n(n + 1) + 1 is odd, for every integer n [1]",
-          "Note: checking particular values of n earns no marks."
-         ],
-         "model": "From (a), (n + 1)^3 - n^3 = 3n^2 + 3n + 1 = 3n(n + 1) + 1. Of the two consecutive integers n and n + 1, one is even, so n(n + 1) is even and 3n(n + 1) is even. An even number plus 1 is odd, so the difference between consecutive cubes is always odd."
-        }
-       ]
-      },
-      {
-       "title": "Question 6: A medicine in the blood",
-       "text": "The amount of a medicine in a patient's blood, A milligrams, t hours after an injection is modelled by A(t) = 80e^(-0.25t), t ≥ 0.",
-       "questions": [
-        {
-         "id": "6a",
-         "tile": "exp-log-graphs",
+         "tile": "finance",
          "type": "calc",
-         "prompt": "Write down the amount of medicine injected.",
-         "marks": 1,
-         "markscheme": [
-          "A1: 80 mg [1]"
-         ],
-         "model": "At t = 0, A(0) = 80e^0 = 80 mg.",
-         "answer": "80",
-         "unit": "mg"
-        },
-        {
-         "id": "6b",
-         "tile": "exp-log-graphs",
-         "type": "calc",
-         "prompt": "Find the amount of medicine in the blood after 3 hours.",
+         "prompt": "Find the value of the investment after 5 years with Bank Y, correct to the nearest cent, and state which bank Liam should choose.",
          "marks": 2,
          "markscheme": [
-          "(M1): substitutes t = 3: 80e^(-0.25 × 3) [1]",
-          "A1: 37.8 mg (37.789...) [1]"
+          "(M1): 8000 × (1 + 3.85/1200)^60 (or finance solver: N = 60, I% = 3.85, PV = -8000, P/Y = C/Y = 12) [1]",
+          "A1: €9695.22, so Bank X, because it gives more (FT from their (a)) [1]"
          ],
-         "model": "A(3) = 80e^(-0.75) = 37.789... ≈ 37.8 mg.",
-         "answer": "37.8",
-         "unit": "mg"
+         "model": "k = 12 and kn = 60: FV = 8000 × (1 + 3.85/1200)^60 = €9695.22. Bank X gives €9713.31, which is more, so Liam should choose Bank X.",
+         "answer": "9695.22",
+         "unit": "€"
         },
         {
-         "id": "6c",
-         "tile": "exp-equations",
+         "id": "5c",
+         "tile": "finance",
          "type": "calc",
-         "prompt": "The patient needs another dose when the amount falls to 10 mg. Find the time when this happens.",
+         "prompt": "Inflation is expected to be 2.1% per year for the next 5 years. The real value of the Bank X investment is found by dividing its value by 1.021^5. Find this real value. Give your answer correct to the nearest euro.",
          "marks": 2,
          "markscheme": [
-          "(M1): 80e^(-0.25t) = 10, or a sketch / GDC intersection of y = A(t) and y = 10 [1]",
-          "A1: t = 8.32 hours (8.317...) [1]"
+          "(M1): divides their (a) by 1.021^5 [1]",
+          "A1: €8755 (8754.64...) [1]"
          ],
-         "model": "80e^(-0.25t) = 10, so e^(-0.25t) = 1/8, -0.25t = ln(1/8) and t = 4 ln 8 = 8.317... ≈ 8.32 hours.",
-         "answer": "8.32",
-         "unit": "hours"
-        },
-        {
-         "id": "6d",
-         "tile": "exp-log-graphs",
-         "type": "short",
-         "prompt": "Write down the equation of the horizontal asymptote of the graph of A, and interpret it in context.",
-         "marks": 2,
-         "markscheme": [
-          "A1: A = 0 (or y = 0) [1]",
-          "R1: in the long run the amount of medicine in the blood approaches 0 mg (it never quite reaches zero in this model) [1]"
-         ],
-         "model": "As t increases, e^(-0.25t) approaches 0, so the asymptote is A = 0. This means that over a long time the amount of medicine left in the blood gets closer and closer to 0 mg, although the model never gives exactly zero."
+         "model": "Real value = 9713.31 ÷ 1.021^5 = 9713.31 ÷ 1.10950... = 8754.64... ≈ €8755. This is what the final amount is worth in today's prices.",
+         "answer": "8755",
+         "unit": "€"
         }
        ]
       }
      ]
     },
     {
-     "title": "Section B: extended response (40 marks)",
+     "title": "Section B: extended response (31 marks)",
      "cases": [
       {
-       "title": "Question 7: Training plans",
-       "text": "Ana and Ben train for a cycling race. In week 1 each of them rides 20 km. Ana increases her distance by 3 km each week. Ben increases his distance by 8% each week.",
+       "title": "Question 6 (16 marks): Two job offers",
+       "text": "Nadia is offered two jobs.\nJob A: a salary of €38 000 in year 1, rising by €1800 each year after that.\nJob B: a salary of €36 000 in year 1, rising by 5% each year after that.",
+       "questions": [
+        {
+         "id": "6a",
+         "tile": "arithmetic",
+         "type": "calc",
+         "prompt": "Find Nadia's salary in year 5 of Job A.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): 38 000 + 4 × 1800 [1]",
+          "A1: €45 200 [1]"
+         ],
+         "model": "Job A is arithmetic with u_1 = 38 000 and d = 1800. u_5 = 38 000 + (5 - 1) × 1800 = €45 200.",
+         "answer": "45200",
+         "unit": "€"
+        },
+        {
+         "id": "6b",
+         "tile": "geometric",
+         "type": "calc",
+         "prompt": "Find Nadia's salary in year 5 of Job B. Give your answer correct to the nearest euro.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): 36 000 × 1.05^4 [1]",
+          "A1: €43 758 (43 758.22...) [1]"
+         ],
+         "model": "Job B is geometric with u_1 = 36 000 and r = 1.05. u_5 = 36 000 × 1.05^4 = 43 758.22... ≈ €43 758.",
+         "answer": "43758",
+         "unit": "€"
+        },
+        {
+         "id": "6c",
+         "tile": "arithmetic",
+         "type": "calc",
+         "prompt": "Find the total amount Nadia would earn in the first 10 years of Job A.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): S_10 = (10/2)(2 × 38 000 + 9 × 1800) [1]",
+          "A1: €461 000 [1]"
+         ],
+         "model": "S_10 = (10/2)(2 × 38 000 + 9 × 1800) = 5 × (76 000 + 16 200) = 5 × 92 200 = €461 000.",
+         "answer": "461000",
+         "unit": "€"
+        },
+        {
+         "id": "6d",
+         "tile": "geometric",
+         "type": "calc",
+         "prompt": "Find the total amount Nadia would earn in the first 10 years of Job B. Give your answer correct to the nearest euro.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): S_10 = 36 000(1.05^10 - 1)/(1.05 - 1) [1]",
+          "A1: €452 804 (452 804.13...) [1]"
+         ],
+         "model": "S_10 = 36 000(1.05^10 - 1)/0.05 = 720 000 × 0.62889... = 452 804.13... ≈ €452 804.",
+         "answer": "452804",
+         "unit": "€"
+        },
+        {
+         "id": "6e",
+         "tile": "geometric",
+         "type": "calc",
+         "prompt": "Find the first year in which Nadia's salary in Job B is higher than her salary in Job A.",
+         "marks": 3,
+         "markscheme": [
+          "(M1): sets up 36 000 × 1.05^(n - 1) > 38 000 + 1800(n - 1) (accept =; or GDC tables of both salaries) [1]",
+          "(A1): year 7: A €48 800 and B €48 243; year 8: A €50 600 and B €50 656 seen (or n = 7.92...) [1]",
+          "A1: year 8 [1]"
+         ],
+         "model": "Compare 36 000 × 1.05^(n - 1) with 38 000 + 1800(n - 1) in a GDC table (or solve the equation: n = 7.92...). Year 7: Job A €48 800, Job B €48 243.44. Year 8: Job A €50 600, Job B €50 655.62. Job B's salary is first higher in year 8.",
+         "answer": "8",
+         "unit": ""
+        },
+        {
+         "id": "6f",
+         "tile": "sigma",
+         "type": "calc",
+         "prompt": "The total Nadia earns in the first n years of Job B is the sum from k=1 to n of 36 000(1.05)^(k - 1). Find the least value of n for which her total earnings in Job B are more than her total earnings in Job A over the same n years.",
+         "marks": 3,
+         "markscheme": [
+          "(M1): sets up 36 000(1.05^n - 1)/0.05 > (n/2)(76 000 + 1800(n - 1)) (accept =; or GDC tables of both totals) [1]",
+          "(A1): n = 12: A €574 800 and B €573 017; n = 13: A €634 400 and B €637 667 seen (or n = 12.38...) [1]",
+          "A1: n = 13 [1]"
+         ],
+         "model": "The Job B total is the geometric series S_n = 36 000(1.05^n - 1)/0.05 = 720 000(1.05^n - 1). The Job A total is (n/2)(76 000 + 1800(n - 1)). A GDC table gives: n = 12, A €574 800 and B €573 016.55; n = 13, A €634 400 and B €637 667.38 (solving the equation gives n = 12.38...). The least value is n = 13.",
+         "answer": "13",
+         "unit": "years"
+        },
+        {
+         "id": "6g",
+         "tile": "finance",
+         "type": "calc",
+         "prompt": "Nadia accepts Job B. She invests €20 000 of her savings at a nominal annual interest rate of 4.5%, compounded annually. Find the least number of complete years for this investment to double in value.",
+         "marks": 2,
+         "markscheme": [
+          "(M1): 20 000 × 1.045^n ≥ 40 000 (or 1.045^n = 2, or finance solver with FV = 40 000) [1]",
+          "A1: 16 years (n = 15.7...) [1]"
+         ],
+         "model": "20 000 × 1.045^n = 40 000 gives 1.045^n = 2, so n = ln 2 / ln 1.045 = 15.74.... After 15 years the investment is worth €38 705.65 and after 16 years €40 447.40, so it first doubles after 16 complete years.",
+         "answer": "16",
+         "unit": "years"
+        }
+       ]
+      },
+      {
+       "title": "Question 7 (15 marks): A factory machine",
+       "text": "A company buys a machine for €120 000. The value of the machine depreciates by 18% each year.",
        "questions": [
         {
          "id": "7a",
-         "tile": "arithmetic",
+         "tile": "finance",
          "type": "calc",
-         "prompt": "Find the distance Ana rides in week 10.",
+         "prompt": "Find the value of the machine after 4 years. Give your answer correct to the nearest euro.",
          "marks": 2,
          "markscheme": [
-          "(M1): u_10 = 20 + 9 × 3 [1]",
-          "A1: 47 km [1]"
+          "(M1): 120 000 × (1 - 0.18)^4 or 120 000 × 0.82^4 [1]",
+          "A1: €54 255 (54 254.61...) [1]"
          ],
-         "model": "Ana's distances are arithmetic with u_1 = 20 and d = 3: u_10 = 20 + 9 × 3 = 47 km.",
-         "answer": "47",
-         "unit": "km"
+         "model": "Value = 120 000 × (1 - 18/100)^4 = 120 000 × 0.82^4 = 54 254.61... ≈ €54 255.",
+         "answer": "54255",
+         "unit": "€"
         },
         {
          "id": "7b",
-         "tile": "arithmetic",
+         "tile": "exp-equations",
          "type": "calc",
-         "prompt": "Find the total distance Ana rides in the first 10 weeks.",
-         "marks": 2,
+         "prompt": "Find the number of complete years after which the value of the machine is first less than 10% of its original value.",
+         "marks": 3,
          "markscheme": [
-          "(M1): S_10 = (10/2)(20 + 47) or (10/2)(2 × 20 + 9 × 3) [1]",
-          "A1: 335 km [1]"
+          "(M1): sets up 120 000 × 0.82^n < 12 000, or 0.82^n < 0.1 (accept =) [1]",
+          "(A1): n = 11.60..., or €13 524.89 after 11 years and €11 090.41 after 12 years seen [1]",
+          "A1: 12 years [1]"
          ],
-         "model": "S_10 = (10/2)(20 + 47) = 5 × 67 = 335 km.",
-         "answer": "335",
-         "unit": "km"
+         "model": "10% of €120 000 is €12 000. 0.82^n = 0.1 gives n = ln 0.1 / ln 0.82 = 11.60.... After 11 years the value is €13 524.89 and after 12 years €11 090.41, so it is first below 10% after 12 complete years.",
+         "answer": "12",
+         "unit": "years"
         },
         {
          "id": "7c",
-         "tile": "geometric",
+         "tile": "arithmetic",
          "type": "calc",
-         "prompt": "Find the distance Ben rides in week 10.",
+         "prompt": "The company spends €3000 on maintaining the machine in year 1, and the maintenance cost increases by €450 each year after that. Find the maintenance cost in year 12.",
          "marks": 2,
          "markscheme": [
-          "(M1): u_10 = 20 × 1.08^9 [1]",
-          "A1: 40.0 km (39.98...) [1]",
-          "Note: award M0A0 for 20 × 1.08^10 = 43.2."
+          "(M1): 3000 + 11 × 450 [1]",
+          "A1: €7950 [1]"
          ],
-         "model": "Ben's distances are geometric with u_1 = 20 and r = 1.08: u_10 = 20 × 1.08^9 = 39.98... ≈ 40.0 km.",
-         "answer": "40.0",
-         "unit": "km"
+         "model": "The costs are arithmetic with u_1 = 3000 and d = 450. u_12 = 3000 + (12 - 1) × 450 = 3000 + 4950 = €7950.",
+         "answer": "7950",
+         "unit": "€"
         },
         {
          "id": "7d",
-         "tile": "geometric",
+         "tile": "arithmetic",
          "type": "calc",
-         "prompt": "Find the total distance Ben rides in the first 10 weeks.",
+         "prompt": "Find the total maintenance cost over the first 12 years.",
          "marks": 2,
          "markscheme": [
-          "(M1): S_10 = 20(1.08^10 - 1)/(1.08 - 1) [1]",
-          "A1: 290 km (289.73...) [1]"
+          "(M1): S_12 = (12/2)(2 × 3000 + 11 × 450) or (12/2)(3000 + 7950) [1]",
+          "A1: €65 700 (FT from their (c)) [1]"
          ],
-         "model": "S_10 = 20(1.08^10 - 1)/(1.08 - 1) = 289.73... ≈ 290 km.",
-         "answer": "290",
-         "unit": "km"
+         "model": "S_12 = (12/2)(3000 + 7950) = 6 × 10 950 = €65 700.",
+         "answer": "65700",
+         "unit": "€"
         },
         {
          "id": "7e",
          "tile": "geometric",
          "type": "calc",
-         "prompt": "Find the first week in which Ben rides further than Ana.",
-         "marks": 3,
+         "prompt": "The machine makes 5.6 × 10^4 items in year 1. In each year after that, it makes 6% fewer items than in the year before. Find the total number of items it makes in the first 12 years. Give your answer in the form a × 10^k, where 1 ≤ a < 10 and k ∈ ℤ, with a correct to three significant figures.",
+         "marks": 2,
          "markscheme": [
-          "(M1): sets up 20 × 1.08^(n - 1) > 20 + 3(n - 1) (inequality or equation), or compares a table of values [1]",
-          "(A1): n = 16.8 from the GDC, or week 16: 63.4 km < 65 km and week 17: 68.5 km > 68 km [1]",
-          "A1: week 17 [1]",
-          "Note: award A0 for 16.8 given as the final answer."
+          "(M1): uses S_12 with u_1 = 5.6 × 10^4 and r = 0.94: 56 000(1 - 0.94^12)/(1 - 0.94) [1]",
+          "A1: 4.89 × 10^5 (489 141.03...) [1]"
          ],
-         "model": "Ben rides further when 20 × 1.08^(n - 1) > 20 + 3(n - 1). Graphing both sides, the curves cross at n = 16.8. Checking: in week 16 Ben rides 63.4 km and Ana 65 km; in week 17 Ben rides 68.5 km and Ana 68 km. So week 17 is the first week.",
-         "answer": "17",
-         "unit": ""
+         "model": "The yearly outputs are geometric with u_1 = 56 000 and r = 0.94. S_12 = 56 000(1 - 0.94^12)/(1 - 0.94) = 489 141.03... = 4.89 × 10^5 items (3 s.f.).",
+         "answer": "4.89 × 10^5",
+         "unit": "items"
         },
         {
          "id": "7f",
-         "tile": "sigma",
-         "type": "short",
-         "prompt": "Write down an expression, using sigma notation, for the total distance Ana rides in the first n weeks.",
-         "marks": 2,
-         "markscheme": [
-          "A1: correct limits: from k = 1 to n [1]",
-          "A1: correct expression, (17 + 3k), or equivalent such as 20 + 3(k - 1) [1]"
-         ],
-         "model": "Ana rides 20 + 3(k - 1) = 17 + 3k km in week k, so the total is the sum from k=1 to n of (17 + 3k)."
-        }
-       ]
-      },
-      {
-       "title": "Question 8: Learning to type",
-       "text": "The number of words per minute, W, that a student can type after t weeks of practice is modelled by W(t) = (60t + 20)/(t + 2), t ≥ 0.",
-       "questions": [
-        {
-         "id": "8a",
-         "tile": "functions",
+         "tile": "infinite-geometric",
          "type": "calc",
-         "prompt": "Find W(0).",
-         "marks": 1,
+         "prompt": "Find the greatest total number of items the machine could ever make if it were never replaced. Give your answer in the form a × 10^k, where 1 ≤ a < 10 and k ∈ ℤ, with a correct to three significant figures.",
+         "marks": 2,
          "markscheme": [
-          "A1: 10 [1]"
+          "(M1): uses S_infinity = 56 000/(1 - 0.94), valid because |r| = 0.94 < 1 [1]",
+          "A1: 9.33 × 10^5 (933 333.3...) [1]"
          ],
-         "model": "W(0) = 20/2 = 10 words per minute.",
-         "answer": "10",
-         "unit": "words per minute"
+         "model": "Since |r| = 0.94 < 1 the series converges. S_infinity = 56 000/(1 - 0.94) = 56 000/0.06 = 933 333.3... = 9.33 × 10^5 items (3 s.f.). The total gets closer to this but never reaches it.",
+         "answer": "9.33 × 10^5",
+         "unit": "items"
         },
         {
-         "id": "8b",
-         "tile": "functions",
+         "id": "7g",
+         "tile": "geometric",
          "type": "calc",
-         "prompt": "Find the student's typing speed after 8 weeks.",
+         "prompt": "The company will replace the machine in the first year in which it makes fewer than 2.0 × 10^4 items. Find that year.",
          "marks": 2,
          "markscheme": [
-          "(M1): substitutes t = 8: (60 × 8 + 20)/(8 + 2) [1]",
-          "A1: 50 words per minute [1]"
+          "(M1): sets up 56 000 × 0.94^(n - 1) < 20 000 (accept =; or a GDC table) [1]",
+          "A1: year 18 (n - 1 > 16.64...; u_17 = 20 808 and u_18 = 19 560) [1]"
          ],
-         "model": "W(8) = (480 + 20)/10 = 50 words per minute.",
-         "answer": "50",
-         "unit": "words per minute"
-        },
-        {
-         "id": "8c",
-         "tile": "rational",
-         "type": "short",
-         "prompt": "Write down the equation of the horizontal asymptote of the graph of W, and interpret it in context.",
-         "marks": 2,
-         "markscheme": [
-          "A1: W = 60 (or y = 60) [1]",
-          "R1: the typing speed gets closer to 60 words per minute but never reaches it (an upper limit to the speed) [1]"
-         ],
-         "model": "The horizontal asymptote is W = 60/1 = 60. In context, however long the student practises, the speed approaches but never reaches 60 words per minute."
-        },
-        {
-         "id": "8d",
-         "tile": "rational",
-         "type": "calc",
-         "prompt": "Find the number of weeks needed to reach a speed of 45 words per minute.",
-         "marks": 2,
-         "markscheme": [
-          "(M1): sets W(t) = 45, e.g. 60t + 20 = 45(t + 2), or GDC intersection [1]",
-          "A1: t = 4.67 weeks (14/3) [1]"
-         ],
-         "model": "(60t + 20)/(t + 2) = 45, so 60t + 20 = 45t + 90, 15t = 70 and t = 14/3 = 4.67 weeks.",
-         "answer": "4.67",
-         "unit": "weeks"
-        },
-        {
-         "id": "8e",
-         "tile": "inverse",
-         "type": "short",
-         "prompt": "Find an expression for t in terms of W.",
-         "marks": 3,
-         "markscheme": [
-          "M1: multiplies by (t + 2): W(t + 2) = 60t + 20 [1]",
-          "M1: collects the terms in t: Wt - 60t = 20 - 2W [1]",
-          "A1: t = (20 - 2W)/(W - 60), or equivalent such as (2W - 20)/(60 - W) [1]"
-         ],
-         "model": "W(t + 2) = 60t + 20, so Wt + 2W = 60t + 20. Then Wt - 60t = 20 - 2W, t(W - 60) = 20 - 2W and t = (20 - 2W)/(W - 60) = (2W - 20)/(60 - W)."
-        },
-        {
-         "id": "8f",
-         "tile": "rational",
-         "type": "short",
-         "prompt": "Show that W(t) = 60 - 100/(t + 2).",
-         "marks": 2,
-         "markscheme": [
-          "M1: writes 60 - 100/(t + 2) over a common denominator, (60(t + 2) - 100)/(t + 2), or splits the numerator 60t + 20 = 60(t + 2) - 100 [1]",
-          "A1: (60t + 120 - 100)/(t + 2) = (60t + 20)/(t + 2) [1]",
-          "AG: = W(t) (no mark)."
-         ],
-         "model": "60 - 100/(t + 2) = (60(t + 2) - 100)/(t + 2) = (60t + 120 - 100)/(t + 2) = (60t + 20)/(t + 2) = W(t)."
-        },
-        {
-         "id": "8g",
-         "tile": "transformations",
-         "type": "short",
-         "prompt": "Hence describe a sequence of transformations that maps the graph of y = 1/t onto the graph of y = W(t).",
-         "marks": 3,
-         "markscheme": [
-          "A1: horizontal translation by the vector (-2, 0) [1]",
-          "A1: vertical stretch with scale factor 100 and a reflection in the horizontal axis (in either order), or a vertical stretch with scale factor -100 [1]",
-          "A1: translation by the vector (0, 60), applied after the stretch and reflection [1]",
-          "Note: the horizontal translation may be done at any point; the vertical translation must come after the vertical stretch."
-         ],
-         "model": "Start with y = 1/t. A translation by (-2, 0) gives y = 1/(t + 2). A vertical stretch with scale factor 100 gives y = 100/(t + 2), and a reflection in the horizontal axis gives y = -100/(t + 2). Finally a translation by (0, 60) gives y = 60 - 100/(t + 2) = W(t)."
-        }
-       ]
-      },
-      {
-       "title": "Question 9: Kicking a ball",
-       "text": "A ball is kicked from a point 0.5 m above the ground. Its height, h metres, when it has travelled a horizontal distance of x metres is modelled by h(x) = -0.02x^2 + 0.8x + 0.5, x ≥ 0.",
-       "questions": [
-        {
-         "id": "9a",
-         "tile": "quadratics",
-         "type": "short",
-         "prompt": "Find the maximum height of the ball and the horizontal distance at which it occurs.",
-         "marks": 3,
-         "markscheme": [
-          "(M1): uses x = -b/(2a) = -0.8/(2 × -0.02), or the GDC maximum [1]",
-          "A1: x = 20 m [1]",
-          "A1: maximum height 8.5 m [1]"
-         ],
-         "model": "x = -b/(2a) = -0.8/(2 × -0.02) = 20 m. h(20) = -0.02 × 400 + 0.8 × 20 + 0.5 = -8 + 16 + 0.5 = 8.5 m. The maximum height is 8.5 m, 20 m from the kick."
-        },
-        {
-         "id": "9b",
-         "tile": "quadratics",
-         "type": "calc",
-         "prompt": "Find the horizontal distance the ball travels before it hits the ground.",
-         "marks": 2,
-         "markscheme": [
-          "(M1): sets h(x) = 0 (GDC zero, sketch or quadratic formula) [1]",
-          "A1: 40.6 m (40.615...), rejecting the negative root [1]"
-         ],
-         "model": "-0.02x^2 + 0.8x + 0.5 = 0 gives x = -0.616 or x = 40.615... Distance cannot be negative, so the ball lands 40.6 m away.",
-         "answer": "40.6",
-         "unit": "m"
-        },
-        {
-         "id": "9c",
-         "tile": "quadratics",
-         "type": "short",
-         "prompt": "A wall 3 m high stands 36 m horizontally from the point where the ball is kicked. Determine whether the ball passes over the wall.",
-         "marks": 2,
-         "markscheme": [
-          "M1: evaluates h(36) [1]",
-          "A1: h(36) = 3.38 > 3, so the ball passes over the wall [1]"
-         ],
-         "model": "h(36) = -0.02 × 1296 + 0.8 × 36 + 0.5 = -25.92 + 28.8 + 0.5 = 3.38 m. Since 3.38 > 3, the ball passes over the wall."
-        },
-        {
-         "id": "9d",
-         "tile": "quadratics",
-         "type": "calc",
-         "prompt": "A straight cable is modelled by y = 0.4x + c. Find the value of c for which the cable touches the path of the ball at exactly one point.",
-         "marks": 3,
-         "markscheme": [
-          "M1: equates the two models and rearranges: -0.02x^2 + 0.4x + 0.5 - c = 0 [1]",
-          "M1: sets the discriminant equal to zero: 0.4^2 - 4(-0.02)(0.5 - c) = 0 [1]",
-          "A1: c = 2.5 [1]"
-         ],
-         "model": "-0.02x^2 + 0.8x + 0.5 = 0.4x + c gives -0.02x^2 + 0.4x + (0.5 - c) = 0. Exactly one point of contact means Δ = 0: 0.16 + 0.08(0.5 - c) = 0, so 0.5 - c = -2 and c = 2.5. (They touch at x = 10, height 6.5 m.)",
-         "answer": "2.5",
+         "model": "56 000 × 0.94^(n - 1) < 20 000 gives 0.94^(n - 1) < 0.35714..., so n - 1 > ln 0.35714... / ln 0.94 = 16.64... and n - 1 = 17. Check: year 17 output is 56 000 × 0.94^16 = 20 808 and year 18 output is 56 000 × 0.94^17 = 19 560. The machine is replaced in year 18.",
+         "answer": "18",
          "unit": ""
-        },
-        {
-         "id": "9e",
-         "tile": "quadratics",
-         "type": "short",
-         "prompt": "Write h(x) in the form a(x - p)^2 + q.",
-         "marks": 2,
-         "markscheme": [
-          "A1: a = -0.02 [1]",
-          "A1: p = 20 and q = 8.5, i.e. -0.02(x - 20)^2 + 8.5 [1]",
-          "Note: FT from their (a)."
-         ],
-         "model": "The vertex is (20, 8.5) and a = -0.02, so h(x) = -0.02(x - 20)^2 + 8.5. (Check: expanding gives -0.02x^2 + 0.8x - 8 + 8.5.)"
         }
        ]
       }

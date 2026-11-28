@@ -4,7 +4,7 @@ import { extract } from './extract.js';
 import { validCard, cardData, sourceText } from './seed.js';
 import { generateCards, markMock, generateMock, assertQuota, aiInfo, QuotaError, AiUnavailable } from './ai.js';
 import { logActivity, emit } from './game.js';
-import { checkNumber } from './calc.js';
+import { checkNumber, parseNumber } from './calc.js';
 
 // ---------- tiny job queue (one AI job at a time keeps the 1 GB box calm) ----------
 let chain = Promise.resolve();
@@ -129,9 +129,12 @@ async function runMarking(attemptId) {
     // Calculations: trust an exact final answer even if the AI was stingy.
     for (const q of allQuestions(p)) {
       if (q.type === 'calc' && q.answer && answers[q.id]) {
-        const nums = String(answers[q.id]).match(/-?\d[\d,]*\.?\d*/g) || [];
-        const last = nums[nums.length - 1];
-        if (last && checkNumber(last, q.answer, Math.max(0.01, Math.abs(Number(q.answer)) * 0.005))) {
+        // Candidate final answers: standard form first ("8.00 × 10^13"), then plain numbers; check the last few.
+        const text = String(answers[q.id]);
+        const cands = text.match(/-?\d[\d,]*\.?\d*\s*(?:[x×*·]\s*10\s*\^\s*\(?-?\d+\)?|e-?\d+)|-?\d[\d,]*\.?\d*/gi) || [];
+        const target = parseNumber(q.answer);
+        const tol = Math.max(0.01, Math.abs(target) * 0.005);
+        if (cands.slice(-3).some((c) => checkNumber(c.replace(/\s+/g, ''), target, tol))) {
           perQ[q.id] = { ...(perQ[q.id] || {}), score: Math.max(Number(perQ[q.id]?.score) || 0, q.marks), feedback: perQ[q.id]?.feedback || 'Correct final answer.' };
         }
       }
