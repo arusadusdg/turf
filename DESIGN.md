@@ -88,7 +88,7 @@ Rules: tile fill = ink at 88 % opacity, plus the owner's monogram in paper colou
 ## 6. HUD and screens
 
 - **Top bar (all screens):** subject name (Engraved), exam countdown in Stamp numerals ("T-1D 14H"), streak count and score in mono. On phones, 52 px tall.
-- **Bottom bar (phones):** four tabs as text labels with small line icons drawn in SVG: MAP, ORDERS (revision plan), INTEL (feed and leaderboard), ARMOURY (add material). No emoji anywhere.
+- **Bottom bar (phones), left rail (desktop):** five tabs as text labels with small line icons drawn in SVG: MAP, PLAN (countdowns and orders), MOCKS, SQUAD (leaderboard and feed), NOTES (add material, card bank). Plain words beat theme words. No emoji anywhere.
 - **Tile sheet:** slides up from the bottom (phones) or docks right (desktop). It shows the tile name, region, your mastery as a ruler-style bar with a tick at the claim threshold, the owner and the top three rivals with their mastery, cards due, and two stamped buttons: TRAIN and RAID.
 - **Round (quiz) screen:** full screen, map hidden. At the top: three square lives pips, a ten-tick progress ruler and the combo count. The question sits on a "dispatch slip" (paper-2, corner brackets). MCQ options are full-width rows labelled A to D in mono. Feedback stamps CORRECT or MISS (signal red) across the slip, followed by a one-line explanation and the source.
 - **Debrief:** the tile's mastery before and after on the ruler bar, a stamp if the tile was claimed or stolen, and NEXT (the plan's next tile) / BACK TO MAP.
