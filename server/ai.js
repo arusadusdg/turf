@@ -248,7 +248,7 @@ ${(q.markscheme || []).join('\n')}
 ${q.model ? `Model answer: ${q.model}` : ''}${q.answer ? `\nCorrect final answer: ${q.answer}${q.unit ? ' ' + q.unit : ''}` : ''}
 Student answer:
 <answer id="${q.id}">
-${String(answers[q.id] || '').slice(0, 6000) || '(blank)'}
+${String(answers[q.id] || '').slice(0, 12000) || '(blank)'}
 </answer>`);
   }
   const cases = paper.sections.flatMap((s) => s.cases.map((c) => `## ${c.title}\n${c.text}`)).join('\n\n');
