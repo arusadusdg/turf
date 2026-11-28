@@ -1,0 +1,3303 @@
+{
+  "subject": "german-b-hl",
+  "cards": [
+    {
+      "id": "de-fall-01",
+      "tile": "faelle-praepositionen",
+      "type": "flash",
+      "prompt": "Wechselpräpositionen (two-way prepositions): Wann folgt der Akkusativ, wann der Dativ?",
+      "answer": "Akkusativ bei Bewegung zu einem Ziel (Wohin?): Ich hänge das Plakat an die Wand. Dativ bei Position oder Ort (Wo?): Das Plakat hängt an der Wand.",
+      "explain": "Es sind neun: an, auf, hinter, in, neben, über, unter, vor, zwischen. Typische Verbpaare: legen/liegen, stellen/stehen, setzen/sitzen.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-fall-02",
+      "tile": "faelle-praepositionen",
+      "type": "flash",
+      "prompt": "Welche Präpositionen stehen immer mit dem Akkusativ?",
+      "answer": "durch, für, gegen, ohne, um (dazu bis und nachgestelltes entlang). Beispiel: Wir kämpfen für einen besseren Klimaschutz.",
+      "explain": "Merkhilfe: DOGFU (durch, ohne, gegen, für, um). Nachgestellt: den Fluss entlang.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-fall-03",
+      "tile": "faelle-praepositionen",
+      "type": "flash",
+      "prompt": "Welche Präpositionen stehen immer mit dem Dativ?",
+      "answer": "aus, bei, mit, nach, seit, von, zu, dazu gegenüber und außer. Beispiel: Seit dem letzten Sommer arbeite ich bei einem Verein.",
+      "explain": "Auch wenn eine Bewegung gemeint ist, bleibt der Dativ: Ich gehe zum (= zu dem) Arzt.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-fall-04",
+      "tile": "faelle-praepositionen",
+      "type": "flash",
+      "prompt": "Welche Präpositionen verlangen in formellen Texten den Genitiv?",
+      "answer": "wegen, trotz, während, statt/anstatt, innerhalb, außerhalb, aufgrund, angesichts. Beispiel: Aufgrund der hohen Mieten ziehen viele Familien aufs Land.",
+      "explain": "Im Gespräch hört man oft „wegen dem“; im geschriebenen Text (Paper 1) ist der Genitiv die sichere Wahl.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-fall-05",
+      "tile": "faelle-praepositionen",
+      "type": "mcq",
+      "prompt": "Wegen ___ Streiks fiel der Unterricht aus.",
+      "options": [
+        "des",
+        "dem",
+        "den",
+        "der"
+      ],
+      "answer": "des",
+      "explain": "wegen + Genitiv; Streik ist maskulin: des Streiks. „Wegen dem Streik“ ist umgangssprachlich.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-fall-06",
+      "tile": "faelle-praepositionen",
+      "type": "mcq",
+      "prompt": "Trotz ___ Regens fand das Stadtfest statt.",
+      "options": [
+        "des starken",
+        "dem starken",
+        "den starken",
+        "der starke"
+      ],
+      "answer": "des starken",
+      "explain": "trotz + Genitiv; maskulin Genitiv: des starken Regens (Adjektiv nach Artikel: -en).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-fall-07",
+      "tile": "faelle-praepositionen",
+      "type": "mcq",
+      "prompt": "Sie hat ihr Handy auf ___ Tisch gelegt. (Wohin?)",
+      "options": [
+        "den",
+        "dem",
+        "des",
+        "der"
+      ],
+      "answer": "den",
+      "explain": "legen = Bewegung zum Ziel, also Akkusativ: auf den Tisch. Danach: Das Handy liegt auf dem Tisch (Dativ).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-fall-08",
+      "tile": "faelle-praepositionen",
+      "type": "mcq",
+      "prompt": "Ich interessiere mich sehr ___ Umweltpolitik.",
+      "options": [
+        "für",
+        "an",
+        "über",
+        "mit"
+      ],
+      "answer": "für",
+      "explain": "sich interessieren für + Akkusativ. Aber: Interesse haben an + Dativ.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-fall-09",
+      "tile": "faelle-praepositionen",
+      "type": "mcq",
+      "prompt": "Viele Jugendliche nehmen ___ den Demonstrationen teil.",
+      "options": [
+        "an",
+        "bei",
+        "zu",
+        "in"
+      ],
+      "answer": "an",
+      "explain": "teilnehmen an + Dativ: an den Demonstrationen. Feste Verb-Präposition-Verbindungen muss man mitlernen.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-fall-10",
+      "tile": "faelle-praepositionen",
+      "type": "short",
+      "prompt": "Ergänzen Sie Präposition und Artikel: Ich erinnere mich gern ___ ___ ersten Schultag. [1]",
+      "answer": "Ich erinnere mich gern an den ersten Schultag.",
+      "points": [
+        "an den (ersten Schultag): sich erinnern an + Akkusativ, Schultag maskulin"
+      ],
+      "marks": 1,
+      "explain": "sich erinnern an verlangt den Akkusativ, obwohl an eine Wechselpräposition ist: Bei festen Verbindungen entscheidet das Verb, nicht Wo?/Wohin?.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-fall-11",
+      "tile": "faelle-praepositionen",
+      "type": "short",
+      "prompt": "Ergänzen Sie die Endungen: Während d__ Ferien habe ich bei mein__ Tante in Wien gewohnt. [2]",
+      "answer": "Während der Ferien habe ich bei meiner Tante in Wien gewohnt.",
+      "points": [
+        "der (Ferien): während + Genitiv Plural",
+        "meiner (Tante): bei + Dativ feminin"
+      ],
+      "marks": 2,
+      "explain": "Ferien gibt es nur im Plural; Genitiv Plural: der Ferien. bei verlangt immer den Dativ.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-adj-01",
+      "tile": "adjektivendungen",
+      "type": "flash",
+      "prompt": "Schwache Adjektivendungen (nach der/die/das, dieser, jeder, alle): Welche Regel gilt?",
+      "answer": "Nur -e oder -en: -e im Nominativ Singular (alle Genera) und im Akkusativ Singular feminin und neutral, sonst überall -en. Beispiel: der neue Lehrer, mit dem neuen Lehrer.",
+      "explain": "Der Artikel zeigt Genus und Kasus schon deutlich, deshalb braucht das Adjektiv keine starke Endung.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-adj-02",
+      "tile": "adjektivendungen",
+      "type": "flash",
+      "prompt": "Gemischte Adjektivendungen (nach ein, kein, mein …): Was ist anders als nach der/die/das?",
+      "answer": "Wo der Artikel keine Endung hat, übernimmt das Adjektiv das Signal: Nominativ maskulin -er (ein neuer Plan), Nominativ und Akkusativ neutral -es (ein neues Projekt). Sonst wie die schwache Deklination.",
+      "explain": "Typischer Fehler im Paper 1: „ein großes Problem“ ist richtig, „ein große Problem“ nicht.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-adj-03",
+      "tile": "adjektivendungen",
+      "type": "flash",
+      "prompt": "Starke Adjektivendungen (ohne Artikel): Welche Regel gilt?",
+      "answer": "Das Adjektiv trägt die Endung des bestimmten Artikels: frischer Kaffee, kalte Milch, mit frischem Brot. Ausnahme: Genitiv Singular maskulin und neutral auf -en (trotz schlechten Wetters).",
+      "explain": "Stark auch nach Zahlen und nach viele, einige, mehrere: viele junge Menschen.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-adj-04",
+      "tile": "adjektivendungen",
+      "type": "mcq",
+      "prompt": "Das ist wirklich ein ___ Argument.",
+      "options": [
+        "überzeugendes",
+        "überzeugende",
+        "überzeugender",
+        "überzeugenden"
+      ],
+      "answer": "überzeugendes",
+      "explain": "Argument ist neutral, Nominativ nach ein: Das Adjektiv braucht das Signal -es.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-adj-05",
+      "tile": "adjektivendungen",
+      "type": "mcq",
+      "prompt": "Wir haben mit einer ___ Familie aus Syrien gesprochen.",
+      "options": [
+        "geflüchteten",
+        "geflüchtete",
+        "geflüchteter",
+        "geflüchtetes"
+      ],
+      "answer": "geflüchteten",
+      "explain": "mit + Dativ, feminin nach einer: Der Artikel zeigt den Kasus, das Adjektiv endet auf -en.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-adj-06",
+      "tile": "adjektivendungen",
+      "type": "mcq",
+      "prompt": "Bei ___ Wetter bleiben wir lieber zu Hause.",
+      "options": [
+        "schlechtem",
+        "schlechten",
+        "schlechtes",
+        "schlechter"
+      ],
+      "answer": "schlechtem",
+      "explain": "Kein Artikel, also stark: bei + Dativ neutral, Endung wie „dem“: schlechtem.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-adj-07",
+      "tile": "adjektivendungen",
+      "type": "mcq",
+      "prompt": "Ich suche einen ___ Job für die Sommerferien.",
+      "options": [
+        "spannenden",
+        "spannender",
+        "spannendes",
+        "spannende"
+      ],
+      "answer": "spannenden",
+      "explain": "Akkusativ maskulin: einen spannenden Job. „Spannender“ wäre Nominativ (ein spannender Job).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-adj-08",
+      "tile": "adjektivendungen",
+      "type": "mcq",
+      "prompt": "Viele ___ Menschen engagieren sich ehrenamtlich.",
+      "options": [
+        "junge",
+        "jungen",
+        "junger",
+        "jungem"
+      ],
+      "answer": "junge",
+      "explain": "Nach viele, einige, mehrere steht die starke Endung (Nominativ Plural -e). Nach alle dagegen schwach: alle jungen Menschen.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-adj-09",
+      "tile": "adjektivendungen",
+      "type": "mcq",
+      "prompt": "Alle ___ Schülerinnen und Schüler bekommen einen Stundenplan.",
+      "options": [
+        "neuen",
+        "neue",
+        "neuer",
+        "neues"
+      ],
+      "answer": "neuen",
+      "explain": "alle funktioniert wie der bestimmte Artikel im Plural: schwache Endung -en.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-adj-10",
+      "tile": "adjektivendungen",
+      "type": "short",
+      "prompt": "Ergänzen Sie die Endungen: Mein älter__ Bruder hat einen interessant__ Job in einer groß__ Firma. [3]",
+      "answer": "Mein älterer Bruder hat einen interessanten Job in einer großen Firma.",
+      "points": [
+        "älterer (Nominativ maskulin nach mein: -er)",
+        "interessanten (Akkusativ maskulin: -en)",
+        "großen (Dativ feminin nach einer: -en)"
+      ],
+      "marks": 3,
+      "explain": "Achtung: älter- ist schon Komparativ, die Endung kommt noch dazu (älterer).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-adj-11",
+      "tile": "adjektivendungen",
+      "type": "short",
+      "prompt": "Ergänzen Sie die Endungen: Trotz d__ hoh__ Kosten wollen viele jung__ Leute in der Stadt wohnen. [2]",
+      "answer": "Trotz der hohen Kosten wollen viele junge Leute in der Stadt wohnen.",
+      "points": [
+        "der hohen (Kosten): trotz + Genitiv Plural, Adjektiv nach Artikel -en (hoch wird zu hoh-)",
+        "junge (Leute): nach viele starke Endung -e"
+      ],
+      "marks": 2,
+      "explain": "hoch verliert das c, sobald eine Endung folgt: die hohen Kosten, ein hohes Haus.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-zeit-01",
+      "tile": "zeiten",
+      "type": "flash",
+      "prompt": "Perfekt oder Präteritum: Wann verwendet man was?",
+      "answer": "Das Perfekt ist typisch für Gespräche und persönliche Texte (Blog, informelle E-Mail). Das Präteritum ist typisch für geschriebene Erzählungen, Berichte und Artikel. Bei sein, haben und den Modalverben nimmt man auch mündlich meist das Präteritum (war, hatte, musste).",
+      "explain": "In einem Bericht für Paper 1 wirkt durchgehendes Präteritum sachlich und passend; im Blog klingt das Perfekt natürlicher.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-zeit-02",
+      "tile": "zeiten",
+      "type": "flash",
+      "prompt": "Wann bildet man das Perfekt mit „sein“?",
+      "answer": "Bei Verben der Ortsveränderung (fahren, gehen, fliegen, ziehen) und der Zustandsveränderung (aufwachen, einschlafen, wachsen, sterben) sowie bei sein, bleiben, werden, passieren. Beispiel: Wir sind nach Hamburg gezogen.",
+      "explain": "Verben mit Akkusativobjekt bilden das Perfekt mit haben: Ich habe das Auto gefahren, aber: Ich bin nach Köln gefahren.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-zeit-03",
+      "tile": "zeiten",
+      "type": "flash",
+      "prompt": "Wofür braucht man das Plusquamperfekt, und wie bildet man es?",
+      "answer": "Für eine Handlung, die vor einer anderen vergangenen Handlung abgeschlossen war (Vorvergangenheit). Bildung: hatte/war + Partizip II. Beispiel: Nachdem wir die Tickets gekauft hatten, fiel der Zug aus.",
+      "explain": "Typisch nach nachdem: Nebensatz im Plusquamperfekt, Hauptsatz im Präteritum.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-zeit-04",
+      "tile": "zeiten",
+      "type": "mcq",
+      "prompt": "Präteritum von „bringen“ (ich):",
+      "options": [
+        "brachte",
+        "bringte",
+        "brang",
+        "brachtete"
+      ],
+      "answer": "brachte",
+      "explain": "bringen ist ein Mischverb: Vokal- und Konsonantenwechsel plus -te (bringen – brachte – gebracht), wie denken – dachte – gedacht.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-zeit-05",
+      "tile": "zeiten",
+      "type": "mcq",
+      "prompt": "Gestern ___ wir den ganzen Tag im Museum geblieben.",
+      "options": [
+        "sind",
+        "haben",
+        "waren",
+        "hatten"
+      ],
+      "answer": "sind",
+      "explain": "bleiben bildet das Perfekt mit sein, obwohl es keine Bewegung ist. „Waren … geblieben“ wäre Plusquamperfekt und passt nicht zu „gestern“ ohne zweite Handlung.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-zeit-06",
+      "tile": "zeiten",
+      "type": "mcq",
+      "prompt": "Nachdem sie das Abitur ___, reiste sie ein Jahr durch Südamerika.",
+      "options": [
+        "gemacht hatte",
+        "gemacht hat",
+        "machte",
+        "gemacht hätte"
+      ],
+      "answer": "gemacht hatte",
+      "explain": "Die Reise (Präteritum) kommt nach dem Abitur, also steht das Abitur im Plusquamperfekt. „Hätte“ ist Konjunktiv II.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-zeit-07",
+      "tile": "zeiten",
+      "type": "mcq",
+      "prompt": "Präteritum von „sich entscheiden“ (sie, Singular):",
+      "options": [
+        "entschied sich",
+        "entscheidete sich",
+        "entschiedet sich",
+        "hat sich entschieden"
+      ],
+      "answer": "entschied sich",
+      "explain": "entscheiden ist stark: entscheiden – entschied – entschieden. „Hat sich entschieden“ ist korrekt, aber Perfekt.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-zeit-08",
+      "tile": "zeiten",
+      "type": "mcq",
+      "prompt": "Der Zug ist trotz des Schnees pünktlich ___.",
+      "options": [
+        "angekommen",
+        "geankommen",
+        "ankommen",
+        "angekommt"
+      ],
+      "answer": "angekommen",
+      "explain": "Trennbare Verben: ge- steht zwischen Präfix und Stamm (an-ge-kommen). ankommen bildet das Perfekt mit sein.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-zeit-09",
+      "tile": "zeiten",
+      "type": "short",
+      "prompt": "Setzen Sie ins Präteritum: Ich fahre nach Berlin und treffe dort meine Freunde. [1]",
+      "answer": "Ich fuhr nach Berlin und traf dort meine Freunde.",
+      "points": [
+        "fuhr … traf (beide Formen korrekt)"
+      ],
+      "marks": 1,
+      "explain": "Beide Verben sind stark: fahren – fuhr – gefahren, treffen – traf – getroffen.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-zeit-10",
+      "tile": "zeiten",
+      "type": "short",
+      "prompt": "Setzen Sie ins Perfekt: Wir fliegen nach Wien und besichtigen die Altstadt. [2]",
+      "answer": "Wir sind nach Wien geflogen und haben die Altstadt besichtigt.",
+      "points": [
+        "sind … geflogen (Ortsveränderung: sein)",
+        "haben … besichtigt (haben; Partizip ohne ge-, weil untrennbares Präfix be-)"
+      ],
+      "marks": 2,
+      "explain": "Verben mit untrennbarem Präfix (be-, ver-, er-, ent-) und Verben auf -ieren bilden das Partizip ohne ge-.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-zeit-11",
+      "tile": "zeiten",
+      "type": "short",
+      "prompt": "Verbinden Sie die Sätze mit „nachdem“ (Plusquamperfekt + Präteritum): Er hat die Prüfung bestanden. Er feiert mit seinen Freunden. [1]",
+      "answer": "Nachdem er die Prüfung bestanden hatte, feierte er mit seinen Freunden.",
+      "points": [
+        "Nachdem er die Prüfung bestanden hatte, feierte er … (Plusquamperfekt im Nebensatz mit Verb am Ende, Präteritum und Inversion im Hauptsatz); auch: Er feierte …, nachdem er die Prüfung bestanden hatte"
+      ],
+      "marks": 1,
+      "explain": "Steht der Nebensatz vorn, besetzt er Position 1: Das Verb des Hauptsatzes folgt direkt nach dem Komma.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k2-01",
+      "tile": "konjunktiv-2",
+      "type": "flash",
+      "prompt": "Wie bildet man den Konjunktiv II der Gegenwart?",
+      "answer": "Meist mit würde + Infinitiv (ich würde helfen). Bei sein, haben und den Modalverben nimmt man die eigene Form: wäre, hätte, könnte, müsste, dürfte, sollte, wollte. Häufig auch: käme, ginge, wüsste, gäbe.",
+      "explain": "sollte und wollte haben keinen Umlaut. „Würde haben“ und „würde sein“ klingen schlecht: lieber hätte und wäre.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k2-02",
+      "tile": "konjunktiv-2",
+      "type": "flash",
+      "prompt": "Wie bildet man den Konjunktiv II der Vergangenheit?",
+      "answer": "hätte oder wäre + Partizip II: Wenn ich früher aufgestanden wäre, hätte ich den Zug erreicht. Mit Modalverb: Ich hätte mehr lernen sollen.",
+      "explain": "hätte oder wäre richtet sich nach dem Perfekt des Verbs: aufstehen → bin aufgestanden → wäre aufgestanden.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k2-03",
+      "tile": "konjunktiv-2",
+      "type": "flash",
+      "prompt": "Vier typische Funktionen des Konjunktivs II",
+      "answer": "Irreale Bedingung (Wenn ich Zeit hätte, …), irrealer Wunsch (Wenn ich doch mehr Zeit hätte!), höfliche Bitte (Könnten Sie mir helfen?) und Ratschlag (An deiner Stelle würde ich …). Außerdem nach als ob: Er tut so, als ob er nichts wüsste.",
+      "explain": "Für Kriterium A sind Hypothesen im Konjunktiv II ein gutes Zeichen für komplexe Strukturen, z. B. in Empfehlungen und Reden.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k2-04",
+      "tile": "konjunktiv-2",
+      "type": "mcq",
+      "prompt": "Wenn ich mehr Geld ___, würde ich eine Weltreise machen.",
+      "options": [
+        "hätte",
+        "habe",
+        "hatte",
+        "haben würde"
+      ],
+      "answer": "hätte",
+      "explain": "Irreale Bedingung: Konjunktiv II von haben = hätte. „Hatte“ ist Präteritum Indikativ.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k2-05",
+      "tile": "konjunktiv-2",
+      "type": "mcq",
+      "prompt": "Höfliche Bitte im Konjunktiv II: ___ Sie mir bitte sagen, wo das Rathaus ist?",
+      "options": [
+        "Könnten",
+        "Können",
+        "Konnten",
+        "Kannten"
+      ],
+      "answer": "Könnten",
+      "explain": "Können Sie … ist korrekt, aber direkter; der Konjunktiv II (Könnten Sie …) ist höflicher und typisch für formelle E-Mails.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k2-06",
+      "tile": "konjunktiv-2",
+      "type": "mcq",
+      "prompt": "Wenn wir den Bus nicht verpasst ___, wären wir pünktlich gewesen.",
+      "options": [
+        "hätten",
+        "wären",
+        "haben",
+        "würden"
+      ],
+      "answer": "hätten",
+      "explain": "Vergangenheit: hätte/wäre + Partizip II. verpassen bildet das Perfekt mit haben (wir haben verpasst), also hätten.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k2-07",
+      "tile": "konjunktiv-2",
+      "type": "mcq",
+      "prompt": "Er redet, als ob er der Chef ___.",
+      "options": [
+        "wäre",
+        "ist",
+        "war",
+        "würde"
+      ],
+      "answer": "wäre",
+      "explain": "Nach als ob steht im Standarddeutschen der Konjunktiv (meist II): als ob er der Chef wäre. Der Indikativ ist umgangssprachlich.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k2-08",
+      "tile": "konjunktiv-2",
+      "type": "mcq",
+      "prompt": "Ich ___ gern Ärztin geworden, aber meine Noten waren nicht gut genug.",
+      "options": [
+        "wäre",
+        "hätte",
+        "würde",
+        "bin"
+      ],
+      "answer": "wäre",
+      "explain": "werden bildet das Perfekt mit sein (ich bin geworden), deshalb im Konjunktiv II der Vergangenheit: ich wäre geworden.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k2-09",
+      "tile": "konjunktiv-2",
+      "type": "short",
+      "prompt": "Formulieren Sie einen irrealen Bedingungssatz: Ich habe keine Zeit. Ich engagiere mich nicht im Verein. [1]",
+      "answer": "Wenn ich Zeit hätte, würde ich mich im Verein engagieren.",
+      "points": [
+        "Wenn ich Zeit hätte, würde ich mich im Verein engagieren / Hätte ich Zeit, würde ich mich im Verein engagieren (Konjunktiv II in beiden Teilen, Verneinung umgekehrt)"
+      ],
+      "marks": 1,
+      "explain": "Irreal heißt: Das Gegenteil der Wirklichkeit. Aus „keine Zeit“ wird „Zeit“, aus „nicht engagieren“ wird „engagieren“.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k2-10",
+      "tile": "konjunktiv-2",
+      "type": "short",
+      "prompt": "Geben Sie einen Ratschlag mit „An deiner Stelle …“: Dein Freund ist immer müde, weil er bis zwei Uhr nachts zockt. [1]",
+      "answer": "An deiner Stelle würde ich früher ins Bett gehen.",
+      "points": [
+        "An deiner Stelle würde ich … + Infinitiv am Ende (Inversion nach „An deiner Stelle“), sinnvoller Rat, z. B. früher ins Bett gehen / weniger spielen"
+      ],
+      "marks": 1,
+      "explain": "„An deiner Stelle“ steht auf Position 1, also folgt direkt das Verb: würde ich …",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k2-11",
+      "tile": "konjunktiv-2",
+      "type": "short",
+      "prompt": "Setzen Sie in den Konjunktiv II der Vergangenheit: Wenn ich das weiß, komme ich mit. [1]",
+      "answer": "Wenn ich das gewusst hätte, wäre ich mitgekommen.",
+      "points": [
+        "gewusst hätte … wäre … mitgekommen (beide Formen korrekt)"
+      ],
+      "marks": 1,
+      "explain": "wissen → habe gewusst → hätte gewusst; mitkommen → bin mitgekommen → wäre mitgekommen.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k1-01",
+      "tile": "konjunktiv-1",
+      "type": "flash",
+      "prompt": "Wofür verwendet man den Konjunktiv I?",
+      "answer": "Für die indirekte Rede, vor allem in Zeitungsartikeln, Berichten und Nachrichten. Er zeigt, dass man eine Aussage nur wiedergibt und nicht selbst behauptet: Der Minister sagte, die Lage sei unter Kontrolle.",
+      "explain": "Im Leseverstehen signalisiert der Konjunktiv I: Das ist die Meinung einer zitierten Person, nicht unbedingt die des Autors.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k1-02",
+      "tile": "konjunktiv-1",
+      "type": "flash",
+      "prompt": "Wie bildet man den Konjunktiv I (3. Person Singular)?",
+      "answer": "Infinitivstamm + -e: er habe, sie komme, es gebe, man müsse, sie könne, er werde. Unregelmäßig nur sein: er sei. Vergangenheit: er habe gesagt / sie sei gekommen.",
+      "explain": "In der 3. Person Singular unterscheidet sich der Konjunktiv I fast immer vom Indikativ (er hat → er habe), deshalb wird er dort am meisten benutzt.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k1-03",
+      "tile": "konjunktiv-1",
+      "type": "flash",
+      "prompt": "Was tut man, wenn der Konjunktiv I genauso aussieht wie der Indikativ?",
+      "answer": "Man nimmt den Konjunktiv II (oder würde + Infinitiv). Beispiel: Sie sagen: „Wir haben keine Zeit.“ → Sie sagen, sie hätten keine Zeit.",
+      "explain": "sie haben (Konjunktiv I) = sie haben (Indikativ), also ist die indirekte Rede nicht erkennbar; hätten macht sie eindeutig.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k1-04",
+      "tile": "konjunktiv-1",
+      "type": "mcq",
+      "prompt": "Die Schulleiterin erklärte, das Handyverbot ___ ab Montag.",
+      "options": [
+        "gelte",
+        "gilt",
+        "galt",
+        "gelten"
+      ],
+      "answer": "gelte",
+      "explain": "Konjunktiv I von gelten (3. Person Singular): Stamm gelt- + -e. „Gilt“ ist Indikativ.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k1-05",
+      "tile": "konjunktiv-1",
+      "type": "mcq",
+      "prompt": "Ergänzen Sie den Konjunktiv I: Der Sprecher sagte, man ___ das Problem bald lösen.",
+      "options": [
+        "werde",
+        "wird",
+        "wurde",
+        "worden"
+      ],
+      "answer": "werde",
+      "explain": "Futur in der indirekten Rede: werde + Infinitiv. „Würde“ ginge auch, ist aber Konjunktiv II und weniger formell.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k1-06",
+      "tile": "konjunktiv-1",
+      "type": "mcq",
+      "prompt": "Die Schüler sagten: „Wir haben zu viele Hausaufgaben.“ → Die Schüler sagten, sie ___ zu viele Hausaufgaben.",
+      "options": [
+        "hätten",
+        "haben",
+        "habe",
+        "hatten"
+      ],
+      "answer": "hätten",
+      "explain": "Konjunktiv I „sie haben“ ist identisch mit dem Indikativ, deshalb Ersatzform Konjunktiv II: hätten. „Habe“ ist Singular.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k1-07",
+      "tile": "konjunktiv-1",
+      "type": "mcq",
+      "prompt": "In welcher Textsorte ist der Konjunktiv I am typischsten?",
+      "options": [
+        "in einem Zeitungsbericht über eine Pressekonferenz",
+        "in einer E-Mail an einen guten Freund",
+        "in einem persönlichen Tagebucheintrag",
+        "in einer Einladung zu einer Geburtstagsparty"
+      ],
+      "answer": "in einem Zeitungsbericht über eine Pressekonferenz",
+      "explain": "Der Konjunktiv I gehört zum formellen, berichtenden Stil; in persönlichen Texten nutzt man meist den Indikativ oder würde.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k1-08",
+      "tile": "konjunktiv-1",
+      "type": "short",
+      "prompt": "Setzen Sie in die indirekte Rede (Konjunktiv I): Der Bürgermeister sagt: „Die Stadt baut einen neuen Radweg.“ [1]",
+      "answer": "Der Bürgermeister sagt, die Stadt baue einen neuen Radweg.",
+      "points": [
+        "…, die Stadt baue einen neuen Radweg / …, dass die Stadt einen neuen Radweg baue (Konjunktiv I: baue)"
+      ],
+      "marks": 1,
+      "explain": "Ohne dass bleibt die Wortstellung des Hauptsatzes; mit dass steht das Verb am Ende.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k1-09",
+      "tile": "konjunktiv-1",
+      "type": "short",
+      "prompt": "Setzen Sie in die indirekte Rede: Lena sagt: „Ich bin gestern im Kino gewesen.“ [1]",
+      "answer": "Lena sagt, sie sei gestern im Kino gewesen.",
+      "points": [
+        "sie (Pronomen angepasst) sei … gewesen (Konjunktiv I Vergangenheit)"
+      ],
+      "marks": 1,
+      "explain": "Zwei Änderungen: ich → sie und bin → sei. Das Partizip (gewesen) bleibt.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k1-10",
+      "tile": "konjunktiv-1",
+      "type": "short",
+      "prompt": "Setzen Sie in die indirekte Rede: Der Trainer fragt: „Wer kommt morgen zum Training?“ [1]",
+      "answer": "Der Trainer fragt, wer morgen zum Training komme.",
+      "points": [
+        "…, wer morgen zum Training komme (Fragewort leitet den Nebensatz ein, Verb am Ende, Konjunktiv I)"
+      ],
+      "marks": 1,
+      "explain": "Indirekte W-Fragen beginnen mit dem Fragewort; bei Ja/Nein-Fragen steht ob: Er fragt, ob ich komme.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-k1-11",
+      "tile": "konjunktiv-1",
+      "type": "short",
+      "prompt": "Setzen Sie in die indirekte Rede: Die Ärztin rät ihm: „Trinken Sie mehr Wasser!“ [1]",
+      "answer": "Die Ärztin rät ihm, er solle mehr Wasser trinken.",
+      "points": [
+        "Imperativ → sollen im Konjunktiv I: …, er solle mehr Wasser trinken (auch: …, dass er mehr Wasser trinken solle)"
+      ],
+      "marks": 1,
+      "explain": "Aufforderungen gibt man mit sollen (oder höflicher mögen) wieder. Auch möglich: Die Ärztin rät ihm, mehr Wasser zu trinken.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-pass-01",
+      "tile": "passiv",
+      "type": "flash",
+      "prompt": "Vorgangspassiv in allen Zeiten: Beispiel „bauen“",
+      "answer": "Präsens: wird gebaut; Präteritum: wurde gebaut; Perfekt: ist gebaut worden; Plusquamperfekt: war gebaut worden. Mit Modalverb: muss gebaut werden.",
+      "explain": "Im Perfekt heißt es worden, nicht geworden: Das Haus ist gebaut worden.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-pass-02",
+      "tile": "passiv",
+      "type": "flash",
+      "prompt": "„von“ oder „durch“ im Passivsatz?",
+      "answer": "von + Dativ nennt die handelnde Person oder Institution: Das Gesetz wurde von der Regierung beschlossen. durch + Akkusativ nennt das Mittel oder die Ursache: Die Altstadt wurde durch ein Feuer zerstört.",
+      "explain": "Oft lässt man den Handelnden ganz weg; genau das ist der Sinn des Passivs: Der Vorgang steht im Mittelpunkt.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-pass-03",
+      "tile": "passiv",
+      "type": "flash",
+      "prompt": "Vorgangspassiv oder Zustandspassiv: Was ist der Unterschied?",
+      "answer": "Vorgangspassiv (werden + Partizip II) beschreibt den Prozess: Das Geschäft wird um 20 Uhr geschlossen. Zustandspassiv (sein + Partizip II) beschreibt das Ergebnis: Das Geschäft ist jetzt geschlossen.",
+      "explain": "Frage: Passiert gerade etwas (werden) oder ist es schon passiert und das Resultat sichtbar (sein)?",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-pass-04",
+      "tile": "passiv",
+      "type": "mcq",
+      "prompt": "Das Stadion ___ im Jahr 2006 renoviert.",
+      "options": [
+        "wurde",
+        "wird",
+        "ist",
+        "hat"
+      ],
+      "answer": "wurde",
+      "explain": "Abgeschlossene Handlung in der Vergangenheit: Präteritum Passiv = wurde + Partizip II.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-pass-05",
+      "tile": "passiv",
+      "type": "mcq",
+      "prompt": "Die neue Brücke ist letztes Jahr eröffnet ___.",
+      "options": [
+        "worden",
+        "geworden",
+        "werden",
+        "wurde"
+      ],
+      "answer": "worden",
+      "explain": "Perfekt Passiv: ist + Partizip II + worden. „Geworden“ steht nur beim Vollverb werden (Er ist Arzt geworden).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-pass-06",
+      "tile": "passiv",
+      "type": "mcq",
+      "prompt": "Welcher Satz ist eine Ersatzform des Passivs?",
+      "options": [
+        "Das Problem lässt sich leicht lösen.",
+        "Das Problem löst die Lehrerin.",
+        "Die Lehrerin hat das Problem gelöst.",
+        "Das Problem wird die Lehrerin lösen."
+      ],
+      "answer": "Das Problem lässt sich leicht lösen.",
+      "explain": "sich lassen + Infinitiv = kann … werden (Das Problem kann leicht gelöst werden). Der letzte Satz ist Futur Aktiv mit dem Objekt vorn.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-pass-07",
+      "tile": "passiv",
+      "type": "mcq",
+      "prompt": "Im Krankenhaus ___ nicht geraucht.",
+      "options": [
+        "wird",
+        "werden",
+        "ist",
+        "wurden"
+      ],
+      "answer": "wird",
+      "explain": "Unpersönliches Passiv ohne Subjekt: Das Verb steht in der 3. Person Singular (Es wird nicht geraucht).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-pass-08",
+      "tile": "passiv",
+      "type": "short",
+      "prompt": "Setzen Sie den Satz ins Passiv: Die Schüler organisieren das Schulfest. [1]",
+      "answer": "Das Schulfest wird von den Schülern organisiert.",
+      "points": [
+        "Das Schulfest wird (von den Schülern) organisiert (Präsens, Akkusativobjekt wird Subjekt; von + Dativ Plural: den Schülern)"
+      ],
+      "marks": 1,
+      "explain": "Die Zeit bleibt gleich (Präsens → wird). Die Schüler wird zu „von den Schülern“ (Dativ Plural mit -n).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-pass-09",
+      "tile": "passiv",
+      "type": "short",
+      "prompt": "Setzen Sie den Satz ins Passiv (Perfekt): Man hat den Plan abgelehnt. [1]",
+      "answer": "Der Plan ist abgelehnt worden.",
+      "points": [
+        "Der Plan (Nominativ) ist abgelehnt worden; „man“ fällt weg"
+      ],
+      "marks": 1,
+      "explain": "„Man“ wird im Passiv nie zu „von man“, es verschwindet einfach. Aus den Plan (Akkusativ) wird der Plan (Nominativ).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-pass-10",
+      "tile": "passiv",
+      "type": "short",
+      "prompt": "Setzen Sie den Satz ins Passiv: Wir müssen den Plastikmüll reduzieren. [1]",
+      "answer": "Der Plastikmüll muss reduziert werden.",
+      "points": [
+        "Der Plastikmüll muss reduziert werden (Modalverb im Singular + Partizip II + werden; „von uns“ optional)"
+      ],
+      "marks": 1,
+      "explain": "Passiv mit Modalverb: Modalverb konjugiert, am Ende Partizip II + werden. Typisch für Empfehlungen in Reden und Berichten.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-pass-11",
+      "tile": "passiv",
+      "type": "short",
+      "prompt": "Formen Sie in einen Aktivsatz mit „man“ um: In Deutschland wird viel Brot gegessen. [1]",
+      "answer": "In Deutschland isst man viel Brot.",
+      "points": [
+        "In Deutschland isst man viel Brot (Präsens, Verb an Position 2, essen → isst)"
+      ],
+      "marks": 1,
+      "explain": "man + Aktiv ist die häufigste Ersatzform des Passivs. essen ist stark: du isst, er/man isst.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-rel-01",
+      "tile": "relativsaetze",
+      "type": "flash",
+      "prompt": "Wie bestimmt man das richtige Relativpronomen?",
+      "answer": "Genus und Numerus kommen vom Bezugswort, der Kasus von der Funktion im Relativsatz. Beispiel: der Mann, dem ich helfe (maskulin, aber Dativ wegen helfen). Das Verb steht am Ende.",
+      "explain": "Schritt für Schritt: Bezugswort suchen (Genus/Numerus), dann fragen, welche Rolle das Pronomen im Relativsatz spielt (Kasus).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-rel-02",
+      "tile": "relativsaetze",
+      "type": "flash",
+      "prompt": "Relativpronomen im Dativ Plural und im Genitiv",
+      "answer": "Dativ Plural: denen (die Kinder, denen ich Nachhilfe gebe). Genitiv: dessen (maskulin, neutral) und deren (feminin, Plural): die Autorin, deren Roman ich lese.",
+      "explain": "Nach dessen/deren steht das Nomen ohne Artikel, das Adjektiv also stark: der Junge, dessen ältere Schwester …",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-rel-03",
+      "tile": "relativsaetze",
+      "type": "flash",
+      "prompt": "Wann verwendet man „was“ als Relativpronomen?",
+      "answer": "Nach alles, nichts, etwas, vieles, das (Demonstrativ), nach nominalisierten Superlativen und wenn sich der Relativsatz auf den ganzen Satz bezieht: Das ist das Beste, was mir passiert ist. Er kam zu spät, was alle ärgerte.",
+      "explain": "Nach einem konkreten Nomen steht der/die/das: das Buch, das ich lese (nicht: was ich lese).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-rel-04",
+      "tile": "relativsaetze",
+      "type": "mcq",
+      "prompt": "Das ist die Freundin, ___ ich mein Fahrrad geliehen habe.",
+      "options": [
+        "der",
+        "die",
+        "den",
+        "deren"
+      ],
+      "answer": "der",
+      "explain": "jemandem (Dativ) etwas leihen: Freundin ist feminin, Dativ feminin = der.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-rel-05",
+      "tile": "relativsaetze",
+      "type": "mcq",
+      "prompt": "Die Jugendlichen, ___ Eltern arbeitslos sind, bekommen Unterstützung.",
+      "options": [
+        "deren",
+        "dessen",
+        "denen",
+        "die"
+      ],
+      "answer": "deren",
+      "explain": "Besitz (ihre Eltern) = Genitiv; Bezugswort im Plural = deren.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-rel-06",
+      "tile": "relativsaetze",
+      "type": "mcq",
+      "prompt": "Das Dorf, in ___ ich aufgewachsen bin, ist sehr klein.",
+      "options": [
+        "dem",
+        "das",
+        "den",
+        "der"
+      ],
+      "answer": "dem",
+      "explain": "Präposition vor dem Pronomen; in + Dativ (Wo?), Dorf ist neutral: in dem (auch: in dem = wo).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-rel-07",
+      "tile": "relativsaetze",
+      "type": "mcq",
+      "prompt": "Alles, ___ er gesagt hat, war gelogen.",
+      "options": [
+        "was",
+        "das",
+        "der",
+        "welches"
+      ],
+      "answer": "was",
+      "explain": "Nach alles, nichts, etwas steht was.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-rel-08",
+      "tile": "relativsaetze",
+      "type": "mcq",
+      "prompt": "Berlin ist eine Stadt, ___ man nie Langeweile hat.",
+      "options": [
+        "in der",
+        "die",
+        "deren",
+        "in die"
+      ],
+      "answer": "in der",
+      "explain": "Wo? = in + Dativ feminin: in der. „In die“ wäre Wohin? (eine Stadt, in die man gern reist).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-rel-09",
+      "tile": "relativsaetze",
+      "type": "short",
+      "prompt": "Verbinden Sie die Sätze mit einem Relativsatz: Der Film war spannend. Wir haben den Film gestern gesehen. [1]",
+      "answer": "Der Film, den wir gestern gesehen haben, war spannend.",
+      "points": [
+        "Der Film, den wir gestern gesehen haben, war spannend (den = Akkusativ maskulin; Verb am Ende; Kommas um den Relativsatz)"
+      ],
+      "marks": 1,
+      "explain": "Der Relativsatz steht direkt nach dem Bezugswort und wird von Kommas eingeschlossen.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-rel-10",
+      "tile": "relativsaetze",
+      "type": "short",
+      "prompt": "Verbinden Sie die Sätze: Ich habe mit einer Lehrerin gesprochen. Ihre Klasse fährt nach Wien. [1]",
+      "answer": "Ich habe mit einer Lehrerin gesprochen, deren Klasse nach Wien fährt.",
+      "points": [
+        "…, deren Klasse nach Wien fährt (Genitiv feminin deren, Verb am Ende)"
+      ],
+      "marks": 1,
+      "explain": "„Ihre“ zeigt Besitz: Das wird im Relativsatz zu deren (feminin) bzw. dessen (maskulin/neutral).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-rel-11",
+      "tile": "relativsaetze",
+      "type": "short",
+      "prompt": "Verbinden Sie die Sätze: Das ist das Projekt. Ich engagiere mich für das Projekt. [1]",
+      "answer": "Das ist das Projekt, für das ich mich engagiere.",
+      "points": [
+        "…, für das ich mich engagiere (Präposition vor dem Relativpronomen, Akkusativ neutral, Verb am Ende)"
+      ],
+      "marks": 1,
+      "explain": "Die Präposition wandert mit an den Anfang des Relativsatzes; sie bleibt nicht am Ende stehen wie im Englischen.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-wst-01",
+      "tile": "konnektoren-wortstellung",
+      "type": "flash",
+      "prompt": "Drei Gruppen von Konnektoren und ihre Wortstellung",
+      "answer": "1) und, aber, oder, denn, sondern: keine Änderung (…, denn ich habe Zeit). 2) weil, dass, obwohl, wenn, damit, sodass …: Verb am Ende (…, weil ich Zeit habe). 3) deshalb, trotzdem, außerdem, dann …: Inversion, das Verb folgt direkt (Deshalb habe ich Zeit).",
+      "explain": "Die Wortstellung ist oft der schnellste Hinweis, welcher Konnektor in eine Lücke passt.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-wst-02",
+      "tile": "konnektoren-wortstellung",
+      "type": "flash",
+      "prompt": "Was bedeutet TeKaMoLo?",
+      "answer": "Die übliche Reihenfolge der Angaben im Mittelfeld: temporal (wann?), kausal (warum?), modal (wie?), lokal (wo/wohin?). Beispiel: Ich fahre morgen wegen der Prüfung mit dem Zug nach München.",
+      "explain": "Es ist eine Faustregel, keine starre Regel; aber „Zeit vor Ort“ sollte man immer einhalten.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-wst-03",
+      "tile": "konnektoren-wortstellung",
+      "type": "flash",
+      "prompt": "„je … desto“: Wie funktioniert die Wortstellung?",
+      "answer": "je + Komparativ leitet einen Nebensatz ein (Verb am Ende), desto + Komparativ einen Hauptsatz mit Inversion: Je mehr ich lese, desto größer wird mein Wortschatz.",
+      "explain": "Statt desto geht auch umso. Ein gutes Mittel für Kriterium A, weil es zwei komplexe Strukturen verbindet.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-wst-04",
+      "tile": "konnektoren-wortstellung",
+      "type": "mcq",
+      "prompt": "Ich lerne heute viel, ___ ich morgen eine Prüfung habe.",
+      "options": [
+        "weil",
+        "denn",
+        "deshalb",
+        "trotzdem"
+      ],
+      "answer": "weil",
+      "explain": "Das Verb (habe) steht am Ende, also braucht man eine Subjunktion. Mit denn hieße es: denn ich habe morgen eine Prüfung.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-wst-05",
+      "tile": "konnektoren-wortstellung",
+      "type": "mcq",
+      "prompt": "Es regnete stark. ___ gingen wir spazieren.",
+      "options": [
+        "Trotzdem",
+        "Obwohl",
+        "Deshalb",
+        "Weil"
+      ],
+      "answer": "Trotzdem",
+      "explain": "Inversion (gingen wir) braucht ein Adverb; inhaltlich ist es ein Gegensatz, also trotzdem. Deshalb wäre unlogisch.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-wst-06",
+      "tile": "konnektoren-wortstellung",
+      "type": "mcq",
+      "prompt": "Er spielt nicht nur Gitarre, ___ auch Klavier.",
+      "options": [
+        "sondern",
+        "aber",
+        "sowie",
+        "oder"
+      ],
+      "answer": "sondern",
+      "explain": "Feste Verbindung: nicht nur … sondern auch. Weitere: entweder … oder, weder … noch, sowohl … als auch, zwar … aber.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-wst-07",
+      "tile": "konnektoren-wortstellung",
+      "type": "mcq",
+      "prompt": "Welcher Satz ist korrekt?",
+      "options": [
+        "Deshalb hat sie sich für ein Studium in Wien entschieden.",
+        "Deshalb sie hat sich für ein Studium in Wien entschieden.",
+        "Deshalb sie sich für ein Studium in Wien entschieden hat.",
+        "Deshalb hat sich für ein Studium in Wien sie entschieden."
+      ],
+      "answer": "Deshalb hat sie sich für ein Studium in Wien entschieden.",
+      "explain": "deshalb besetzt Position 1, das Verb steht auf Position 2, das Subjekt direkt danach.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-wst-08",
+      "tile": "konnektoren-wortstellung",
+      "type": "mcq",
+      "prompt": "Ich weiß noch nicht, ___ ich nach dem Abitur studieren oder arbeiten soll.",
+      "options": [
+        "ob",
+        "wenn",
+        "dass",
+        "falls"
+      ],
+      "answer": "ob",
+      "explain": "Indirekte Ja/Nein-Frage (Soll ich studieren oder arbeiten?) wird mit ob eingeleitet, nicht mit wenn.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-wst-09",
+      "tile": "konnektoren-wortstellung",
+      "type": "short",
+      "prompt": "Verbinden Sie die Sätze mit „obwohl“: Das Wetter war schlecht. Wir haben gezeltet. [1]",
+      "answer": "Obwohl das Wetter schlecht war, haben wir gezeltet.",
+      "points": [
+        "Obwohl das Wetter schlecht war, haben wir gezeltet / Wir haben gezeltet, obwohl das Wetter schlecht war (Verb am Ende im Nebensatz; Inversion, wenn der Nebensatz vorn steht)"
+      ],
+      "marks": 1,
+      "explain": "Nach dem vorangestellten Nebensatz kommt sofort das konjugierte Verb: …, haben wir gezeltet.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-wst-10",
+      "tile": "konnektoren-wortstellung",
+      "type": "short",
+      "prompt": "Verbinden Sie die Sätze mit „zwar … aber“: Das Handy ist teuer. Es ist sehr praktisch. [1]",
+      "answer": "Das Handy ist zwar teuer, aber es ist sehr praktisch.",
+      "points": [
+        "Das Handy ist zwar teuer, aber (es ist) sehr praktisch / Zwar ist das Handy teuer, aber es ist sehr praktisch"
+      ],
+      "marks": 1,
+      "explain": "zwar räumt etwas ein, aber bringt das stärkere Gegenargument: ideal zum Abwägen in Artikel und Rede.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-wst-11",
+      "tile": "konnektoren-wortstellung",
+      "type": "short",
+      "prompt": "Beginnen Sie den Satz mit „Im Sommer“: Wir fahren im Sommer mit dem Zug nach Italien. [1]",
+      "answer": "Im Sommer fahren wir mit dem Zug nach Italien.",
+      "points": [
+        "Im Sommer fahren wir mit dem Zug nach Italien (Verb an Position 2, Subjekt direkt nach dem Verb)"
+      ],
+      "marks": 1,
+      "explain": "Satzanfänge zu variieren (Zeitangabe, Ort, Nebensatz) verbessert Kriterium A, solange das Verb auf Position 2 bleibt.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-nom-01",
+      "tile": "nominalisierung",
+      "type": "flash",
+      "prompt": "Was ist Nominalstil, und wann passt er?",
+      "answer": "Statt Verben und Nebensätzen verwendet man Nomen: „Nach der Ankunft des Zuges …“ statt „Nachdem der Zug angekommen war, …“. Er passt zu formellen Texten wie Bericht, Artikel oder Vorschlag und wirkt sachlich und knapp. In persönlichen Texten klingt zu viel Nominalstil steif.",
+      "explain": "Gezielt eingesetzt zeigt Nominalstil Registerbewusstsein (Kriterium C) und komplexe Sprache (Kriterium A).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-nom-02",
+      "tile": "nominalisierung",
+      "type": "flash",
+      "prompt": "Typische Wege, aus Verben und Adjektiven Nomen zu bilden",
+      "answer": "Verb + -ung (entwickeln → die Entwicklung), Infinitiv als Nomen (lesen → das Lesen), Verbstamm (ansteigen → der Anstieg), Adjektiv + -heit/-keit (gesund → die Gesundheit, nachhaltig → die Nachhaltigkeit).",
+      "explain": "Nomen auf -ung, -heit, -keit sind immer feminin; nominalisierte Infinitive sind immer neutral.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-nom-03",
+      "tile": "nominalisierung",
+      "type": "flash",
+      "prompt": "Welche Präposition ersetzt welchen Konnektor im Nominalstil?",
+      "answer": "weil → wegen/aufgrund (+ Genitiv), obwohl → trotz (+ Genitiv), wenn → bei (+ Dativ), nachdem → nach (+ Dativ), bevor → vor (+ Dativ), während → während (+ Genitiv), damit/um … zu → zur/zum (+ Dativ).",
+      "explain": "Das Subjekt des Nebensatzes wird meist zum Genitivattribut: weil die Preise steigen → wegen des Anstiegs der Preise.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-nom-04",
+      "tile": "nominalisierung",
+      "type": "mcq",
+      "prompt": "Welches Nomen gehört zu „sich entscheiden“?",
+      "options": [
+        "die Entscheidung",
+        "die Entscheidheit",
+        "der Entschied",
+        "die Entscheidigkeit"
+      ],
+      "answer": "die Entscheidung",
+      "explain": "Verb + -ung: entscheiden → die Entscheidung (eine Entscheidung treffen).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-nom-05",
+      "tile": "nominalisierung",
+      "type": "mcq",
+      "prompt": "Welches Nomen gehört zu „abhängig“?",
+      "options": [
+        "die Abhängigkeit",
+        "die Abhängheit",
+        "das Abhängtum",
+        "die Abhängnis"
+      ],
+      "answer": "die Abhängigkeit",
+      "explain": "Adjektive auf -ig, -lich, -bar, -sam bilden das Nomen mit -keit: abhängig → die Abhängigkeit, möglich → die Möglichkeit.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-nom-06",
+      "tile": "nominalisierung",
+      "type": "mcq",
+      "prompt": "Weil die Mieten steigen, ziehen viele aufs Land. → ___ ziehen viele aufs Land.",
+      "options": [
+        "Wegen der steigenden Mieten",
+        "Wegen die steigenden Mieten",
+        "Weil der steigenden Mieten",
+        "Trotz der steigenden Mieten"
+      ],
+      "answer": "Wegen der steigenden Mieten",
+      "explain": "weil → wegen + Genitiv Plural (der steigenden Mieten). trotz würde die Bedeutung umkehren.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-nom-07",
+      "tile": "nominalisierung",
+      "type": "mcq",
+      "prompt": "Welcher Satz ist im Nominalstil?",
+      "options": [
+        "Nach der Verabschiedung des Gesetzes kam es zu Protesten.",
+        "Nachdem das Gesetz verabschiedet worden war, protestierten viele.",
+        "Als man das Gesetz verabschiedet hatte, gab es Proteste.",
+        "Das Gesetz wurde verabschiedet, und dann protestierten viele."
+      ],
+      "answer": "Nach der Verabschiedung des Gesetzes kam es zu Protesten.",
+      "explain": "Der Vorgang steckt im Nomen (Verabschiedung) mit Genitivattribut (des Gesetzes) statt in einem Nebensatz.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-nom-08",
+      "tile": "nominalisierung",
+      "type": "short",
+      "prompt": "Nominalisieren Sie den Nebensatz: Nachdem der Film zu Ende war, diskutierten wir lange. [1]",
+      "answer": "Nach dem Ende des Films diskutierten wir lange.",
+      "points": [
+        "Nach dem Ende des Films / Nach Filmende diskutierten wir lange (nach + Dativ, Genitiv des Films, Inversion bleibt)"
+      ],
+      "marks": 1,
+      "explain": "nachdem → nach + Dativ; der Hauptsatz bleibt unverändert, weil der Präpositionalausdruck Position 1 besetzt.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-nom-09",
+      "tile": "nominalisierung",
+      "type": "short",
+      "prompt": "Nominalisieren Sie den Nebensatz: Obwohl es stark regnete, fand das Konzert statt. [1]",
+      "answer": "Trotz des starken Regens fand das Konzert statt.",
+      "points": [
+        "Trotz des starken Regens fand das Konzert statt (trotz + Genitiv, Adjektiv stark regnen → starker Regen)"
+      ],
+      "marks": 1,
+      "explain": "Aus dem Adverb (stark regnen) wird ein Adjektiv vor dem Nomen (des starken Regens).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-nom-10",
+      "tile": "nominalisierung",
+      "type": "short",
+      "prompt": "Nominalisieren Sie den Nebensatz: Wenn man das Gerät richtig benutzt, ist es ungefährlich. [1]",
+      "answer": "Bei richtiger Benutzung ist das Gerät ungefährlich.",
+      "points": [
+        "Bei richtiger Benutzung / Bei richtigem Gebrauch ist das Gerät ungefährlich (bei + Dativ, starke Adjektivendung)"
+      ],
+      "marks": 1,
+      "explain": "Ohne Artikel ist die Adjektivendung stark: bei richtiger (feminin) Benutzung, bei richtigem (maskulin) Gebrauch.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-nom-11",
+      "tile": "nominalisierung",
+      "type": "short",
+      "prompt": "Formen Sie den Nominalstil in einen Nebensatz um: Wegen der Schließung des Jugendzentrums treffen sich die Jugendlichen auf der Straße. [1]",
+      "answer": "Weil das Jugendzentrum geschlossen wurde, treffen sich die Jugendlichen auf der Straße.",
+      "points": [
+        "Weil/Da das Jugendzentrum geschlossen wurde / geschlossen worden ist / weil man das Jugendzentrum geschlossen hat (Verb am Ende), treffen sich die Jugendlichen auf der Straße"
+      ],
+      "marks": 1,
+      "explain": "Der umgekehrte Weg (Nominalstil → Verbalstil) hilft beim Leseverstehen, dichte Zeitungssätze zu verstehen.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-brief-01",
+      "tile": "email-brief",
+      "type": "flash",
+      "prompt": "Formelle Anrede: Wie schreibt man sie, wenn man den Namen nicht kennt und wenn man ihn kennt?",
+      "answer": "Ohne Namen: Sehr geehrte Damen und Herren, … Mit Namen: Sehr geehrte Frau Schmidt, … bzw. Sehr geehrter Herr Schmidt, … Nach dem Komma geht es klein weiter: „ich schreibe Ihnen, weil …“.",
+      "explain": "geehrte (Frau) und geehrter (Herr) folgen den Adjektivendungen. Nach der Anrede steht ein Komma, kein Ausrufezeichen.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-brief-02",
+      "tile": "email-brief",
+      "type": "flash",
+      "prompt": "Formelle Schlussformel: Was gehört dazu?",
+      "answer": "Ein höflicher Schlusssatz (z. B. „Ich freue mich auf Ihre Antwort.“), dann „Mit freundlichen Grüßen“ ohne Komma und ohne Punkt, darunter Vor- und Nachname.",
+      "explain": "Im Englischen steht nach „Yours sincerely“ ein Komma, im Deutschen nach „Mit freundlichen Grüßen“ nicht.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-brief-03",
+      "tile": "email-brief",
+      "type": "flash",
+      "prompt": "Informelle E-Mail: typische Anrede, Ton und Schluss",
+      "answer": "Anrede: Liebe Anna, / Lieber Tom, / Hallo zusammen, … Ton: du/ihr, persönlicher Einstieg (Wie geht's dir?), Fragen an den Leser, Ausrufe. Schluss: Liebe Grüße, Viele Grüße oder Bis bald, dein Max / deine Lea.",
+      "explain": "Emojis und Umgangssprache sind erlaubt, sollten aber sparsam bleiben, damit Kriterium A (Sprache) nicht leidet.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-brief-04",
+      "tile": "email-brief",
+      "type": "flash",
+      "prompt": "Formell oder informell? Wie entscheidet man das Register einer E-Mail im Paper 1?",
+      "answer": "Nach dem Adressaten: an Fremde, Institutionen, Lehrkräfte, Vorgesetzte oder den Bürgermeister formell (Sie); an Freunde, Familie und Mitschüler informell (du/ihr). Das gewählte Register muss vom Anfang bis zum Schluss gleich bleiben.",
+      "explain": "Ein Wechsel zwischen Sie und du im selben Text ist ein typischer Grund für nur 3–4 Punkte in Kriterium C.",
+      "source": "IB Language B guide 2020 (criterion C: register and tone)"
+    },
+    {
+      "id": "de-brief-05",
+      "tile": "email-brief",
+      "type": "mcq",
+      "prompt": "Welche Anrede passt in einer Beschwerde-E-Mail an die Kundenabteilung einer Firma?",
+      "options": [
+        "Sehr geehrte Damen und Herren,",
+        "Liebe Kundenabteilung,",
+        "Hallo Leute,",
+        "Sehr geehrte Kundenabteilung!"
+      ],
+      "answer": "Sehr geehrte Damen und Herren,",
+      "explain": "Ohne bekannten Namen ist „Sehr geehrte Damen und Herren,“ der Standard; danach Komma und Kleinschreibung.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-brief-06",
+      "tile": "email-brief",
+      "type": "mcq",
+      "prompt": "Welcher Satz ist in einem formellen Brief korrekt geschrieben?",
+      "options": [
+        "Ich möchte Ihnen für Ihre schnelle Antwort danken.",
+        "Ich möchte ihnen für ihre schnelle Antwort danken.",
+        "Ich möchte dir für deine schnelle Antwort danken.",
+        "Ich will Ihnen für Ihre schnelle Antwort Danke sagen!"
+      ],
+      "answer": "Ich möchte Ihnen für Ihre schnelle Antwort danken.",
+      "explain": "Die Höflichkeitsform Sie, Ihnen, Ihr wird immer großgeschrieben; „ihnen“ klein bedeutet „them“.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-brief-07",
+      "tile": "email-brief",
+      "type": "mcq",
+      "prompt": "Was gehört in die Betreffzeile einer formellen E-Mail?",
+      "options": [
+        "das Anliegen in Stichworten, z. B. „Anfrage Praktikum“",
+        "die Anrede, z. B. „Sehr geehrte Frau Kern“",
+        "der Gruß, z. B. „Mit freundlichen Grüßen“",
+        "das Datum, z. B. „4. Dezember 2026“"
+      ],
+      "answer": "das Anliegen in Stichworten, z. B. „Anfrage Praktikum“",
+      "explain": "Der Betreff (Betr.) nennt kurz den Anlass; Anrede und Gruß stehen im Text selbst.",
+      "source": "N25 Paper 1 markscheme style (E-Mail conventions)"
+    },
+    {
+      "id": "de-brief-08",
+      "tile": "email-brief",
+      "type": "mcq",
+      "prompt": "Was unterscheidet einen Leserbrief von einem persönlichen Brief?",
+      "options": [
+        "Er ist öffentlich und bezieht sich auf einen erschienenen Artikel.",
+        "Er richtet sich immer an einen guten Freund.",
+        "Er enthält keine eigene Meinung, nur Fakten.",
+        "Er braucht weder Anrede noch Schluss."
+      ],
+      "answer": "Er ist öffentlich und bezieht sich auf einen erschienenen Artikel.",
+      "explain": "Ein Leserbrief nennt den Bezug („Zu Ihrem Artikel … vom …“), vertritt in der Ich-Form eine Meinung und endet oft mit einem Appell.",
+      "source": "M25 Paper 1 markscheme style (Leserbrief conventions)"
+    },
+    {
+      "id": "de-brief-09",
+      "tile": "email-brief",
+      "type": "mcq",
+      "prompt": "Welche Formulierung passt am besten für eine Bitte in einer formellen E-Mail?",
+      "options": [
+        "Könnten Sie mir bitte weitere Informationen zusenden?",
+        "Schick mir mal mehr Infos!",
+        "Ich will mehr Informationen haben.",
+        "Mehr Infos wären echt cool!"
+      ],
+      "answer": "Könnten Sie mir bitte weitere Informationen zusenden?",
+      "explain": "Konjunktiv II + bitte + Sie-Form ist höflich und formell; die anderen sind umgangssprachlich oder zu direkt.",
+      "source": "IB Language B guide 2020 (criterion C: register and tone)"
+    },
+    {
+      "id": "de-brief-10",
+      "tile": "email-brief",
+      "type": "short",
+      "prompt": "Formulieren Sie eine formelle Anrede und den ersten Satz einer Beschwerde-E-Mail an ein Hotel, in dem Ihr Zimmer schmutzig war. [2]",
+      "answer": "Sehr geehrte Damen und Herren,\nich wende mich an Sie, weil ich mit meinem Aufenthalt in Ihrem Hotel vom 12. bis 14. Oktober leider sehr unzufrieden war.",
+      "points": [
+        "Formelle Anrede mit Komma: Sehr geehrte Damen und Herren, / Sehr geehrte Frau …, / Sehr geehrter Herr …,",
+        "Erster Satz klein nach dem Komma, Sie-Form großgeschrieben, nennt den Anlass der Beschwerde (z. B. ich wende mich an Sie, weil … / hiermit möchte ich mich über … beschweren)"
+      ],
+      "marks": 2,
+      "explain": "Der erste Satz sollte sofort sagen, worum es geht; Smalltalk passt nicht in eine formelle Beschwerde.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-brief-11",
+      "tile": "email-brief",
+      "type": "short",
+      "prompt": "Schreiben Sie den Anfang einer informellen E-Mail an eine Freundin, die Sie lange nicht gesehen haben (Anrede und zwei Sätze). [2]",
+      "answer": "Liebe Mia,\nwie geht es dir? Es ist ja ewig her, dass wir uns zuletzt gesehen haben – ich hoffe, du hast dich in Hamburg gut eingelebt!",
+      "points": [
+        "Informelle Anrede mit Komma: Liebe …, / Lieber …, / Hallo …,",
+        "Persönlicher Einstieg in der du-Form (Frage nach dem Befinden, Bezug auf die lange Pause)"
+      ],
+      "marks": 2,
+      "explain": "Auch in informellen E-Mails geht es nach dem Komma klein weiter (wie geht es dir?).",
+      "source": "M25 Paper 1 markscheme style (E-Mail conventions)"
+    },
+    {
+      "id": "de-blog-01",
+      "tile": "blog-artikel",
+      "type": "flash",
+      "prompt": "Typische Merkmale eines Blogeintrags",
+      "answer": "Überschrift, Datum (evtl. Uhrzeit), Ich-Perspektive, ein persönlicher Anlass am Anfang (Erlebnis, Anekdote), direkte Ansprache der Leser und am Ende die Einladung, Kommentare zu schreiben. Register meist semiformell oder informell; Hashtags oder Links sind möglich.",
+      "explain": "Prüfer erwarten im Kriterium C vor allem Überschrift, Datum, Anlass und Leseransprache.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-blog-02",
+      "tile": "blog-artikel",
+      "type": "flash",
+      "prompt": "Typische Merkmale eines Artikels",
+      "answer": "Überschrift (oft mit Unterzeile), Name des Verfassers und Datum, eine Einleitung mit Thema und Absicht, ein klar gegliederter Hauptteil mit Fakten, Beispielen und Zitaten und ein Schluss oder Ausblick. Register sachlich und formell.",
+      "explain": "Zitate und Zahlen dürfen erfunden sein; im Paper 1 wird die Richtigkeit von Fakten nicht bewertet.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-blog-03",
+      "tile": "blog-artikel",
+      "type": "flash",
+      "prompt": "Was ist der Vorspann (Lead) eines Artikels?",
+      "answer": "Der kurze, oft fett gedruckte Absatz direkt unter der Überschrift. Er beantwortet in zwei bis drei Sätzen die wichtigsten W-Fragen (Wer? Was? Wann? Wo? Warum?) und macht neugierig auf den Text.",
+      "explain": "Ein Vorspann ist eine schnelle, gut sichtbare Konvention, die einen Artikel klar von einem Aufsatz unterscheidet.",
+      "source": "IB Language B guide 2020 (mass media texts)"
+    },
+    {
+      "id": "de-blog-04",
+      "tile": "blog-artikel",
+      "type": "flash",
+      "prompt": "Blog oder Artikel: Wann passt welche Textsorte?",
+      "answer": "Ein Blog passt, wenn man persönliche Erlebnisse und Meinungen mit einer interessierten Online-Community teilt. Ein Artikel passt, wenn ein breiteres Publikum, etwa die Leser einer Schüler- oder Lokalzeitung, sachlich und ausgewogen informiert oder überzeugt werden soll.",
+      "explain": "Die Markschemes bewerten die Textsortenwahl: Erreicht die Textsorte die Zielgruppe der Aufgabe? Das ist der erste Schritt in Kriterium C.",
+      "source": "M25 Paper 1 markscheme style (Textsortenwahl)"
+    },
+    {
+      "id": "de-blog-05",
+      "tile": "blog-artikel",
+      "type": "mcq",
+      "prompt": "Welcher Schluss passt am besten zu einem Blogeintrag?",
+      "options": [
+        "Und ihr? Wie seht ihr das? Schreibt es mir in die Kommentare!",
+        "Mit freundlichen Grüßen, Ihre Redaktion",
+        "Vielen Dank für Ihre Aufmerksamkeit.",
+        "Die Ergebnisse der Studie stehen im Anhang."
+      ],
+      "answer": "Und ihr? Wie seht ihr das? Schreibt es mir in die Kommentare!",
+      "explain": "Die Einladung zum Kommentieren ist eine typische Blog-Konvention; die anderen gehören zu Brief, Rede und Bericht.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-blog-06",
+      "tile": "blog-artikel",
+      "type": "mcq",
+      "prompt": "Welche Überschrift passt am besten zu einem Zeitungsartikel über ein neues Radwegenetz?",
+      "options": [
+        "Freie Fahrt für Radler: Stadt baut 40 Kilometer neue Radwege",
+        "Liebe Radfahrer, hallo und willkommen!",
+        "Mein Fahrrad und ich – Teil 3",
+        "Sehr geehrte Damen und Herren der Stadtverwaltung"
+      ],
+      "answer": "Freie Fahrt für Radler: Stadt baut 40 Kilometer neue Radwege",
+      "explain": "Gute Artikelüberschriften sind knapp, informativ und wecken Interesse (hier: Wortspiel plus Fakt).",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-blog-07",
+      "tile": "blog-artikel",
+      "type": "mcq",
+      "prompt": "Ein Zitat im Artikel („Wir brauchen mehr Grünflächen“, sagt Bürgermeisterin Kaya) dient vor allem dazu, …",
+      "options": [
+        "den Text glaubwürdiger und lebendiger zu machen.",
+        "den Leser direkt zu duzen.",
+        "den Artikel kürzer zu machen.",
+        "die eigene Meinung zu verstecken."
+      ],
+      "answer": "den Text glaubwürdiger und lebendiger zu machen.",
+      "explain": "Zitate sind ein journalistisches Element, das die Markschemes ausdrücklich als Artikel-Konvention nennen.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-blog-08",
+      "tile": "blog-artikel",
+      "type": "mcq",
+      "prompt": "Welches Register passt zu einem Artikel für die Schülerzeitung über Prüfungsstress?",
+      "options": [
+        "sachlich, aber leserfreundlich und anschaulich",
+        "sehr umgangssprachlich mit vielen Emojis",
+        "streng juristisch und unpersönlich",
+        "wie eine private Nachricht an einen Freund"
+      ],
+      "answer": "sachlich, aber leserfreundlich und anschaulich",
+      "explain": "Zielgruppe sind Mitschüler: informativ und klar, gern mit Beispielen und rhetorischen Fragen, aber ohne Chat-Sprache.",
+      "source": "IB Language B guide 2020 (criterion C: register and tone)"
+    },
+    {
+      "id": "de-blog-09",
+      "tile": "blog-artikel",
+      "type": "mcq",
+      "prompt": "Wodurch unterscheidet sich eine Kolumne von einem Bericht?",
+      "options": [
+        "Sie ist stark subjektiv und vertritt offen die Meinung des Autors.",
+        "Sie gibt nur Fakten ohne jede Wertung wieder.",
+        "Sie wird immer an einen Auftraggeber geschickt.",
+        "Sie hat immer ein Frage-Antwort-Format."
+      ],
+      "answer": "Sie ist stark subjektiv und vertritt offen die Meinung des Autors.",
+      "explain": "Kolumne: Ich-Form, emotionale, überzeugende Sprache, oft Aufruf zum Handeln. Bericht: sachlich, für einen Auftraggeber.",
+      "source": "N25 Paper 1 markscheme style (Kolumne conventions)"
+    },
+    {
+      "id": "de-blog-10",
+      "tile": "blog-artikel",
+      "type": "short",
+      "prompt": "Schreiben Sie die Überschrift und den ersten Satz eines Blogeintrags über Ihren ersten Tag als Austauschschüler in Graz. [2]",
+      "answer": "Neue Stadt, neue Schule, neues Ich? Mein erster Tag in Graz (12. September)\nHallo ihr Lieben, ich sitze gerade in meinem neuen Zimmer und kann kaum glauben, was ich heute alles erlebt habe!",
+      "points": [
+        "Passende, ansprechende Überschrift (evtl. mit Datum)",
+        "Erster Satz in der Ich-Form mit persönlichem Anlass und direkter Ansprache der Leser (z. B. Hallo ihr Lieben / Stellt euch vor …)"
+      ],
+      "marks": 2,
+      "explain": "Ein Blog lebt vom persönlichen Einstieg; eine sachliche Einleitung wie im Aufsatz verschenkt Punkte in Kriterium C.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-blog-11",
+      "tile": "blog-artikel",
+      "type": "short",
+      "prompt": "Nennen Sie drei Konventionen eines Artikels, die Prüfer im Kriterium C erwarten. [3]",
+      "answer": "Ein Artikel hat eine Überschrift (evtl. mit Unterzeile) sowie Verfassername und Datum. Er ist klar gegliedert in Einleitung mit Thema und Absicht, Hauptteil und Schluss. Außerdem enthält er journalistische Elemente wie Zitate, Fakten oder Zahlen in sachlichem Register.",
+      "points": [
+        "Überschrift (evtl. Unterzeile) und Name des Verfassers / Datum",
+        "Klare Gliederung: Einleitung mit Thema/Absicht, Hauptteil, Schluss",
+        "Journalistische Elemente wie Zitate, Fakten oder Zahlen; sachliches Register"
+      ],
+      "marks": 3,
+      "explain": "Diese drei Punkte entsprechen genau den Konventionen, die die Markschemes für den Artikel auflisten.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-rede-01",
+      "tile": "rede-interview-bericht",
+      "type": "flash",
+      "prompt": "Wie beginnt eine Rede typischerweise?",
+      "answer": "Mit Anrede und Begrüßung (Sehr geehrte Damen und Herren, liebe Mitschülerinnen und Mitschüler), kurzer Vorstellung und Absichtserklärung (Ich möchte heute darüber sprechen, warum …) und oft einem Einstieg, der Aufmerksamkeit weckt (Frage, Zahl, Anekdote).",
+      "explain": "Eine Rede ohne Anrede ist für Prüfer ein Aufsatz: Das kostet direkt Punkte in Kriterium C.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-rede-02",
+      "tile": "rede-interview-bericht",
+      "type": "flash",
+      "prompt": "Drei rhetorische Mittel für eine überzeugende Rede",
+      "answer": "Rhetorische Frage (Wollen wir wirklich so weitermachen?), Dreierfigur oder Wiederholung (Wir brauchen Mut, wir brauchen Ideen, wir brauchen euch!) und direkter Appell an das Publikum (Machen Sie mit!). Auch das verbindende „wir“ wirkt stark.",
+      "explain": "Rhetorische Mittel zeigen, dass der Text für Zuhörer geschrieben ist, nicht für Leser.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-rede-03",
+      "tile": "rede-interview-bericht",
+      "type": "flash",
+      "prompt": "Typische Merkmale eines Interviews",
+      "answer": "Überschrift und Verfassername, eine kurze Einleitung mit Rahmen und Vorstellung der befragten Person, Frage-Antwort-Format mit Namen oder Kürzeln, ausführliche Antworten und Nachfragen, Dank am Schluss. Ton freundlich-sachlich, gemäßigt formell.",
+      "explain": "Die Antworten tragen die Inhalte für Kriterium B; zu kurze Antworten machen das Interview inhaltlich dünn.",
+      "source": "M25 Paper 1 markscheme style (Interview conventions)"
+    },
+    {
+      "id": "de-rede-04",
+      "tile": "rede-interview-bericht",
+      "type": "flash",
+      "prompt": "Typische Merkmale eines Berichts",
+      "answer": "Er hat einen Auftraggeber (z. B. die Schulleitung) und einen sachlichen Titel, informiert objektiv und meist im Präteritum, ist mit Zwischenüberschriften gegliedert und endet oft mit Ergebnissen oder Empfehlungen.",
+      "explain": "Keine Gefühle, kein Smalltalk, keine direkte Leseransprache wie im Blog; Nominalstil und Passiv passen gut.",
+      "source": "M25 Paper 1 markscheme style (Bericht conventions)"
+    },
+    {
+      "id": "de-rede-05",
+      "tile": "rede-interview-bericht",
+      "type": "mcq",
+      "prompt": "Welcher Satz passt als Schluss einer Rede?",
+      "options": [
+        "Vielen Dank für Ihre Aufmerksamkeit – ich freue mich auf Ihre Fragen.",
+        "Mit freundlichen Grüßen, Ihre Schülervertretung",
+        "Schreibt mir eure Meinung in die Kommentare!",
+        "Quelle: Statistisches Bundesamt, 2025"
+      ],
+      "answer": "Vielen Dank für Ihre Aufmerksamkeit – ich freue mich auf Ihre Fragen.",
+      "explain": "Dank und die Gelegenheit für Fragen sind typische Schlusskonventionen einer Rede oder Präsentation.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-rede-06",
+      "tile": "rede-interview-bericht",
+      "type": "mcq",
+      "prompt": "Sie sollen auf einer Elternversammlung live für ein Schulprojekt werben. Welche Textsorte passt am besten?",
+      "options": [
+        "Rede",
+        "Bericht",
+        "Tagebucheintrag",
+        "Rezension"
+      ],
+      "answer": "Rede",
+      "explain": "Anwesendes Publikum + Ziel überzeugen = Rede. Ein Bericht informiert sachlich einen Auftraggeber, überzeugt aber kaum.",
+      "source": "M25 Paper 1 markscheme style (Textsortenwahl)"
+    },
+    {
+      "id": "de-rede-07",
+      "tile": "rede-interview-bericht",
+      "type": "mcq",
+      "prompt": "Was gehört NICHT in einen sachlichen Bericht an die Schulleitung?",
+      "options": [
+        "Hey, das war echt der Hammer!!!",
+        "Zwischenüberschriften wie „Ablauf“ und „Ergebnisse“",
+        "Empfehlungen für das nächste Schuljahr",
+        "Zahlen, z. B. die Zahl der Teilnehmenden"
+      ],
+      "answer": "Hey, das war echt der Hammer!!!",
+      "explain": "Umgangssprache und Ausrufe passen nicht zum sachlichen Register eines Berichts.",
+      "source": "M25 Paper 1 markscheme style (Bericht conventions)"
+    },
+    {
+      "id": "de-rede-08",
+      "tile": "rede-interview-bericht",
+      "type": "mcq",
+      "prompt": "Wie stellt man ein Interview schriftlich am besten dar?",
+      "options": [
+        "Frage und Antwort abwechselnd, jeweils mit Namen oder Kürzel",
+        "als durchgehenden Fließtext ohne Fragen",
+        "als Tabelle mit Vor- und Nachteilen",
+        "als Liste von Stichpunkten ohne Antworten"
+      ],
+      "answer": "Frage und Antwort abwechselnd, jeweils mit Namen oder Kürzel",
+      "explain": "Das Frage-Antwort-Format ist die wichtigste erkennbare Konvention eines Interviews.",
+      "source": "M25 Paper 1 markscheme style (Interview conventions)"
+    },
+    {
+      "id": "de-rede-09",
+      "tile": "rede-interview-bericht",
+      "type": "mcq",
+      "prompt": "Welche Formulierung passt in einen Bericht?",
+      "options": [
+        "Insgesamt nahmen 85 Schülerinnen und Schüler an der Projektwoche teil.",
+        "Ihr könnt euch nicht vorstellen, wie toll es war!",
+        "Ich hoffe, du hast Lust, nächstes Mal mitzukommen.",
+        "Liebe Leserinnen und Leser, wie findet ihr das?"
+      ],
+      "answer": "Insgesamt nahmen 85 Schülerinnen und Schüler an der Projektwoche teil.",
+      "explain": "Sachlich, Präteritum, mit Zahlen: So klingt ein Bericht. Die anderen Sätze sind persönlich oder sprechen Leser direkt an.",
+      "source": "M25 Paper 1 markscheme style (Bericht conventions)"
+    },
+    {
+      "id": "de-rede-10",
+      "tile": "rede-interview-bericht",
+      "type": "short",
+      "prompt": "Formulieren Sie die Begrüßung und die Absichtserklärung für eine Rede vor dem Gemeinderat über einen neuen Jugendtreff. [2]",
+      "answer": "Sehr geehrte Frau Bürgermeisterin, sehr geehrte Mitglieder des Gemeinderats,\nvielen Dank, dass ich heute hier sprechen darf. Ich möchte Ihnen erklären, warum unsere Stadt dringend einen Treffpunkt für Jugendliche braucht.",
+      "points": [
+        "Formelle Anrede/Begrüßung des Publikums (z. B. Sehr geehrte Frau Bürgermeisterin, sehr geehrte Mitglieder des Gemeinderats)",
+        "Klare Absichtserklärung zum Thema (z. B. Ich möchte Ihnen heute zeigen/erklären, warum …)"
+      ],
+      "marks": 2,
+      "explain": "Bei mehreren Gruppen nennt man die wichtigste zuerst; danach kommt sofort, worüber man sprechen will.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-rede-11",
+      "tile": "rede-interview-bericht",
+      "type": "short",
+      "prompt": "Schreiben Sie die Einleitung eines Interviews mit einer Austauschlehrerin aus Kanada für die Schülerzeitung (2–3 Sätze). [2]",
+      "answer": "Seit September unterrichtet Laura Martin aus Montréal Englisch und Französisch an unserer Schule. Wir haben mit ihr darüber gesprochen, was sie in Deutschland überrascht hat und was sie an ihrer Heimat vermisst.",
+      "points": [
+        "Rahmen und Vorstellung der Person (wer, woher, seit wann an der Schule)",
+        "Hinweis auf das Thema des Gesprächs (worüber gesprochen wurde)"
+      ],
+      "marks": 2,
+      "explain": "Die Einleitung kontextualisiert das Gespräch; erst danach beginnt das Frage-Antwort-Format.",
+      "source": "M25 Paper 1 markscheme style (Interview conventions)"
+    },
+    {
+      "id": "de-bros-01",
+      "tile": "broschuere-rezension",
+      "type": "flash",
+      "prompt": "Typische Merkmale einer Broschüre oder eines Flyers",
+      "answer": "Auffallende Überschrift, klare Zielgruppe, Zwischenüberschriften und Spiegelstriche, kurze informative Abschnitte, ein Appell (Machen Sie mit!) und Kontaktangaben wie Website, E-Mail oder Telefonnummer.",
+      "explain": "Layout und Bilder werden im Examen nicht bewertet; es zählen Gliederung, Informationen, Appell und Kontakt.",
+      "source": "N25 Paper 1 markscheme style (Broschüre conventions)"
+    },
+    {
+      "id": "de-bros-02",
+      "tile": "broschuere-rezension",
+      "type": "flash",
+      "prompt": "Typische Merkmale einer Rezension",
+      "answer": "Überschrift und Verfassername, Angaben zum Werk (Titel, Autor oder Regie, Genre), eine kurze Inhaltsangabe, die das Ende nicht verrät, eine begründete Bewertung mit Stärken und Schwächen und eine Empfehlung für eine Zielgruppe.",
+      "explain": "Eine Rezension ist öffentlich und mischt sachliche Information mit eigener, begründeter Wertung.",
+      "source": "N25 Paper 1 markscheme style (Rezension conventions)"
+    },
+    {
+      "id": "de-bros-03",
+      "tile": "broschuere-rezension",
+      "type": "flash",
+      "prompt": "Typische Merkmale eines Vorschlags oder einer Empfehlung",
+      "answer": "Ein klarer Bezug (Überschrift oder Betreff), eine Einleitung mit Anlass und Absicht, eine übersichtliche Gliederung (Zwischentitel, kurze Absätze, Spiegelstriche) und am Ende eine begründete Empfehlung oder ein Fazit für die Entscheidungsträger.",
+      "explain": "Ein Vorschlag darf auch als Brief oder E-Mail formatiert sein, solange diese Elemente erkennbar sind.",
+      "source": "M25 Paper 1 markscheme style (Vorschlag conventions)"
+    },
+    {
+      "id": "de-bros-04",
+      "tile": "broschuere-rezension",
+      "type": "flash",
+      "prompt": "Welches Register passt zu einer Broschüre?",
+      "answer": "Adressatenbezogen: für Erwachsene meist Sie, für Jugendliche oft du; sachlich-informativ mit Fakten, aber zugleich werbend und überzeugend (Imperative, Fragen, positive Adjektive).",
+      "explain": "Wichtig ist, die gewählte Anredeform im ganzen Text beizubehalten.",
+      "source": "IB Language B guide 2020 (criterion C: register and tone)"
+    },
+    {
+      "id": "de-bros-05",
+      "tile": "broschuere-rezension",
+      "type": "mcq",
+      "prompt": "Was darf in einer Broschüre auf keinen Fall fehlen?",
+      "options": [
+        "Kontaktangaben, z. B. Website oder Telefonnummer",
+        "eine formelle Schlussformel wie „Mit freundlichen Grüßen“",
+        "die genaue Uhrzeit, wann der Text geschrieben wurde",
+        "ein langes Interview mit Fragen und Antworten"
+      ],
+      "answer": "Kontaktangaben, z. B. Website oder Telefonnummer",
+      "explain": "Eine Broschüre will, dass der Leser handelt; dafür braucht er Kontaktangaben.",
+      "source": "N25 Paper 1 markscheme style (Broschüre conventions)"
+    },
+    {
+      "id": "de-bros-06",
+      "tile": "broschuere-rezension",
+      "type": "mcq",
+      "prompt": "Welcher Satz ist typisch für eine Rezension?",
+      "options": [
+        "Die Handlung ist spannend, doch das Ende wirkt leider etwas konstruiert.",
+        "Melden Sie sich jetzt unter www.beispiel.de an!",
+        "Sehr geehrte Damen und Herren, hiermit bewerbe ich mich …",
+        "Tagesordnungspunkt 3: Verschiedenes"
+      ],
+      "answer": "Die Handlung ist spannend, doch das Ende wirkt leider etwas konstruiert.",
+      "explain": "Abwägende Bewertung (Stärke + Schwäche) ist der Kern einer Rezension.",
+      "source": "N25 Paper 1 markscheme style (Rezension conventions)"
+    },
+    {
+      "id": "de-bros-07",
+      "tile": "broschuere-rezension",
+      "type": "mcq",
+      "prompt": "Welcher Appell passt zu einer Broschüre für ein Naturschutzprojekt?",
+      "options": [
+        "Werden Sie Teil unseres Teams – jede helfende Hand zählt!",
+        "Ich habe gestern im Wald einen Fuchs gesehen.",
+        "Der Roman wurde von der Kritik hoch gelobt.",
+        "Hiermit kündige ich meine Mitgliedschaft."
+      ],
+      "answer": "Werden Sie Teil unseres Teams – jede helfende Hand zählt!",
+      "explain": "Imperativ + direkte Ansprache + motivierende Formulierung: ein klarer Appell.",
+      "source": "N25 Paper 1 markscheme style (Broschüre conventions)"
+    },
+    {
+      "id": "de-bros-08",
+      "tile": "broschuere-rezension",
+      "type": "mcq",
+      "prompt": "Für welchen Zweck ist eine Broschüre die passendste Textsorte?",
+      "options": [
+        "Touristen über die Angebote eines Nationalparks informieren",
+        "einem Freund von einer Party erzählen",
+        "sich bei einer Firma um ein Praktikum bewerben",
+        "der Schulleitung das Ergebnis einer Umfrage melden"
+      ],
+      "answer": "Touristen über die Angebote eines Nationalparks informieren",
+      "explain": "Breite, unbekannte Zielgruppe + Information + Werbung = Broschüre. Für die anderen passen E-Mail, Bewerbung und Bericht.",
+      "source": "N25 Paper 1 markscheme style (Textsortenwahl)"
+    },
+    {
+      "id": "de-bros-09",
+      "tile": "broschuere-rezension",
+      "type": "short",
+      "prompt": "Schreiben Sie eine auffallende Überschrift und eine Zwischenüberschrift für einen Flyer, der neue Mitglieder für den Schulgarten werben soll. [2]",
+      "answer": "Grüne Daumen gesucht! Mach mit im Schulgarten\nZwischenüberschrift: Was erwartet dich?",
+      "points": [
+        "Auffallende, adressatenbezogene Überschrift (z. B. Ausruf, Frage, Wortspiel)",
+        "Passende Zwischenüberschrift, die einen Abschnitt gliedert (z. B. Was erwartet dich? / So kannst du mitmachen / Kontakt)"
+      ],
+      "marks": 2,
+      "explain": "Zwischenüberschriften zeigen die Gliederung, eine der Konventionen, die die Markschemes für die Broschüre nennen.",
+      "source": "N25 Paper 1 markscheme style (Broschüre conventions)"
+    },
+    {
+      "id": "de-bros-10",
+      "tile": "broschuere-rezension",
+      "type": "short",
+      "prompt": "Formulieren Sie zwei Schlusssätze einer Filmrezension: eine Gesamtbewertung und eine Empfehlung für eine Zielgruppe. [2]",
+      "answer": "Insgesamt ist der Film trotz einiger Längen ein berührendes Porträt einer Jugend auf dem Land. Wer ruhige, nachdenkliche Filme mag, sollte ihn sich auf keinen Fall entgehen lassen.",
+      "points": [
+        "Begründete Gesamtbewertung (z. B. Insgesamt … trotz … / Alles in allem …)",
+        "Empfehlung mit Zielgruppe (z. B. Wer …, sollte … / Besonders empfehlenswert für …)"
+      ],
+      "marks": 2,
+      "explain": "„Sich etwas nicht entgehen lassen“ (not to miss something) ist eine idiomatische Wendung, die Kriterium A hilft.",
+      "source": "N25 Paper 1 markscheme style (Rezension conventions)"
+    },
+    {
+      "id": "de-bros-11",
+      "tile": "broschuere-rezension",
+      "type": "mcq",
+      "prompt": "Was sollte eine Filmrezension mit dem Ende des Films tun?",
+      "options": [
+        "es nicht verraten, damit die Spannung erhalten bleibt",
+        "es immer ausführlich nacherzählen",
+        "es nur in Stichpunkten zusammenfassen",
+        "es mit einer langen Zitatenliste belegen"
+      ],
+      "answer": "es nicht verraten, damit die Spannung erhalten bleibt",
+      "explain": "Die Inhaltsangabe bleibt kurz; der Schwerpunkt liegt auf der Bewertung.",
+      "source": "N25 Paper 1 markscheme style (Rezension conventions)"
+    },
+    {
+      "id": "de-wid-01",
+      "tile": "wortschatz-identitaeten",
+      "type": "flash",
+      "prompt": "das Selbstbewusstsein (DE → EN)",
+      "answer": "self-confidence. Beispiel: Durch den Theaterkurs hat sie viel mehr Selbstbewusstsein bekommen.",
+      "explain": "Falscher Freund: selbstbewusst = self-confident, nicht self-conscious (= gehemmt, unsicher).",
+      "source": "IB Language B guide 2020: theme Identitäten"
+    },
+    {
+      "id": "de-wid-02",
+      "tile": "wortschatz-identitaeten",
+      "type": "flash",
+      "prompt": "die Zugehörigkeit (DE → EN)",
+      "answer": "belonging, membership. Beispiel: Viele Jugendliche suchen in einer Subkultur ein Gefühl der Zugehörigkeit.",
+      "explain": "Verwandt: zu etwas gehören (+ Dativ), das Zugehörigkeitsgefühl.",
+      "source": "IB Language B guide 2020: theme Identitäten"
+    },
+    {
+      "id": "de-wid-03",
+      "tile": "wortschatz-identitaeten",
+      "type": "flash",
+      "prompt": "peer pressure (EN → DE)",
+      "answer": "der Gruppenzwang. Beispiel: Aus Gruppenzwang fangen manche Jugendliche mit dem Rauchen an.",
+      "explain": "peers = die Gleichaltrigen; auch: der Druck der Clique.",
+      "source": "IB Language B guide 2020: theme Identitäten"
+    },
+    {
+      "id": "de-wid-04",
+      "tile": "wortschatz-identitaeten",
+      "type": "flash",
+      "prompt": "das Vorurteil (DE → EN)",
+      "answer": "prejudice. Beispiel: Gegen Vorurteile hilft vor allem der persönliche Kontakt mit Menschen aus anderen Kulturen.",
+      "explain": "Kollokationen: Vorurteile haben gegenüber (+ Dativ), Vorurteile abbauen (to break down prejudice).",
+      "source": "IB Language B guide 2020: theme Identitäten"
+    },
+    {
+      "id": "de-wid-05",
+      "tile": "wortschatz-identitaeten",
+      "type": "flash",
+      "prompt": "well-being (EN → DE)",
+      "answer": "das Wohlbefinden. Beispiel: Regelmäßiger Sport steigert das körperliche und seelische Wohlbefinden.",
+      "explain": "Verwandt: sich wohlfühlen; die psychische Gesundheit (mental health).",
+      "source": "IB Language B guide 2020: theme Identitäten"
+    },
+    {
+      "id": "de-wid-06",
+      "tile": "wortschatz-identitaeten",
+      "type": "mcq",
+      "prompt": "Was bedeutet „die Herkunft“?",
+      "options": [
+        "origin, background",
+        "arrival",
+        "future",
+        "inheritance"
+      ],
+      "answer": "origin, background",
+      "explain": "Herkunft = woher man kommt (Familie, Land, soziale Schicht). arrival = die Ankunft, inheritance = das Erbe.",
+      "source": "IB Language B guide 2020: theme Identitäten"
+    },
+    {
+      "id": "de-wid-07",
+      "tile": "wortschatz-identitaeten",
+      "type": "mcq",
+      "prompt": "Wer mit zwei Muttersprachen aufwächst, wächst ___ auf.",
+      "options": [
+        "zweisprachig",
+        "zweideutig",
+        "zweifelhaft",
+        "zweitrangig"
+      ],
+      "answer": "zweisprachig",
+      "explain": "zweisprachig = bilingual; zweideutig = ambiguous, zweifelhaft = doubtful, zweitrangig = second-rate.",
+      "source": "IB Language B guide 2020: theme Identitäten (Sprache und Identität)"
+    },
+    {
+      "id": "de-wid-08",
+      "tile": "wortschatz-identitaeten",
+      "type": "mcq",
+      "prompt": "„Sie passt sich schnell an neue Situationen an.“ bedeutet:",
+      "options": [
+        "Sie gewöhnt sich schnell an Neues.",
+        "Sie lehnt Neues sofort ab.",
+        "Sie zieht sich schnell um.",
+        "Sie passt gut auf andere auf."
+      ],
+      "answer": "Sie gewöhnt sich schnell an Neues.",
+      "explain": "sich anpassen an (+ Akkusativ) = to adapt to. Nicht verwechseln mit aufpassen auf (to look after).",
+      "source": "IB Language B guide 2020: theme Identitäten"
+    },
+    {
+      "id": "de-wid-09",
+      "tile": "wortschatz-identitaeten",
+      "type": "mcq",
+      "prompt": "Welches Wort bedeutet „der Druck, gute Noten und Erfolge zu erzielen“?",
+      "options": [
+        "der Leistungsdruck",
+        "der Luftdruck",
+        "der Buchdruck",
+        "der Eindruck"
+      ],
+      "answer": "der Leistungsdruck",
+      "explain": "die Leistung = performance, achievement. Unter Leistungsdruck stehen = to be under pressure to perform.",
+      "source": "IB Language B guide 2020: theme Identitäten (Gesundheit und Wohlbefinden)"
+    },
+    {
+      "id": "de-wid-10",
+      "tile": "wortschatz-identitaeten",
+      "type": "short",
+      "prompt": "Übersetzen Sie ins Deutsche: Many young people define their identity through the music they listen to. [2]",
+      "answer": "Viele junge Menschen definieren ihre Identität über die Musik, die sie hören.",
+      "points": [
+        "Viele junge Menschen/Jugendliche definieren ihre Identität über/durch (die) Musik",
+        "korrekter Relativsatz: …, die sie hören (Verb am Ende)"
+      ],
+      "marks": 2,
+      "explain": "Im Deutschen braucht der Relativsatz ein Pronomen (die), das im Englischen fehlen kann.",
+      "source": "IB Language B guide 2020: theme Identitäten (Subkulturen)"
+    },
+    {
+      "id": "de-wid-11",
+      "tile": "wortschatz-identitaeten",
+      "type": "short",
+      "prompt": "Erklären Sie auf Deutsch, was eine „Subkultur“ ist, und nennen Sie ein Beispiel. [2]",
+      "answer": "Eine Subkultur ist eine Gruppe innerhalb einer Gesellschaft, die eigene Werte, Kleidung, Musik oder Sprache hat und sich bewusst von der Mehrheit abgrenzt, zum Beispiel die Punk- oder die Hip-Hop-Szene.",
+      "points": [
+        "Gruppe innerhalb der Gesellschaft mit eigenen Werten/Stil/Musik/Sprache, die sich von der Mehrheit/dem Mainstream abgrenzt",
+        "Passendes Beispiel (z. B. Punks, Gothics, Hip-Hop-Szene, Skater, Gamer-Szene)"
+      ],
+      "marks": 2,
+      "explain": "sich abgrenzen von (+ Dativ) = to set oneself apart from: ein nützliches Verb für Texte zum Thema Identität.",
+      "source": "IB Language B guide 2020: theme Identitäten (Subkulturen)"
+    },
+    {
+      "id": "de-wer-01",
+      "tile": "wortschatz-erfahrungen",
+      "type": "flash",
+      "prompt": "das Fernweh (DE → EN)",
+      "answer": "wanderlust, the longing to travel to faraway places. Beispiel: Nach dem Abitur packte ihn das Fernweh, und er reiste nach Neuseeland.",
+      "explain": "Gegenteil: das Heimweh (homesickness). Beide nur im Singular.",
+      "source": "IB Language B guide 2020: theme Erfahrungen (Urlaub und Reisen)"
+    },
+    {
+      "id": "de-wer-02",
+      "tile": "wortschatz-erfahrungen",
+      "type": "flash",
+      "prompt": "to broaden one's horizons (EN → DE)",
+      "answer": "den Horizont erweitern. Beispiel: Ein Austauschjahr erweitert den Horizont, weil man die eigene Kultur mit anderen Augen sieht.",
+      "explain": "Ähnlich idiomatisch: über den Tellerrand schauen (to think outside one's own little world).",
+      "source": "IB Language B guide 2020: theme Erfahrungen (Urlaub und Reisen)"
+    },
+    {
+      "id": "de-wer-03",
+      "tile": "wortschatz-erfahrungen",
+      "type": "flash",
+      "prompt": "der Brauch, die Bräuche (DE → EN)",
+      "answer": "custom, tradition. Beispiel: In Bayern ist es ein alter Brauch, im Mai einen Maibaum aufzustellen.",
+      "explain": "Verwandt: das Brauchtum (customs, folklore); einen Brauch pflegen (to keep up a custom).",
+      "source": "IB Language B guide 2020: theme Erfahrungen (Sitten und Traditionen)"
+    },
+    {
+      "id": "de-wer-04",
+      "tile": "wortschatz-erfahrungen",
+      "type": "flash",
+      "prompt": "der Kulturschock (DE → EN)",
+      "answer": "culture shock, the disorientation you feel in an unfamiliar culture. Beispiel: In den ersten Wochen in Japan erlebte sie einen echten Kulturschock.",
+      "explain": "Typische Verben: einen Kulturschock erleben/haben, überwinden.",
+      "source": "IB Language B guide 2020: theme Erfahrungen (Migration)"
+    },
+    {
+      "id": "de-wer-05",
+      "tile": "wortschatz-erfahrungen",
+      "type": "flash",
+      "prompt": "to emigrate / to immigrate (EN → DE)",
+      "answer": "auswandern (ein Land verlassen) / einwandern (in ein Land kommen). Beispiel: Meine Großeltern sind in den Sechzigerjahren aus der Türkei nach Deutschland eingewandert.",
+      "explain": "Perfekt mit sein. Nomen: die Auswanderung, die Einwanderung; Oberbegriff: die Migration.",
+      "source": "IB Language B guide 2020: theme Erfahrungen (Migration)"
+    },
+    {
+      "id": "de-wer-06",
+      "tile": "wortschatz-erfahrungen",
+      "type": "mcq",
+      "prompt": "Was bedeutet „Erfahrungen sammeln“?",
+      "options": [
+        "to gain experience",
+        "to collect stamps",
+        "to share memories",
+        "to make mistakes"
+      ],
+      "answer": "to gain experience",
+      "explain": "Im Plural: Erfahrungen sammeln. Im Singular sagt man: eine Erfahrung machen.",
+      "source": "IB Language B guide 2020: theme Erfahrungen (Lebensgeschichten)"
+    },
+    {
+      "id": "de-wer-07",
+      "tile": "wortschatz-erfahrungen",
+      "type": "mcq",
+      "prompt": "Welcher Begriff bezeichnet einen Übergangsritus (rite of passage) in Deutschland?",
+      "options": [
+        "die Jugendweihe",
+        "der Feierabend",
+        "das Kaffeekränzchen",
+        "der Wochenmarkt"
+      ],
+      "answer": "die Jugendweihe",
+      "explain": "Die Jugendweihe (vor allem in Ostdeutschland) und die Konfirmation markieren mit etwa 14 Jahren den Übergang ins Erwachsenenleben.",
+      "source": "IB Language B guide 2020: theme Erfahrungen (Übergangsriten)"
+    },
+    {
+      "id": "de-wer-08",
+      "tile": "wortschatz-erfahrungen",
+      "type": "mcq",
+      "prompt": "„Die Gastfamilie hat mich herzlich aufgenommen.“ bedeutet:",
+      "options": [
+        "Sie hat mich freundlich willkommen geheißen.",
+        "Sie hat mich mit dem Handy gefilmt.",
+        "Sie hat mich am Bahnhof vergessen.",
+        "Sie hat mich sehr streng behandelt."
+      ],
+      "answer": "Sie hat mich freundlich willkommen geheißen.",
+      "explain": "jemanden aufnehmen = to welcome/take someone in. Eine Aufnahme kann aber auch eine Ton- oder Videoaufnahme sein: der Kontext entscheidet.",
+      "source": "IB Language B guide 2020: theme Erfahrungen (Urlaub und Reisen)"
+    },
+    {
+      "id": "de-wer-09",
+      "tile": "wortschatz-erfahrungen",
+      "type": "mcq",
+      "prompt": "Er hat in seinem ___ alle Praktika und Sprachkenntnisse aufgelistet.",
+      "options": [
+        "Lebenslauf",
+        "Lebensunterhalt",
+        "Lebenswandel",
+        "Lebensabend"
+      ],
+      "answer": "Lebenslauf",
+      "explain": "der Lebenslauf = CV; der Lebensunterhalt = living costs, der Lebenswandel = way of life (moralisch), der Lebensabend = old age.",
+      "source": "IB Language B guide 2020: theme Erfahrungen (Lebensgeschichten)"
+    },
+    {
+      "id": "de-wer-10",
+      "tile": "wortschatz-erfahrungen",
+      "type": "short",
+      "prompt": "Übersetzen Sie ins Deutsche: During my exchange year I got to know a completely different way of life. [2]",
+      "answer": "Während meines Austauschjahres habe ich eine völlig andere Lebensweise kennengelernt.",
+      "points": [
+        "Während meines Austauschjahres (Genitiv) / In meinem Austauschjahr",
+        "habe ich eine völlig/ganz andere Lebensweise kennengelernt (Inversion nach der Zeitangabe; Perfekt von kennenlernen)"
+      ],
+      "marks": 2,
+      "explain": "Nach der vorangestellten Zeitangabe steht das Verb auf Position 2: … habe ich …",
+      "source": "IB Language B guide 2020: theme Erfahrungen"
+    },
+    {
+      "id": "de-wer-11",
+      "tile": "wortschatz-erfahrungen",
+      "type": "short",
+      "prompt": "Ergänzen Sie das passende Verb: a) Abschied ___ (to say goodbye) b) eine wichtige Erfahrung ___ (to have an experience) [2]",
+      "answer": "a) Abschied nehmen b) eine wichtige Erfahrung machen",
+      "points": [
+        "a) (Abschied) nehmen",
+        "b) (eine Erfahrung) machen"
+      ],
+      "marks": 2,
+      "explain": "Feste Nomen-Verb-Verbindungen klingen idiomatisch und werden im Kriterium A belohnt; „eine Erfahrung haben“ ist ein Anglizismus.",
+      "source": "IB Language B guide 2020: theme Erfahrungen"
+    },
+    {
+      "id": "de-wef-01",
+      "tile": "wortschatz-erfindungsgabe",
+      "type": "flash",
+      "prompt": "der Datenschutz (DE → EN)",
+      "answer": "data protection, privacy of personal data. Beispiel: Viele Eltern machen sich Sorgen um den Datenschutz, wenn Schulen KI-Programme einsetzen.",
+      "explain": "Verwandt: die Daten (Plural), personenbezogene Daten, die Datenschutzerklärung (privacy policy).",
+      "source": "IB Language B guide 2020: theme Menschliche Erfindungsgabe (Technologie)"
+    },
+    {
+      "id": "de-wef-02",
+      "tile": "wortschatz-erfindungsgabe",
+      "type": "flash",
+      "prompt": "der Durchbruch (DE → EN)",
+      "answer": "breakthrough. Beispiel: Die Entwicklung des mRNA-Impfstoffs galt als wissenschaftlicher Durchbruch.",
+      "explain": "Typisch: jemandem gelingt der Durchbruch (Dativ): Der Band gelang 2024 der Durchbruch.",
+      "source": "IB Language B guide 2020: theme Menschliche Erfindungsgabe (wissenschaftliche Innovation)"
+    },
+    {
+      "id": "de-wef-03",
+      "tile": "wortschatz-erfindungsgabe",
+      "type": "flash",
+      "prompt": "media literacy (EN → DE)",
+      "answer": "die Medienkompetenz. Beispiel: Wer Medienkompetenz besitzt, kann Falschmeldungen im Internet leichter erkennen.",
+      "explain": "Ein Schlüsselbegriff für Paper-1-Themen wie KI, soziale Medien und Schule.",
+      "source": "IB Language B guide 2020: theme Menschliche Erfindungsgabe (Kommunikation und Medien)"
+    },
+    {
+      "id": "de-wef-04",
+      "tile": "wortschatz-erfindungsgabe",
+      "type": "flash",
+      "prompt": "die Falschmeldung (DE → EN)",
+      "answer": "false report, fake news. Beispiel: Falschmeldungen verbreiten sich in sozialen Netzwerken oft schneller als seriöse Nachrichten.",
+      "explain": "Auch im Deutschen üblich: Fake News. Verwandt: sich verbreiten (to spread), seriös (reputable).",
+      "source": "IB Language B guide 2020: theme Menschliche Erfindungsgabe (Kommunikation und Medien)"
+    },
+    {
+      "id": "de-wef-05",
+      "tile": "wortschatz-erfindungsgabe",
+      "type": "flash",
+      "prompt": "progress (EN → DE)",
+      "answer": "der Fortschritt (Plural: die Fortschritte). Beispiel: Der technische Fortschritt hat unser Leben bequemer, aber auch hektischer gemacht.",
+      "explain": "Fortschritte machen = to make progress; Adjektiv: fortschrittlich (progressive).",
+      "source": "IB Language B guide 2020: theme Menschliche Erfindungsgabe (Technologie)"
+    },
+    {
+      "id": "de-wef-06",
+      "tile": "wortschatz-erfindungsgabe",
+      "type": "mcq",
+      "prompt": "Was bedeutet „die Privatsphäre“?",
+      "options": [
+        "privacy",
+        "private school",
+        "private property",
+        "privilege"
+      ],
+      "answer": "privacy",
+      "explain": "die Privatsphäre schützen = to protect one's privacy. private property = das Privateigentum.",
+      "source": "IB Language B guide 2020: theme Menschliche Erfindungsgabe (Technologie)"
+    },
+    {
+      "id": "de-wef-07",
+      "tile": "wortschatz-erfindungsgabe",
+      "type": "mcq",
+      "prompt": "Wer ständig aufs Handy schaut und nicht aufhören kann, ist vielleicht schon ___.",
+      "options": [
+        "handysüchtig",
+        "handyfrei",
+        "handlungsfähig",
+        "handwerklich"
+      ],
+      "answer": "handysüchtig",
+      "explain": "süchtig = addicted, die Sucht = addiction. handlungsfähig = able to act, handwerklich = manual/craft.",
+      "source": "IB Language B guide 2020: theme Menschliche Erfindungsgabe (Kommunikation und Medien)"
+    },
+    {
+      "id": "de-wef-08",
+      "tile": "wortschatz-erfindungsgabe",
+      "type": "mcq",
+      "prompt": "Welches Wort ist ein Synonym für „die Erfindungsgabe“?",
+      "options": [
+        "der Einfallsreichtum",
+        "der Erfindungsschutz",
+        "die Fundgrube",
+        "die Gabelung"
+      ],
+      "answer": "der Einfallsreichtum",
+      "explain": "der Einfall = idea; einfallsreich = ingenious. Die Gabelung ist eine Weggabelung (fork in the road).",
+      "source": "IB Language B guide 2020: theme Menschliche Erfindungsgabe"
+    },
+    {
+      "id": "de-wef-09",
+      "tile": "wortschatz-erfindungsgabe",
+      "type": "mcq",
+      "prompt": "„Das Museum zeigt eine Ausstellung über digitale Kunst.“ Was ist eine Ausstellung?",
+      "options": [
+        "exhibition",
+        "exit",
+        "performance",
+        "installation"
+      ],
+      "answer": "exhibition",
+      "explain": "ausstellen = to exhibit; der Ausgang = exit, die Aufführung = performance.",
+      "source": "IB Language B guide 2020: theme Menschliche Erfindungsgabe (künstlerischer Ausdruck)"
+    },
+    {
+      "id": "de-wef-10",
+      "tile": "wortschatz-erfindungsgabe",
+      "type": "short",
+      "prompt": "Übersetzen Sie ins Deutsche: Artificial intelligence will change the world of work fundamentally. [2]",
+      "answer": "Künstliche Intelligenz wird die Arbeitswelt grundlegend verändern.",
+      "points": [
+        "Künstliche Intelligenz (KI) wird … verändern (Futur I, Infinitiv am Ende)",
+        "die Arbeitswelt grundlegend/grundsätzlich/von Grund auf"
+      ],
+      "marks": 2,
+      "explain": "Im Futur I steht werden auf Position 2 und der Infinitiv am Satzende.",
+      "source": "IB Language B guide 2020: theme Menschliche Erfindungsgabe (Technologie)"
+    },
+    {
+      "id": "de-wef-11",
+      "tile": "wortschatz-erfindungsgabe",
+      "type": "short",
+      "prompt": "Nennen Sie auf Deutsch einen Vorteil und einen Nachteil sozialer Medien für Jugendliche (je ein Satz). [2]",
+      "answer": "Vorteil: Man kann auch über große Entfernungen mit Freunden in Kontakt bleiben. Nachteil: Der ständige Vergleich mit perfekten Bildern kann das Selbstwertgefühl schwächen.",
+      "points": [
+        "Ein klar formulierter Vorteil (z. B. Kontakt halten, schneller Zugang zu Informationen, Kreativität)",
+        "Ein klar formulierter Nachteil (z. B. Sucht, Cybermobbing, Vergleichsdruck, Falschmeldungen)"
+      ],
+      "marks": 2,
+      "explain": "Pro-und-Contra-Sätze wie diese sind die Bausteine für Artikel, Blog und Rede im Paper 1.",
+      "source": "IB Language B guide 2020: theme Menschliche Erfindungsgabe (Kommunikation und Medien)"
+    },
+    {
+      "id": "de-wso-01",
+      "tile": "wortschatz-soziale-org",
+      "type": "flash",
+      "prompt": "das Ehrenamt (DE → EN)",
+      "answer": "voluntary (unpaid) work, a volunteer role. Beispiel: Mein Vater ist ehrenamtlich bei der Freiwilligen Feuerwehr tätig.",
+      "explain": "Adjektiv/Adverb: ehrenamtlich; die/der Ehrenamtliche = volunteer.",
+      "source": "IB Language B guide 2020: theme Soziale Organisation (soziales Engagement)"
+    },
+    {
+      "id": "de-wso-02",
+      "tile": "wortschatz-soziale-org",
+      "type": "flash",
+      "prompt": "to get involved in, to campaign for (EN → DE)",
+      "answer": "sich engagieren für (+ Akkusativ). Beispiel: Sie engagiert sich seit Jahren für Kinder aus armen Familien.",
+      "explain": "Nomen: das Engagement (französisch ausgesprochen). Auch: sich einsetzen für.",
+      "source": "IB Language B guide 2020: theme Soziale Organisation (soziales Engagement)"
+    },
+    {
+      "id": "de-wso-03",
+      "tile": "wortschatz-soziale-org",
+      "type": "flash",
+      "prompt": "die Ausbildung (DE → EN)",
+      "answer": "vocational training, an apprenticeship that combines work in a company with lessons at a vocational school. Beispiel: Nach der zehnten Klasse beginnt er eine Ausbildung zum Mechatroniker.",
+      "explain": "In Deutschland heißt das System „duale Ausbildung“. Man macht eine Ausbildung zum/zur …",
+      "source": "IB Language B guide 2020: theme Soziale Organisation (Bildung, Arbeitswelt)"
+    },
+    {
+      "id": "de-wso-04",
+      "tile": "wortschatz-soziale-org",
+      "type": "flash",
+      "prompt": "job interview (EN → DE)",
+      "answer": "das Vorstellungsgespräch. Beispiel: Für das Vorstellungsgespräch hat sie sich gründlich über die Firma informiert.",
+      "explain": "Vorher: sich um eine Stelle bewerben (+ Akkusativ), die Bewerbung abschicken.",
+      "source": "IB Language B guide 2020: theme Soziale Organisation (Arbeitswelt)"
+    },
+    {
+      "id": "de-wso-05",
+      "tile": "wortschatz-soziale-org",
+      "type": "flash",
+      "prompt": "die Vereinbarkeit von Familie und Beruf (DE → EN)",
+      "answer": "the compatibility of family life and work (work-life balance for parents). Beispiel: Flexible Arbeitszeiten verbessern die Vereinbarkeit von Familie und Beruf.",
+      "explain": "Ein Standardbegriff in Texten über die Arbeitswelt des 21. Jahrhunderts.",
+      "source": "IB Language B guide 2020: theme Soziale Organisation (Arbeitswelt)"
+    },
+    {
+      "id": "de-wso-06",
+      "tile": "wortschatz-soziale-org",
+      "type": "mcq",
+      "prompt": "Was bedeutet „die Schülervertretung“?",
+      "options": [
+        "student council",
+        "substitute teacher",
+        "school inspection",
+        "student exchange"
+      ],
+      "answer": "student council",
+      "explain": "Abkürzung: die SV. substitute teacher = die Vertretungslehrkraft, student exchange = der Schüleraustausch.",
+      "source": "IB Language B guide 2020: theme Soziale Organisation (Bildung)"
+    },
+    {
+      "id": "de-wso-07",
+      "tile": "wortschatz-soziale-org",
+      "type": "mcq",
+      "prompt": "Das neue Gesetz ___ am 1. Januar in Kraft.",
+      "options": [
+        "tritt",
+        "geht",
+        "steht",
+        "kommt"
+      ],
+      "answer": "tritt",
+      "explain": "in Kraft treten = to come into force. Typisch für Nachrichtentexte zum Thema Recht und Ordnung.",
+      "source": "IB Language B guide 2020: theme Soziale Organisation (Recht und Ordnung)"
+    },
+    {
+      "id": "de-wso-08",
+      "tile": "wortschatz-soziale-org",
+      "type": "mcq",
+      "prompt": "Welches Wort bedeutet „gleiche Möglichkeiten für alle, unabhängig von Herkunft oder Geld“?",
+      "options": [
+        "die Chancengleichheit",
+        "die Gleichgültigkeit",
+        "die Gleichzeitigkeit",
+        "die Gleichförmigkeit"
+      ],
+      "answer": "die Chancengleichheit",
+      "explain": "die Gleichgültigkeit = indifference, die Gleichzeitigkeit = simultaneity, die Gleichförmigkeit = uniformity.",
+      "source": "IB Language B guide 2020: theme Soziale Organisation (Bildung)"
+    },
+    {
+      "id": "de-wso-09",
+      "tile": "wortschatz-soziale-org",
+      "type": "mcq",
+      "prompt": "„In Deutschland besteht Schulpflicht.“ bedeutet:",
+      "options": [
+        "Alle Kinder müssen zur Schule gehen.",
+        "Alle Schüler müssen Uniformen tragen.",
+        "Der Schulbesuch kostet Gebühren.",
+        "Kinder dürfen selbst entscheiden, ob sie lernen."
+      ],
+      "answer": "Alle Kinder müssen zur Schule gehen.",
+      "explain": "die Pflicht = duty, obligation; Homeschooling ist in Deutschland deshalb grundsätzlich nicht erlaubt.",
+      "source": "IB Language B guide 2020: theme Soziale Organisation (Bildung)"
+    },
+    {
+      "id": "de-wso-10",
+      "tile": "wortschatz-soziale-org",
+      "type": "short",
+      "prompt": "Übersetzen Sie ins Deutsche: Young people should be allowed to have a say in decisions that affect them. [2]",
+      "answer": "Jugendliche sollten bei Entscheidungen, die sie betreffen, mitbestimmen dürfen.",
+      "points": [
+        "Jugendliche/Junge Menschen sollten … mitbestimmen/mitreden dürfen (zwei Infinitive am Ende)",
+        "bei Entscheidungen, die sie betreffen (Relativsatz, Verb am Ende)"
+      ],
+      "marks": 2,
+      "explain": "sollten (Konjunktiv II) macht die Aussage zu einer höflichen Forderung, typisch für Reden und Vorschläge.",
+      "source": "IB Language B guide 2020: theme Soziale Organisation (Gemeinschaft)"
+    },
+    {
+      "id": "de-wso-11",
+      "tile": "wortschatz-soziale-org",
+      "type": "short",
+      "prompt": "Erklären Sie auf Deutsch den Unterschied zwischen einem Studium und einer Ausbildung. [2]",
+      "answer": "Ein Studium macht man an einer Universität oder Hochschule; es ist eher theoretisch und setzt meist das Abitur voraus. Eine Ausbildung verbindet praktische Arbeit in einem Betrieb mit Unterricht an der Berufsschule und führt zu einem Beruf wie Elektriker oder Bankkauffrau.",
+      "points": [
+        "Studium: an der Universität/Hochschule, eher theoretisch/wissenschaftlich, meist mit Abitur",
+        "Ausbildung: praktisch im Betrieb plus Berufsschule (dual), führt direkt zu einem Beruf"
+      ],
+      "marks": 2,
+      "explain": "„studieren“ benutzt man nur für die Universität; in der Schule „lernt“ man.",
+      "source": "IB Language B guide 2020: theme Soziale Organisation (Bildung, Arbeitswelt)"
+    },
+    {
+      "id": "de-wpl-01",
+      "tile": "wortschatz-planet",
+      "type": "flash",
+      "prompt": "die Nachhaltigkeit (DE → EN)",
+      "answer": "sustainability. Beispiel: Immer mehr Unternehmen werben mit Nachhaltigkeit, aber nicht alle halten, was sie versprechen.",
+      "explain": "Adjektiv: nachhaltig. Wer nur so tut, betreibt Greenwashing.",
+      "source": "IB Language B guide 2020: theme Ein Planet für alle (Umwelt)"
+    },
+    {
+      "id": "de-wpl-02",
+      "tile": "wortschatz-planet",
+      "type": "flash",
+      "prompt": "der ökologische Fußabdruck (DE → EN)",
+      "answer": "ecological footprint. Beispiel: Wer weniger fliegt und weniger Fleisch isst, verkleinert seinen ökologischen Fußabdruck.",
+      "explain": "Auch: der CO₂-Fußabdruck (carbon footprint).",
+      "source": "IB Language B guide 2020: theme Ein Planet für alle (Umwelt)"
+    },
+    {
+      "id": "de-wpl-03",
+      "tile": "wortschatz-planet",
+      "type": "flash",
+      "prompt": "renewable energy (EN → DE)",
+      "answer": "die erneuerbaren Energien (Plural). Beispiel: Bis 2030 soll ein Großteil des Stroms aus erneuerbaren Energien wie Wind und Sonne kommen.",
+      "explain": "Nach Artikel schwach (die erneuerbaren Energien), ohne Artikel stark (erneuerbare Energien).",
+      "source": "IB Language B guide 2020: theme Ein Planet für alle (Umwelt)"
+    },
+    {
+      "id": "de-wpl-04",
+      "tile": "wortschatz-planet",
+      "type": "flash",
+      "prompt": "die Wegwerfgesellschaft (DE → EN)",
+      "answer": "throwaway society: people buy a lot and throw things away quickly instead of repairing them. Beispiel: Repair-Cafés sind eine Antwort auf die Wegwerfgesellschaft.",
+      "explain": "wegwerfen = to throw away; Gegenbegriff: die Kreislaufwirtschaft (circular economy).",
+      "source": "IB Language B guide 2020: theme Ein Planet für alle (Umwelt, Ethik)"
+    },
+    {
+      "id": "de-wpl-05",
+      "tile": "wortschatz-planet",
+      "type": "flash",
+      "prompt": "equal rights / equality (EN → DE)",
+      "answer": "die Gleichberechtigung (gleiche Rechte, besonders von Frauen und Männern) / die Gleichheit. Beispiel: Die Gleichberechtigung von Frauen und Männern steht im Grundgesetz.",
+      "explain": "Verwandt: die Gleichstellung, die Benachteiligung (disadvantage), diskriminieren.",
+      "source": "IB Language B guide 2020: theme Ein Planet für alle (Gleichheit, Menschenrechte)"
+    },
+    {
+      "id": "de-wpl-06",
+      "tile": "wortschatz-planet",
+      "type": "mcq",
+      "prompt": "Was bedeutet „Ressourcen schonen“?",
+      "options": [
+        "to use resources carefully and save them",
+        "to waste resources",
+        "to discover new resources",
+        "to sell resources abroad"
+      ],
+      "answer": "to use resources carefully and save them",
+      "explain": "schonen = to spare, to treat gently; umweltschonend = environmentally friendly.",
+      "source": "IB Language B guide 2020: theme Ein Planet für alle (Umwelt)"
+    },
+    {
+      "id": "de-wpl-07",
+      "tile": "wortschatz-planet",
+      "type": "mcq",
+      "prompt": "Der ___ von CO₂ muss weltweit deutlich sinken.",
+      "options": [
+        "Ausstoß",
+        "Anstoß",
+        "Zusammenstoß",
+        "Vorstoß"
+      ],
+      "answer": "Ausstoß",
+      "explain": "der Ausstoß = emissions/output. Anstoß = kick-off/impulse, Zusammenstoß = collision, Vorstoß = advance/initiative.",
+      "source": "IB Language B guide 2020: theme Ein Planet für alle (Umwelt)"
+    },
+    {
+      "id": "de-wpl-08",
+      "tile": "wortschatz-planet",
+      "type": "mcq",
+      "prompt": "„Die Globalisierung hat Gewinner und Verlierer.“ Welche Aussage passt dazu?",
+      "options": [
+        "Nicht alle profitieren vom weltweiten Handel.",
+        "Alle Länder werden gleich reich.",
+        "Der Welthandel ist verboten.",
+        "Nur die Umwelt profitiert davon."
+      ],
+      "answer": "Nicht alle profitieren vom weltweiten Handel.",
+      "explain": "profitieren von (+ Dativ) = to benefit from: wichtig für Texte über Globalisierung.",
+      "source": "IB Language B guide 2020: theme Ein Planet für alle (Globalisierung)"
+    },
+    {
+      "id": "de-wpl-09",
+      "tile": "wortschatz-planet",
+      "type": "mcq",
+      "prompt": "Welches Verb bedeutet „etwas sinnlos verbrauchen“?",
+      "options": [
+        "verschwenden",
+        "verwenden",
+        "verbinden",
+        "verschieben"
+      ],
+      "answer": "verschwenden",
+      "explain": "verschwenden = to waste (Lebensmittel, Energie, Zeit); die Verschwendung. verwenden = to use.",
+      "source": "IB Language B guide 2020: theme Ein Planet für alle (Umwelt)"
+    },
+    {
+      "id": "de-wpl-10",
+      "tile": "wortschatz-planet",
+      "type": "short",
+      "prompt": "Übersetzen Sie ins Deutsche: If everyone separated their rubbish, a lot of waste could be recycled. [2]",
+      "answer": "Wenn jeder seinen Müll trennen würde, könnte viel Abfall recycelt werden.",
+      "points": [
+        "Wenn jeder seinen Müll trennen würde / trennte (Konjunktiv II)",
+        "könnte viel Abfall/Müll recycelt/wiederverwertet werden (Passiv mit Modalverb im Konjunktiv II)"
+      ],
+      "marks": 2,
+      "explain": "Zwei komplexe Strukturen in einem Satz (Konjunktiv II + Passiv): genau das belohnt Kriterium A in den oberen Bändern.",
+      "source": "IB Language B guide 2020: theme Ein Planet für alle (Umwelt)"
+    },
+    {
+      "id": "de-wpl-11",
+      "tile": "wortschatz-planet",
+      "type": "short",
+      "prompt": "Nennen Sie auf Deutsch zwei konkrete Maßnahmen gegen den Klimawandel, die Jugendliche selbst umsetzen können. [2]",
+      "answer": "Erstens können Jugendliche öfter mit dem Fahrrad oder dem Bus statt mit dem Auto fahren. Zweitens können sie weniger Fleisch essen und gebrauchte Kleidung kaufen.",
+      "points": [
+        "Erste konkrete, realistische Maßnahme, korrekt formuliert (z. B. Rad/öffentliche Verkehrsmittel statt Auto)",
+        "Zweite, andere Maßnahme (z. B. weniger Fleisch, Second-Hand-Kleidung, Strom sparen, weniger fliegen)"
+      ],
+      "marks": 2,
+      "explain": "Konkrete Beispiele statt allgemeiner Aussagen („man soll die Umwelt schützen“) entwickeln die Ideen für Kriterium B.",
+      "source": "IB Language B guide 2020: theme Ein Planet für alle (Umwelt)"
+    },
+    {
+      "id": "de-rf-01",
+      "tile": "lesen-richtig-falsch",
+      "type": "flash",
+      "prompt": "Richtig/falsch mit Begründung: Wann bekommt man den Punkt?",
+      "answer": "Nur wenn beide Teile stimmen: die richtige Entscheidung UND eine Begründung mit Wörtern aus dem Text. Die Begründung zitiert kurz genau die Stelle, die die Aussage bestätigt oder widerlegt.",
+      "explain": "Eine richtige Entscheidung mit falscher oder fehlender Begründung bringt 0 Punkte; zusätzliche, irrelevante Sätze können den Punkt ebenfalls kosten.",
+      "source": "M25 Paper 2 markscheme conventions"
+    },
+    {
+      "id": "de-rf-02",
+      "tile": "lesen-richtig-falsch",
+      "type": "flash",
+      "prompt": "Typische Falle bei richtig/falsch-Aufgaben",
+      "answer": "Die Aussage verwendet ähnliche Wörter wie der Text, ändert aber ein Detail: eine Zahl, eine Zeitangabe (immer/manchmal, schon/noch nicht), eine Verneinung oder die Person, die etwas tut. Deshalb jedes Detail der Aussage mit dem Text vergleichen.",
+      "explain": "Achten Sie besonders auf Signalwörter wie anfangs, inzwischen, nur, kaum, bisher.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-rf-03",
+      "tile": "lesen-richtig-falsch",
+      "type": "short",
+      "prompt": "Text: „Seit dem letzten Schuljahr dürfen die Schülerinnen und Schüler der Oberstufe ihre Handys in der Mittagspause benutzen. Für die jüngeren Klassen bleibt das Verbot bestehen.“\n\nRichtig oder falsch? Belegen Sie Ihre Entscheidung mit Wörtern aus dem Text: Das Handyverbot wurde für alle Klassen aufgehoben. [1]",
+      "answer": "Falsch: Für die jüngeren Klassen bleibt das Verbot bestehen.",
+      "points": [
+        "Falsch + Begründung: (für die jüngeren Klassen) bleibt das Verbot bestehen (beide Teile nötig)"
+      ],
+      "marks": 1,
+      "explain": "„alle Klassen“ ist das geänderte Detail; der erste Satz allein widerlegt die Aussage nicht.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-rf-04",
+      "tile": "lesen-richtig-falsch",
+      "type": "short",
+      "prompt": "Text: „Anfangs belächelten die Nachbarn das Gartenprojekt auf dem alten Parkplatz. Inzwischen kommen sie selbst jeden Samstag zum Gießen und Ernten.“\n\nRichtig oder falsch? Belegen Sie Ihre Entscheidung mit Wörtern aus dem Text: Die Nachbarn waren von Anfang an begeistert. [1]",
+      "answer": "Falsch: Anfangs belächelten die Nachbarn das Gartenprojekt.",
+      "points": [
+        "Falsch + Begründung: anfangs belächelten die Nachbarn das (Garten)projekt (beide Teile nötig; „anfangs“ muss dabei sein)"
+      ],
+      "marks": 1,
+      "explain": "belächeln = sich über etwas lustig machen. „Inzwischen kommen sie …“ beschreibt die Gegenwart und widerlegt „von Anfang an“ nicht.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-rf-05",
+      "tile": "lesen-richtig-falsch",
+      "type": "short",
+      "prompt": "Text: „Obwohl Jana erst vor einem Jahr aus der Ukraine nach Dresden gekommen ist, dolmetscht sie inzwischen bei Elterngesprächen für andere Familien.“\n\nRichtig oder falsch? Belegen Sie Ihre Entscheidung mit Wörtern aus dem Text: Jana spricht schon gut Deutsch. [1]",
+      "answer": "Richtig: Sie dolmetscht inzwischen bei Elterngesprächen für andere Familien.",
+      "points": [
+        "Richtig + Begründung: (sie) dolmetscht (inzwischen) bei Elterngesprächen (für andere Familien) (beide Teile nötig)"
+      ],
+      "marks": 1,
+      "explain": "Die Aussage steht nicht wörtlich im Text, sondern muss erschlossen werden: Wer dolmetscht, spricht die Sprache gut.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-rf-06",
+      "tile": "lesen-richtig-falsch",
+      "type": "short",
+      "prompt": "Text: „Die Ausstellung, die ursprünglich nur bis Ende März laufen sollte, wurde wegen des großen Andrangs um zwei Monate verlängert.“\n\nRichtig oder falsch? Belegen Sie Ihre Entscheidung mit Wörtern aus dem Text: Die Ausstellung endet früher als geplant. [1]",
+      "answer": "Falsch: Sie wurde wegen des großen Andrangs um zwei Monate verlängert.",
+      "points": [
+        "Falsch + Begründung: (wurde wegen des großen Andrangs) um zwei Monate verlängert (beide Teile nötig)"
+      ],
+      "marks": 1,
+      "explain": "„ursprünglich … bis Ende März“ allein reicht nicht, weil es nur den alten Plan beschreibt.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-rf-07",
+      "tile": "lesen-richtig-falsch",
+      "type": "short",
+      "prompt": "Text: „Herr Okafor arbeitet tagsüber als Busfahrer. Abends trainiert er ehrenamtlich die C-Jugend des örtlichen Fußballvereins.“\n\nRichtig oder falsch? Belegen Sie Ihre Entscheidung mit Wörtern aus dem Text: Herr Okafor bekommt für das Training kein Geld. [1]",
+      "answer": "Richtig: Abends trainiert er ehrenamtlich die C-Jugend.",
+      "points": [
+        "Richtig + Begründung: (er trainiert) ehrenamtlich (die C-Jugend) (beide Teile nötig)"
+      ],
+      "marks": 1,
+      "explain": "Ein Schlüsselwort kann als Begründung reichen, wenn es die Aussage eindeutig beweist: ehrenamtlich = ohne Bezahlung.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-rf-08",
+      "tile": "lesen-richtig-falsch",
+      "type": "mcq",
+      "prompt": "Text: „Nur ein Drittel der Befragten gab an, regelmäßig Zeitung zu lesen; die Mehrheit informiert sich über soziale Medien.“\nAussage: Die meisten Befragten lesen regelmäßig Zeitung.\n\nWelche Antwort bekommt den Punkt?",
+      "options": [
+        "Falsch – die Mehrheit informiert sich über soziale Medien",
+        "Richtig – gab an, regelmäßig Zeitung zu lesen",
+        "Falsch – regelmäßig Zeitung zu lesen",
+        "Richtig – die Mehrheit informiert sich"
+      ],
+      "answer": "Falsch – die Mehrheit informiert sich über soziale Medien",
+      "explain": "Auch „nur ein Drittel der Befragten“ wäre eine gute Begründung. „Regelmäßig Zeitung zu lesen“ allein beweist nichts.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-rf-09",
+      "tile": "lesen-richtig-falsch",
+      "type": "mcq",
+      "prompt": "Text: „Das Festival findet seit 1998 jedes Jahr statt – mit einer Ausnahme: 2020 musste es ausfallen.“\nAussage: Das Festival hat seit 1998 ohne Unterbrechung stattgefunden.\n\nWelche Antwort bekommt den Punkt?",
+      "options": [
+        "Falsch – 2020 musste es ausfallen",
+        "Richtig – findet seit 1998 jedes Jahr statt",
+        "Falsch – seit 1998",
+        "Richtig – mit einer Ausnahme"
+      ],
+      "answer": "Falsch – 2020 musste es ausfallen",
+      "explain": "Der erste Teil des Satzes scheint die Aussage zu bestätigen; erst nach dem Gedankenstrich kommt die entscheidende Einschränkung.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-rf-10",
+      "tile": "lesen-richtig-falsch",
+      "type": "short",
+      "prompt": "Text: „Die Firma verspricht, bis 2030 klimaneutral zu sein. Kritiker bemängeln jedoch, dass sie bisher kaum konkrete Schritte unternommen hat.“\n\nRichtig oder falsch? Belegen Sie Ihre Entscheidung mit Wörtern aus dem Text: Die Firma hat schon viele Maßnahmen für den Klimaschutz umgesetzt. [1]",
+      "answer": "Falsch: Sie hat bisher kaum konkrete Schritte unternommen.",
+      "points": [
+        "Falsch + Begründung: (dass sie) bisher kaum konkrete Schritte unternommen hat (beide Teile nötig; nicht akzeptieren: verspricht, bis 2030 klimaneutral zu sein)"
+      ],
+      "marks": 1,
+      "explain": "Ein Versprechen ist keine Maßnahme. Das Wort „kaum“ (hardly) widerlegt „viele Maßnahmen“.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-syn-01",
+      "tile": "lesen-synonyme",
+      "type": "flash",
+      "prompt": "Strategie: „Finden Sie im Text das Wort mit der folgenden Bedeutung …“",
+      "answer": "Wortart und Form der Erklärung passen meist zum gesuchten Wort (Nomen → Nomen, Partizip → Partizip). Suchen Sie nur im angegebenen Absatz und schreiben Sie das Wort genau so ab, wie es im Text steht.",
+      "explain": "Bei Aufgaben „mit Wörtern aus dem Text“ werden Umschreibungen nicht akzeptiert, kleine Rechtschreibfehler aber schon.",
+      "source": "M25 Paper 2 markscheme conventions"
+    },
+    {
+      "id": "de-syn-02",
+      "tile": "lesen-synonyme",
+      "type": "flash",
+      "prompt": "Strategie: „Welches Wort könnte … im Text ersetzen?“",
+      "answer": "Lesen Sie den ganzen Satz und setzen Sie jede Option ein. Viele Wörter haben mehrere Bedeutungen (erfassen = verstehen oder registrieren); entscheidend ist die Bedeutung in genau diesem Kontext.",
+      "explain": "Die falschen Optionen sind oft Synonyme des Wortes in einer anderen Bedeutung.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-syn-03",
+      "tile": "lesen-synonyme",
+      "type": "mcq",
+      "prompt": "Text: „Die Ärztin konnte die Ursache der Krankheit schnell feststellen.“\nWelches Wort kann „feststellen“ im Text ersetzen?",
+      "options": [
+        "ermitteln",
+        "behaupten",
+        "befestigen",
+        "aufstellen"
+      ],
+      "answer": "ermitteln",
+      "explain": "Hier heißt feststellen „herausfinden“. In anderen Kontexten kann es auch „bemerken“ oder „sagen“ bedeuten.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-syn-04",
+      "tile": "lesen-synonyme",
+      "type": "mcq",
+      "prompt": "Text: „Viele Bürger zweifeln daran, dass das neue Gesetz etwas bewirkt.“\nWelches Wort kann „bewirkt“ im Text ersetzen?",
+      "options": [
+        "erreicht",
+        "bewertet",
+        "bewirbt",
+        "verhindert"
+      ],
+      "answer": "erreicht",
+      "explain": "etwas bewirken = eine Wirkung haben, etwas erreichen. „Bewirbt“ sieht ähnlich aus, gehört aber zu sich bewerben.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-syn-05",
+      "tile": "lesen-synonyme",
+      "type": "mcq",
+      "prompt": "Text: „Der Andrang beim Tag der offenen Tür war so groß, dass die Schule zusätzliche Führungen anbieten musste.“\nWelches Wort kann „Andrang“ ersetzen?",
+      "options": [
+        "Ansturm",
+        "Anfang",
+        "Anspruch",
+        "Anstand"
+      ],
+      "answer": "Ansturm",
+      "explain": "Andrang/Ansturm = viele Menschen wollen gleichzeitig hinein. Anspruch = claim, Anstand = decency.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-syn-06",
+      "tile": "lesen-synonyme",
+      "type": "mcq",
+      "prompt": "Text: „Die Schülerin wirkte bei der Präsentation gelassen, obwohl sie vorher sehr nervös gewesen war.“\nWelches Wort kann „gelassen“ ersetzen?",
+      "options": [
+        "ruhig",
+        "verlassen",
+        "aufgeregt",
+        "erlaubt"
+      ],
+      "answer": "ruhig",
+      "explain": "Falle: gelassen ist hier ein Adjektiv (calm), nicht das Partizip von lassen. „Obwohl … nervös“ zeigt den Gegensatz.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-syn-07",
+      "tile": "lesen-synonyme",
+      "type": "short",
+      "prompt": "Text: „Nach monatelangen Verhandlungen haben sich die Gewerkschaft und die Arbeitgeber endlich geeinigt. Die Löhne steigen ab Januar um fünf Prozent.“\n\nFinden Sie im Text das Wort mit der Bedeutung „Gespräche, in denen man eine Lösung sucht“. [1]",
+      "answer": "Verhandlungen",
+      "points": [
+        "Verhandlungen (akzeptieren: monatelangen Verhandlungen)"
+      ],
+      "marks": 1,
+      "explain": "Die Definition ist ein Plural-Nomen (Gespräche), also suchen Sie ein Plural-Nomen.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-syn-08",
+      "tile": "lesen-synonyme",
+      "type": "short",
+      "prompt": "Text: „Der Bürgermeister räumte ein, dass die Stadt beim Bau des Radwegs Fehler gemacht habe.“\n\nFinden Sie im Text den Ausdruck mit der Bedeutung „gab zu“. [1]",
+      "answer": "räumte … ein",
+      "points": [
+        "räumte (…) ein (akzeptieren: einräumen / räumte ein)"
+      ],
+      "marks": 1,
+      "explain": "Trennbare Verben stehen im Text oft getrennt (räumte … ein = gab … zu); die Definition steht im Präteritum, also auch die Antwort.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-syn-09",
+      "tile": "lesen-synonyme",
+      "type": "short",
+      "prompt": "Text: „Die Initiative stößt bei Jugendlichen auf große Resonanz: Schon in der ersten Woche meldeten sich über 200 Freiwillige.“\n\nFinden Sie im Text das Wort mit der Bedeutung „positive Reaktion, Interesse“. [1]",
+      "answer": "Resonanz",
+      "points": [
+        "Resonanz (akzeptieren: große Resonanz; nicht akzeptieren: Freiwillige)"
+      ],
+      "marks": 1,
+      "explain": "auf Resonanz stoßen = gut ankommen. Der Satz nach dem Doppelpunkt ist der Beweis dafür.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-syn-10",
+      "tile": "lesen-synonyme",
+      "type": "short",
+      "prompt": "Text: „Wegen der anhaltenden Trockenheit sind die Ernten in diesem Jahr deutlich geringer ausgefallen.“\n\nFinden Sie im Text das Wort mit der Bedeutung „lange dauernd“. [1]",
+      "answer": "anhaltenden",
+      "points": [
+        "anhaltenden (akzeptieren: anhaltend)"
+      ],
+      "marks": 1,
+      "explain": "Die Definition ist ein Adjektiv, also ist auch die Antwort ein Adjektiv; die Endung darf wie im Text bleiben.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-syn-11",
+      "tile": "lesen-synonyme",
+      "type": "mcq",
+      "prompt": "Welches Wort ist KEIN Synonym für „wichtig“?",
+      "options": [
+        "nebensächlich",
+        "bedeutend",
+        "wesentlich",
+        "entscheidend"
+      ],
+      "answer": "nebensächlich",
+      "explain": "nebensächlich = unimportant, secondary. Die anderen drei sind gute Alternativen zu „wichtig“ im Paper 1.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-bez-01",
+      "tile": "lesen-bezuege",
+      "type": "flash",
+      "prompt": "„Worauf bezieht sich das Wort …?“: Wie geht man vor?",
+      "answer": "Pronomen (er, sie, es, ihn, dies, deren, der …) beziehen sich meist auf ein Nomen davor. Prüfen Sie Genus, Numerus und die Verbform, setzen Sie das gefundene Nomen statt des Pronomens ein und lesen Sie den Satz noch einmal. Antworten Sie mit den Wörtern aus dem Text.",
+      "explain": "Die Form im Text (z. B. Dativ: Geräten) darf bleiben; entscheidend ist, dass das richtige Nomen genannt wird.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-bez-02",
+      "tile": "lesen-bezuege",
+      "type": "flash",
+      "prompt": "Worauf beziehen sich „dies“ oder „das“ am Satzanfang oft?",
+      "answer": "Oft nicht auf ein einzelnes Nomen, sondern auf die ganze Aussage davor. Beispiel: Viele Läden schließen schon um 18 Uhr. Dies ärgert vor allem Berufstätige. → dies = dass viele Läden schon um 18 Uhr schließen.",
+      "explain": "Bei solchen Aufgaben ist die Antwort ein Satzteil, nicht nur ein Wort; ein einzelnes Nomen (Läden) wäre unvollständig.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-bez-03",
+      "tile": "lesen-bezuege",
+      "type": "short",
+      "prompt": "Text: „Die Stadtbibliothek ist jetzt bis 22 Uhr geöffnet. Seitdem nutzen sie vor allem Studierende zum Lernen.“\n\nWorauf bezieht sich „sie“? Verwenden Sie Wörter aus dem Text. [1]",
+      "answer": "die Stadtbibliothek",
+      "points": [
+        "(die) Stadtbibliothek (nicht akzeptieren: Studierende)"
+      ],
+      "marks": 1,
+      "explain": "Studierende ist das Subjekt (nutzen, Plural); sie ist hier das Akkusativobjekt und meint die Bibliothek.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-bez-04",
+      "tile": "lesen-bezuege",
+      "type": "short",
+      "prompt": "Text: „Die Lehrer erklärten den Eltern das neue Konzept. Diese hatten jedoch viele Fragen.“\n\nWorauf bezieht sich „Diese“? [1]",
+      "answer": "den Eltern",
+      "points": [
+        "(den) Eltern (nicht akzeptieren: Lehrer)"
+      ],
+      "marks": 1,
+      "explain": "dieser/diese verweist meist auf das zuletzt genannte passende Nomen; Konzept ist Singular, also bleiben nur die Eltern.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-bez-05",
+      "tile": "lesen-bezuege",
+      "type": "short",
+      "prompt": "Text: „Tom hat seinem Bruder ein Fahrrad geschenkt, dessen Rahmen er selbst lackiert hatte.“\n\nWorauf bezieht sich „dessen“? [1]",
+      "answer": "(ein) Fahrrad",
+      "points": [
+        "(ein) Fahrrad (nicht akzeptieren: Bruder)"
+      ],
+      "marks": 1,
+      "explain": "Das Relativpronomen bezieht sich auf das direkt davorstehende Nomen; außerdem hat ein Fahrrad (nicht ein Bruder) einen Rahmen.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-bez-06",
+      "tile": "lesen-bezuege",
+      "type": "short",
+      "prompt": "Text: „Viele Jugendliche verbringen täglich mehr als vier Stunden am Handy. Fachleute warnen, dass dies den Schlaf beeinträchtigen kann.“\n\nWorauf bezieht sich „dies“? [1]",
+      "answer": "(dass viele Jugendliche) täglich mehr als vier Stunden am Handy verbringen",
+      "points": [
+        "(viele Jugendliche verbringen) täglich mehr als vier Stunden am Handy (nicht akzeptieren: Handy / Jugendliche allein)"
+      ],
+      "marks": 1,
+      "explain": "dies fasst den ganzen vorigen Satz zusammen. Eine Antwort mit nur einem Nomen ist unvollständig.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-bez-07",
+      "tile": "lesen-bezuege",
+      "type": "mcq",
+      "prompt": "Text: „Die Stadt hat den Bürgern versprochen, den Park zu erhalten. Daran wird sie jetzt gemessen.“\nWorauf bezieht sich „sie“?",
+      "options": [
+        "die Stadt",
+        "die Bürger",
+        "der Park",
+        "das Versprechen"
+      ],
+      "answer": "die Stadt",
+      "explain": "Das Verb wird (Singular) schließt die Bürger (Plural) aus; Park und Versprechen wären „er“ bzw. „es“.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-bez-08",
+      "tile": "lesen-bezuege",
+      "type": "mcq",
+      "prompt": "Text: „Lisa besuchte ihre Großmutter, die ihr von ihrer Kindheit auf dem Bauernhof erzählte.“\nWorauf bezieht sich „ihr“ in „die ihr … erzählte“?",
+      "options": [
+        "Lisa",
+        "die Großmutter",
+        "die Kindheit",
+        "der Bauernhof"
+      ],
+      "answer": "Lisa",
+      "explain": "ihr ist hier Dativ (jemandem erzählen) = Lisa. Das Possessivpronomen „ihrer Kindheit“ meint dagegen die Großmutter.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-bez-09",
+      "tile": "lesen-bezuege",
+      "type": "mcq",
+      "prompt": "Text: „Das Museum zeigt Werke junger Künstler, deren Arbeiten sonst kaum öffentlich zu sehen sind.“\nWorauf bezieht sich „deren“?",
+      "options": [
+        "junger Künstler",
+        "das Museum",
+        "Werke",
+        "Arbeiten"
+      ],
+      "answer": "junger Künstler",
+      "explain": "deren zeigt Besitz: die Arbeiten der jungen Künstler. „Werke, deren Arbeiten“ ergäbe keinen Sinn.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-bez-10",
+      "tile": "lesen-bezuege",
+      "type": "short",
+      "prompt": "Text: „Als die Fabrik schloss, verloren 300 Menschen ihre Arbeit. Viele von ihnen haben bis heute keine neue Stelle gefunden.“\n\nWorauf bezieht sich „ihnen“? [1]",
+      "answer": "(300) Menschen",
+      "points": [
+        "(300) Menschen (nicht akzeptieren: die Fabrik)"
+      ],
+      "marks": 1,
+      "explain": "ihnen ist Dativ Plural (von + Dativ); das einzige passende Plural-Nomen sind die 300 Menschen.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-lue-01",
+      "tile": "lesen-lueckentext",
+      "type": "flash",
+      "prompt": "Lückentext mit Konnektoren: die zwei Prüfschritte",
+      "answer": "1) Bedeutung: Welche logische Beziehung besteht? (Grund: weil, denn, deshalb; Gegensatz: obwohl, trotzdem, aber; Ziel: damit, um … zu; Folge: sodass, deshalb.) 2) Wortstellung: Steht das Verb danach am Ende, direkt nach dem Konnektor oder unverändert?",
+      "explain": "Wenn zwei Konnektoren inhaltlich passen, entscheidet fast immer die Wortstellung.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-lue-02",
+      "tile": "lesen-lueckentext",
+      "type": "flash",
+      "prompt": "Konnektoren für Gegensatz und Einschränkung, mit Wortstellung",
+      "answer": "obwohl (Verb am Ende), trotzdem/dennoch (Inversion), aber/doch (keine Änderung), jedoch (flexibel), zwar … aber, während (Gegensatz: Während Tom liest, schläft Lisa), im Gegensatz dazu (Inversion).",
+      "explain": "Diese Konnektoren braucht man auch im Paper 1, um Pro und Contra abzuwägen (Kriterium B: Struktur).",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-lue-03",
+      "tile": "lesen-lueckentext",
+      "type": "mcq",
+      "prompt": "Ich wollte ins Kino gehen, ___ ich musste für die Prüfung lernen.",
+      "options": [
+        "aber",
+        "obwohl",
+        "trotzdem",
+        "weil"
+      ],
+      "answer": "aber",
+      "explain": "Nach der Lücke folgt normale Wortstellung (ich musste), also ein Konnektor ohne Einfluss auf die Stellung: aber.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-lue-04",
+      "tile": "lesen-lueckentext",
+      "type": "mcq",
+      "prompt": "Sie spart jeden Monat Geld, ___ sie im Sommer nach Kanada reisen kann.",
+      "options": [
+        "damit",
+        "um",
+        "deshalb",
+        "denn"
+      ],
+      "answer": "damit",
+      "explain": "Ziel + Verb am Ende = damit. Mit um bräuchte man einen Infinitiv mit zu (um … zu reisen).",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-lue-05",
+      "tile": "lesen-lueckentext",
+      "type": "mcq",
+      "prompt": "Der Zug hatte Verspätung, ___ kamen wir zu spät zum Konzert.",
+      "options": [
+        "deshalb",
+        "weil",
+        "sodass",
+        "obwohl"
+      ],
+      "answer": "deshalb",
+      "explain": "Folge + Inversion (kamen wir) = deshalb. Mit sodass hieße es: sodass wir zu spät kamen.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-lue-06",
+      "tile": "lesen-lueckentext",
+      "type": "mcq",
+      "prompt": "___ das Wetter schlecht war, fand das Konzert im Freien statt.",
+      "options": [
+        "Obwohl",
+        "Trotzdem",
+        "Weil",
+        "Damit"
+      ],
+      "answer": "Obwohl",
+      "explain": "Gegensatz + Verb am Ende (war) = obwohl. Trotzdem bräuchte Inversion (Trotzdem fand …).",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-lue-07",
+      "tile": "lesen-lueckentext",
+      "type": "mcq",
+      "prompt": "Der Lärm war so laut, ___ niemand schlafen konnte.",
+      "options": [
+        "dass",
+        "damit",
+        "weil",
+        "deshalb"
+      ],
+      "answer": "dass",
+      "explain": "Feste Verbindung so … dass für eine Folge. damit drückt ein Ziel aus, das hier nicht gemeint ist.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-lue-08",
+      "tile": "lesen-lueckentext",
+      "type": "mcq",
+      "prompt": "Je früher man mit einer Fremdsprache anfängt, ___ leichter fällt sie einem.",
+      "options": [
+        "desto",
+        "als",
+        "wie",
+        "dann"
+      ],
+      "answer": "desto",
+      "explain": "Feste Verbindung je + Komparativ …, desto (oder umso) + Komparativ.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-lue-09",
+      "tile": "lesen-lueckentext",
+      "type": "short",
+      "prompt": "Ergänzen Sie die Lücken mit Konnektoren aus der Liste: deshalb – obwohl – denn – damit\n\n„Viele Städte bauen neue Radwege, (a) ___ mehr Menschen das Auto stehen lassen. (b) ___ das Radfahren gesünder ist, fahren viele weiterhin mit dem Auto.“ [2]",
+      "answer": "(a) damit (b) Obwohl",
+      "points": [
+        "(a) damit",
+        "(b) Obwohl (auch kleingeschrieben akzeptieren)"
+      ],
+      "marks": 2,
+      "explain": "(a) Ziel + Verb am Ende (lassen) = damit; denn und deshalb bräuchten das Verb auf Position 2. (b) Gegensatz + Verb am Ende = obwohl.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-lue-10",
+      "tile": "lesen-lueckentext",
+      "type": "short",
+      "prompt": "Ergänzen Sie die Lücken mit Konnektoren aus der Liste: trotzdem – weil – sondern – sodass\n\n„Das Projekt war nicht teuer, (a) ___ sogar günstiger als geplant. Es gab viele Probleme; (b) ___ wurde es pünktlich fertig.“ [2]",
+      "answer": "(a) sondern (b) trotzdem",
+      "points": [
+        "(a) sondern",
+        "(b) trotzdem"
+      ],
+      "marks": 2,
+      "explain": "(a) nicht … sondern korrigiert eine Verneinung. (b) Gegensatz + Inversion (wurde es) = trotzdem.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-lue-11",
+      "tile": "lesen-lueckentext",
+      "type": "mcq",
+      "prompt": "___ man im Ausland studiert, wird man schnell selbstständig.",
+      "options": [
+        "Wenn",
+        "Wann",
+        "Ob",
+        "Als ob"
+      ],
+      "answer": "Wenn",
+      "explain": "Bedingung oder Wiederholung in der Gegenwart = wenn. wann ist ein Fragewort, ob leitet indirekte Fragen ein.",
+      "source": "N25 Paper 2 style"
+    },
+    {
+      "id": "de-zuo-01",
+      "tile": "lesen-zuordnen",
+      "type": "flash",
+      "prompt": "Überschriften oder Fragen Absätzen zuordnen: Strategie",
+      "answer": "Lesen Sie zuerst jeden Absatz und fassen Sie seine Hauptidee in wenigen Wörtern zusammen. Vergleichen Sie dann mit den Optionen. Es gibt mehr Optionen als Absätze; Optionen, die nur ein Detail oder ein einzelnes Wort aus dem Absatz aufgreifen, sind oft Fallen.",
+      "explain": "Gesucht ist die Option, die den ganzen Absatz abdeckt, nicht die, die ein Wort wiederholt.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-zuo-02",
+      "tile": "lesen-zuordnen",
+      "type": "flash",
+      "prompt": "Passende Satzenden finden: Worauf achtet man?",
+      "answer": "Das Ende muss inhaltlich zum Text und grammatisch zum Anfang passen. Ein Anfang mit „…, weil“ verlangt einen Nebensatz mit Verb am Ende, „…, um“ verlangt zu + Infinitiv, nach einem Relativpronomen braucht man das passende Verb.",
+      "explain": "Wenn Sie das Satzende mit Wörtern aus dem Text schreiben, muss meist das Verb dabei sein; ein Nomen allein ist unvollständig.",
+      "source": "M25 Paper 2 markscheme conventions"
+    },
+    {
+      "id": "de-zuo-03",
+      "tile": "lesen-zuordnen",
+      "type": "mcq",
+      "prompt": "Absatz: „Schon um sechs Uhr klingelt bei Familie Berger der Wecker. Während die Eltern Frühstück machen, packen die Kinder ihre Schultaschen. Um sieben verlassen alle das Haus.“\nWelche Überschrift passt am besten?",
+      "options": [
+        "Ein ganz normaler Morgen",
+        "Ärger in der Schule",
+        "Ein entspannter Sonntag",
+        "Die neue Wohnung"
+      ],
+      "answer": "Ein ganz normaler Morgen",
+      "explain": "Der Absatz beschreibt eine typische Morgenroutine; Schule wird nur indirekt erwähnt (Schultaschen).",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-zuo-04",
+      "tile": "lesen-zuordnen",
+      "type": "mcq",
+      "prompt": "Absatz aus einem Interview: „Wer bei uns mitmachen möchte, braucht keine Vorkenntnisse. Es reicht, wenn man einmal pro Woche zwei Stunden Zeit hat und gern mit Kindern arbeitet.“\nWelche Frage passt zu diesem Absatz?",
+      "options": [
+        "Welche Voraussetzungen braucht man?",
+        "Wie wurde der Verein gegründet?",
+        "Was kostet die Mitgliedschaft?",
+        "Welche Erfolge hatte der Verein?"
+      ],
+      "answer": "Welche Voraussetzungen braucht man?",
+      "explain": "Vorkenntnisse, Zeit und Freude an der Arbeit mit Kindern sind Voraussetzungen.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-zuo-05",
+      "tile": "lesen-zuordnen",
+      "type": "mcq",
+      "prompt": "Text: „Die Schule hat ein Repair-Café gegründet, in dem Schüler kaputte Geräte reparieren. Ziel ist es, weniger Elektroschrott zu produzieren.“\nSatzanfang: Die Schüler reparieren Geräte, um …",
+      "options": [
+        "weniger Elektroschrott zu produzieren.",
+        "weniger Elektroschrott produzieren.",
+        "dass weniger Elektroschrott entsteht.",
+        "weil sie weniger Elektroschrott wollen."
+      ],
+      "answer": "weniger Elektroschrott zu produzieren.",
+      "explain": "Inhaltlich passen mehrere Enden, aber nach um braucht man zu + Infinitiv.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-zuo-06",
+      "tile": "lesen-zuordnen",
+      "type": "mcq",
+      "prompt": "Text: „Nach dem Umzug nach Zürich vermisste Aylin zunächst ihre Freunde. Erst im Schwimmverein fand sie Anschluss.“\nSatzanfang: Aylin fand neue Freunde, nachdem …",
+      "options": [
+        "sie in den Schwimmverein eingetreten war.",
+        "sie vermisste ihre Freunde.",
+        "nach Zürich umgezogen.",
+        "ihre Freunde zu vermissen."
+      ],
+      "answer": "sie in den Schwimmverein eingetreten war.",
+      "explain": "Anschluss finden = Kontakt und Freunde finden. Nur die erste Option passt inhaltlich und grammatisch (Verb am Ende).",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-zuo-07",
+      "tile": "lesen-zuordnen",
+      "type": "mcq",
+      "prompt": "Absatz: „Kritiker sehen das Projekt skeptisch. Sie befürchten, dass die Mieten im Viertel steigen, sobald es schicke Cafés und Galerien gibt.“\nWelche Überschrift passt am besten?",
+      "options": [
+        "Sorgen vor steigenden Mieten",
+        "Neue Cafés eröffnen bald",
+        "Galerien suchen Künstler",
+        "Das Viertel wird billiger"
+      ],
+      "answer": "Sorgen vor steigenden Mieten",
+      "explain": "Cafés und Galerien sind nur Details; die Hauptidee ist die Befürchtung der Kritiker.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-zuo-08",
+      "tile": "lesen-zuordnen",
+      "type": "mcq",
+      "prompt": "Bei einer Zuordnungsaufgabe gibt es acht Überschriften für vier Absätze. Was folgt daraus?",
+      "options": [
+        "Vier Überschriften bleiben übrig und passen zu keinem Absatz.",
+        "Jede Überschrift passt zu zwei Absätzen.",
+        "Man darf jede Überschrift mehrmals verwenden.",
+        "Man muss für jeden Absatz zwei Überschriften wählen."
+      ],
+      "answer": "Vier Überschriften bleiben übrig und passen zu keinem Absatz.",
+      "explain": "Die übrigen Optionen sind Ablenker. Jede Option wird höchstens einmal verwendet.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-zuo-09",
+      "tile": "lesen-zuordnen",
+      "type": "short",
+      "prompt": "Text: „Die Gemeinde hat die alte Bahnhofshalle gekauft und will sie in ein Kulturzentrum umbauen, in dem Konzerte, Lesungen und Ausstellungen stattfinden sollen.“\n\nErgänzen Sie den Satz mit Wörtern aus dem Text: Die Gemeinde möchte die Bahnhofshalle … [1]",
+      "answer": "in ein Kulturzentrum umbauen.",
+      "points": [
+        "in ein Kulturzentrum umbauen (Verb muss dabei sein; nicht akzeptieren: ein Kulturzentrum / kaufen)"
+      ],
+      "marks": 1,
+      "explain": "„möchte“ verlangt einen Infinitiv am Ende; ohne umbauen ist der Satz unvollständig.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-zuo-10",
+      "tile": "lesen-zuordnen",
+      "type": "short",
+      "prompt": "Text: „Weil immer mehr Menschen online einkaufen, müssen viele kleine Buchhandlungen schließen. Einige überleben, indem sie Lesungen veranstalten und Kaffee anbieten.“\n\nErgänzen Sie den Satz mit Wörtern aus dem Text: Einige Buchhandlungen überleben, weil sie … [1]",
+      "answer": "Lesungen veranstalten und Kaffee anbieten.",
+      "points": [
+        "Lesungen veranstalten (und Kaffee anbieten) / Kaffee anbieten (Verb muss dabei sein; eine der beiden Aktivitäten genügt)"
+      ],
+      "marks": 1,
+      "explain": "Der Satzanfang mit weil verlangt das Verb am Ende, genau wie im Text nach indem.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-kurz-01",
+      "tile": "lesen-kurzantworten",
+      "type": "flash",
+      "prompt": "Kurze Antworten im Leseverstehen: drei Regeln",
+      "answer": "1) Kurz antworten, meist mit Wörtern aus dem Text. 2) Vollständig antworten: Wenn die Antwort ein Verb braucht, muss es dabei sein. 3) Nichts Überflüssiges oder Falsches hinzufügen; Zusatzinformationen, die den Fokus verschieben, kosten den Punkt.",
+      "explain": "Abschreiben ganzer Absätze ist riskant: Steht darin etwas Falsches oder Irrelevantes, gibt es 0 Punkte.",
+      "source": "M25 Paper 2 markscheme conventions"
+    },
+    {
+      "id": "de-kurz-02",
+      "tile": "lesen-kurzantworten",
+      "type": "flash",
+      "prompt": "Was bedeuten Klammern und Schrägstriche in einem Paper-2-Markscheme?",
+      "answer": "Wörter in Klammern sind optional: Man darf sie schreiben, sie sind aber nicht nötig. Ein Schrägstrich (/) trennt mehrere richtige Antworten. Rechtschreib- und Grammatikfehler werden akzeptiert, solange sich die Bedeutung nicht ändert.",
+      "explain": "Die Spalten heißen „Richtige Antwort“, „Kann akzeptiert werden“ und „Nicht akzeptieren“: so sind auch die Markschemes in dieser App aufgebaut.",
+      "source": "M25 Paper 2 markscheme conventions"
+    },
+    {
+      "id": "de-kurz-03",
+      "tile": "lesen-kurzantworten",
+      "type": "short",
+      "prompt": "Text: „Die Tafel in Kassel verteilt jede Woche Lebensmittel an rund 800 Haushalte. Die Waren stammen von Supermärkten, die sie sonst wegwerfen müssten.“\n\nWoher kommen die Lebensmittel? [1]",
+      "answer": "von Supermärkten",
+      "points": [
+        "(von) Supermärkten (die sie sonst wegwerfen müssten) (nicht akzeptieren: von der Tafel)"
+      ],
+      "marks": 1,
+      "explain": "Die Tafel verteilt die Lebensmittel, sie produziert sie nicht; die Frage zielt auf die Herkunft.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-kurz-04",
+      "tile": "lesen-kurzantworten",
+      "type": "short",
+      "prompt": "Text: „Seit sie eine Brille trägt, hat Emma keine Kopfschmerzen mehr. Vorher konnte sie die Tafel kaum lesen.“\n\nNennen Sie ein Problem, das Emma hatte, bevor sie eine Brille trug. [1]",
+      "answer": "Sie konnte die Tafel kaum lesen.",
+      "points": [
+        "(sie konnte) die Tafel kaum lesen / (sie hatte) Kopfschmerzen (eines genügt)"
+      ],
+      "marks": 1,
+      "explain": "„Keine Kopfschmerzen mehr“ heißt, dass sie vorher Kopfschmerzen hatte: Beide Antworten stehen im Text.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-kurz-05",
+      "tile": "lesen-kurzantworten",
+      "type": "short",
+      "prompt": "Text: „Der Verein bietet Schwimmkurse für Erwachsene an, die als Kind nie schwimmen gelernt haben. Viele Teilnehmende kommen aus Ländern, in denen es kaum Schwimmbäder gibt.“\n\nFür wen sind die Kurse gedacht? [1]",
+      "answer": "für Erwachsene, die als Kind nie schwimmen gelernt haben",
+      "points": [
+        "(für) Erwachsene, die als Kind nie schwimmen gelernt haben (nicht akzeptieren: Erwachsene allein / Menschen aus anderen Ländern)"
+      ],
+      "marks": 1,
+      "explain": "„Erwachsene“ allein ist unvollständig; der Relativsatz bestimmt die Zielgruppe genau.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-kurz-06",
+      "tile": "lesen-kurzantworten",
+      "type": "short",
+      "prompt": "Text: „Um Wasser zu sparen, hat die Schule in allen Toiletten Spartasten eingebaut. Außerdem wird der Schulgarten nur noch mit Regenwasser gegossen.“\n\nNennen Sie eine Maßnahme der Schule zum Wassersparen. [1]",
+      "answer": "Sie hat in allen Toiletten Spartasten eingebaut.",
+      "points": [
+        "(hat in allen Toiletten) Spartasten eingebaut / (der Schulgarten wird) nur noch mit Regenwasser gegossen (eine Maßnahme genügt; Verb muss dabei sein)"
+      ],
+      "marks": 1,
+      "explain": "Bei „Nennen Sie eine …“ genügt eine Antwort. Zwei Antworten, von denen eine falsch ist, kosten den Punkt.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-kurz-07",
+      "tile": "lesen-kurzantworten",
+      "type": "mcq",
+      "prompt": "Text: „Kevin hat den Ferienjob im Hotel angenommen, obwohl er schlecht bezahlt ist, denn er möchte Erfahrungen in der Gastronomie sammeln.“\nFrage: Warum hat Kevin den Job angenommen? Welche Antwort bekommt den Punkt?",
+      "options": [
+        "weil er Erfahrungen in der Gastronomie sammeln möchte",
+        "weil der Job gut bezahlt ist",
+        "weil er schlecht bezahlt ist und Erfahrungen sammeln möchte",
+        "weil er im Hotel wohnen möchte"
+      ],
+      "answer": "weil er Erfahrungen in der Gastronomie sammeln möchte",
+      "explain": "Die dritte Antwort enthält den richtigen Grund, fügt aber eine Information hinzu, die kein Grund ist (schlecht bezahlt): Der Punkt geht verloren.",
+      "source": "M25 Paper 2 markscheme conventions"
+    },
+    {
+      "id": "de-kurz-08",
+      "tile": "lesen-kurzantworten",
+      "type": "mcq",
+      "prompt": "Text: „Die Autorin schrieb ihren ersten Roman nachts, weil sie tagsüber als Krankenpflegerin arbeitete.“\nFrage: Wann schrieb die Autorin ihren ersten Roman?",
+      "options": [
+        "nachts",
+        "tagsüber",
+        "als Krankenpflegerin",
+        "nach ihrem Studium"
+      ],
+      "answer": "nachts",
+      "explain": "Die Frage „Wann?“ verlangt eine Zeitangabe; „tagsüber“ gehört zur Arbeit, nicht zum Schreiben.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-kurz-09",
+      "tile": "lesen-kurzantworten",
+      "type": "short",
+      "prompt": "Text: „Nach dem Hochwasser halfen Hunderte Freiwillige, die Keller leer zu pumpen und den Schlamm von den Straßen zu räumen.“\n\nWobei halfen die Freiwilligen? Nennen Sie eine Tätigkeit. [1]",
+      "answer": "die Keller leer zu pumpen",
+      "points": [
+        "die Keller leer (zu) pumpen / den Schlamm von den Straßen (zu) räumen (Verb muss dabei sein; nicht akzeptieren: Keller / Schlamm allein)"
+      ],
+      "marks": 1,
+      "explain": "Eine Tätigkeit ist eine Handlung: Ohne Verb ist die Antwort unvollständig.",
+      "source": "M25 Paper 2 style"
+    },
+    {
+      "id": "de-kurz-10",
+      "tile": "lesen-kurzantworten",
+      "type": "short",
+      "prompt": "Text: „Die Ärztin rät Jugendlichen, das Handy eine Stunde vor dem Schlafengehen auszuschalten, da das blaue Licht den Schlaf stört.“\n\nWarum soll man das Handy vor dem Schlafen ausschalten? [1]",
+      "answer": "Weil das blaue Licht den Schlaf stört.",
+      "points": [
+        "(da/weil) das blaue Licht den Schlaf stört (nicht akzeptieren: blaues Licht allein / weil die Ärztin es rät)"
+      ],
+      "marks": 1,
+      "explain": "Der Grund steht nach da; „das blaue Licht“ allein nennt die Ursache, aber nicht die Wirkung.",
+      "source": "M25 Paper 2 style"
+    }
+  ]
+}
