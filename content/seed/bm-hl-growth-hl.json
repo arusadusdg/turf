@@ -285,14 +285,14 @@
       "tile": "diseconomies-of-scale",
       "type": "short",
       "prompt": "An Italian restaurant chain is expanding from 3 to 6 cities. Explain one diseconomy of scale it might face. [2]",
-      "answer": "Communication problems: with 6 restaurants in different cities, messages pass through more layers of management and decisions take longer. Mistakes, such as falling food quality in one city, may not be noticed quickly, which raises costs and damages the brand.",
+      "answer": "Communication problems: with 6 restaurants in different cities, messages between head office, restaurant managers and kitchen staff pass through more layers and become harder to manage. This could cause misunderstandings, wrong orders or falling food quality that are noticed late, increasing the average cost of each meal and lowering profit margins.",
       "points": [
-        "Identifies a relevant diseconomy, e.g. communication, coordination or motivation problems",
-        "Explains the effect in context, e.g. decisions take longer across 6 cities, so mistakes are noticed late and average cost rises"
+        "Identifies a relevant internal diseconomy with case context, e.g. communication problems between head office and 6 restaurants in different cities [1]",
+        "Explains the effect, ending with average cost, e.g. misunderstandings and mistakes increase the average cost per meal and lower profit margins [1]"
       ],
       "marks": 2,
-      "explain": "Name the diseconomy, then link it to the restaurant's higher costs or falling quality.",
-      "source": "Unit 1.5 Growth and Evolution"
+      "explain": "Teacher's model (Tangle Teezer): name the diseconomy, show what goes wrong, and finish with a higher average cost per unit.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
     },
     {
       "id": "bm-dos-11",
@@ -547,16 +547,16 @@
       "tile": "mergers-integration",
       "type": "short",
       "prompt": "A supermarket chain plans to buy a dairy. Explain one advantage and one disadvantage of this backward vertical integration. [4]",
-      "answer": "Advantage: the supermarket controls its milk supply, so it suffers fewer stock-outs and can guarantee quality and freshness, while keeping the profit the supplier used to make. Disadvantage: buying the dairy is expensive, and the supermarket's managers may lack knowledge of dairy farming, so the dairy could be run inefficiently and raise costs.",
+      "answer": "Advantage: by buying the dairy, the supermarket gains greater control over the quality, availability and delivery of its milk. This reduces stock-outs and delays, and the supermarket also earns the profit the dairy used to make, increasing its total profit. Disadvantage: buying the dairy requires a lot of capital. This creates an opportunity cost: the supermarket has less finance for opening stores or improving its online service, and its managers may lack dairy expertise, so in the short term profit could fall and shareholders may be unhappy.",
       "points": [
-        "Identifies an advantage, e.g. control of supply or fewer stock-outs",
-        "Explains the advantage in context, e.g. guaranteed milk quality and availability, and keeps the supplier's profit margin",
-        "Identifies a disadvantage, e.g. high cost or lack of knowledge of the new industry",
-        "Explains the disadvantage in context, e.g. supermarket managers lack dairy expertise, so costs could rise"
+        "Identifies an advantage, e.g. greater control over the quality, availability and delivery of supplies [1]",
+        "Develops it, e.g. fewer stock-outs and delays, and the dairy's profit is added to the supermarket's [1]",
+        "Identifies a disadvantage, e.g. a large amount of capital is needed (or lack of expertise in dairy farming) [1]",
+        "Develops it, e.g. opportunity cost: less finance for other investments, so short-term profit falls and shareholders are unhappy [1]"
       ],
       "marks": 4,
-      "explain": "Advantage and disadvantage each need a point plus an explanation linked to the supermarket and the dairy.",
-      "source": "Unit 1.5 Growth and Evolution"
+      "explain": "Teacher's model (Tangle Teezer buying its supplier): control of quality, availability and delivery; and the opportunity cost of the capital.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
     },
     {
       "id": "bm-merge-12",
@@ -595,6 +595,22 @@
       "answer": "Not really. Microsoft already makes and sells games through Xbox, so a game publisher is in a related industry. It is better described as vertical integration (a console and subscription platform buying a supplier of games), with some horizontal overlap. Keep 'conglomerate' for unrelated industries.",
       "explain": "Test: are the products or supply chains connected? If yes, it is horizontal or vertical. Apple buying Beats (headphones, music streaming) is related to Apple's products too.",
       "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-merge-15",
+      "tile": "mergers-integration",
+      "type": "short",
+      "prompt": "Copperleaf Coffee roasts coffee and sells it to cafés. It plans to buy the chain of 12 cafés that is its biggest customer, using a bank loan. Identify the type of growth, then explain one advantage and one disadvantage for Copperleaf of doing so. [4]",
+      "answer": "This is forward vertical integration. An advantage is that Copperleaf would control where its coffee is sold: the 12 cafés would buy only its coffee, guaranteeing demand for its roastery, and Copperleaf would also earn the cafés' profit, increasing its total profit. A disadvantage is that buying the chain needs a large bank loan, so Copperleaf must pay interest, and its managers know roasting rather than running cafés. If the cafés are run badly, costs rise and profit falls while the loan still has to be repaid.",
+      "points": [
+        "Identifies an advantage of the forward vertical integration, e.g. guaranteed outlets for its coffee [1]",
+        "Develops it, e.g. secure demand for the roastery, and the cafés' profit is added to Copperleaf's [1]",
+        "Identifies a disadvantage, e.g. the cost of the bank loan or lack of experience in running cafés [1]",
+        "Develops it, e.g. interest payments and poor management raise costs and cut profit while the loan must still be repaid [1]"
+      ],
+      "marks": 4,
+      "explain": "Teacher's model (Tangle Teezer, SL question) names the growth type first, then gives two developed points. Forward vertical integration = buying a business at a later stage of the supply chain.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
     },
     {
       "id": "bm-fran-01",
@@ -727,6 +743,53 @@
       "answer": "No. Franchising is a method of external growth for the franchisor (and a way to start a business for the franchisee). The franchisee can be a sole trader, a partnership or a company; many franchisors require a private limited company.",
       "explain": "So 'should we franchise?' is a growth decision, while 'sole trader or GmbH?' is a decision about legal form.",
       "source": "1.5 revision notes; IB guide 1.5"
+    },
+    {
+      "id": "bm-fran-12",
+      "tile": "franchising",
+      "type": "calc",
+      "prompt": "As a franchisee, Omar forecasts 400 car washes a month at $25 each. Variable costs are $6 per wash, fixed costs are $4,200 a month and the royalty is 8% of revenue. Calculate his forecast monthly profit.",
+      "answer": "2600",
+      "unit": "$",
+      "tolerance": 0.5,
+      "explain": "Revenue = 400 × $25 = $10,000. Variable costs = 400 × $6 = $2,400. Royalties = $10,000 × 8% = $800. Profit = $10,000 − $2,400 − $4,200 − $800 = $2,600 a month.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
+    },
+    {
+      "id": "bm-fran-13",
+      "tile": "franchising",
+      "type": "calc",
+      "prompt": "As an independent car wash, Omar forecasts sales 15% lower than the 400 washes a month he expects as a franchisee. The price is $25, variable costs are $6 per wash, fixed costs are $4,200 a month and there is no royalty. Calculate his forecast monthly profit.",
+      "answer": "2260",
+      "unit": "$",
+      "tolerance": 0.5,
+      "explain": "Sales volume = 400 × 0.85 = 340 washes. Revenue = 340 × $25 = $8,500. Variable costs = 340 × $6 = $2,040. Profit = $8,500 − $2,040 − $4,200 = $2,260 a month.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
+    },
+    {
+      "id": "bm-fran-14",
+      "tile": "franchising",
+      "type": "flash",
+      "prompt": "How does your teacher structure a 10-mark 'Recommend, using financial data' answer that compares two options?",
+      "answer": "1) Financial data first: each option's monthly profit, line by line. 2) One sentence on what each option is. 3) For each option, one advantage and one disadvantage, each as point → explain with the case → consequence. 4) Conclusion: the decision and main reason, what its success depends on, and the limitations of the data (what is missing).",
+      "explain": "Teacher's model (Anna's pet salon) works out monthly profit for both options ($1,700 and $1,900) before any argument, and ends with what we do not know.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
+    },
+    {
+      "id": "bm-fran-15",
+      "tile": "franchising",
+      "type": "short",
+      "prompt": "Omar has no managerial experience and limited savings. He can open a car wash as an independent business or as a franchisee of GleamPoint, a national brand. The franchise costs $9,000 more to set up and takes 8% of revenue in royalties, but GleamPoint provides training and national advertising. Explain one advantage and one disadvantage for Omar of opening as a GleamPoint franchisee. [4]",
+      "answer": "An advantage is that Omar would trade under an existing brand with a reputation and national advertising, so customers are more likely to try his car wash than one nobody has heard of. With GleamPoint's training making up for his lack of managerial experience, his chances of reaching his forecast sales and surviving are higher. A disadvantage is that the franchise costs $9,000 more to set up and takes 8% of revenue in royalties every month. With limited savings he may need a loan, and the royalties reduce his monthly profit, which could demotivate him, especially as he must follow GleamPoint's rules and has little control.",
+      "points": [
+        "Identifies an advantage with case evidence, e.g. an existing brand with national advertising and training [1]",
+        "Develops it, e.g. customers more likely to try a known brand and training makes up for his lack of experience, so a higher chance of survival and sales [1]",
+        "Identifies a disadvantage with case evidence, e.g. $9,000 higher set-up cost and 8% royalties [1]",
+        "Develops it, e.g. limited savings mean a loan, and royalties cut monthly profit, which may demotivate him; little control over how he runs it [1]"
+      ],
+      "marks": 4,
+      "explain": "Teacher's model (Anna's pet salon): brand and support versus the extra cost, royalties and loss of control, each ending with its effect.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
     },
     {
       "id": "bm-alliance-01",
@@ -2083,10 +2146,10 @@
       "id": "bm-defect-18",
       "tile": "defect-capacity",
       "type": "flash",
-      "prompt": "How is a 2-mark 'Calculate (show all your working)' question usually marked?",
-      "answer": "[1] for correct working (the formula with the right numbers) and [1] for the correct answer with its unit or % sign. If you make a slip early on, later steps can still earn credit under the own-figure rule.",
-      "explain": "Round sensibly to 2 decimal places: 16.67%, 16.7% or 17% would be accepted, but rounding down to 16% would not. Always write the % sign.",
-      "source": "2025 IB markscheme conventions"
+      "prompt": "How does your teacher lay out a 2-mark 'Calculate' answer?",
+      "answer": "One line per step with the numbers in, e.g. 'DR = 1,800 ÷ 30,000 × 100 = 6%' and 'CU = 30,000 ÷ 40,000 × 100 = 75%'; for profit: revenue, then each cost, then 'Profit = revenue − total costs = …'. The working earns 1 mark and the final answer with its unit or % sign earns 1.",
+      "explain": "Round sensibly (16.67% or 16.7%, not 16%) and always write the unit. Under the own-figure rule a slip early on still lets later steps earn credit.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
     },
     {
       "id": "bm-c2c-01",
@@ -2530,6 +2593,22 @@
       "source": "IB guide 5.9 (customer loyalty programmes); 2025 IB markscheme conventions"
     },
     {
+      "id": "bm-dmine-12",
+      "tile": "data-mining",
+      "type": "short",
+      "prompt": "Peakline Gyms uses data analytics on members' feedback, class bookings and gym-entry data to decide which classes to run and when. Explain one advantage and one disadvantage for Peakline of its use of data analytics. [4]",
+      "answer": "An advantage is that analysing class bookings and entry data shows which classes are popular at which times, so Peakline can run more of them at peak times and cancel empty ones. This raises member satisfaction and cuts wasted instructor costs, increasing profit. A disadvantage is that collecting and analysing members' data needs software, trained staff and strong data protection. If members feel their data is used without consent, or the data is leaked, Peakline could lose members' trust and face fines, reducing revenue.",
+      "points": [
+        "Identifies an advantage with case evidence, e.g. booking and entry data show which classes are popular when [1]",
+        "Develops it, e.g. better timetables raise satisfaction and cut wasted instructor costs, so profit rises [1]",
+        "Identifies a disadvantage, e.g. cost of software and staff, or privacy and data-protection risks [1]",
+        "Develops it, e.g. loss of members' trust, or fines, reduce revenue and profit [1]"
+      ],
+      "marks": 4,
+      "explain": "The style of your teacher's Hotel Dream practice question: an advantage and a disadvantage, each developed with the case and a consequence.",
+      "source": "Teacher practice: Unit 5 HL VR practice 26"
+    },
+    {
       "id": "bm-dbase-01",
       "tile": "databases",
       "type": "flash",
@@ -2934,6 +3013,22 @@
       "source": "IB guide 2.4 and 5.9"
     },
     {
+      "id": "bm-dtay-12",
+      "tile": "digital-taylorism",
+      "type": "short",
+      "prompt": "Swiftline Couriers' app tracks each driver's route, speed and delivery times. Productivity has risen by 12%, but many drivers say they feel constantly watched. Explain one advantage and one disadvantage for Swiftline of its use of digital Taylorism. [4]",
+      "answer": "An advantage is that tracking each driver's route and delivery times lets managers spot slow routes and set clear targets, which has raised productivity by 12%. More deliveries per driver lower the labour cost per parcel, increasing profit. A disadvantage is that drivers feel constantly watched and distrusted, so their motivation falls. Unhappy drivers may leave, raising recruitment and training costs, or work only to the target, which could damage customer service.",
+      "points": [
+        "Identifies an advantage with case evidence, e.g. tracking routes and delivery times raised productivity by 12% [1]",
+        "Develops it, e.g. more deliveries per driver lower the labour cost per parcel, so profit rises [1]",
+        "Identifies a disadvantage with case evidence, e.g. drivers feel constantly watched, so motivation falls [1]",
+        "Develops it, e.g. higher staff turnover raises recruitment and training costs, or service quality falls [1]"
+      ],
+      "marks": 4,
+      "explain": "Like your teacher's Hotel Dream case ('some employees have not been happy ... despite increases in productivity'): use both sides of that tension.",
+      "source": "Teacher practice: Unit 5 HL VR practice 26"
+    },
+    {
       "id": "bm-vr-01",
       "tile": "virtual-reality",
       "type": "flash",
@@ -3069,6 +3164,15 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bm-vr-12",
+      "tile": "virtual-reality",
+      "type": "flash",
+      "prompt": "How should you answer 'Recommend whether or not the business should invest in [one project]' (10 marks)?",
+      "answer": "With one option, argue for and against investing. Use the figures, e.g. Hotel Dream's profit = $3m − $1m − $1.2m = $0.8m, so a $100,000 project is 12.5% of one year's profit. Give two or three developed benefits and drawbacks (point → case → consequence), then decide, say what success depends on, and name the missing information.",
+      "explain": "Your teacher's Unit 5 HL practice (Hotel Dream, virtual assistant) uses this question type in the HL section.",
+      "source": "Teacher practice: Unit 5 HL VR practice 26"
+    },
+    {
       "id": "bm-eos-15",
       "tile": "economies-of-scale",
       "type": "flash",
@@ -3078,13 +3182,29 @@
       "source": "Teacher tip (Toddle, 27 Nov)"
     },
     {
+      "id": "bm-eos-16",
+      "tile": "economies-of-scale",
+      "type": "short",
+      "prompt": "Kittiwake Skincare grew from a market stall to selling in 900 UK pharmacies. It now buys glass jars by the lorry-load, runs national TV adverts and has recently employed a specialist operations manager. Explain two ways Kittiwake may have benefited from internal economies of scale as it grew. [4]",
+      "answer": "Kittiwake may have benefited from purchasing economies of scale: buying glass jars by the lorry-load lets it negotiate bulk discounts, so the packaging cost of each cream falls, reducing its average unit costs and raising its profit margin. It may also have benefited from marketing economies of scale: national TV adverts reach millions of viewers, so the cost of promotion is spread over far larger sales, again reducing average unit costs.",
+      "points": [
+        "Names a type of internal economy of scale with the case evidence, e.g. purchasing: buys glass jars by the lorry-load [1]",
+        "Explains how it lowers average (unit) costs, e.g. bulk discounts cut the packaging cost per cream, reducing average unit costs [1]",
+        "Names a second, different type with case evidence, e.g. marketing: national TV adverts (or managerial: the specialist operations manager) [1]",
+        "Explains how it lowers average (unit) costs, e.g. promotion cost spread over far larger sales, reducing average unit costs [1]"
+      ],
+      "marks": 4,
+      "explain": "Teacher's marking note: 'Must name the type of EOS and refer to average costs.' The question is about the past ('as it grew'), so use what the case says the business already did.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
+    },
+    {
       "id": "bm-organic-11",
       "tile": "internal-growth",
       "type": "flash",
       "prompt": "Exam tip: a 10-mark question says \"use financial data in your answer\". What should you do?",
-      "answer": "Calculate with the case figures, e.g. work out monthly or annual profit, the cost of the growth option, or percentage changes, and use those numbers as evidence for and against before your judgement.",
+      "answer": "Work out the figures for each option line by line, as your teacher does: sales volume, sales revenue, variable costs, any royalties or interest, then monthly profit. Then compare them (e.g. $200 more profit a month, but a $6,000 higher start-up cost) and use those numbers in your arguments and your conclusion.",
       "explain": "Your teacher: many answers needed to use much more data, e.g. working out monthly profits.",
-      "source": "Teacher tip (Toddle, 27 Nov)"
+      "source": "Teacher model answers: ANSWERS November summative assessment"
     },
     {
       "id": "bm-qcqa-14",
@@ -3117,6 +3237,33 @@
       "marks": 4,
       "explain": "The teacher list asks for full capacity utilisation advantages and disadvantages specifically.",
       "source": "IB syllabus (teacher list: full capacity utilisation)"
+    },
+    {
+      "id": "bm-defect-20",
+      "tile": "defect-capacity",
+      "type": "short",
+      "prompt": "Hollin Tiles makes 18,000 tiles a month; its maximum capacity is 20,000 a month. A builder offers a new order of 5,000 tiles a month. Explain one advantage and one disadvantage for Hollin of accepting the new order. [4]",
+      "answer": "An advantage is that 5,000 more tiles a month would significantly increase Hollin's sales revenue. Its fixed costs would be spread over more tiles, and the extra profit could be reinvested in more capacity or new products. A disadvantage is that Hollin would need to produce 23,000 tiles a month, which is 3,000 more than its maximum capacity of 20,000. It would need to buy more machinery, add extra shifts or outsource some production, increasing costs and possibly reducing profitability, and working at full capacity leaves no time for maintenance.",
+      "points": [
+        "Identifies an advantage, e.g. higher sales revenue from 5,000 extra tiles a month [1]",
+        "Develops it, e.g. fixed costs spread over more units, and extra profit to reinvest [1]",
+        "Identifies a disadvantage using the figures, e.g. 18,000 + 5,000 = 23,000 tiles needed, 3,000 above the 20,000 capacity [1]",
+        "Develops it, e.g. extra machinery, shifts or outsourcing raise costs and reduce profitability [1]"
+      ],
+      "marks": 4,
+      "explain": "Teacher's model (Tangle Teezer's 20,000 order): work out the output needed and how far it is above capacity, then say how the business would cope and what that does to costs.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
+    },
+    {
+      "id": "bm-defect-21",
+      "tile": "defect-capacity",
+      "type": "calc",
+      "prompt": "Hollin Tiles makes 18,000 tiles a month and its maximum capacity is 20,000 a month. If it accepts a new order of 5,000 tiles a month, by how many tiles a month would the output needed exceed its capacity?",
+      "answer": "3000",
+      "unit": "tiles",
+      "tolerance": 0.5,
+      "explain": "Output needed = 18,000 + 5,000 = 23,000 tiles. 23,000 − 20,000 = 3,000 tiles a month above capacity.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
     }
   ]
 }

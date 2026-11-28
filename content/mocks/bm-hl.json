@@ -67,14 +67,14 @@
                   "id": "2a",
                   "tile": "vision-mission",
                   "type": "short",
-                  "prompt": "Outline the difference between Grünwerk's vision statement and its mission statement.",
+                  "prompt": "Explain one role of Grünwerk's mission statement.",
                   "marks": 2,
                   "markscheme": [
-                    "Vision statement: the organisation's long-term aspiration, what it ideally wants to achieve or become in the future, e.g. 'A Germany powered entirely by clean energy' is broad, aspirational and does not say how it will be achieved [1]",
-                    "Mission statement: the organisation's current purpose, what it does, for whom and how, e.g. helping families in Hessen cut energy bills and emissions through honest advice and high-quality installation [1]",
-                    "Note: correct general definitions with no reference to Grünwerk's statements earn a maximum of 1 mark."
+                    "Refers to a specific part of the mission statement and links it to a role for a named stakeholder, e.g. 'honest advice and high-quality installation' guides installers' decisions and motivates them to take pride in their work, or 'cut their energy bills and carbon emissions' attracts families who want to save money and help the environment [1]",
+                    "Explains the consequence for Grünwerk, e.g. customers trust Grünwerk more than the cheaper new competitor, increasing the likelihood of sales; or installers work more carefully, so fewer complaints and a better reputation [1]",
+                    "Teacher's marking note: must refer to specific parts of the mission statement. A general role of mission statements with no reference to Grünwerk's wording earns [1] at most."
                   ],
-                  "model": "Grünwerk's vision statement, 'A Germany powered entirely by clean energy', is its long-term aspiration: what it hopes the future will look like, without saying how this will be achieved. Its mission statement describes its current purpose: what it does (installing solar panels and heat pumps), for whom (families in Hessen) and how (through honest advice and high-quality installation)."
+                  "model": "Grünwerk's mission to help families 'cut their energy bills and carbon emissions through honest advice and high-quality installation' can attract families who want to save money and care about the environment, because they feel Grünwerk will treat them fairly. This trust differentiates Grünwerk from the cheaper competitor that has just opened in Kassel, increasing the likelihood of more sales."
                 },
                 {
                   "id": "2b",
@@ -101,7 +101,8 @@
                     "Disadvantage identified, e.g. higher costs, lower profit margins, higher prices so less price-competitive [1]",
                     "Disadvantage explained in context, e.g. above-average wages and recycling old roofing materials raise the cost of every job, so Grünwerk must either charge more than the cheaper competitor in Kassel and risk losing price-sensitive customers, or accept lower profit margins [1]",
                     "Note: generic CSR points with no reference to Grünwerk earn the identification marks only.",
-                    "Mark as [2] + [2]: [1] for each point identified and [1] for developing it with application to Grünwerk. A point without application earns [1] only."
+                    "Mark as [2] + [2]: [1] for each point identified and [1] for developing it with application to Grünwerk. A point without application earns [1] only.",
+                    "Teacher's marking note: answers must be specific to the CSR Grünwerk actually does (recycling 95% of packaging and old roofing materials; paying installers 15% above the industry average) and why that exact activity is good or bad."
                   ],
                   "model": "Advantage: Grünwerk's CSR can improve its reputation and build trust with customers. Recycling 95% of packaging and roofing materials fits its mission of cutting carbon emissions and attracts environmentally aware customers, so it can compete with the new cheaper rival on trust and quality rather than on price. Paying installers 15% above average also helps it keep skilled installers, who are hard to find, which protects installation quality. Disadvantage: CSR raises Grünwerk's costs. Above-average wages and recycling old materials make every job more expensive, so Grünwerk must either charge higher prices than the cheaper competitor and risk losing price-sensitive customers, or accept lower profit margins."
                 }
@@ -115,12 +116,12 @@
                   "id": "3a",
                   "tile": "economies-of-scale",
                   "type": "short",
-                  "prompt": "Outline one type of economy of scale that Dönerwerk could gain by growing to 40 restaurants.",
+                  "prompt": "Explain one internal economy of scale that Dönerwerk could gain by growing to 40 restaurants.",
                   "marks": 2,
                   "markscheme": [
                     "Identifies a relevant type of economy of scale, e.g. purchasing (bulk-buying), marketing, financial, technical or managerial economies of scale [1]",
                     "Outlines how it lowers Dönerwerk's average (unit) costs in context, e.g. buying organic meat and flour for 40 restaurants allows bulk-purchase discounts; or one national social-media campaign spread across 40 restaurants lowers the marketing cost per restaurant [1]",
-                    "Note: an answer that does not link the economy of scale to lower average or unit costs earns 1 mark only."
+                    "Teacher's marking note: must name the type of economy of scale and refer to average costs. An answer that does not link it to lower average (unit) costs earns [1] only."
                   ],
                   "model": "Purchasing economies of scale: with 40 restaurants instead of six, Dönerwerk would buy far larger quantities of organic meat and flour, so it could negotiate bulk-buying discounts from its suppliers. This lowers the cost of each döner it sells, so its average cost falls."
                 },
@@ -128,7 +129,7 @@
                   "id": "3b",
                   "tile": "franchising",
                   "type": "essay",
-                  "prompt": "Discuss whether Dönerwerk should expand through franchising (Option 1) or by opening company-owned restaurants (Option 2).",
+                  "prompt": "Recommend, using financial data, whether Dönerwerk should expand through franchising (Option 1) or by opening company-owned restaurants (Option 2).",
                   "marks": 10,
                   "markscheme": [
                     "Markband 0: The response does not reach the standard of the 1-2 band.",
@@ -138,6 +139,7 @@
                     "Markband 7-8: Mostly answers what the question is asking. Tools, theories and concepts are mostly accurate and relevant. Case information generally supports the argument, with some lapses in clarity or relevance. Arguments are supported and show some balance.",
                     "Markband 9-10: Stays focused on what the question is asking throughout. Tools, theories and concepts are accurate and relevant. Relevant case information is woven into the argument. Arguments are supported and balanced, the judgement follows from them (e.g. the conditions under which the chosen option would work), and the response explains the limitations of the case, such as information that is missing.",
                     "Marker guidance (caps follow the 2025 IB markschemes): a one-sided response, with arguments only for or only against, maximum [4]. Only one option discussed, even with balance, maximum [5]. Both options discussed but only one of them with balance, maximum [6], depending on how well the arguments are supported. No use of case information, maximum [4], even if there is some balance. No supported conclusion or judgement means the command term is only partly met, maximum [6]. No explanation of the limitations of the case, maximum [8]. Accurate use of franchising and internal (organic) growth is expected from the 5-6 band upwards; a short definition is the simplest way to show it.",
+                    "Teacher's approach (his November summative model answer): set out the financial data first, line by line, for each option; then for each option an advantage and a disadvantage, each developed as point → explanation with the case → consequence; then a conclusion with the decision and main reason, what its success depends on, and the limitations of the data (what is missing). Financial data to expect: average revenue per restaurant = €4.2 million ÷ 6 = €700,000; new restaurants needed = 40 − 6 = 34; fee income = 34 × €45,000 = €1.53 million; royalties = 6% × €700,000 = €42,000 per franchise a year, about €1.43 million a year from 34; the €3 million loan spread over 34 restaurants is only about €88,000 each. Answers that do not calculate with the case figures are unlikely to go above the 5-6 band.",
                     "Indicative content, for Option 1 (franchising): fast growth with little capital, because franchisees pay for their own restaurants, so Dönerwerk avoids the €3 million loan, interest payments and higher gearing; reaching 40 restaurants by 2030 becomes more realistic.",
                     "Indicative content, for Option 1: extra income at low risk, e.g. 34 new franchises x €45,000 = €1.53 million in fees; if each franchise earns the current average revenue of about €700,000 (€4.2 million / 6), a 6% royalty gives about €42,000 per restaurant per year, about €1.43 million a year from 34 restaurants.",
                     "Indicative content, for Option 1: franchisees are motivated owner-managers with their own money at stake and local market knowledge; this matters because head office has only two managers, so franchising reduces the risk of managerial diseconomies of scale. Faster national brand awareness, and purchasing economies of scale if franchisees must buy meat and ingredients through Dönerwerk.",
@@ -149,7 +151,7 @@
                     "Accept other relevant, case-based arguments, e.g. Ansoff (market development into new German cities), reactions of stakeholders such as existing employees, customers and the bank, or short-term versus long-term effects.",
                     "Limitations of the case (needed for 9-10): no information on how many suitable franchisees exist or whether they can afford the €45,000 fee plus fitting out a restaurant; the cost of opening one company-owned restaurant, so whether €3 million plus retained profit is enough; profit per restaurant and the interest rate on the loan; demand and competition in other German cities; how much risk the brothers are willing to take and how much control they want to keep."
                   ],
-                  "model": "Franchising is a form of external growth in which the franchisor (Dönerwerk) sells franchisees the right to trade under its brand, using its recipes and business model, in return for an initial fee and a royalty on sales. The alternative, opening company-owned restaurants, is internal (organic) growth, financed here by a €3 million bank loan and retained profits.\nThe main argument for franchising is speed with low financial risk. To reach 40 restaurants by 2030, Dönerwerk needs 34 new outlets in about five years. Franchisees pay to fit out their own restaurants, so Dönerwerk does not need the €3 million loan and avoids interest payments and higher gearing. It also earns income: 34 fees of €45,000 would bring €1.53 million, and if each franchise earned the current average revenue of about €700,000 (€4.2 million / 6), the 6% royalty would bring about €42,000 per restaurant, roughly €1.43 million a year. Franchisees are also owner-managers whose own money is at stake, so they are motivated and know their local markets. This matters because head office has only two managers; running 40 restaurants directly would risk managerial diseconomies of scale such as poor communication and weak control.\nHowever, franchising means Dönerwerk loses direct control over quality. Its USP is organic meat and bread baked every morning, which takes time and skill, and a franchisee under cost pressure might cut corners. Because Dönerwerk's success relies on social media, one badly run franchise could quickly damage the whole brand, as Emre fears. Dönerwerk would also receive only 6% of sales instead of its full above-average profit margin, and it would need to build training and inspection systems.\nCompany-owned restaurants would keep full control of quality and all of the profit, protecting the brand that made Dönerwerk successful. But growth would be slower, because retained profits and a €3 million loan are unlikely to fund 34 restaurants by 2030, and the loan creates interest costs and financial risk if new cities do not accept the brand. Dönerwerk would also carry all the risk and the management workload, which a two-person head office is not ready for.\nOn balance, Dönerwerk should franchise, because it is the only realistic way to reach 40 restaurants by 2030 with such a small head office and without heavy borrowing. This depends, however, on protecting quality: Dönerwerk should use a strict franchise agreement, supply the organic meat and dough centrally, train every franchisee in its Hamburg restaurants and carry out regular inspections, with the right to end the contract if standards fall. A sensible first step would be to open one or two company-owned restaurants in a new city to perfect these systems, and then franchise. In the short term the choice depends on whether the brothers value speed or control more; in the long term, a well-controlled franchise network is likely to give Dönerwerk greater economies of scale and national brand awareness.\nThe case leaves important gaps. It does not say how many suitable franchisees are interested or can afford the €45,000 fee plus the cost of fitting out a restaurant, nor how much one new company-owned restaurant costs to open, so it is unclear whether €3 million and retained profits would fund even half of the 34 new sites. The brothers should research both before they commit."
+                  "model": "Financial data\nAverage revenue per restaurant = €4.2 million ÷ 6 = €700,000 a year\nNew restaurants needed = 40 − 6 = 34\nOption 1 fee income = 34 × €45,000 = €1,530,000 (one-off)\nOption 1 royalties = 6% × €700,000 = €42,000 per franchise a year; × 34 = about €1,430,000 a year\nOption 2 loan per new restaurant = €3,000,000 ÷ 34 = about €88,000, so retained profits would have to pay for most of each restaurant\nFranchising is a form of external growth in which the franchisor (Dönerwerk) sells franchisees the right to trade under its brand, using its recipes and business model, in return for an initial fee and a royalty on sales. The alternative, opening company-owned restaurants, is internal (organic) growth, financed here by a €3 million bank loan and retained profits.\nThe main argument for franchising is speed with low financial risk. To reach 40 restaurants by 2030, Dönerwerk needs 34 new outlets in about five years. Franchisees pay to fit out their own restaurants, so Dönerwerk does not need the €3 million loan and avoids interest payments and higher gearing. It also earns income: 34 fees of €45,000 would bring €1.53 million, and if each franchise earned the current average revenue of about €700,000 (€4.2 million / 6), the 6% royalty would bring about €42,000 per restaurant, roughly €1.43 million a year. Franchisees are also owner-managers whose own money is at stake, so they are motivated and know their local markets. This matters because head office has only two managers; running 40 restaurants directly would risk managerial diseconomies of scale such as poor communication and weak control.\nHowever, franchising means Dönerwerk loses direct control over quality. Its USP is organic meat and bread baked every morning, which takes time and skill, and a franchisee under cost pressure might cut corners. Because Dönerwerk's success relies on social media, one badly run franchise could quickly damage the whole brand, as Emre fears. Dönerwerk would also receive only 6% of sales instead of its full above-average profit margin, and it would need to build training and inspection systems.\nCompany-owned restaurants would keep full control of quality and all of the profit, protecting the brand that made Dönerwerk successful. But growth would be slower, because retained profits and a €3 million loan are unlikely to fund 34 restaurants by 2030, and the loan creates interest costs and financial risk if new cities do not accept the brand. Dönerwerk would also carry all the risk and the management workload, which a two-person head office is not ready for.\nOn balance, Dönerwerk should franchise, because it is the only realistic way to reach 40 restaurants by 2030 with such a small head office and without heavy borrowing. This depends, however, on protecting quality: Dönerwerk should use a strict franchise agreement, supply the organic meat and dough centrally, train every franchisee in its Hamburg restaurants and carry out regular inspections, with the right to end the contract if standards fall. A sensible first step would be to open one or two company-owned restaurants in a new city to perfect these systems, and then franchise. In the short term the choice depends on whether the brothers value speed or control more; in the long term, a well-controlled franchise network is likely to give Dönerwerk greater economies of scale and national brand awareness.\nThe case leaves important gaps. It does not say how many suitable franchisees are interested or can afford the €45,000 fee plus the cost of fitting out a restaurant, nor how much one new company-owned restaurant costs to open, so it is unclear whether €3 million and retained profits would fund even half of the 34 new sites. The brothers should research both before they commit."
                 }
               ]
             },
@@ -174,16 +176,16 @@
                   "id": "4b",
                   "tile": "stakeholder-conflict",
                   "type": "short",
-                  "prompt": "Analyse how Mosel Papier could use stakeholder mapping to manage the conflict over the biomass plant.",
+                  "prompt": "Explain how one internal and one external stakeholder might conflict over the biomass plant.",
                   "marks": 4,
                   "markscheme": [
-                    "Explains stakeholder mapping: placing stakeholders on a grid (Mendelow's matrix) according to their power to influence the decision and their interest in it, to decide how to deal with each group and where to focus effort [1]",
-                    "Correctly positions one stakeholder from the case with a reason, e.g. the local council has high power because it must approve the building permit, and high interest, so it is a key player [1]",
-                    "Suggests an appropriate strategy for that stakeholder, e.g. key players must be managed closely: consult the council early and adapt the plan (smoke filters, new lorry routes or times) to win the permit [1]",
-                    "Positions and suggests a strategy for a second stakeholder, e.g. residents have high interest but low power, so keep them informed through public meetings and information on filters and lorry times; or the environmental group could gain power through media protests, so it should be kept informed or kept satisfied; or shareholders are key players who already support the plan [1]",
-                    "Note: a correct description of the grid with no stakeholders from the case earns 1 mark only."
+                    "Internal stakeholder identified with its interest, e.g. shareholders support the plant because it could raise annual profit by €6 million (or the works council/employees support it because it protects jobs) [1]",
+                    "Developed with its consequence, e.g. higher profit means higher dividends and a higher share price; or lower energy costs keep the mill competitive, protecting 900 jobs [1]",
+                    "External stakeholder identified with a conflicting interest, e.g. village residents (or the environmental group) oppose the plant because of smoke and 120 extra lorry journeys a day [1]",
+                    "Developed with its consequence and the conflict shown, e.g. protests and objections could lead the local council to refuse or delay the building permit, so the €6 million profit gain is lost or delayed: shareholders' profit against the community's quality of life [1]",
+                    "Mark as [2] + [2]. The two stakeholders must have conflicting interests."
                   ],
-                  "model": "Stakeholder mapping (Mendelow's matrix) places each stakeholder on a grid according to its power to influence the decision and its interest in it, so that Mosel Papier can decide how much attention to give each group. The local council has high power, because it must approve the building permit, and high interest, so it is a key player. Mosel Papier should manage it closely, for example by consulting it early and adapting the plan with smoke filters or new lorry routes so that the permit is approved. The village residents have high interest but little power, so Mosel Papier should keep them informed, for example through public meetings explaining the filters and lorry times. This matters because the environmental group's protests could increase the residents' power through the media and put pressure on the council, so reducing their concerns early protects the project."
+                  "model": "One internal stakeholder is the shareholders, who support the biomass plant because cutting Mosel Papier's high energy costs could raise annual profit by €6 million. This would mean higher dividends and a higher share price, meeting their aim of a good return on their investment. However, the residents of the nearby village, an external stakeholder, oppose the plan because of smoke and 120 extra lorry journeys a day, which would reduce their quality of life. Together with the environmental group's protests, their objections could persuade the local council to refuse or delay the building permit, so the €6 million profit gain could be lost or delayed: a direct conflict between the shareholders' profit objective and the community's wellbeing."
                 }
               ]
             }
@@ -310,14 +312,14 @@
                   "id": "1a",
                   "tile": "entrepreneurs",
                   "type": "short",
-                  "prompt": "Outline the difference between an entrepreneur and an intrapreneur, using Selin as an example.",
+                  "prompt": "Explain one characteristic Selin has shown as an entrepreneur.",
                   "marks": 2,
                   "markscheme": [
-                    "Intrapreneur: an employee who acts entrepreneurially within an existing organisation, developing new ideas or products without risking their own money, e.g. Selin leading the plant-based snack project at the Munich food company [1]",
-                    "Entrepreneur: a person who sets up their own business, organising the other factors of production and taking the financial risk in return for possible profit, e.g. Selin co-founding Pilzwerk [1]",
-                    "Note: correct definitions without Selin's examples earn a maximum of 1 mark."
+                    "Identifies a characteristic with case evidence, e.g. risk-taker: she left a secure job as a food scientist to start Pilzwerk with unlimited liability; innovative: growing oyster mushrooms on used coffee grounds and running grow-at-home workshops [1]",
+                    "Develops it with the consequence for Pilzwerk, e.g. taking the risk gave her the chance to earn profit from her own business; or the original idea gives Pilzwerk a very cheap growing material and extra revenue from workshops, differentiating it [1]",
+                    "Note: a characteristic with no evidence from the case earns [1] at most."
                   ],
-                  "model": "An intrapreneur is an employee who acts like an entrepreneur inside an existing organisation, developing new ideas without risking their own money, as Selin did when she led the plant-based snack project at the Munich food company. An entrepreneur sets up their own business, organising the factors of production and taking the financial risk in the hope of making a profit, as Selin did when she left to co-found Pilzwerk."
+                  "model": "Selin has shown that she is innovative: Pilzwerk grows oyster mushrooms on used coffee grounds collected from 40 cafés and runs paid workshops where customers learn to grow mushrooms at home. This original idea gives Pilzwerk a very cheap growing material and a second source of revenue, differentiating it from other mushroom suppliers and helping it win restaurant customers."
                 },
                 {
                   "id": "1b",
@@ -362,7 +364,8 @@
                   "markscheme": [
                     "A non-profit organisation that operates independently of government: it is not owned or run by the state, even if it receives some government funding [1]",
                     "It aims to achieve social, humanitarian or environmental goals rather than profit, and any surplus is reinvested in its purpose, e.g. reducing food poverty and food waste [1]",
-                    "N.B. No application is required, and an example on its own earns no marks. Candidates do not need to match this wording."
+                    "N.B. No application is required, and an example on its own earns no marks. Candidates do not need to match this wording.",
+                    "Also accept the class definition: a not-for-profit social enterprise that puts pressure on governments to adopt policies in support of its social cause [1], with a second feature such as independence from government or reliance on donations and volunteers [1]."
                   ],
                   "model": "An NGO is a non-profit organisation that operates independently of government: it is not owned or controlled by the state, although it may receive government grants, as Essensbrücke does from the city of Cologne. It pursues social, humanitarian or environmental aims, such as reducing food poverty and food waste, and reinvests any surplus in these aims."
                 },
@@ -370,7 +373,7 @@
                   "id": "2b",
                   "tile": "stakeholder-conflict",
                   "type": "short",
-                  "prompt": "Analyse one possible conflict between two stakeholder groups of Essensbrücke over the sponsorship offer.",
+                  "prompt": "Explain how two stakeholder groups of Essensbrücke might conflict over the sponsorship offer.",
                   "marks": 4,
                   "markscheme": [
                     "First stakeholder group identified with its interest, e.g. the managers (or paid staff) want to accept the €50,000 [1]",
@@ -404,7 +407,7 @@
                   "id": "3b",
                   "tile": "mergers-integration",
                   "type": "essay",
-                  "prompt": "Evaluate whether Klingenwerk should choose Option 1 or Option 2 to achieve faster growth.",
+                  "prompt": "Recommend whether Klingenwerk should choose Option 1 or Option 2 to achieve faster growth.",
                   "marks": 10,
                   "markscheme": [
                     "Markband 0: The response does not reach the standard of the 1-2 band.",
@@ -414,6 +417,7 @@
                     "Markband 7-8: Mostly answers what the question is asking. Tools, theories and concepts are mostly accurate and relevant. Case information generally supports the argument, with some lapses in clarity or relevance. Arguments are supported and show some balance.",
                     "Markband 9-10: Stays focused on what the question is asking throughout. Tools, theories and concepts are accurate and relevant. Relevant case information is woven into the argument. Arguments are supported and balanced, the judgement follows from them (e.g. whether each option really delivers faster sales growth, and the conditions under which the chosen option would succeed), and the response explains the limitations of the case, such as information that is missing.",
                     "Marker guidance (caps follow the 2025 IB markschemes): a one-sided response, with arguments only for or only against, maximum [4]. Only one option discussed, even with balance, maximum [5]. Both options discussed but only one of them with balance, maximum [6], depending on how well the arguments are supported. No use of case information, maximum [4], even if there is some balance. No supported conclusion or judgement means the command term is only partly met, maximum [6]. No explanation of the limitations of the case, maximum [8]. Accurate use of acquisition and backward vertical integration (Option 1), and joint venture and market development (Option 2) is expected from the 5-6 band upwards; a short definition is the simplest way to show it.",
+                    "Teacher's approach (his November summative model answer): for each option an advantage and a disadvantage, each developed as point → explanation with the case → consequence; then a conclusion with the decision and main reason, what its success depends on, and the limitations of the data (what is missing). Use the figures that are given: the €4.5 million price and the large loan, sales growth of only 2%, 85 and 60 employees, and the 50:50 split of costs and profits.",
                     "Indicative content, for Option 1 (acquisition, backward vertical integration): secures the supply of high-carbon steel that is vital to the quality of premium knives, at a time when the main supplier is in financial difficulty and could close; control over steel quality and cost; removes the supplier's profit margin, lowering average costs; a struggling firm may be bought relatively cheaply at €4.5 million; Stahlhammer could also sell steel to other knife makers in the Solingen region, adding revenue; a quick way to grow in size (85 to 145 employees).",
                     "Indicative content, against Option 1: it does not directly raise knife sales, which is the family's growth problem (sales up only 2%); the large bank loan brings interest costs and higher gearing, risky if Stahlhammer's problems are worse than expected; very different working practices mean a culture clash, integration problems and possible diseconomies of scale; Klingenwerk's managers have no experience of running a steelworks; job cuts could harm its family-firm reputation.",
                     "Indicative content, for Option 2 (joint venture, market development): directly targets sales growth by entering large new markets; Hoshino's market knowledge, shops, website and customers reduce the risk of entering unfamiliar markets; costs and risks are shared 50:50, so far less finance than €4.5 million is needed and no large loan; premium knives from Solingen may appeal to Asian customers; the joint venture can be ended or deepened later.",
@@ -459,17 +463,16 @@
                   "id": "4c",
                   "tile": "sustainability",
                   "type": "short",
-                  "prompt": "Explain two ways in which Frische Kiste's business model contributes to the triple bottom line.",
+                  "prompt": "Describe two ways in which Frische Kiste can be considered sustainable, referring to the type of sustainability each time.",
                   "marks": 4,
                   "markscheme": [
-                    "First element of the triple bottom line identified: people, planet or profit [1]",
-                    "First element explained in context, e.g. planet: electric cargo bikes and reusable wooden boxes reduce carbon emissions and packaging waste, and buying from nearby Vierlande farms cuts food miles [1]",
-                    "Second, different element of the triple bottom line identified [1]",
-                    "Second element explained in context, e.g. people: a steady market for local organic farmers, 140 jobs and healthy food for customers; or profit: customers pay about 20% more for the sustainable service, which helped the company make its first profit in 2025 so it can survive and keep investing [1]",
-                    "Note: two planet examples (e.g. bikes and boxes) count as one way only.",
-                    "Mark as [2] + [2]: [1] for each point identified and [1] for developing it with application to Frische Kiste. A point without application earns [1] only."
+                    "First type of sustainability named with the matching action from the case: environmental, e.g. electric cargo bikes, reusable wooden boxes or buying from nearby Vierlande farms [1]",
+                    "First way described with its effect, e.g. lower carbon emissions, less packaging waste or fewer food miles [1]",
+                    "Second, different type named with the matching action: economic, e.g. customers pay about 20% more and it made its first profit in 2025; or social, e.g. a steady market for local organic farmers and 140 jobs [1]",
+                    "Second way described with its effect, e.g. it can survive in the long term and keep investing in its sustainable model; or it supports farmers' livelihoods and the local community [1]",
+                    "Note: two environmental examples (e.g. bikes and boxes) count as one way only. A way with no type named, or a mismatched type, earns [1] at most."
                   ],
-                  "model": "Planet: Frische Kiste delivers by electric cargo bike and collects and reuses its wooden boxes, which cuts carbon emissions and packaging waste, and buying from nearby Vierlande farms reduces food miles. Profit: environmentally aware customers are willing to pay about 20% more than for supermarket organic produce, which helped the company make its first profit in 2025, so it can survive and keep investing in its sustainable model."
+                  "model": "Frische Kiste can be considered environmentally sustainable because it delivers by electric cargo bike and collects and reuses its wooden boxes. This cuts carbon emissions and packaging waste compared with vans and cardboard boxes, and buying from nearby Vierlande farms reduces food miles.\nIt can also be considered economically sustainable. Environmentally aware customers are willing to pay about 20% more than for supermarket organic produce, which helped the company make its first profit in 2025, so it can survive in the long term and keep investing in its sustainable model."
                 }
               ]
             }
@@ -578,6 +581,276 @@
                     "Explains in context, e.g. installation is the last part of the customer's experience, so if an independent fitter does poor work, customers blame Berger and its reputation, built on its VR design service, suffers; or the 25 fitters may be made redundant, with redundancy costs and the loss of their expertise [1]"
                   ],
                   "model": "Berger would lose direct control over the quality of installation. Installation is the last part of the customer's experience, so if an independent fitter damages a worktop or fits cupboards badly, customers will blame Berger rather than the fitting company. This would harm the reputation Berger has built with its VR design service and reduce recommendations and repeat sales."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bm-hl-mock-c",
+      "title": "Practice paper C",
+      "minutes": 90,
+      "total": 50,
+      "instructions": "Answer all questions in both sections. Use information from the case studies in your answers. Show all working for calculations. When a question says 'using financial data', calculate with the figures in the case.",
+      "sections": [
+        {
+          "title": "Section A: Units 1.1 to 1.5",
+          "cases": [
+            {
+              "title": "01. Bowl & Broth Ltd",
+              "text": "Lucia Ferreira opened Bowl & Broth, a noodle bar in the centre of Toronto, in 2021. It is now a privately held company owned by Lucia and her brother. Customers rate it ★★★★ online, and the business has $95,000 of retained profit. Lucia wants to grow in 2027 and is considering two options.\nOption 1: open a second Bowl & Broth restaurant in Leslieville, a district 4 km away (internal growth). Fitting out and equipping it would cost $90,000, paid from retained profit, and Lucia would need to recruit a new manager and kitchen team.\nOption 2: buy Fire Wok, a rival takeaway two streets away, for $150,000 (horizontal integration). Lucia would pay $50,000 from retained profit and borrow $100,000 from a bank at 9% interest a year. Fire Wok has a ★★ hygiene rating, and its 14 employees are worried that Lucia will change the way they work.\nTable 1: Lucia's monthly forecasts for 2027\nOption 1, new restaurant: 3,000 meals a month at an average price of $14; variable costs $5 per meal; fixed costs $16,000 a month, including the manager's salary.\nOption 2, Fire Wok: 4,500 meals a month at an average price of $12; variable costs $5 per meal; fixed costs $18,000 a month, plus the interest on the bank loan.",
+              "questions": [
+                {
+                  "id": "1a",
+                  "tile": "mergers-integration",
+                  "type": "calc",
+                  "prompt": "Calculate the monthly interest Lucia would pay on the bank loan for Option 2 (show all your working).",
+                  "marks": 2,
+                  "markscheme": [
+                    "Correct working: annual interest = $100,000 × 9% = $9,000; monthly interest = $9,000 ÷ 12 [1]",
+                    "Correct answer: $750 per month, with the $ sign [1]",
+                    "Note: a correct answer with no working earns [1] only. $9,000 with correct working (the yearly figure, not the monthly one) earns [1]. Own-figure rule: a correct method with one arithmetic slip earns [1]."
+                  ],
+                  "model": "Annual interest = $100,000 × 0.09 = $9,000\nMonthly interest = $9,000 ÷ 12 = $750 per month",
+                  "answer": "750",
+                  "unit": "$"
+                },
+                {
+                  "id": "1b",
+                  "tile": "internal-growth",
+                  "type": "essay",
+                  "prompt": "Recommend, using financial data, whether Lucia should open a second restaurant (Option 1) or buy Fire Wok (Option 2).",
+                  "marks": 10,
+                  "markscheme": [
+                    "Markband 0: The response does not reach the standard of the 1-2 band.",
+                    "Markband 1-2: Shows little grasp of what the question is asking. Business management tools, theories or concepts are barely used, or are irrelevant or wrong. The case is hardly used. No real arguments are made.",
+                    "Markband 3-4: Shows some grasp of what the question is asking. Some tools, theories or concepts are used, but mostly inaccurately or with little relevance. Use of the case is superficial, often no more than naming the business or its people. Arguments are mostly asserted rather than supported.",
+                    "Markband 5-6: Understands what the question is asking but answers it only in part. Some tools, theories or concepts are used accurately and relevantly. Case information goes beyond names (e.g. the forecast meals, prices and costs, the $100,000 loan, the ★★ hygiene rating, the 14 worried employees) but does not really drive the argument. Arguments are supported, but the response is mostly one-sided.",
+                    "Markband 7-8: Mostly answers what the question is asking. Tools, theories and concepts are mostly accurate and relevant. Case information, including calculated figures, generally supports the argument, with some lapses in clarity or relevance. Arguments are supported and show some balance.",
+                    "Markband 9-10: Stays focused on what the question is asking throughout. Tools, theories and concepts are accurate and relevant. Relevant case information and calculations are woven into the argument. Arguments are supported and balanced, the judgement follows from them (e.g. the conditions under which the chosen option would work), and the response explains the limitations of the case, such as information that is missing.",
+                    "Marker guidance (caps follow the 2025 IB markschemes): a one-sided response, with arguments only for or only against, maximum [4]. Only one option discussed, even with balance, maximum [5]. Both options discussed but only one of them with balance, maximum [6]. No use of case information, maximum [4], even if there is some balance. No supported conclusion or judgement, maximum [6]. No explanation of the limitations of the case, maximum [8]. Accurate use of internal (organic) growth and horizontal integration is expected from the 5-6 band upwards; a short definition is the simplest way to show it.",
+                    "Teacher's approach (his November summative model answer): set out the financial data first, line by line, for each option; then for each option an advantage and a disadvantage, each developed as point → explanation with the case → consequence; then a conclusion with the decision and main reason, what its success depends on, and the limitations of the data (what is missing). Answers that only repeat the case figures without calculating with them do not meet 'using financial data' and are unlikely to go above the 5-6 band.",
+                    "Financial data (indicative): Option 1: revenue = 3,000 × $14 = $42,000; variable costs = 3,000 × $5 = $15,000; monthly profit = $42,000 − $15,000 − $16,000 = $11,000 ($132,000 a year). Option 2: revenue = 4,500 × $12 = $54,000; variable costs = 4,500 × $5 = $22,500; interest = $750; monthly profit = $54,000 − $22,500 − $18,000 − $750 = $12,750 ($153,000 a year).",
+                    "Further use of data (rewarded as 'much more data'): Option 2 earns $1,750 more a month ($21,000 a year) but costs $60,000 more, so the extra profit takes about 34 months ($60,000 ÷ $1,750) to cover the extra cost; the purchase cost is covered by about 8.2 months of profit for Option 1 ($90,000 ÷ $11,000) and about 11.8 months for Option 2 ($150,000 ÷ $12,750), and Option 2 also leaves $100,000 of loan to repay; retained profit left over: $5,000 (Option 1) and $45,000 (Option 2); profit margin about 26% (Option 1) and 24% (Option 2).",
+                    "Indicative content, for Option 1 (internal growth): full control over recipes, service and quality, protecting the ★★★★ brand; staff recruited and trained the Bowl & Broth way; no loan or interest; lower cost, recovered faster.",
+                    "Indicative content, against Option 1: a new restaurant must build customers from nothing, so 3,000 meals a month may be optimistic at first (how was it forecast?); a new manager and team must be recruited; it uses almost all the retained profit ($5,000 left), leaving little to fall back on; slower growth.",
+                    "Indicative content, for Option 2 (horizontal integration): 4,500 meals a month from established customers straight away and higher monthly profit; removes a competitor two streets away, increasing market share; purchasing economies of scale from buying ingredients for both businesses, lowering average costs; keeps $45,000 of retained profit.",
+                    "Indicative content, against Option 2: the ★★ hygiene rating could damage the ★★★★ Bowl & Broth brand if customers link them, and fixing it costs money; 14 worried employees, so culture clash, demotivation or staff leaving; the $100,000 loan brings $750 a month interest plus repayments, a risk if sales fall after the takeover; a cheaper takeaway at $12 may not fit Bowl & Broth's brand.",
+                    "Possible judgement: e.g. Option 1, because it recovers its cost faster, carries no debt and protects the brand, provided the 3,000-meal forecast is realistic and a strong manager is found; or Option 2, if Lucia can raise Fire Wok's hygiene rating quickly and keep its staff. Any well-substantiated judgement that uses the financial data should be rewarded.",
+                    "Limitations of the case (needed for 9-10): how the forecasts were made, especially 3,000 meals for a brand-new restaurant; the loan repayment period (only the interest rate is given); whether Fire Wok's customers would stay after the takeover; the cost of improving its hygiene rating; demand and competition in Leslieville; how much time Lucia has to manage two sites."
+                  ],
+                  "model": "Option 1 – new restaurant in Leslieville\nMonthly sales revenue: 3,000 × $14 = $42,000\nMonthly variable costs: 3,000 × $5 = $15,000\nMonthly profit: $42,000 − $15,000 − $16,000 = $11,000\nOption 2 – buy Fire Wok\nMonthly sales revenue: 4,500 × $12 = $54,000\nMonthly variable costs: 4,500 × $5 = $22,500\nMonthly interest: $100,000 × 9% ÷ 12 = $750\nMonthly profit: $54,000 − $22,500 − $18,000 − $750 = $12,750\nOption 2 makes $1,750 more profit a month, but it costs $60,000 more, so the extra profit would take about 34 months ($60,000 ÷ $1,750) to cover the extra cost. Option 1's $90,000 is covered by about 8 months of profit ($90,000 ÷ $11,000), compared with almost 12 months for Option 2 ($150,000 ÷ $12,750).\nOption 1 is internal (organic) growth, where Lucia grows using her own resources by opening a new restaurant. Option 2 is horizontal integration, where she buys a business in the same industry at the same stage of production.\nAn advantage of Option 1 is that Lucia keeps full control over the recipes, service and quality that have earned Bowl & Broth its ★★★★ rating. The new restaurant would be fitted out and staffed the Bowl & Broth way and is paid for entirely from retained profit, so there is no loan or interest. This protects the brand, and the $90,000 is recovered in about 8 months, which is less risky for a small business.\nA disadvantage of Option 1 is that the new restaurant must build its customers from nothing in a district 4 km away. Lucia forecasts 3,000 meals a month, but it is not clear how she calculated this, and a new restaurant is unlikely to be this busy in its first months. It also uses almost all of the retained profit, leaving only $5,000, so if sales are slow, Bowl & Broth would have very little money to fall back on.\nAn advantage of Option 2 is that Fire Wok already sells 4,500 meals a month, so Lucia gains established customers immediately and removes a competitor two streets away. Buying ingredients for both businesses could also give her purchasing economies of scale, reducing the average cost of each meal. This is why Option 2 is forecast to make $1,750 more profit each month.\nHowever, a disadvantage of Option 2 is Fire Wok's ★★ hygiene rating and its 14 worried employees. If customers link Fire Wok to Bowl & Broth, the poor rating could damage the ★★★★ reputation Lucia has built, and changing how the staff work could demotivate them or make them leave. With a $100,000 loan to repay as well as $750 a month in interest, any fall in Fire Wok's sales after the takeover would quickly put the business under financial pressure.\nIn conclusion, Lucia should open the second restaurant (Option 1). Although it makes $1,750 less profit a month, it recovers its cost much faster, carries no debt and protects the brand that is the reason customers choose Bowl & Broth. Its success depends on whether the 3,000-meal forecast is realistic and on Lucia recruiting a strong manager who can keep the same quality. The limitations are that we do not know how the forecasts were made, how long Lucia would have to repay the loan in Option 2, whether Fire Wok's customers would stay after the takeover, or how much it would cost to improve its hygiene rating. Knowing this would make the decision more reliable."
+                }
+              ]
+            },
+            {
+              "title": "02. Fernway Outdoor Ltd",
+              "text": "Maya Okafor started Fernway in 2016, sewing waterproof jackets from recycled plastic bottles in her garage in Leeds. Two banks refused to lend her money, but she did not give up: she sold jackets at music festivals, invested her own savings and later took out a £40,000 loan to rent a small factory. In 2020 her brother Sam joined her as a partner, bringing £30,000 and his experience of online marketing.\nIn 2023 the partnership became Fernway Outdoor Ltd, a privately held company, when two investors bought shares. Fernway now employs 160 people, and its sales revenue reached £14 million in 2025. As it grew, Fernway began buying recycled fabric in bulk directly from a mill in Portugal, ran its first national TV campaign and recruited a specialist operations manager.\nFernway's mission statement is: 'To keep people dry outdoors while leaving the outdoors better than we found it.'\nFernway's CSR activities include a free lifetime repair service for every jacket, paying all factory staff at least the real living wage, and giving 1% of sales revenue to groups that clean up rivers and beaches. Profit fell slightly in 2025, and the two investors have questioned the cost of these activities.\nFernway is now considering moving jacket production from its Leeds factory to a supplier in Vietnam, where production costs are 30% lower. The investors support the plan. The 90 factory staff in Leeds are worried about their jobs, and the local council has said that losing the factory would hurt the town.\nCommunication has also become a problem. Office staff say that decisions now pass through three layers of managers, and several orders to outdoor retailers were delivered late this autumn.",
+              "questions": [
+                {
+                  "id": "2a",
+                  "tile": "entrepreneurs",
+                  "type": "short",
+                  "prompt": "Explain one characteristic Maya has shown as an entrepreneur.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Identifies a characteristic with the case evidence, e.g. perseverance: two banks refused to lend but she kept going, selling at festivals; risk-taker: invested her own savings and took out a £40,000 loan; innovative: jackets made from recycled plastic bottles [1]",
+                    "Develops it with the consequence for Fernway, e.g. her persistence kept the business alive until it could grow to £14 million of sales revenue; or taking the risk gave her a factory and the capacity to grow [1]",
+                    "Note: a characteristic with no evidence from the case earns [1] at most."
+                  ],
+                  "model": "Maya has shown perseverance. Two banks refused to lend her money, but instead of giving up she sold jackets at music festivals and used her own savings. This determination kept the business going until it could rent a factory and grow, and Fernway's sales revenue has now reached £14 million."
+                },
+                {
+                  "id": "2b",
+                  "tile": "vision-mission",
+                  "type": "short",
+                  "prompt": "Explain one role of Fernway's mission statement.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Refers to a specific part of the mission statement and links it to a role for a named stakeholder, e.g. 'leaving the outdoors better than we found it' motivates environmentally conscious customers (or employees) who share these values [1]",
+                    "Explains the consequence, e.g. customers feel Fernway really cares, which differentiates it from other outdoor brands and increases the likelihood of more sales; or employees feel proud of their work and work harder [1]",
+                    "Teacher's marking note: must refer to specific parts of the mission statement. An answer that does not quote or name part of it earns [1] at most."
+                  ],
+                  "model": "Fernway's mission statement, 'leaving the outdoors better than we found it', can motivate customers who care about the environment to buy from Fernway, because they share these values and feel the business really cares about nature. This differentiates Fernway from other outdoor clothing brands, increasing the likelihood of more sales."
+                },
+                {
+                  "id": "2c",
+                  "tile": "private-companies",
+                  "type": "short",
+                  "prompt": "Explain one advantage and one disadvantage for Fernway of changing from a partnership to a privately held company.",
+                  "marks": 4,
+                  "markscheme": [
+                    "Advantage identified, e.g. limited liability as a separate legal entity, or raising capital by selling shares privately to selected investors [1]",
+                    "Advantage developed with the case and its consequence, e.g. Maya's and Sam's personal assets are no longer at risk if Fernway cannot repay debts such as its factory loan, so growing is less personally risky; or the investors' capital helped pay for bulk fabric orders and the national TV campaign, increasing sales [1]",
+                    "Disadvantage identified, e.g. loss of some control / pressure from shareholders, or more paperwork, as accounts must be published [1]",
+                    "Disadvantage developed with the case and its consequence, e.g. the two investors already question the cost of the CSR activities, so Maya and Sam may be pressured to cut them, causing conflict and slowing decisions; or published accounts let competitors see that profit fell in 2025 [1]",
+                    "Mark as [2] + [2]: [1] for each point identified and [1] for developing it with application to Fernway. Here limited liability is a valid advantage, because a partnership is unincorporated."
+                  ],
+                  "model": "An advantage is that Fernway now has limited liability, as it is incorporated and a separate legal entity from its owners. As partners, Maya and Sam had unlimited liability, so their personal assets could have been taken if Fernway could not repay debts such as its factory loan. Now they can grow the business, for example by moving production or running TV campaigns, without risking their homes.\nA disadvantage is that Maya and Sam now share ownership with two investors, who can put pressure on decisions. The investors have already questioned the cost of Fernway's CSR activities after profit fell in 2025. This could cause conflict between the owners and slow down decision-making, and Maya may feel she is losing control of the values she built the business on."
+                },
+                {
+                  "id": "2d",
+                  "tile": "sustainability",
+                  "type": "short",
+                  "prompt": "Describe one way Fernway can be considered sustainable (refer to type).",
+                  "marks": 2,
+                  "markscheme": [
+                    "Names the type of sustainability with the matching action from the case, e.g. environmental: jackets made from recycled plastic bottles or the free lifetime repair service; social: paying all factory staff at least the real living wage; economic: sales revenue growing to £14 million [1]",
+                    "Describes the effect of that action, e.g. plastic reused and fewer jackets thrown away, reducing waste sent to landfill and environmental impact; or staff can afford a decent standard of living; or the business can survive and keep investing [1]",
+                    "Note: an action with no type named, or a type that does not match the action, earns [1] at most."
+                  ],
+                  "model": "Fernway can be considered environmentally sustainable because its jackets are made from recycled plastic bottles and it offers a free lifetime repair service. Plastic is reused rather than sent to landfill, and jackets last longer instead of being thrown away, reducing waste and Fernway's environmental impact."
+                },
+                {
+                  "id": "2e",
+                  "tile": "economies-of-scale",
+                  "type": "short",
+                  "prompt": "Explain two ways Fernway may have benefited from internal economies of scale as it grew.",
+                  "marks": 4,
+                  "markscheme": [
+                    "First type of internal economy of scale named with case evidence, e.g. purchasing: buying recycled fabric in bulk directly from the Portuguese mill; marketing: the national TV campaign; managerial: the specialist operations manager [1]",
+                    "Explained with reference to average (unit) costs, e.g. bulk discounts lower the fabric cost of each jacket, reducing average unit costs [1]",
+                    "Second, different type named with case evidence [1]",
+                    "Explained with reference to average (unit) costs, e.g. the cost of the TV campaign is spread over far larger sales, reducing the average cost of each jacket [1]",
+                    "Teacher's marking note: must name the type of economy of scale and refer to average costs. The question is about the past ('as it grew'), so use what Fernway has already done."
+                  ],
+                  "model": "Fernway may have benefited from purchasing economies of scale, as it now buys recycled fabric in bulk directly from a mill in Portugal. Buying large quantities directly lets it negotiate a lower price per metre, reducing the fabric cost of each jacket and so its average unit costs, leading to more profit.\nIt may also have benefited from marketing economies of scale through its national TV campaign. One campaign reaches millions of viewers, so the cost of promotion is spread over far larger sales, reducing the average cost of each jacket and raising awareness of the brand."
+                },
+                {
+                  "id": "2f",
+                  "tile": "diseconomies-of-scale",
+                  "type": "short",
+                  "prompt": "Explain one internal diseconomy of scale Fernway may be suffering from.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Identifies an internal diseconomy of scale with case evidence, e.g. communication problems: decisions now pass through three layers of managers [1]",
+                    "Explains the effect, ending with average costs, e.g. slow or confused decisions led to late orders to retailers, which can mean lost orders and extra costs, increasing the average cost of each jacket and lowering profit margins [1]"
+                  ],
+                  "model": "As Fernway has grown to 160 employees, communication has become more difficult: decisions now pass through three layers of managers. This slows decisions and causes mistakes, such as the late deliveries to outdoor retailers this autumn, which could lead to lost orders and extra costs, increasing the average cost of each jacket and lowering profit margins."
+                },
+                {
+                  "id": "2g",
+                  "tile": "ethics-csr",
+                  "type": "short",
+                  "prompt": "Explain one advantage and one disadvantage of Fernway's approach to corporate social responsibility (CSR).",
+                  "marks": 4,
+                  "markscheme": [
+                    "Advantage identified, linked to a specific CSR activity in the case, e.g. the free lifetime repair service, paying the real living wage, or giving 1% of sales revenue to river and beach clean-ups [1]",
+                    "Advantage developed with its consequence, e.g. the repair service builds customer loyalty and fits the mission statement, so repeat sales rise; or the living wage motivates factory staff, so they stay and work harder, improving quality [1]",
+                    "Disadvantage identified, linked to a specific CSR activity, e.g. the cost of giving 1% of revenue (about £140,000 on 2025 revenue of £14 million), of free repairs or of the living wage [1]",
+                    "Disadvantage developed with its consequence, e.g. lower profit at a time when profit has already fallen, causing conflict with the investors, who may pressure Maya to cut the CSR activities [1]",
+                    "Teacher's marking note: answers must be specific to the CSR Fernway actually carries out and why that exact activity is good or bad. Generic CSR points earn the identification marks only."
+                  ],
+                  "model": "An advantage is that the free lifetime repair service can build strong customer loyalty, because customers know their jacket will be looked after for life. This fits the mission of 'leaving the outdoors better than we found it' and differentiates Fernway from cheaper brands, which can lead to repeat purchases and recommendations, increasing sales.\nA disadvantage is the cost of these activities. Giving 1% of sales revenue to clean-up groups cost about £140,000 in 2025 (1% of £14 million), and free repairs and the living wage also add to costs. Profit has already fallen and the two investors are questioning these costs, so this could cause shareholder conflict, and Maya may be pressured into cutting the activities, which could demotivate her and the staff who believe in them."
+                },
+                {
+                  "id": "2h",
+                  "tile": "stakeholder-conflict",
+                  "type": "short",
+                  "prompt": "Explain how one internal and one external stakeholder might conflict over the plan to move production to Vietnam.",
+                  "marks": 4,
+                  "markscheme": [
+                    "Internal stakeholder identified with its interest, e.g. the investors (shareholders) support the move because production costs are 30% lower (accept: the 90 factory staff oppose it because they may lose their jobs) [1]",
+                    "Developed with its consequence, e.g. lower costs would raise profit, which has fallen, and so their dividends and the value of their shares [1]",
+                    "External stakeholder identified with a conflicting interest, e.g. the local council opposes the move because losing the factory would hurt the town (accept: the Vietnamese supplier supports it, if paired with the factory staff) [1]",
+                    "Developed with its consequence and the direct conflict shown, e.g. lost jobs and less spending in Leeds, so the council may criticise Fernway publicly and harm its ethical reputation: the investors' profit objective against the community's wellbeing [1]",
+                    "Note: the two stakeholders must have conflicting interests; if both are shown on the same side, award a maximum of [3]."
+                  ],
+                  "model": "One internal stakeholder is the investors, who own shares in Fernway and support moving production to Vietnam because costs there are 30% lower. With profit having fallen in 2025, lower production costs would raise profit and so their dividends and the value of their shares. However, the conflict comes from the local council, an external stakeholder, which says losing the factory would hurt the town. The 90 factory jobs and the money those workers spend locally would be lost, so the council may oppose the move publicly. This could damage Fernway's reputation as an ethical business, which matters to its customers, so there is a direct conflict between the investors' profit objective and the community's wellbeing."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Section B: HL operations and information systems",
+          "cases": [
+            {
+              "title": "03. Oakmere Ceramics",
+              "text": "Oakmere Ceramics makes hand-glazed mugs and plates in a factory in Stoke-on-Trent and sells them to cafés, hotels and department stores. The factory can produce up to 25,000 items a month. Last month it produced 20,000 items, and inspectors found that 1,100 of them were faulty, mainly with cracked glaze or chipped rims. Inspectors check items only at the end of the production line, after they have already used clay, glaze and kiln time.\nA national coffee chain has offered Oakmere a two-year contract for 8,000 branded mugs a month, starting in March. The chain will only sign if Oakmere's defect rate is below 3%.\nOakmere's sales director uses data analytics on online-shop orders, customer reviews and stock levels to decide which designs to make and in what quantities. The reviews show that customers love the designs but often complain about chips.\nProduction workers say that they can see what causes many of the faults but that managers rarely ask for their ideas. The operations manager is considering setting up quality circles and introducing quality assurance.",
+              "questions": [
+                {
+                  "id": "3a",
+                  "tile": "defect-capacity",
+                  "type": "calc",
+                  "prompt": "Calculate Oakmere's defect rate for last month.",
+                  "marks": 1,
+                  "markscheme": [
+                    "Defect rate = 1,100 ÷ 20,000 × 100 = 5.5% [1]",
+                    "Note: the answer needs the % sign. Show the working, as in the model."
+                  ],
+                  "model": "DR = 1,100 ÷ 20,000 × 100 = 5.5%",
+                  "answer": "5.5",
+                  "unit": "%"
+                },
+                {
+                  "id": "3b",
+                  "tile": "defect-capacity",
+                  "type": "calc",
+                  "prompt": "Calculate Oakmere's capacity utilisation rate for last month.",
+                  "marks": 1,
+                  "markscheme": [
+                    "Capacity utilisation = 20,000 ÷ 25,000 × 100 = 80% [1]",
+                    "Note: the answer needs the % sign. Using 1,100 or 8,000 in this calculation earns no mark."
+                  ],
+                  "model": "CU = 20,000 ÷ 25,000 × 100 = 80%",
+                  "answer": "80",
+                  "unit": "%"
+                },
+                {
+                  "id": "3c",
+                  "tile": "defect-capacity",
+                  "type": "short",
+                  "prompt": "Explain one advantage and one disadvantage for Oakmere of accepting the coffee chain's contract.",
+                  "marks": 4,
+                  "markscheme": [
+                    "Advantage identified, e.g. a large rise in sales revenue from 8,000 extra mugs a month, guaranteed for two years [1]",
+                    "Advantage developed with its consequence, e.g. more output spreads the fixed costs of the factory and kilns over more items, lowering average costs, and the secure revenue could be reinvested in quality improvements or more capacity [1]",
+                    "Disadvantage identified using the figures, e.g. 20,000 + 8,000 = 28,000 items a month, 3,000 more than the 25,000 capacity; or the defect rate must fall from 5.5% to below 3% [1]",
+                    "Disadvantage developed with its consequence, e.g. Oakmere would need another kiln, extra shifts or outsourcing, raising costs and possibly reducing profitability; working at full capacity leaves no time for maintenance, so defects could rise and the chain could refuse or cancel the contract [1]",
+                    "Mark as [2] + [2]. Answers that use the capacity figures earn the development marks most clearly."
+                  ],
+                  "model": "An advantage is that the contract would significantly increase Oakmere's sales revenue, with 8,000 extra mugs a month guaranteed for two years. The extra output would spread the cost of the factory and kilns over more items, lowering the average cost of each mug, and the secure income could be reinvested in improving quality.\nA disadvantage is that Oakmere would need to make 28,000 items a month (20,000 + 8,000), which is 3,000 more than its maximum capacity of 25,000. It would need to buy another kiln, add extra shifts or outsource some production, increasing costs and possibly reducing profitability. It must also cut its defect rate from 5.5% to below 3% while working flat out, which will be difficult, and failing would lose the contract."
+                },
+                {
+                  "id": "3d",
+                  "tile": "quality-control-assurance",
+                  "type": "short",
+                  "prompt": "Explain one reason why introducing quality assurance could be more beneficial than relying on quality control at Oakmere.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Quality assurance checks quality at every stage of production to prevent defects (e.g. checking the clay, the glaze mix and the kiln temperature for each batch), rather than inspecting items only at the end of the line [1]",
+                    "Consequence for Oakmere: faults such as cracked glaze are prevented or caught early, so less clay, glaze and kiln time is wasted and fewer chipped items reach customers, helping to cut the defect rate below 3% and win the coffee chain contract [1]"
+                  ],
+                  "model": "Quality assurance checks quality at every stage of production, for example the glaze mix and the kiln temperature for each batch, so faults are prevented rather than found at the end of the line. This means less clay, glaze and kiln time is wasted on items that are later rejected, and fewer chipped items reach customers, helping Oakmere bring its defect rate below 3% and win the coffee chain contract."
+                },
+                {
+                  "id": "3e",
+                  "tile": "data-mining",
+                  "type": "short",
+                  "prompt": "Explain one advantage and one disadvantage to Oakmere of its use of data analytics.",
+                  "marks": 4,
+                  "markscheme": [
+                    "Advantage identified with case evidence, e.g. analysing orders and stock levels shows which designs sell best and in what quantities [1]",
+                    "Advantage developed with its consequence, e.g. more of the popular designs and fewer slow sellers are made, cutting unsold stock and wasted production, so costs fall and sales rise; or the reviews reveal the chipping problem, so quality improvements can be targeted [1]",
+                    "Disadvantage identified, e.g. the cost of software and skilled staff; data can be inaccurate or misread; reviews may not represent all customers; customer data must be protected [1]",
+                    "Disadvantage developed with its consequence, e.g. costs rise before benefits appear; decisions based on misleading data waste materials and reduce profit; a data breach could bring fines and a loss of trust [1]"
+                  ],
+                  "model": "An advantage is that by analysing online orders and stock levels, Oakmere can see which designs sell best and how many to make. It can produce more of the popular designs and fewer of the slow sellers, reducing unsold stock and wasted kiln time, which lowers costs and increases sales. The reviews have also shown that chips are customers' main complaint, so Oakmere knows where to focus its quality improvements.\nA disadvantage is that data analytics needs software and skilled staff, which cost money, and the data can mislead. Online reviews come mainly from customers who are very happy or very unhappy, so they may not represent all buyers, such as cafés and hotels. If the sales director makes decisions on misleading data, Oakmere could make the wrong designs in the wrong quantities, wasting materials and reducing profit."
+                },
+                {
+                  "id": "3f",
+                  "tile": "quality-circles-benchmarking",
+                  "type": "short",
+                  "prompt": "Describe one reason quality circles could be beneficial for Oakmere.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Quality circles are small groups of production workers who meet regularly to identify and solve quality problems, here using their knowledge of what causes cracked glaze and chipped rims [1]",
+                    "Benefit for Oakmere: workers' practical ideas reduce faults and the defect rate, and being listened to (managers rarely ask now) makes them feel valued, raising motivation and productivity [1]"
+                  ],
+                  "model": "Quality circles would bring Oakmere's production workers together regularly to discuss problems such as cracked glaze and chipped rims. Because the workers can see what causes many of the faults, they can suggest practical solutions that reduce the defect rate, and being listened to, when managers rarely ask for their ideas now, would make them feel valued and more motivated."
                 }
               ]
             }

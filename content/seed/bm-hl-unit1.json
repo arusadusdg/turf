@@ -6,27 +6,27 @@
       "tile": "goods-services",
       "type": "flash",
       "prompt": "What is the difference between a good and a service?",
-      "answer": "A good is a tangible (physical) product, such as a bottle of beer. A service is an intangible product, such as a haircut or a bank account.",
+      "answer": "A good is a tangible product that can be physically touched, e.g. phones or tables. A service is an intangible product that cannot be physically touched, e.g. wifi, bank services or a haircut.",
       "explain": "Many businesses sell both: a bakery café sells pastries (goods) and table service (a service).",
-      "source": "IB syllabus"
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-goods-02",
       "tile": "goods-services",
       "type": "flash",
       "prompt": "Define added value.",
-      "answer": "The difference between the selling price of a product and the cost of the bought-in materials and components used to make it.",
-      "explain": "Added value is not profit: wages, rent and other costs still have to be paid out of it.",
-      "source": "October mock style"
+      "answer": "The difference between the selling price of a product and the cost of its production.",
+      "explain": "Your teacher's model-answer wording. The IB guide says 'price minus the cost of bought-in materials'; both earn the mark. Added value is not profit.",
+      "source": "Teacher model answers: DP1 practice model answers"
     },
     {
       "id": "bm-goods-03",
       "tile": "goods-services",
       "type": "flash",
-      "prompt": "What is the role of a business, according to the IB syllabus?",
-      "answer": "To combine human, physical and financial resources to create goods and services that meet customers' needs and wants.",
-      "explain": "Think of it as a process: inputs (resources) are turned into outputs (goods and services) for customers.",
-      "source": "IB syllabus"
+      "prompt": "Define a business.",
+      "answer": "A decision-making organisation that produces goods and services to meet the needs and wants of consumers in a profitable way.",
+      "explain": "Your teacher's definition. The IB guide puts the same idea as combining human, physical and financial resources to create goods and services.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-goods-04",
@@ -58,7 +58,7 @@
         "Fixed cost per crate"
       ],
       "answer": "Added value per crate",
-      "explain": "Only bought-in materials have been subtracted. Profit would also subtract wages, rent and other costs.",
+      "explain": "€30 − €12 = €18 is the value the brewery adds to the ingredients and bottles it buys. It is not profit, because wages, rent and other costs still have to be paid.",
       "source": "October mock style"
     },
     {
@@ -88,7 +88,7 @@
         "It adds latte art and charges a premium"
       ],
       "answer": "Its coffee bean supplier raises its prices",
-      "explain": "Added value = selling price − cost of bought-in materials. Dearer beans raise input costs, so the gap shrinks.",
+      "explain": "Added value = selling price − cost of production. Dearer beans raise the cost of producing each coffee, so the gap shrinks.",
       "source": "IB syllabus"
     },
     {
@@ -96,24 +96,24 @@
       "tile": "goods-services",
       "type": "short",
       "prompt": "NordBrew is a craft brewery that buys barley and hops from local farms and sells beer to restaurants and in its own tap room. Its owner wants to launch a premium barrel-aged beer.\nDefine added value and give an example of how NordBrew might add value. [2]",
-      "answer": "Added value is the difference between the price customers pay for a product and the cost of the bought-in materials used to make it. NordBrew could add value by launching its premium barrel-aged beer, which customers will pay far more for than the extra cost of the barley and hops.",
+      "answer": "Added value is the difference between the selling price of a product and the cost of its production. NordBrew could launch its premium barrel-aged beer and market it as a special, higher-quality product, so it can charge far more than the extra cost of making it; this could increase its profits.",
       "points": [
-        "Correct definition: selling price minus the cost of bought-in materials/inputs.",
-        "Relevant example applied to NordBrew, e.g. the premium barrel-aged beer, strong local branding or the tap-room experience allowing a higher price."
+        "Correct definition: the difference between the selling price of a product and the cost of its production (accept: cost of bought-in materials) [1]",
+        "An example for NordBrew that lets it charge more than it costs, ending with the effect, e.g. the premium barrel-aged beer marketed as a higher-quality product, so it can charge a higher price and increase profits [1]"
       ],
       "marks": 2,
-      "explain": "The example must be about NordBrew, not a generic firm, to get the second mark.",
-      "source": "October mock style"
+      "explain": "Teacher's model (VoltEdge): the definition is 1 mark; the second mark is an example for this business (a feature that justifies a premium) that ends with the effect, e.g. more profit.",
+      "source": "Teacher model answers: DP1 practice model answers"
     },
     {
       "id": "bm-goods-10",
       "tile": "goods-services",
       "type": "short",
       "prompt": "Explain one way a business could increase its added value without raising its selling price. [2]",
-      "answer": "It could cut the cost of its bought-in materials, for example by buying ingredients in bulk or finding a cheaper supplier of the same quality. Because the selling price stays the same while input costs fall, the gap between price and input cost (the added value) per unit rises.",
+      "answer": "It could reduce its cost of production, for example by buying ingredients in bulk or finding a cheaper supplier of the same quality. Because the selling price stays the same while the cost of producing each unit falls, the difference between price and cost (the added value) per unit rises.",
       "points": [
-        "Identifies a way to reduce the cost of bought-in materials, e.g. bulk buying or a cheaper supplier of equal quality.",
-        "Explains that with the same price and lower input costs, the difference (added value per unit) increases."
+        "Identifies a way to reduce the cost of production, e.g. bulk buying or a cheaper supplier of equal quality [1]",
+        "Explains that with the same selling price and a lower cost of production, the difference (added value per unit) increases [1]"
       ],
       "marks": 2,
       "explain": "Added value has two sides: raise the price customers will pay, or lower the cost of inputs.",
@@ -123,12 +123,12 @@
       "id": "bm-goods-11",
       "tile": "goods-services",
       "type": "calc",
-      "prompt": "A bakery sells a celebration cake for €45. The flour, eggs, cream and box bought in for it cost €13.50.\nCalculate the added value per cake.",
+      "prompt": "A bakery sells a celebration cake for €45. The flour, eggs, cream and box used to make it cost €13.50. Calculate the added value per cake.",
       "answer": "31.5",
       "unit": "€",
       "tolerance": 0.01,
       "marks": 1,
-      "explain": "Added value = €45 − €13.50 = €31.50. Wages and rent are not subtracted: they are paid out of added value.",
+      "explain": "Added value = selling price − cost of production = €45 − €13.50 = €31.50.",
       "source": "IB syllabus"
     },
     {
@@ -144,49 +144,87 @@
       "source": "October mock style"
     },
     {
+      "id": "bm-goods-13",
+      "tile": "goods-services",
+      "type": "calc",
+      "prompt": "Harbourview Hotel's annual report shows revenue of $4.5 million, a cost of production of $1.6 million and expenses of $1.9 million. Calculate its profit for the year, in $ million.",
+      "answer": "1",
+      "unit": "$ million",
+      "tolerance": 0.01,
+      "explain": "Profit = revenue − cost of production − expenses = 4.5 − 1.6 − 1.9 = $1.0 million.",
+      "source": "Teacher practice: Unit 5 HL VR practice 26"
+    },
+    {
+      "id": "bm-goods-14",
+      "tile": "goods-services",
+      "type": "flash",
+      "prompt": "Define sales revenue and profit.",
+      "answer": "Sales revenue is the income made from sales (quantity sold × price). Profit = sales revenue − total costs.",
+      "explain": "Your teacher's notes. A loss is when total costs are higher than sales revenue.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
+    },
+    {
+      "id": "bm-goods-15",
+      "tile": "goods-services",
+      "type": "flash",
+      "prompt": "'Define added value and give an example of how the business might add value.' [2] How are the 2 marks split?",
+      "answer": "1 mark for the definition (selling price minus cost of production); 1 mark for an example for that business that ends with its effect, e.g. 'a power bank with faster charging marketed as a premium product, which could increase profits'.",
+      "explain": "Teacher's model (VoltEdge). A generic example with no link to the case misses the second mark.",
+      "source": "Teacher model answers: DP1 practice model answers"
+    },
+    {
+      "id": "bm-goods-16",
+      "tile": "goods-services",
+      "type": "flash",
+      "prompt": "How does your teacher set out a 'Calculate the profit or loss' answer?",
+      "answer": "Line by line: revenue = quantity × price; any cost that is a % of revenue (e.g. advertising = 12% × €7,200 = €864); total costs = each cost added up; profit = total revenue − total costs = €…, labelled 'profit' or 'loss'.",
+      "explain": "Teacher's model (SmoothBlend Café): the working lines earn 1 mark and the labelled final answer earns 1.",
+      "source": "Teacher model answers: DP1 practice model answers"
+    },
+    {
       "id": "bm-fop-01",
       "tile": "factors-of-production",
       "type": "flash",
       "prompt": "Name the four factors of production.",
-      "answer": "Land, labour, capital and enterprise.",
-      "explain": "Land = natural resources, labour = human effort, capital = man-made resources, enterprise = organising the other three and taking the risk.",
-      "source": "IB syllabus"
+      "answer": "Land, labour, capital and entrepreneurship (also called enterprise).",
+      "explain": "Your teacher's notes: land = natural resources, labour = human input, capital = man-made goods used to produce other goods, entrepreneurship = organising the other factors and taking the risk.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-fop-02",
       "tile": "factors-of-production",
       "type": "flash",
       "prompt": "What is 'land' as a factor of production?",
-      "answer": "All natural resources used in production, such as the site itself, water, minerals, timber, fish and crops like barley.",
+      "answer": "Natural resources used to produce products, e.g. oil, sand and water (also crops such as barley, fish and timber).",
       "explain": "Land is not just the plot a shop stands on: it covers all gifts of nature.",
-      "source": "IB syllabus"
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-fop-03",
       "tile": "factors-of-production",
       "type": "flash",
       "prompt": "What is 'capital' as a factor of production?",
-      "answer": "Man-made resources used to produce goods and services, such as machinery, tools, vehicles and buildings.",
+      "answer": "Man-made goods used to produce other goods, e.g. machinery, tools and equipment.",
       "explain": "Trap: capital goods are used to make other products; they are not the products sold to customers.",
-      "source": "IB syllabus"
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-fop-04",
       "tile": "factors-of-production",
       "type": "flash",
-      "prompt": "What is 'enterprise' as a factor of production?",
-      "answer": "The skills of an entrepreneur in organising land, labour and capital to produce goods or services, and taking the financial risk of doing so.",
-      "explain": "Without enterprise the other factors are never brought together; the reward for taking the risk is profit.",
-      "source": "IB syllabus"
+      "prompt": "What is 'entrepreneurship' (enterprise) as a factor of production?",
+      "answer": "Organising the other factors of production (land, labour and capital) and taking the risk of doing so.",
+      "explain": "Without entrepreneurship the other factors are never brought together; the reward for taking the risk is profit.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-fop-05",
       "tile": "factors-of-production",
       "type": "flash",
       "prompt": "What is 'labour' as a factor of production?",
-      "answer": "The physical and mental effort of people (human resources) used in production. Both the number of workers and their skills matter.",
+      "answer": "The human input into the production process: the physical and mental effort of workers, which also helps to ensure quality.",
       "explain": "A skilled workforce (e.g. trained brewers) produces more and better output than the same number of unskilled workers.",
-      "source": "IB syllabus"
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-fop-06",
@@ -197,7 +235,7 @@
         "Land",
         "Labour",
         "Capital",
-        "Enterprise"
+        "Entrepreneurship"
       ],
       "answer": "Capital",
       "explain": "A brewing tank is a man-made resource used to make other products, so it is capital.",
@@ -238,30 +276,30 @@
       "tile": "factors-of-production",
       "type": "short",
       "prompt": "NordBrew, a craft brewery, cannot brew enough beer because restaurant orders have doubled this year.\nIdentify and explain two factors of production NordBrew needs to increase its output. [4]",
-      "answer": "Capital: NordBrew needs more or larger brewing tanks and bottling equipment, because its current equipment limits how many batches it can brew, so extra capital raises its capacity to meet the doubled orders. Labour: it needs extra brewers or bottling staff (or extra shifts), because more workers allow more batches to be brewed and bottled each week, so output can rise.",
+      "answer": "Capital: NordBrew needs more machinery and equipment, such as larger brewing tanks and a faster bottling machine. These would increase the number of batches it can brew and bottle each week, helping it meet the doubled restaurant orders. Labour: NordBrew may need extra trained brewers and bottling staff. They could run the new equipment and extra shifts and check each batch, so more beer of the right quality reaches restaurants, which can boost sales and its reputation.",
       "points": [
-        "Identifies capital, e.g. more or larger brewing tanks/bottling machines.",
-        "Explains with the case: extra equipment raises brewing capacity so NordBrew can meet the doubled restaurant orders.",
-        "Identifies labour, e.g. extra brewers or bottling staff/shifts.",
-        "Explains with the case: more workers mean more batches brewed and bottled per week, so output rises."
+        "Identifies capital with an example for NordBrew, e.g. larger brewing tanks or a faster bottling machine [1]",
+        "Explains with the case: more batches brewed and bottled each week, so NordBrew can meet the doubled restaurant orders [1]",
+        "Identifies labour with an example for NordBrew, e.g. extra trained brewers or bottling staff [1]",
+        "Explains with the case: they run the equipment or extra shifts and check quality, so more saleable beer reaches restaurants, boosting sales and reputation [1]"
       ],
       "marks": 4,
-      "explain": "Land (more barley and hops, bigger premises) is also acceptable. Each factor needs a reason linked to NordBrew for the second mark.",
-      "source": "October mock style"
+      "explain": "Teacher's model (VoltEdge): each factor = the factor with a case example (1 mark) + what it lets the business do, ending in an effect such as meeting demand or more sales (1 mark). Land (more barley and hops) is also acceptable.",
+      "source": "Teacher model answers: DP1 practice model answers"
     },
     {
       "id": "bm-fop-10",
       "tile": "factors-of-production",
       "type": "short",
-      "prompt": "Explain why enterprise is needed for a business to produce goods or services. [2]",
-      "answer": "Someone has to decide what to produce, how and in what quantity, and organise land, labour and capital to do it. The entrepreneur also takes the financial risk of investing in these resources; without this, the resources would not be brought together and nothing would be produced.",
+      "prompt": "Explain why entrepreneurship is needed for a business to produce goods or services. [2]",
+      "answer": "Entrepreneurship organises the other factors of production: someone has to decide what to produce and bring land, labour and capital together. The entrepreneur also takes the financial risk of investing in these resources in the hope of profit; without this, the resources would not be brought together and nothing would be produced.",
       "points": [
-        "Enterprise organises/combines the other factors (land, labour, capital) and makes the key decisions.",
-        "The entrepreneur takes the financial risk of investing, without which production would not start."
+        "Entrepreneurship organises/combines the other factors of production (land, labour, capital) [1]",
+        "The entrepreneur takes the financial risk in the hope of profit, without which production would not start [1]"
       ],
       "marks": 2,
-      "explain": "Enterprise is the factor that holds the others together; its reward is profit, which is why entrepreneurs accept the risk.",
-      "source": "IB syllabus"
+      "explain": "Entrepreneurship (enterprise) holds the other factors together; its reward is profit, which is why entrepreneurs accept the risk.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-fop-11",
@@ -277,9 +315,9 @@
       "tile": "entrepreneurs",
       "type": "flash",
       "prompt": "Define an entrepreneur.",
-      "answer": "An individual who has a business idea and organises the resources needed to set up and run the business, taking on the financial risk of doing so.",
-      "explain": "Key words for the marks: idea, organises resources, risk.",
-      "source": "IB syllabus"
+      "answer": "A person who sets up a business, taking on financial risks in the hope of profit.",
+      "explain": "Your teacher's definition. Key words for the mark: sets up a business, financial risk, hope of profit.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-entr-02",
@@ -295,18 +333,18 @@
       "tile": "entrepreneurs",
       "type": "flash",
       "prompt": "State four reasons why people start their own business.",
-      "answer": "Any four of: to earn profit or income, to be their own boss (independence), to follow a passion or hobby, to use their skills, to fill a gap in the market, flexible working hours, to escape unemployment, a social or ethical aim.",
-      "explain": "In a case study, pick the reason the case actually points to, not just any from the list.",
-      "source": "IB syllabus"
+      "answer": "Your teacher's four opportunities: challenge (personal satisfaction and fulfilment), autonomy (being your own boss and making your own decisions), profit (keeping all the profit to reinvest or spend) and security (you cannot be made redundant).",
+      "explain": "Others, such as following a passion or filling a gap in the market, are also valid. In a case study, pick the reason the case actually points to.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-entr-04",
       "tile": "entrepreneurs",
       "type": "flash",
       "prompt": "State four problems that start-ups commonly face.",
-      "answer": "Any four of: lack of finance, cash-flow problems, building a customer base, competition from established firms, high costs with no economies of scale, legal paperwork and regulation, lack of business experience, a poor location.",
-      "explain": "Lack of finance and cash-flow problems are the most common reasons new businesses fail.",
-      "source": "IB syllabus"
+      "answer": "Your teacher's LLLL: lack of research/marketing, lack of finance (may not raise enough to survive), lack of customers/demand, and lack of knowledge/skills.",
+      "explain": "Cash-flow problems and competition from established firms are also valid.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-entr-05",
@@ -373,41 +411,41 @@
       "tile": "entrepreneurs",
       "type": "short",
       "prompt": "Lena runs Lumen Studio, designing handmade lamps that she sells online and to hotels. A hotel chain has offered her a large contract, but she would need to rent a workshop and buy laser-cutting machines.\nExplain two characteristics Lena might need as an entrepreneur. [4]",
-      "answer": "Lena needs to be a risk-taker: to win the hotel contract she must commit money to renting a workshop and buying laser cutters before she is paid, and the business could fail if the contract goes wrong. She also needs creativity: her lamps are handmade designs, so original ideas are what make her products different from mass-produced lighting and help her win clients like the hotel chain.",
+      "answer": "Lena must be a risk-taker, taking on financial risk in the hope of profit: to win the hotel contract she must rent a workshop and buy laser-cutting machines before she is paid, possibly with a bank loan. Taking this risk gives her the capacity to accept the contract and grow the business. She must also show perseverance: new machines, a bigger workshop and hotel deadlines will bring problems such as breakdowns or delays, and she must keep going and solve them calmly instead of giving up. This would build the hotel chain's trust and could lead to repeat orders.",
       "points": [
-        "Identifies a relevant characteristic, e.g. risk-taking.",
-        "Explains it using the case, e.g. she must invest in a workshop and laser cutters before receiving payment from the hotel chain.",
-        "Identifies a second characteristic, e.g. creativity/innovation.",
-        "Explains it using the case, e.g. original handmade designs differentiate her lamps and win contracts."
+        "Identifies a characteristic with the case detail it rests on, e.g. risk-taker: she must pay for a workshop and laser cutters (perhaps with a loan) before the hotel pays her [1]",
+        "Develops it with the consequence for Lumen Studio, e.g. taking the risk lets her accept the contract and grow the business [1]",
+        "Identifies a second characteristic with a case detail, e.g. perseverance/determination: machine problems or tight hotel deadlines must be overcome, not given up on [1]",
+        "Develops it with the consequence, e.g. solving problems builds the hotel chain's trust and leads to repeat orders [1]"
       ],
       "marks": 4,
-      "explain": "Determination, self-motivation and good decision-making are also valid. Without a link to Lena, each characteristic gets only 1 mark.",
-      "source": "October mock style"
+      "explain": "Teacher's model (Urban Autos) uses risk-taker and perseverance; being innovative (original handmade designs that win clients) also scores. Without a link to Lena, each characteristic gets only 1 mark.",
+      "source": "Teacher model answers: DP1 practice model answers"
     },
     {
       "id": "bm-entr-10",
       "tile": "entrepreneurs",
       "type": "short",
       "prompt": "Explain two problems a new business might face when it starts up. [4]",
-      "answer": "First, lack of finance: banks see start-ups as risky because they have no track record, so the owner may be unable to borrow enough to buy equipment or stock, limiting output. Second, building a customer base: the business is unknown and has no reputation, so sales are low at first and revenue may not cover costs, which can lead to cash-flow problems.",
+      "answer": "First, lack of finance: banks see a new business as risky because it has no track record, so the owner may not raise enough money for equipment or stock, and the business may not survive its first months. Second, lack of customers: nobody knows the business yet, so sales are low at first and revenue may not cover costs, which can lead to losses.",
       "points": [
-        "Identifies a start-up problem, e.g. lack of finance.",
-        "Explains its effect, e.g. no track record means banks refuse loans, so the firm cannot afford equipment or stock.",
-        "Identifies a second problem, e.g. building a customer base.",
-        "Explains its effect, e.g. low initial sales mean revenue may not cover costs, causing cash-flow problems."
+        "Identifies a start-up problem, e.g. lack of finance [1]",
+        "Explains its effect, e.g. no track record means banks refuse loans, so the firm cannot afford equipment or stock and may not survive [1]",
+        "Identifies a second problem, e.g. lack of customers/demand, lack of research/marketing or lack of knowledge/skills [1]",
+        "Explains its effect, e.g. low initial sales mean revenue may not cover costs, causing losses [1]"
       ],
       "marks": 4,
-      "explain": "Identify then explain each problem; a list of four problems with no effects scores only 2.",
-      "source": "IB syllabus"
+      "explain": "Your teacher's LLLL list gives four problems to choose from. Identify, then explain each; a list with no effects scores only 2.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-entr-11",
       "tile": "entrepreneurs",
       "type": "flash",
       "prompt": "Mia, a qualified hairdresser, wants to open her own salon because she has strong ideas about how a salon should look and be run. Which reason for starting a business does this show?",
-      "answer": "Independence (autonomy): she wants to be her own boss and make her own decisions.",
+      "answer": "Autonomy: the ability to make her own decisions and be her own boss.",
       "explain": "Using her hairdressing skills is another valid reason, but the case points mainly to wanting control.",
-      "source": "October mock style"
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-entr-12",
@@ -433,40 +471,49 @@
       "source": "1.1 revision notes; IB guide toolkit (business plan)"
     },
     {
+      "id": "bm-entr-14",
+      "tile": "entrepreneurs",
+      "type": "flash",
+      "prompt": "Name three characteristics of an entrepreneur.",
+      "answer": "Risk-taker (takes financial risk), perseverance (does not give up, determined) and innovative (comes up with new ideas).",
+      "explain": "Your teacher's three. In a 4-mark answer, back each one with what the person in the case did or must do.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
+    },
+    {
       "id": "bm-sect-01",
       "tile": "business-sectors",
       "type": "flash",
       "prompt": "What happens in the primary sector?",
-      "answer": "Extracting or harvesting natural resources (raw materials), e.g. farming, fishing, forestry, mining and oil drilling.",
+      "answer": "Extraction and conversion of natural resources, e.g. farming and fishing (also mining and forestry). It is most common in developing economies.",
       "explain": "Primary = the first stage of production: taking resources from nature.",
-      "source": "IB syllabus"
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-sect-02",
       "tile": "business-sectors",
       "type": "flash",
       "prompt": "What happens in the secondary sector?",
-      "answer": "Manufacturing and construction: turning raw materials into finished or semi-finished goods, e.g. brewing beer, making cars or building houses.",
+      "answer": "Manufacturing or production of products (turning raw materials into goods), e.g. making cars, brewing beer or building houses.",
       "explain": "If something physical is being made or built, it is secondary.",
-      "source": "IB syllabus"
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-sect-03",
       "tile": "business-sectors",
       "type": "flash",
       "prompt": "What happens in the tertiary sector?",
-      "answer": "Providing services to consumers and other businesses, e.g. retail, banking, hairdressing, tourism and transport.",
+      "answer": "Providing services, e.g. banking and retailing (supermarkets, clothing stores), hairdressing and tourism.",
       "explain": "In high-income countries such as Germany, most people work in the tertiary sector.",
-      "source": "IB syllabus"
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-sect-04",
       "tile": "business-sectors",
       "type": "flash",
       "prompt": "What is the quaternary sector?",
-      "answer": "Intellectual, knowledge-based services, such as research and development, ICT, consultancy and information services.",
+      "answer": "Intellectual, knowledge-based activities that generate and share information, e.g. research and development (R&D) and ICT.",
       "explain": "It is a subset of services where the value comes from knowledge and information rather than a physical product.",
-      "source": "IB syllabus"
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-sect-05",
@@ -711,9 +758,9 @@
       "tile": "sole-traders",
       "type": "flash",
       "prompt": "State three disadvantages of being a sole trader.",
-      "answer": "Any three of: unlimited liability, long hours and stress, no cover when ill or on holiday, limited sources of finance, nobody to share ideas or decisions with.",
-      "explain": "Lack of continuity is also valid: the business may close if the owner dies or retires.",
-      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+      "answer": "Unlimited liability (the business is unincorporated), long hours that can be stressful and demotivating, and a high risk of failure because it is difficult to raise finance.",
+      "explain": "These are your teacher's three. No cover when ill and lack of continuity are also valid.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-sole-06",
@@ -791,13 +838,22 @@
       "source": "October mock style"
     },
     {
+      "id": "bm-sole-11",
+      "tile": "sole-traders",
+      "type": "flash",
+      "prompt": "State three advantages of being a sole trader.",
+      "answer": "The owner keeps all of the profit, which can be reinvested; the owner is their own boss and makes all the decisions, which can be motivating; and it is easy to set up with little legal cost.",
+      "explain": "Your teacher's three. In a case, link the advantage to the owner, e.g. her strong ideas about how the business should be run.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
+    },
+    {
       "id": "bm-part-01",
       "tile": "partnerships",
       "type": "flash",
       "prompt": "Define a partnership.",
-      "answer": "A business owned by two or more people (partners) who share ownership, decision-making and profits. An ordinary partnership is unincorporated, so the partners usually have unlimited liability.",
+      "answer": "A business owned by two or more people. It is unincorporated, so the partners have unlimited liability, and they may have a deed of partnership.",
       "explain": "Exam trap: do not give '2 to 20 partners' as a feature. The legal limit differs between countries (your class notes use 2 to 20), so IB markschemes do not credit it.",
-      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-part-02",
@@ -822,9 +878,9 @@
       "tile": "partnerships",
       "type": "flash",
       "prompt": "State two advantages and two disadvantages of a partnership.",
-      "answer": "Advantages: more capital, shared workload, combined skills and ideas. Disadvantages: profits must be shared, possible conflict and slower decisions, unlimited liability.",
+      "answer": "Advantages: they share the workload (less pressure), bring more ideas and specialist skills (more innovation) and have more capital to invest. Disadvantages: profits must be shared (can be demotivating), conflict over decisions due to different skills and personalities, and unlimited liability.",
       "explain": "In a case, link each point to the people involved, e.g. what skills each partner brings.",
-      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-part-05",
@@ -890,16 +946,16 @@
       "tile": "partnerships",
       "type": "short",
       "prompt": "Mia has €15,000 but needs about €40,000 to fit out a salon. Elif, a hair-colouring specialist with €12,000 to invest, has offered to join her. Mia has strong ideas about how the salon should be run.\nExplain with a reason whether a sole trader or a partnership would be more suitable for Mia. [4]",
-      "answer": "A partnership would be more suitable. Together Mia and Elif would have €27,000, cutting the amount Mia needs to borrow from about €25,000 to €13,000. Elif's colouring skills would also widen the services the salon offers, attracting more customers. However, Mia's strong ideas could cause conflict and slower decisions, and she would have to share the profit. Overall, finance is Mia's biggest barrier, so a partnership is better, as long as they draw up a deed of partnership setting out roles and profit shares.",
+      "answer": "A partnership would be more suitable. Elif could put €12,000 towards the €40,000 fit-out, so together they would have €27,000 and Mia would not have to fund almost everything herself with a large loan; the salon could open sooner and with better equipment. In addition, the partners could share the workload and Elif brings specialist colouring skills, so the salon could offer more services and longer opening hours, attracting more paying customers and increasing revenue.",
       "points": [
-        "Uses the case to show more capital: €15,000 + €12,000 = €27,000, so less borrowing is needed.",
-        "Explains a second benefit, e.g. Elif's specialist colouring skills widen services and attract customers.",
-        "Recognises a drawback, e.g. Mia's strong ideas could lead to conflict; profits must be shared.",
-        "Reaches a justified decision, e.g. a partnership is more suitable because finance is the main barrier, with a deed of partnership."
+        "Gives a reason for the chosen option with case evidence, e.g. partnership: Elif adds €12,000, so they have €27,000 of the €40,000 [1]",
+        "Develops it with the consequence for Mia, e.g. a much smaller loan, so the salon can open sooner and with better equipment [1]",
+        "Gives a second reason with case evidence, e.g. shared workload and Elif's specialist colouring skills [1]",
+        "Develops it with the consequence, e.g. more services or opening hours attract more customers and increase revenue [1]"
       ],
       "marks": 4,
-      "explain": "Choosing sole trader can also score full marks if it is justified (e.g. Mia's need for control). The marks are for the reasoning, not the choice.",
-      "source": "October mock style"
+      "explain": "Teacher's model (Ray's Fitness Studio): two developed reasons for the option chosen; no counter-argument is needed. Sole trader can also be justified (e.g. Mia's need for control), as long as both reasons are developed.",
+      "source": "Teacher model answers: DP1 practice model answers"
     },
     {
       "id": "bm-part-10",
@@ -931,13 +987,22 @@
       "source": "2025 IB markscheme conventions; IB TSM glossary (partnership)"
     },
     {
+      "id": "bm-part-12",
+      "tile": "partnerships",
+      "type": "flash",
+      "prompt": "'Explain with a reason whether a sole trader or a partnership would be more suitable' [4]. What does your teacher's model answer do?",
+      "answer": "It chooses one option and gives two developed reasons for it, each with a case detail and its consequence (e.g. the second partner's capital means a smaller loan, so the business can start sooner with better equipment). A counter-argument is not needed.",
+      "explain": "Teacher's model (Ray's Fitness Studio): 'sole trader could also be justified'. The marks are for the developed reasons, not the choice.",
+      "source": "Teacher model answers: DP1 practice model answers"
+    },
+    {
       "id": "bm-privco-01",
       "tile": "private-companies",
       "type": "flash",
       "prompt": "Define a privately held company (Ltd / GmbH).",
-      "answer": "An incorporated business owned by shareholders who have limited liability. Its shares cannot be traded on a stock exchange: they are sold privately, usually only with the agreement of the existing shareholders (often family and friends).",
-      "explain": "'Ltd' is used in the UK and 'GmbH' in Germany. Examples: Aldi, Mars, IKEA, Dyson, Bosch. Private does not mean small.",
-      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+      "answer": "An incorporated business owned by private individuals (shareholders), whose shares are often sold to friends or family members and cannot be traded on a stock exchange. Shareholders have limited liability. Names end in Ltd (GmbH in Germany).",
+      "explain": "Your teacher's notes add that €25,000 of share capital is needed (the German GmbH rule). Examples: Aldi, Mars, IKEA, Bosch. Private does not mean small.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-privco-02",
@@ -1016,16 +1081,16 @@
       "tile": "private-companies",
       "type": "short",
       "prompt": "Lena has run Lumen Studio, a lamp-design business, as a sole trader for four years. A hotel chain has offered a large contract, but she would need to rent a workshop and buy laser-cutting machines. Two family friends would buy shares if she forms a GmbH.\nExplain two reasons why becoming a privately held company could benefit Lena or Lumen Studio. [4]",
-      "answer": "First, limited liability: as a GmbH the business is a separate legal entity, so if it cannot repay the costs of the workshop and laser cutters, Lena's personal assets are protected, which makes taking on the hotel contract less risky. Second, it can raise capital by selling shares to the two family friends, providing money for the workshop and machines without a large loan, while Lena keeps control because shares cannot be sold to the public.",
+      "answer": "First, incorporation would give Lumen Studio a separate legal identity and give Lena limited liability as a shareholder. If the business got into debt paying for the workshop and laser cutters, her personal assets would not be at risk, unlike as a sole trader, so taking on the hotel contract is less personally risky. Second, a privately held company can raise finance by selling shares privately to selected investors, here the two family friends. Lena could use this capital to rent the workshop and buy the machines without a large loan, so she can take the contract, produce more lamps and grow revenue.",
       "points": [
-        "Identifies limited liability.",
-        "Applies it: Lena's personal assets are protected if the business cannot pay for the workshop/laser cutters, reducing the risk of the hotel contract.",
-        "Identifies raising capital by selling shares privately.",
-        "Applies it: the family friends' investment pays for the workshop/machines without a big loan, and Lena keeps control."
+        "Identifies limited liability / a separate legal identity [1]",
+        "Develops it for Lena: her personal assets are protected if the business cannot pay for the workshop or laser cutters, so expanding is less personally risky [1]",
+        "Identifies raising finance by selling shares privately to selected investors (the two family friends) [1]",
+        "Develops it: the capital pays for the workshop and machines without a big loan, so she can take the hotel contract and grow revenue [1]"
       ],
       "marks": 4,
-      "explain": "Greater credibility with the hotel chain and banks, and continuity, are also valid reasons.",
-      "source": "October mock style"
+      "explain": "Teacher's model (Urban Autos) uses exactly these two reasons. Keeping control (shares are not sold to the public) is also valid.",
+      "source": "Teacher model answers: DP1 practice model answers"
     },
     {
       "id": "bm-privco-09",
@@ -1056,13 +1121,22 @@
       "source": "BM_HL_1_2_and_1_4_Full_Notes"
     },
     {
+      "id": "bm-privco-11",
+      "tile": "private-companies",
+      "type": "flash",
+      "prompt": "State two advantages and two disadvantages of a privately held company.",
+      "answer": "Advantages: limited liability (the company is a separate legal entity) and it is easier to keep control (few shareholders). Disadvantages: the capital that can be raised is restricted, which may hurt growth, and more paperwork, as financial accounts must be published.",
+      "explain": "Your teacher's table. Compare with a sole trader (unlimited liability) or a publicly held company (more capital, less control).",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
+    },
+    {
       "id": "bm-pubco-01",
       "tile": "public-companies",
       "type": "flash",
       "prompt": "Define a publicly held company.",
-      "answer": "An incorporated company whose shares are traded on a stock exchange, so anyone can buy them. Its shareholders have limited liability.",
-      "explain": "In Germany, listed companies are usually AGs, e.g. Mercedes-Benz Group AG.",
-      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+      "answer": "A business that sells its shares on the stock exchange, so anyone can buy them. It is incorporated, so shareholders have limited liability. Names end in PLC or Inc (AG in Germany).",
+      "explain": "Your teacher's notes add that €50,000 of share capital is needed (the German AG rule) and that a private company becomes public through an IPO.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-pubco-02",
@@ -1078,9 +1152,9 @@
       "tile": "public-companies",
       "type": "flash",
       "prompt": "What is a hostile takeover?",
-      "answer": "When a buyer gains control of a company by buying more than 50% of its shares against the wishes of the company's board, usually by offering shareholders more than the current share price.",
+      "answer": "When a shareholder or another company buys the controlling shares of a business (usually more than 50%) against the wishes of its board, so the original owners could lose control.",
       "explain": "Example: Kraft's takeover of Cadbury in 2010 after Cadbury's board rejected its first offer.",
-      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-pubco-04",
@@ -1159,30 +1233,30 @@
       "tile": "public-companies",
       "type": "short",
       "prompt": "Velora AG's shares are traded on the Frankfurt Stock Exchange and it has over 25,000 shareholders.\nIdentify the type of business ownership Velora has and describe one key feature. [2]",
-      "answer": "Velora is a publicly held company. A key feature is that its shares can be bought and sold by anyone on a stock exchange, here the Frankfurt Stock Exchange, which is how it has more than 25,000 shareholders.",
+      "answer": "Velora is a publicly held company, an incorporated business owned by shareholders. Its shares can be bought and sold by the public on a stock exchange, as shown by its listing on the Frankfurt Stock Exchange and its 25,000 shareholders; this helps it raise capital.",
       "points": [
-        "Publicly held company (public limited company / AG).",
-        "Describes a key feature, e.g. shares traded publicly on a stock exchange, shareholders have limited liability, or accounts must be published."
+        "Identifies a publicly held company (an incorporated business owned by shareholders) [1]",
+        "Describes a key feature with case evidence and its effect, e.g. shares are bought and sold by the public on a stock exchange, shown by the Frankfurt listing and 25,000 shareholders, which helps it raise capital [1]"
       ],
       "marks": 2,
-      "explain": "Do not write 'public sector': Velora is privately owned by its shareholders.",
-      "source": "October mock style"
+      "explain": "Teacher's model (BrightTech): the case evidence ('thousands of shareholders') and the effect (raising capital) complete the description. Do not write 'public sector'.",
+      "source": "Teacher model answers: DP1 practice model answers"
     },
     {
       "id": "bm-pubco-11",
       "tile": "public-companies",
       "type": "short",
       "prompt": "Velora AG makes kitchen appliances. Its shares trade on the Frankfurt Stock Exchange and it has over 25,000 shareholders. It used a new share issue to build a factory in Poland. Some shareholders want cleaner production; others want higher dividends.\nExplain one advantage and one disadvantage for Velora of being a publicly held company. [4]",
-      "answer": "An advantage is that Velora can raise large amounts of capital by issuing new shares to the public, which is how it financed its Polish factory without taking on debt and interest. A disadvantage is shareholder conflict: with over 25,000 shareholders, some want cleaner production and others want higher dividends, so agreeing on a direction is slow and difficult, and managers face pressure from both sides.",
+      "answer": "An advantage is that Velora can raise a lot of capital by selling shares on the stock market. It used a new share issue to fund its Polish factory, which increases output and could raise sales revenue and long-term profits without loan interest. A disadvantage is that Velora may face pressure from shareholders with different priorities, which can lead to shareholder conflict: some of its 25,000 shareholders want cleaner production, while others want higher dividends. This can slow down decision-making.",
       "points": [
-        "Identifies an advantage, e.g. raising large amounts of capital through share issues.",
-        "Applies it: the new share issue financed the Polish factory without loans.",
-        "Identifies a disadvantage, e.g. shareholder conflict (or takeover risk, publishing accounts).",
-        "Applies it: 25,000 shareholders disagree over cleaner production versus dividends, making decisions harder."
+        "Identifies an advantage, e.g. raises a lot of capital by selling shares on the stock market [1]",
+        "Develops it with the case: the share issue financed the Polish factory, increasing output, sales revenue and long-term profit without interest payments [1]",
+        "Identifies a disadvantage, e.g. pressure from shareholders with different priorities / shareholder conflict (or hostile takeover risk, accounts made public) [1]",
+        "Develops it with the case: some want cleaner production, others higher dividends, so decision-making slows down [1]"
       ],
       "marks": 4,
-      "explain": "Every point should use a detail from the case (share issue, Polish factory, 25,000 shareholders) to reach full marks.",
-      "source": "October mock style"
+      "explain": "Teacher's model (BrightTech) uses these two points, each finished with its effect: more sales and profit; slower decisions.",
+      "source": "Teacher model answers: DP1 practice model answers"
     },
     {
       "id": "bm-pubco-12",
@@ -1199,31 +1273,92 @@
       "source": "IB TSM glossary (publicly held company); 2025 IB markscheme conventions"
     },
     {
+      "id": "bm-pubco-13",
+      "tile": "public-companies",
+      "type": "short",
+      "prompt": "Kittiwake Skincare Ltd is a privately held company owned by its founder and two investors. It plans an IPO next year to raise money for a new factory. Explain one advantage and one disadvantage for Kittiwake of becoming a publicly held company. [4]",
+      "answer": "An advantage is that Kittiwake can raise far more capital by selling shares to the public on the stock exchange, not only to selected investors. With this capital it could build the new factory without borrowing, avoiding interest payments, and increase its output and sales. A disadvantage is that there will be more pressure from shareholders and possible conflict: the founder will be accountable to thousands of shareholders instead of two investors. New shareholders may want short-term profit and higher dividends, so the founder loses some control and decision-making slows down.",
+      "points": [
+        "Identifies a valid advantage, e.g. raises much more capital by selling shares to the public on a stock exchange [1]",
+        "Develops it with the case, e.g. pays for the new factory without borrowing or interest, so output and sales rise [1]",
+        "Identifies a disadvantage, e.g. pressure from many more shareholders and possible conflict (or loss of control, hostile takeover risk, accounts made public) [1]",
+        "Develops it with the case, e.g. accountable to thousands of shareholders instead of two investors, who may push for short-term profit, so the founder loses control and decisions slow [1]"
+      ],
+      "marks": 4,
+      "explain": "Teacher's marking note: 'NOT LIMITED LIABILITY as already has this as a private company'. Limited liability earns no marks here.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
+    },
+    {
+      "id": "bm-pubco-14",
+      "tile": "public-companies",
+      "type": "flash",
+      "prompt": "Why does 'limited liability' earn no marks as an advantage of a privately held company becoming a publicly held company?",
+      "answer": "A privately held company is already incorporated, so its owners already have limited liability. Use an advantage that actually changes, e.g. raising far more capital by selling shares to the public.",
+      "explain": "Your teacher wrote this in capitals on the November summative answers.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
+    },
+    {
+      "id": "bm-pubco-15",
+      "tile": "public-companies",
+      "type": "flash",
+      "prompt": "State two advantages and three disadvantages of a publicly held company.",
+      "answer": "Advantages: limited liability, and it can raise a lot of capital by selling shares to reinvest and grow. Disadvantages: risk of a hostile takeover (someone buys over 50% of the shares, so the original owner could lose control); less privacy (accounts must be made public, more media scrutiny); shareholder conflict over direction, e.g. profit versus ethics.",
+      "explain": "Your teacher's table. In a case, link each point to a detail, e.g. thousands of shareholders who disagree about CSR.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
+    },
+    {
+      "id": "bm-pubco-16",
+      "tile": "public-companies",
+      "type": "flash",
+      "prompt": "In your teacher's notes, what do the endings PLC, Inc and Ltd tell you about a company?",
+      "answer": "PLC or Inc = publicly held company (shares sold on a stock exchange). Ltd = privately held company (shares sold privately, often to friends and family).",
+      "explain": "Careful: in the USA, 'Inc.' only means incorporated, and many Inc. companies are private. Follow the case first: if it says the shares are not sold on a stock exchange, the company is privately held.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
+    },
+    {
+      "id": "bm-pubco-17",
+      "tile": "public-companies",
+      "type": "flash",
+      "prompt": "How does your teacher get both marks on 'Identify the type of business ownership and describe one key feature' [2]?",
+      "answer": "1 mark: name the type and what it is ('a publicly held company, an incorporated business owned by shareholders'). 1 mark: a feature with case evidence and its effect ('its shares are bought and sold on a stock exchange, shown by its thousands of shareholders; this helps it raise capital').",
+      "explain": "Teacher's model (BrightTech).",
+      "source": "Teacher model answers: DP1 practice model answers"
+    },
+    {
+      "id": "bm-pubco-18",
+      "tile": "public-companies",
+      "type": "flash",
+      "prompt": "How does your teacher build each developed point in an 'advantage and disadvantage' answer?",
+      "answer": "Point (the advantage, with the case fact it rests on) → explain it using the case (why it matters for this business) → consequence (the final effect on sales, costs, profit, control or motivation). E.g. raises more capital by selling shares → could afford to buy its main supplier → without extra borrowing or interest payments.",
+      "explain": "In his colour-coded answers: red = point, green = explanation with the case, blue = consequence. A point with no case detail and no consequence earns only 1 of its 2 marks.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
+    },
+    {
       "id": "bm-socent-01",
       "tile": "social-enterprises",
       "type": "flash",
       "prompt": "How does a for-profit social enterprise differ from a traditional private company?",
-      "answer": "Both sell goods or services to make a profit, but a social enterprise puts a social or environmental aim first and reinvests most of its profit in that aim, while a traditional company mainly aims to reward its owners.",
+      "answer": "Both sell goods or services commercially, but a for-profit social enterprise uses commercial business practices to achieve social goals and reinvests its profits in them (not for the benefit of shareholders), while a traditional private company mainly aims to reward its owners.",
       "explain": "Social enterprises still need to be commercially successful: without profit they cannot fund their social purpose.",
-      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-socent-02",
       "tile": "social-enterprises",
       "type": "flash",
       "prompt": "What is a cooperative?",
-      "answer": "A for-profit social enterprise owned and run by its members (customers, workers or producers). Each member has one vote, and profits are shared among members.",
-      "explain": "Most are registered with limited liability, so they are separate legal entities from their member-owners.",
-      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+      "answer": "A for-profit social enterprise that is owned and managed by its members, who can be consumers, employees or producers. Members have equal voting rights and profits are shared among them.",
+      "explain": "Your teacher's features: limited liability, equal voting rights, profits shared among members (little tax paid), difficult to raise finance.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-socent-03",
       "tile": "social-enterprises",
       "type": "flash",
       "prompt": "Name three types of cooperative, with an example of each.",
-      "answer": "Consumer cooperative (The Co-op Group, UK), worker cooperative (Mondragon, Spain) and producer/agricultural cooperative (Amul, India).",
+      "answer": "Consumer co-operatives (owned by consumers, e.g. The Co-op Group, UK), employee co-operatives (owned and run by employees, e.g. Mondragon, Spain) and agricultural/producer co-operatives (farmers combine resources, e.g. Amul, India).",
       "explain": "Ask who the members are: customers, employees or producers such as farmers. Other types exist too, e.g. retailer co-ops (REWE), housing co-ops and credit unions, so do not write that there are only three.",
-      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-socent-04",
@@ -1308,30 +1443,30 @@
       "tile": "social-enterprises",
       "type": "short",
       "prompt": "Define a for-profit social enterprise. [2]",
-      "answer": "A for-profit social enterprise is a business that sells goods or services commercially to generate a profit, but whose main purpose is social or environmental, with most of its surplus reinvested in that purpose rather than paid out to owners.",
+      "answer": "A for-profit social enterprise uses commercial business practices in order to achieve social goals, such as improving the environment, building better communities and developing social wellbeing. It makes a profit but reinvests it in society or its social goals rather than for the benefit of shareholders, e.g. co-operatives.",
       "points": [
-        "A business that uses commercial activity (selling goods/services) to generate profit/revenue.",
-        "Its main aim is social or environmental, with profits mainly reinvested in that purpose rather than maximising returns to owners."
+        "Uses commercial business practices (selling goods or services) to achieve social goals, e.g. improving the environment, building better communities or developing social wellbeing [1]",
+        "Makes a profit but reinvests it in its social goals rather than for the benefit of shareholders, e.g. co-operatives [1]"
       ],
       "marks": 2,
-      "explain": "Do not confuse it with an NGO: an NGO is non-profit and usually relies on donations.",
-      "source": "October mock style"
+      "explain": "Your teacher's model definition. Do not confuse it with an NGO, which is not-for-profit and relies on donations.",
+      "source": "Teacher model answers: DP1 practice model answers"
     },
     {
       "id": "bm-socent-11",
       "tile": "social-enterprises",
       "type": "short",
       "prompt": "ReThread is a for-profit social enterprise in Berlin that makes bags from donated and recycled clothing. It employs and trains long-term unemployed people, sells at prices similar to well-known brands and reinvests most of its profit.\nExplain two benefits ReThread might gain compared with a traditional private company. [4]",
-      "answer": "First, a stronger brand and customer loyalty: ethically minded customers may choose ReThread over well-known brands at similar prices because each purchase supports jobs and recycling, increasing sales. Second, lower costs and outside support: donated clothing reduces the cost of materials, and its social aim may qualify it for grants or government support for employing long-term unemployed people, which improves its profit margins.",
+      "answer": "First, a clear social and environmental mission differentiates ReThread from the well-known brands it competes with, giving it a strong brand in the bag market. This gives it a competitive advantage, as customers may be more likely to buy from ReThread knowing they are supporting jobs and recycling at the same time. Second, its bags made from recycled clothing and its training of long-term unemployed people appeal to ethically minded customers, giving them a reason to choose ReThread over a similar bag at a similar price. Stronger customer loyalty, or the ability to charge a little more, could raise sales revenue and profit margins, funding more training and recycling projects.",
       "points": [
-        "Identifies a benefit, e.g. stronger brand image/customer loyalty.",
-        "Applies it: ethical customers choose ReThread over brands at similar prices because buying supports jobs and recycling.",
-        "Identifies a second benefit, e.g. lower input costs or access to grants/government support (or motivated staff).",
-        "Applies it: donated clothing cuts material costs; support for training long-term unemployed people."
+        "Identifies a benefit with case evidence, e.g. its social mission differentiates it from well-known brands, giving it a strong brand [1]",
+        "Develops it: a competitive advantage, as customers buy knowing they support jobs and recycling, so sales rise [1]",
+        "Identifies a second benefit with case evidence, e.g. recycled materials and training appeal to ethically minded customers (or donated clothing lowers material costs; grants for training) [1]",
+        "Develops it: loyalty or higher prices raise revenue and profit margins, funding more projects [1]"
       ],
       "marks": 4,
-      "explain": "Motivated, loyal staff who believe in the mission is another strong benefit to use.",
-      "source": "October mock style"
+      "explain": "Teacher's model (CleanWave): differentiation/competitive advantage and appeal to ethical customers, each ending with the effect on sales, revenue or margins.",
+      "source": "Teacher model answers: DP1 practice model answers"
     },
     {
       "id": "bm-socent-12",
@@ -1343,13 +1478,31 @@
       "source": "IB guide 1.2; BM_HL_1_2_and_1_4_Full_Notes"
     },
     {
+      "id": "bm-socent-13",
+      "tile": "social-enterprises",
+      "type": "flash",
+      "prompt": "State two advantages and two disadvantages of a co-operative.",
+      "answer": "Advantages: it motivates the member-owners (customers or employees), so they are more productive; it benefits the community because it is run on social principles (creates jobs). Disadvantages: slower decisions because every member has a say; limited sources of finance to expand.",
+      "explain": "Your teacher's table. Link each point to who the members are in the case (farmers, workers or customers).",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
+    },
+    {
+      "id": "bm-socent-14",
+      "tile": "social-enterprises",
+      "type": "flash",
+      "prompt": "How does your teacher's 2-mark definition of a for-profit social enterprise earn both marks?",
+      "answer": "Mark 1: the core meaning (uses commercial business practices to achieve social goals, such as improving the environment, building better communities and developing social wellbeing). Mark 2: a second, distinct detail (makes a profit but reinvests it in its social goals, not for shareholders, e.g. co-operatives).",
+      "explain": "Teacher's model (CleanWave). Two short sentences, each carrying a different idea.",
+      "source": "Teacher model answers: DP1 practice model answers"
+    },
+    {
       "id": "bm-ngo-01",
       "tile": "ngos",
       "type": "flash",
       "prompt": "What is an NGO?",
-      "answer": "A non-governmental organisation: a non-profit social enterprise in the private sector, independent of government, that promotes a social or environmental cause such as human rights or animal welfare.",
-      "explain": "NGOs work locally, nationally or internationally and often pressure governments to change policy.",
-      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+      "answer": "A non-governmental organisation: a not-for-profit social enterprise that puts pressure on governments to adopt policies in support of its social cause. It is independent of government.",
+      "explain": "Your teacher's features: limited liability (incorporated), often little or no tax (charitable status), reliant on donations and volunteers. Examples: Amnesty International, WWF, Greenpeace.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-ngo-02",
@@ -1443,14 +1596,14 @@
       "tile": "ngos",
       "type": "short",
       "prompt": "Outline two features of a non-governmental organisation (NGO). [2]",
-      "answer": "An NGO is non-profit: any surplus is reinvested in its social or environmental cause rather than paid to owners. It is also independent of government, operating in the private sector and usually funded by donations, often campaigning to influence government policy.",
+      "answer": "An NGO is not-for-profit and puts pressure on governments to adopt policies that support its social cause. It is reliant on donations and volunteers, and often pays little or no tax because it has charitable status.",
       "points": [
-        "Non-profit: surpluses reinvested in the cause, not distributed to owners.",
-        "Independent of government / in the private sector, usually funded by donations or campaigning to influence policy."
+        "One feature, e.g. not-for-profit and puts pressure on governments to support its social cause [1]",
+        "A second, different feature, e.g. reliant on donations and volunteers; limited liability as it is incorporated; pays little or no tax with charitable status; independent of government [1]"
       ],
       "marks": 2,
       "explain": "One mark per feature, so make each one clearly different.",
-      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-ngo-10",
@@ -1574,15 +1727,15 @@
       "id": "bm-vm-09",
       "tile": "vision-mission",
       "type": "short",
-      "prompt": "Explain one benefit of a clear mission statement for a business's employees. [2]",
-      "answer": "A clear mission statement tells employees what the business stands for and why it exists. This shared sense of purpose can motivate them and help them make everyday decisions that fit the organisation's values.",
+      "prompt": "Lumen Studio designs handmade lamps. Its mission statement is: 'To bring warmth to every room with handmade lighting that lasts a lifetime.' Explain one role of Lumen Studio's mission statement. [2]",
+      "answer": "The words 'handmade lighting that lasts a lifetime' can motivate customers who value craftsmanship and durable, less wasteful products to buy from Lumen Studio, because they feel the business shares their values. This differentiates Lumen from mass-produced lighting brands, increasing the likelihood of more sales.",
       "points": [
-        "Communicates the organisation's purpose and values to employees.",
-        "Explains the effect, e.g. motivates staff and guides their decisions so they act in line with the business's aims."
+        "Quotes or names a specific part of the mission statement and links it to a role for a named stakeholder, e.g. 'lasts a lifetime' motivates customers who value durable, handmade products (or guides employees' decisions on quality) [1]",
+        "Explains the consequence for Lumen Studio, e.g. it differentiates the brand from mass-produced rivals, so more sales; or staff take more care, so quality and reputation rise [1]"
       ],
       "marks": 2,
-      "explain": "The second mark needs a consequence (motivation or better decisions), not just a restatement of the purpose.",
-      "source": "IB syllabus"
+      "explain": "Teacher's marking note: 'Must refer to specific parts of MS.' An answer that does not quote or name part of the statement cannot get full marks.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
     },
     {
       "id": "bm-vm-10",
@@ -1738,6 +1891,20 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bm-obj-13",
+      "tile": "objectives",
+      "type": "short",
+      "prompt": "Kittiwake Skincare makes natural face creams sold in UK pharmacies. It plans to build a new factory and start selling in Europe next year. Suggest an appropriate strategic objective and an appropriate tactical objective for Kittiwake for next year. [2]",
+      "answer": "Strategic objective: increase Kittiwake's market share in Europe. Tactical objective: secure distribution agreements with two European pharmacy chains by December next year.",
+      "points": [
+        "An appropriate strategic objective: long-term and broad, linked to the case, e.g. increase European market share, improve long-term profitability, become more environmentally sustainable [1]",
+        "An appropriate tactical objective: short-term, specific and measurable with a deadline, linked to the case, e.g. open the new factory by September, sign two European pharmacy chains by December, cut the defect rate from 4% to 2% by June [1]"
+      ],
+      "marks": 2,
+      "explain": "Teacher's model table (Tangle Teezer): strategic objectives are broad and long-term with no figure needed; tactical objectives are SMART, with a figure and a date.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
+    },
+    {
       "id": "bm-csr-01",
       "tile": "ethics-csr",
       "type": "flash",
@@ -1831,17 +1998,17 @@
       "id": "bm-csr-09",
       "tile": "ethics-csr",
       "type": "short",
-      "prompt": "Explain one advantage and one disadvantage for a business of adopting CSR. [4]",
-      "answer": "An advantage is a better brand image: ethically minded customers may stay loyal or even pay more, increasing sales and long-term profit. A disadvantage is higher costs: for example, paying fair-trade prices to suppliers raises costs, which reduces profit margins in the short term and may cause conflict with shareholders who want higher dividends.",
+      "prompt": "Brackenridge Granola's CSR activities: it buys oats only from local farms at a guaranteed fair price, uses compostable packaging, and gives staff two paid days a year to volunteer at food banks. Some shareholders say these activities cost too much. Explain one advantage and one disadvantage of Brackenridge's approach to CSR. [4]",
+      "answer": "An advantage is that giving staff paid days to volunteer at food banks may give employees a sense of purpose and belonging, making them want to stay at Brackenridge and work harder. This lowers staff turnover and recruitment costs and can lead to better-quality granola. A disadvantage is the cost of these activities: paying a guaranteed fair price for oats and buying compostable packaging raise Brackenridge's costs, and shareholders are already concerned. This could reduce profits and dividends, leading to shareholder conflict and pressure on managers to cut back the CSR programme.",
       "points": [
-        "Identifies an advantage, e.g. improved brand image/customer loyalty, or attracting staff/investors.",
-        "Explains its effect, e.g. loyal ethical customers increase sales and long-term profit.",
-        "Identifies a disadvantage, e.g. higher costs or conflict with shareholders.",
-        "Explains its effect, e.g. fair-trade prices reduce short-term profit margins and dividends."
+        "Identifies an advantage linked to a specific CSR activity in the case, e.g. paid volunteering days motivate staff (or local fair-price oats / compostable packaging attract ethical customers) [1]",
+        "Develops it with the consequence for Brackenridge, e.g. staff stay and work harder, so lower turnover and better quality; or more loyal customers and sales [1]",
+        "Identifies a disadvantage linked to a specific CSR activity, e.g. the cost of the guaranteed fair price for oats or of compostable packaging [1]",
+        "Develops it with the consequence, e.g. lower profits and dividends, and conflict with shareholders who already think it costs too much [1]"
       ],
       "marks": 4,
-      "explain": "A good contrast is short term (costs rise now) versus long term (reputation pays off later).",
-      "source": "IB syllabus"
+      "explain": "Teacher's marking note: 'Must be specific to what CSR he actually did and why that exact thing was good or bad.' Name the activity; 'being socially responsible' alone scores little.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
     },
     {
       "id": "bm-csr-10",
@@ -1978,13 +2145,36 @@
       "source": "BM_HL_1_2_and_1_4_Full_Notes"
     },
     {
+      "id": "bm-sust-11",
+      "tile": "sustainability",
+      "type": "flash",
+      "prompt": "Name the three types of sustainability.",
+      "answer": "Environmental (protecting the planet: less waste, pollution and resource use), economic (the business can keep making a profit and survive in the long term) and social (treating people and communities fairly, e.g. fair wages, safe jobs, supporting the community).",
+      "explain": "Your teacher's test list names these three. They match the triple bottom line: planet, profit and people.",
+      "source": "Teacher's test topic list (Toddle, 28 Nov)"
+    },
+    {
+      "id": "bm-sust-12",
+      "tile": "sustainability",
+      "type": "short",
+      "prompt": "Kittiwake Skincare sells its creams in refillable glass jars and pays every employee at least the real living wage. Describe one way Kittiwake can be considered sustainable (refer to the type of sustainability). [2]",
+      "answer": "Kittiwake can be considered environmentally sustainable because it sells its creams in refillable glass jars. Customers can refill a jar instead of throwing away a plastic tub, which reduces the packaging sent to landfill and its environmental impact.",
+      "points": [
+        "Names the type of sustainability with the matching action from the case, e.g. environmental: refillable glass jars (or social: paying at least the real living wage) [1]",
+        "Describes the effect of that action, e.g. less packaging sent to landfill, reducing waste and environmental impact (or staff can afford a decent standard of living, improving their wellbeing) [1]"
+      ],
+      "marks": 2,
+      "explain": "Teacher's model (Tangle Teezer): 'environmentally sustainable as they use fully recyclable packaging' plus what that does (less waste sent to landfill).",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
+    },
+    {
       "id": "bm-stake-01",
       "tile": "stakeholder-types",
       "type": "flash",
       "prompt": "Define a stakeholder.",
-      "answer": "An individual or group that affects, or is affected by, the actions and decisions of a business.",
-      "explain": "Use both directions ('affects or is affected by'). Stakeholders can be internal (inside the business) or external (outside it).",
-      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+      "answer": "Anyone with a direct interest in, and who is affected by, the activities of a business. Stakeholders can also affect the business.",
+      "explain": "Your teacher's definition. Internal stakeholders operate from within the business; external stakeholders operate outside it but have an interest and can affect what it does.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-stake-02",
@@ -2000,9 +2190,9 @@
       "tile": "stakeholder-types",
       "type": "flash",
       "prompt": "Name five external stakeholders.",
-      "answer": "Any five of: customers, suppliers, government, competitors, pressure groups, trade unions, lenders (e.g. banks), the local community.",
-      "explain": "External stakeholders operate outside the business but have a direct interest in it.",
-      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+      "answer": "Any five of: customers, government, suppliers, competitors, lenders, pressure groups (also the local community).",
+      "explain": "Your teacher's list. External stakeholders operate from outside the business but have an interest in it and can affect what it does.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-stake-04",
@@ -2072,14 +2262,14 @@
       "tile": "stakeholder-types",
       "type": "short",
       "prompt": "Environmental pressure group Klarwasser has started a social-media campaign claiming Velora AG's Polish factory pollutes a nearby river.\nExplain one possible effect on Velora of the pressure-group campaign. [2]",
-      "answer": "The campaign could damage Velora's brand image as the claims spread on social media. Customers who care about the environment may switch to rival appliance makers, so Velora's sales and profit could fall unless it invests in cleaner production.",
+      "answer": "The campaign could harm Velora's reputation and brand image by drawing customers' attention to the pollution claims. If environmentally conscious customers then switch to rival appliance makers, Velora's sales and revenue could fall, and so could its share price.",
       "points": [
-        "Identifies an effect, e.g. damage to reputation/brand image (or higher costs of cleaner production, or a government investigation).",
-        "Explains the consequence for Velora, e.g. customers switch to rivals, lowering sales and profit."
+        "Identifies an effect, e.g. harm to reputation/brand image by drawing attention to the pollution claims (or higher costs of cleaner production, a government investigation) [1]",
+        "Explains the consequence for Velora, e.g. ethically conscious customers switch to rivals, so sales, revenue and the share price fall [1]"
       ],
       "marks": 2,
-      "explain": "Follow the chain: campaign → reputation → customers → sales and profit.",
-      "source": "October mock style"
+      "explain": "Teacher's model (BrightTech): campaign → reputation → customers switch → sales, revenue and share price fall.",
+      "source": "Teacher model answers: DP1 practice model answers"
     },
     {
       "id": "bm-stake-10",
@@ -2114,6 +2304,24 @@
       "answer": "Usually classed as internal, because they own the business; your class notes and most IB textbooks do this. Some sources class them as external, because most shareholders of a large company never work in it.",
       "explain": "In the exam, avoid the risk: use employees or managers as your internal example, and customers, suppliers or the local community as your external example.",
       "source": "BM_HL_1_2_and_1_4_Full_Notes; 1.4 revision notes"
+    },
+    {
+      "id": "bm-stake-13",
+      "tile": "stakeholder-types",
+      "type": "flash",
+      "prompt": "What does each internal stakeholder want?",
+      "answer": "Shareholders/owners: maximum profit for high dividends and a high share price. Management/CEOs: to make good decisions and receive a fair salary. Employees: good working conditions and a fair wage.",
+      "explain": "Your teacher's notes. Be ready to explain how each could affect the business positively or negatively.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
+    },
+    {
+      "id": "bm-stake-14",
+      "tile": "stakeholder-types",
+      "type": "flash",
+      "prompt": "What does each external stakeholder want?",
+      "answer": "Customers: fair prices and quality products. Government: correct taxes paid and laws followed. Suppliers: good relationships and being paid on time. Competitors: to compete on price and quality. Lenders: to be repaid with interest. Pressure groups: to persuade the business to change its actions.",
+      "explain": "Your teacher's notes. External stakeholders operate outside the business but can affect what it does.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
     },
     {
       "id": "bm-conf-01",
@@ -2225,16 +2433,16 @@
       "tile": "stakeholder-conflict",
       "type": "short",
       "prompt": "Backstube Lindner is a bakery café in a quiet residential street. The owner plans to open on Friday and Saturday evenings until 23:00 with outdoor seating and live acoustic music.\nExplain how one internal and one external stakeholder might conflict over the evening opening plan. [4]",
-      "answer": "Employees (internal) may not want to work late weekend shifts until 23:00, or will expect extra pay for unsocial hours, which raises the café's costs and conflicts with the owner's aim of increasing revenue. Local residents (external) will be disturbed by noise from live music and outdoor seating in a quiet street, so they may complain to the council or oppose a late licence, which could stop the plan.",
+      "answer": "One internal stakeholder is the owner, who supports evening opening to increase weekend customer numbers and stand out from other cafés. If customers buy extra drinks and pastries while listening to music, evening sales revenue rises, meeting the owner's profit objective. However, local residents (external) may oppose it because live music, outdoor seating and customers leaving at 23:00 would disturb their homes in a quiet residential street. They could complain to the café or the local council and push for lower music volumes or earlier closing, which would limit the evenings' appeal and reduce the extra revenue the owner hoped for: a direct conflict between the owner's profit objective and the community's wellbeing.",
       "points": [
-        "Identifies a relevant internal stakeholder, e.g. employees (or the owner).",
-        "Explains their interest/conflict, e.g. unwilling to work late weekend shifts or want extra pay, raising costs.",
-        "Identifies a relevant external stakeholder, e.g. local residents (or the local council).",
-        "Explains their interest/conflict, e.g. noise in a quiet residential street leads to complaints or objections to a licence."
+        "Identifies an internal stakeholder and their interest, e.g. the owner supports evening opening to attract weekend customers (accept employees not wanting late shifts) [1]",
+        "Develops it, e.g. extra drinks and pastries sold raise evening revenue and profit [1]",
+        "Identifies an external stakeholder and why they oppose it, e.g. local residents disturbed by music, outdoor seating and customers leaving at 23:00 in a quiet street [1]",
+        "Develops it and shows the conflict, e.g. complaints to the council lead to restrictions that cut the extra revenue: owner's profit versus residents' wellbeing [1]"
       ],
       "marks": 4,
-      "explain": "Use the case details: 'quiet residential street', '23:00' and 'live music' are there to be used.",
-      "source": "October mock style"
+      "explain": "Teacher's model (SmoothBlend Café) uses the owner versus local residents and finishes by naming the direct conflict.",
+      "source": "Teacher model answers: DP1 practice model answers"
     },
     {
       "id": "bm-conf-11",
@@ -2265,6 +2473,24 @@
       "source": "October mock style"
     },
     {
+      "id": "bm-conf-13",
+      "tile": "stakeholder-conflict",
+      "type": "flash",
+      "prompt": "Give two examples of stakeholder conflict.",
+      "answer": "Owners/shareholders want high profits and dividends, but employees want high wages. Owners/shareholders want high profits and dividends, but customers want low prices.",
+      "explain": "Your teacher's two examples: stakeholder conflict is when two stakeholder groups have competing interests.",
+      "source": "Teacher notes: Unit 1.1, 1.2 and 1.4"
+    },
+    {
+      "id": "bm-conf-14",
+      "tile": "stakeholder-conflict",
+      "type": "flash",
+      "prompt": "How is 'Explain how one internal and one external stakeholder might conflict over the decision' [4] marked?",
+      "answer": "2 + 2. The internal stakeholder's view with the case reason (1) and what it leads to (1); the external stakeholder's view with the case reason (1) and what it leads to (1). Finish by naming the direct conflict, e.g. the owner's profit objective versus residents' wellbeing.",
+      "explain": "Teacher's model (SmoothBlend Café): owner (more weekend revenue) versus local residents (noise, complaints to the council, earlier finishing times).",
+      "source": "Teacher model answers: DP1 practice model answers"
+    },
+    {
       "id": "bm-vm-11",
       "tile": "vision-mission",
       "type": "flash",
@@ -2272,6 +2498,20 @@
       "answer": "Pick out the exact words or part of the statement and explain how that part motivates or affects one named stakeholder (e.g. \"to be the greenest airline\" could motivate environmentally minded employees).",
       "explain": "Your teacher: refer to the exact part of the statement that is motivational or affects a certain stakeholder.",
       "source": "Teacher tip (Toddle, 27 Nov)"
+    },
+    {
+      "id": "bm-vm-12",
+      "tile": "vision-mission",
+      "type": "short",
+      "prompt": "Tidewell Buses' vision statement is: 'A city where every journey is zero-emission by 2035.' Explain one role of Tidewell's vision statement for its employees. [2]",
+      "answer": "The words 'every journey is zero-emission by 2035' give employees a clear long-term goal to work towards. This can motivate staff who care about the environment and guide their decisions, e.g. drivers and mechanics supporting the switch to electric buses, so they work with more commitment and Tidewell is more likely to reach its goal.",
+      "points": [
+        "Refers to a specific part of the vision statement and links it to a role for employees, e.g. 'zero-emission by 2035' gives a clear long-term direction that motivates environmentally minded staff [1]",
+        "Explains the consequence, e.g. staff support the switch to electric buses and work with more commitment, so Tidewell is more likely to reach its goal and staff turnover falls [1]"
+      ],
+      "marks": 2,
+      "explain": "Teacher's tip: refer to the exact part of the statement that motivates or affects a certain stakeholder.",
+      "source": "Teacher model answers: ANSWERS November summative assessment"
     },
     {
       "id": "bm-csr-11",
