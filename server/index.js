@@ -80,7 +80,7 @@ await app.register(fastifyStatic, {
   maxAge: DEV ? 0 : '1h',
   setHeaders(res, file) {
     if (file.includes(`${path.sep}fonts${path.sep}`)) res.setHeader('cache-control', 'public, max-age=31536000, immutable');
-    if (file.endsWith('index.html')) res.setHeader('cache-control', 'no-cache');
+    else if (/\.(html|js|css|webmanifest)$/.test(file)) res.setHeader('cache-control', 'no-cache');
   },
 });
 // SPA fallback: unknown non-API paths serve the app shell.

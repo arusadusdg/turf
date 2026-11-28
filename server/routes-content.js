@@ -25,6 +25,7 @@ async function runMaterial(id) {
     const fixed = m.tile_id ? tiles.find((t) => t.id === m.tile_id) : null;
     const files = pendingFiles.get(id) || [];
     pendingFiles.delete(id);
+    if (!files.length && (m.text || '').length < 80) throw new Error('The server restarted before this file was read. Upload it again.');
     const chars = m.chars || 0;
     const count = files.length && !chars ? 20 : Math.max(6, Math.min(40, Math.round(chars / 600)));
     const cards = await generateCards({ subject, tiles, fixedTile: fixed, title: m.title, text: m.text, files, count, userId: m.user_id });
