@@ -179,8 +179,10 @@ www.$DOMAIN {
 	redir https://$DOMAIN{uri} permanent
 }
 EOF
-mkdir -p /var/log/caddy && chown caddy:caddy /var/log/caddy
+mkdir -p /var/log/caddy
 caddy validate --config /etc/caddy/Caddyfile
+# validate runs as root and may create the log file; Caddy itself runs as the caddy user.
+chown -R caddy:caddy /var/log/caddy
 systemctl enable caddy
 systemctl reload caddy || systemctl restart caddy
 
