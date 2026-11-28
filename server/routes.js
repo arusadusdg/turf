@@ -400,8 +400,20 @@ export function planToday(userId, t = now()) {
       });
     }
   }
-  orders.sort((a, b) => b.priority - a.priority);
-  return { orders: orders.slice(0, 12) };
+  // Share the list between subjects the way the day's time is split, best targets first within each.
+  const N = 12;
+  const weights = subs.map((s) => ({ id: s.id, w: subjectWeight(s.examAt, t) }));
+  const total = weights.reduce((a, x) => a + x.w, 0) || 1;
+  const picked = [];
+  for (const { id, w } of weights) {
+    const share = w / total;
+    if (share < 0.08) continue;
+    const quota = Math.max(1, Math.round(share * N));
+    orders.filter((o) => o.subjectId === id).sort((a, b) => b.priority - a.priority).slice(0, quota)
+      .forEach((o, i) => picked.push({ ...o, slot: (i + 0.5) / quota }));
+  }
+  picked.sort((a, b) => a.slot - b.slot || b.priority - a.priority);
+  return { orders: picked.slice(0, N).map(({ slot, ...o }) => o) };
 }
 
 export function planFull(userId, t = now()) {

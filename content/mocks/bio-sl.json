@@ -1,0 +1,348 @@
+{
+  "subject": "bio-sl",
+  "papers": [
+    {
+      "id": "bio-sl-mock-a",
+      "title": "Practice paper A",
+      "minutes": 60,
+      "total": 43,
+      "instructions": "Answer all questions. Section A has 20 multiple-choice questions worth 1 mark each: write only the letter of your answer (A, B, C or D). Section B has four data-based and structured questions worth 23 marks: use the information given, show your working for calculations and give units. Suggested timing: about 20 minutes for Section A and 40 minutes for Section B. Topics: A1.1 Water, A1.2 Nucleic acids, A2.2 Cell structure.",
+      "sections": [
+        {
+          "title": "Section A: multiple choice",
+          "cases": [
+            {
+              "title": "Questions 1 to 10",
+              "text": "",
+              "questions": [
+                {
+                  "id": "1", "tile": "water-polarity", "type": "short",
+                  "prompt": "What causes the partial charges on the atoms of a water molecule?\nA. Oxygen gains an electron from each hydrogen atom\nB. Hydrogen attracts the shared electrons more strongly than oxygen does\nC. Hydrogen bonds pull electrons towards the hydrogen atoms\nD. Oxygen attracts the shared electrons more strongly than hydrogen does",
+                  "marks": 1,
+                  "markscheme": ["D [1]"],
+                  "model": "D, because oxygen is more electronegative than hydrogen, so the electrons in each covalent O–H bond are shared unequally, giving oxygen a δ− charge and each hydrogen a δ+ charge. A describes ionic bonding, where electrons are transferred completely.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "2", "tile": "cohesion-adhesion", "type": "short",
+                  "prompt": "Water moves through the narrow spaces between soil particles and through the cellulose walls of leaf cells. Which property of water mainly causes this?\nA. Adhesion to polar and charged surfaces\nB. Cohesion between water and non-polar surfaces\nC. High specific heat capacity\nD. High thermal conductivity",
+                  "marks": 1,
+                  "markscheme": ["A [1]"],
+                  "model": "A, because water is attracted to polar and charged materials such as cellulose and soil particles (adhesion), which draws it along narrow spaces by capillary action. Cohesion is attraction between water molecules, not between water and other surfaces.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "3", "tile": "cohesion-adhesion", "type": "short",
+                  "prompt": "A pond skater can stand on the surface of a pond without sinking. Which explains this?\nA. The pond skater is denser than water\nB. Water adheres strongly to the pond skater's waxy legs\nC. Hydrogen bonds between water molecules at the surface create surface tension\nD. Covalent bonds between water molecules at the surface are especially strong",
+                  "marks": 1,
+                  "markscheme": ["C [1]"],
+                  "model": "C, because cohesion between surface water molecules, caused by hydrogen bonding, creates surface tension that supports the insect. Wax is non-polar, so water does not adhere to it, and neighbouring water molecules are not joined by covalent bonds.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "4", "tile": "water-solvent", "type": "short",
+                  "prompt": "Which substance is transported in blood plasma mainly inside lipoproteins, rather than dissolved in the plasma?\nA. Glucose\nB. Sodium chloride\nC. Amino acids\nD. Cholesterol",
+                  "marks": 1,
+                  "markscheme": ["D [1]"],
+                  "model": "D, because cholesterol is non-polar (hydrophobic), so it does not dissolve in plasma and is carried inside lipoproteins. Glucose, sodium chloride and amino acids are hydrophilic and dissolve in the plasma.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "5", "tile": "water-physical", "type": "short",
+                  "prompt": "Which property of water means that a diving bird such as the black-throated loon needs a streamlined body to swim quickly underwater?\nA. High viscosity\nB. High specific heat capacity\nC. High buoyancy\nD. High thermal conductivity",
+                  "marks": 1,
+                  "markscheme": ["A [1]"],
+                  "model": "A, because water is much more viscous than air, so it resists movement through it; a streamlined body reduces this drag.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "6", "tile": "water-origin", "type": "short",
+                  "prompt": "Which statement about water and the search for extraterrestrial life is correct?\nA. Planets in the Goldilocks zone of a star could have liquid water on their surface\nB. Any planet with ice must already support life\nC. Earth's water was produced by the first living cells\nD. Liquid water can only exist on planets with no atmosphere",
+                  "marks": 1,
+                  "markscheme": ["A [1]"],
+                  "model": "A, because the Goldilocks zone is the range of distances from a star where temperatures allow liquid water, which all known life needs. Earth's water is thought to have come from asteroids, before life existed.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "7", "tile": "nucleotides", "type": "short",
+                  "prompt": "Which part of a nucleotide differs between the four nucleotides found in DNA?\nA. The phosphate group\nB. The pentose sugar\nC. The nitrogenous base\nD. The bond between the sugar and the phosphate",
+                  "marks": 1,
+                  "markscheme": ["C [1]"],
+                  "model": "C, because all DNA nucleotides have the same phosphate and the same sugar (deoxyribose); only the base differs (A, T, C or G).",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "8", "tile": "dna-vs-rna", "type": "short",
+                  "prompt": "A sample of nucleic acid is found to contain ribose. Which other feature would it have?\nA. Thymine\nB. Two antiparallel strands\nC. Deoxyribose as well as ribose\nD. Uracil instead of thymine",
+                  "marks": 1,
+                  "markscheme": ["D [1]"],
+                  "model": "D, because ribose means the nucleic acid is RNA, and RNA contains uracil in place of thymine. RNA is usually single-stranded.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "9", "tile": "sugar-phosphate", "type": "short",
+                  "prompt": "How many covalent bonds between sugar and phosphate are formed when 20 nucleotides are joined into a single strand?\nA. 10\nB. 19\nC. 20\nD. 40",
+                  "marks": 1,
+                  "markscheme": ["B [1]"],
+                  "model": "B, because joining 20 nucleotides in a chain needs one condensation reaction between each neighbouring pair: 20 − 1 = 19 bonds.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "10", "tile": "double-helix", "type": "short",
+                  "prompt": "In a sample of double-stranded DNA, 18% of the bases are thymine. What percentage of the bases are cytosine?\nA. 18%\nB. 32%\nC. 36%\nD. 64%",
+                  "marks": 1,
+                  "markscheme": ["B [1]"],
+                  "model": "B, because thymine pairs with adenine, so A + T = 36%. That leaves 64% for C + G, and C = G, so cytosine = 32%.",
+                  "answer": "", "unit": ""
+                }
+              ]
+            },
+            {
+              "title": "Questions 11 to 20",
+              "text": "",
+              "questions": [
+                {
+                  "id": "11", "tile": "double-helix", "type": "short",
+                  "prompt": "Which describes the position of the bases in a DNA double helix?\nA. On the inside of the helix, attached to the sugars\nB. On the outside of the helix, attached to the phosphates\nC. On the inside of the helix, attached to the phosphates\nD. On the outside of the helix, attached to the sugars",
+                  "marks": 1,
+                  "markscheme": ["A [1]"],
+                  "model": "A, because each base is attached to the sugar of its nucleotide and points inwards, where it pairs with a complementary base on the other strand; the sugar–phosphate backbones are on the outside.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "12", "tile": "genetic-code", "type": "short",
+                  "prompt": "How many different base sequences are possible for a section of DNA that is 6 nucleotides long?\nA. 24\nB. 1 296\nC. 4 096\nD. 46 656",
+                  "marks": 1,
+                  "markscheme": ["C [1]"],
+                  "model": "C, because there are 4 possible bases at each of the 6 positions: 4⁶ = 4 096. 1 296 is 6⁴ and 24 is 4 × 6.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "13", "tile": "genetic-code", "type": "short",
+                  "prompt": "During transcription, which RNA base pairs with adenine on the DNA template strand?\nA. Thymine\nB. Cytosine\nC. Guanine\nD. Uracil",
+                  "marks": 1,
+                  "markscheme": ["D [1]"],
+                  "model": "D, because RNA contains uracil instead of thymine, so adenine on the DNA template is matched by uracil in the RNA.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "14", "tile": "magnification", "type": "short",
+                  "prompt": "A scale bar on a micrograph is 40 mm long and is labelled 2 µm. What is the magnification of the micrograph?\nA. ×80\nB. ×2 000\nC. ×20 000\nD. ×80 000",
+                  "marks": 1,
+                  "markscheme": ["C [1]"],
+                  "model": "C, because 40 mm = 40 000 µm, and 40 000 µm ÷ 2 µm = ×20 000. Option A forgets to convert mm to µm.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "15", "tile": "magnification", "type": "short",
+                  "prompt": "A nucleus is 8 µm in diameter. How wide will its image be in a drawing at a magnification of ×2 500?\nA. 0.32 mm\nB. 2 mm\nC. 20 mm\nD. 200 mm",
+                  "marks": 1,
+                  "markscheme": ["C [1]"],
+                  "model": "C, because image size = actual size × magnification = 8 µm × 2 500 = 20 000 µm, which is 20 mm.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "16", "tile": "cell-theory", "type": "short",
+                  "prompt": "Which structures are found in both prokaryotic and eukaryotic cells?\nA. Plasma membrane and ribosomes\nB. Nucleus and ribosomes\nC. Mitochondria and plasma membrane\nD. Nucleoid region and cell wall",
+                  "marks": 1,
+                  "markscheme": ["A [1]"],
+                  "model": "A, because all cells have a plasma membrane and ribosomes. Prokaryotes have no nucleus or mitochondria, and eukaryotes have no nucleoid (and animal cells have no cell wall).",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "17", "tile": "eukaryotes", "type": "short",
+                  "prompt": "Which organelle contains hydrolytic enzymes that digest worn-out organelles?\nA. Golgi apparatus\nB. Lysosome\nC. Smooth endoplasmic reticulum\nD. Ribosome",
+                  "marks": 1,
+                  "markscheme": ["B [1]"],
+                  "model": "B, because lysosomes are membrane-bound sacs of hydrolytic (digestive) enzymes that break down worn-out organelles and engulfed material.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "18", "tile": "cell-types", "type": "short",
+                  "prompt": "A cell has a cellulose cell wall, a large permanent vacuole and chloroplasts, but no centrioles. What type of cell is it?\nA. Prokaryote\nB. Fungal\nC. Animal\nD. Plant",
+                  "marks": 1,
+                  "markscheme": ["D [1]"],
+                  "model": "D, because a cellulose cell wall, chloroplasts and a large permanent vacuole are features of plant cells. Fungal walls are chitin, prokaryote walls are peptidoglycan, and animal cells have no wall.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "19", "tile": "atypical-cells", "type": "short",
+                  "prompt": "Why are aseptate fungal hyphae described as atypical?\nA. They have no nucleus\nB. They have no cross-walls, so many nuclei share continuous cytoplasm\nC. They have no cell wall\nD. They contain chloroplasts",
+                  "marks": 1,
+                  "markscheme": ["B [1]"],
+                  "model": "B, because aseptate hyphae lack septa (cross-walls), so one long hypha contains many nuclei in continuous cytoplasm instead of being divided into separate cells.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "20", "tile": "micrographs", "type": "short",
+                  "prompt": "Which technique allows the three-dimensional structure of proteins to be studied in an almost natural state?\nA. Staining with iodine\nB. Cryogenic electron microscopy\nC. Light microscopy with a fluorescent stain\nD. Measuring with an eyepiece graticule",
+                  "marks": 1,
+                  "markscheme": ["B [1]"],
+                  "model": "B, because cryo-EM freezes samples very rapidly, so proteins keep an almost natural structure, and many images are combined to work out their 3D shape.",
+                  "answer": "", "unit": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Section B: data and structured questions",
+          "cases": [
+            {
+              "title": "Question 21: Capillary rise of water",
+              "text": "A student stood clean glass capillary tubes of different internal diameters upright in a dish of water at 20 °C and measured how high the water rose in each tube. Each value is the mean of three tubes.\n\nInternal diameter of tube / mm | Mean height of water rise / mm\n0.5 | 59\n1.0 | 30\n1.5 | 20\n2.0 | 15\n\nThe surface of glass has many polar groups. The student then repeated the experiment with 1.0 mm tubes whose inner surface had been coated with a thin layer of non-polar wax. The water did not rise in these tubes.",
+              "questions": [
+                {
+                  "id": "21a", "tile": "cohesion-adhesion", "type": "short",
+                  "prompt": "Describe the relationship between the internal diameter of the tube and the height of water rise.",
+                  "marks": 2,
+                  "markscheme": [
+                    "As the internal diameter increases, the height of water rise decreases (negative / inverse relationship) [1]",
+                    "Data used to support the trend, e.g. doubling the diameter from 0.5 mm to 1.0 mm (about) halves the height from 59 mm to 30 mm / diameter × height is about 30 for every tube [1]"
+                  ],
+                  "model": "As the internal diameter of the tube increases, the height that the water rises decreases. The relationship is inverse: doubling the diameter from 0.5 mm to 1.0 mm halves the height from 59 mm to 30 mm, and doubling it again to 2.0 mm halves the height to 15 mm.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "21b", "tile": "cohesion-adhesion", "type": "short",
+                  "prompt": "Explain why water rises in the glass tubes but not in the wax-coated tubes.",
+                  "marks": 3,
+                  "markscheme": [
+                    "Water molecules are polar / have δ+ hydrogen and δ− oxygen [1]",
+                    "Adhesion: water is attracted to / forms hydrogen bonds with the polar groups on the glass, so it is drawn up the wall of the tube [1]",
+                    "Cohesion: hydrogen bonds between water molecules pull more water up behind, so a column of water rises (capillary action) [1]",
+                    "Wax is non-polar / hydrophobic, so there is no adhesion and the water does not rise [1]"
+                  ],
+                  "model": "Water molecules are polar. In the glass tubes, water molecules are attracted to the polar groups on the glass and form hydrogen bonds with them (adhesion), so water is drawn up the walls. Hydrogen bonds between water molecules (cohesion) then pull more water up behind, so a column of water rises by capillary action. Wax is non-polar, so water does not adhere to it and there is nothing to draw the water up the wax-coated tubes.",
+                  "answer": "", "unit": ""
+                }
+              ]
+            },
+            {
+              "title": "Question 22: Water and air as habitats",
+              "text": "The table shows approximate values for some physical properties of water and air at 20 °C.\n\nProperty | Water | Air\nDensity / kg m−3 | 1 000 | 1.2\nSpecific heat capacity / J g−1 °C−1 | 4.2 | 1.0\nThermal conductivity / W m−1 °C−1 | 0.60 | 0.025\nViscosity / mPa s | 1.0 | 0.018\n\nThe ringed seal (Pusa hispida) lives and hunts in Arctic seas. It has a thick layer of blubber (fat) under its skin and a streamlined body.",
+              "questions": [
+                {
+                  "id": "22a", "tile": "water-physical", "type": "calc",
+                  "prompt": "Calculate how many times greater the thermal conductivity of water is than that of air.",
+                  "marks": 1,
+                  "markscheme": ["0.60 ÷ 0.025 = 24 (times greater) [1]"],
+                  "model": "Thermal conductivity of water ÷ thermal conductivity of air = 0.60 ÷ 0.025 = 24. Water conducts heat 24 times better than air.",
+                  "answer": "24", "unit": "times"
+                },
+                {
+                  "id": "22b", "tile": "water-physical", "type": "short",
+                  "prompt": "Using the data, explain how the blubber and streamlined body of the ringed seal are adaptations to the physical properties of water.",
+                  "marks": 3,
+                  "markscheme": [
+                    "Water's thermal conductivity is much higher than air's (about 24 times), so heat is lost quickly from the seal's body in water [1]",
+                    "Blubber is a good insulator, so it reduces heat loss / keeps the seal's body warm [1]",
+                    "Water is much more viscous than air (1.0 compared with 0.018 mPa s), so there is more resistance / drag when swimming [1]",
+                    "A streamlined body reduces drag, so the seal can swim fast / uses less energy when hunting [1]",
+                    "Blubber is less dense than water, so it increases the seal's buoyancy [1]"
+                  ],
+                  "model": "Water has a thermal conductivity about 24 times higher than air, so a seal in Arctic water loses body heat very quickly. Its thick blubber is a good insulator and reduces this heat loss. Water is also much more viscous than air (1.0 compared with 0.018 mPa s), so it resists movement; the seal's streamlined body reduces drag, so it can swim fast to catch prey while using less energy.",
+                  "answer": "", "unit": ""
+                }
+              ]
+            },
+            {
+              "title": "Question 23: A DNA base sequence",
+              "text": "The base sequence of part of one strand of a DNA molecule is shown below.\n\nTACGGATTC",
+              "questions": [
+                {
+                  "id": "23a", "tile": "double-helix", "type": "short",
+                  "prompt": "State the base sequence of the complementary DNA strand.",
+                  "marks": 1,
+                  "markscheme": ["ATGCCTAAG [1]"],
+                  "model": "ATGCCTAAG, because adenine pairs with thymine and cytosine pairs with guanine.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "23b", "tile": "dna-vs-rna", "type": "short",
+                  "prompt": "State the base sequence of an RNA strand formed by complementary base pairing with this DNA strand.",
+                  "marks": 1,
+                  "markscheme": ["AUGCCUAAG (uracil in place of thymine) [1]"],
+                  "model": "AUGCCUAAG. RNA has uracil instead of thymine, so each A on the DNA is matched by U in the RNA.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "23c", "tile": "genetic-code", "type": "calc",
+                  "prompt": "Calculate how many different base sequences are possible for a section of DNA of this length. Show your working.",
+                  "marks": 2,
+                  "markscheme": [
+                    "The section has 9 bases, with 4 possible bases at each position, so the number of sequences is 4⁹ [1]",
+                    "262 144 [1]"
+                  ],
+                  "model": "The section is 9 bases long and each position can be any of 4 bases, so the number of possible sequences is 4⁹ = 262 144.",
+                  "answer": "262144", "unit": "sequences"
+                },
+                {
+                  "id": "23d", "tile": "genetic-code", "type": "short",
+                  "prompt": "This base sequence would code for the same amino acids in a bacterium, a plant and a human. Explain why this is evidence for universal common ancestry.",
+                  "marks": 2,
+                  "markscheme": [
+                    "The genetic code is (almost) universal: the same codons code for the same amino acids in all organisms [1]",
+                    "The code is arbitrary, so it is unlikely to have evolved identically more than once; all organisms inherited it from a single common ancestor [1]"
+                  ],
+                  "model": "The genetic code is almost universal, so the same codons code for the same amino acids in bacteria, plants and humans. Because the code is arbitrary, it is very unlikely that the same code evolved independently in each group; the best explanation is that they all inherited it from one common ancestor.",
+                  "answer": "", "unit": ""
+                }
+              ]
+            },
+            {
+              "title": "Question 24: Electron micrograph of a pancreatic cell",
+              "text": "An electron micrograph shows part of a cell from the pancreas that secretes digestive enzymes. The micrograph has a scale bar 25 mm long, labelled 5 µm.\n\nThe micrograph shows:\n- a nucleus surrounded by a double membrane with pores\n- many mitochondria; one mitochondrion is 6 mm long on the image\n- large amounts of rough endoplasmic reticulum\n- a Golgi apparatus\n- many small vesicles near the plasma membrane",
+              "questions": [
+                {
+                  "id": "24a", "tile": "magnification", "type": "calc",
+                  "prompt": "Calculate the magnification of the micrograph. Show your working.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Scale bar converted to the same units: 25 mm = 25 000 µm, divided by 5 µm [1]",
+                    "×5 000 [1]"
+                  ],
+                  "model": "Scale bar length = 25 mm = 25 000 µm. Magnification = 25 000 µm ÷ 5 µm = ×5 000.",
+                  "answer": "5000", "unit": "×"
+                },
+                {
+                  "id": "24b", "tile": "magnification", "type": "calc",
+                  "prompt": "Calculate the actual length of the mitochondrion in µm. Show your working.",
+                  "marks": 2,
+                  "markscheme": [
+                    "6 mm = 6 000 µm and actual length = image length ÷ magnification = 6 000 ÷ 5 000 (or the correct use of the student's own magnification from 24a) [1]",
+                    "1.2 µm [1]"
+                  ],
+                  "model": "Image length = 6 mm = 6 000 µm. Actual length = image length ÷ magnification = 6 000 µm ÷ 5 000 = 1.2 µm.",
+                  "answer": "1.2", "unit": "µm"
+                },
+                {
+                  "id": "24c", "tile": "prokaryotes", "type": "short",
+                  "prompt": "Using evidence from the micrograph, deduce whether this cell is prokaryotic or eukaryotic. Give two reasons.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Eukaryotic, with one valid reason, e.g. it has a nucleus surrounded by a double membrane (nuclear envelope with pores); prokaryotes have a nucleoid with no membrane [1]",
+                    "A second valid reason, e.g. it has membrane-bound organelles such as mitochondria, rough ER or a Golgi apparatus, which prokaryotes do not have [1]"
+                  ],
+                  "model": "The cell is eukaryotic. It has a nucleus surrounded by a double membrane with pores, whereas a prokaryote's DNA lies in a nucleoid region with no membrane. It also has membrane-bound organelles, such as mitochondria, rough ER and a Golgi apparatus, which prokaryotes do not have.",
+                  "answer": "", "unit": ""
+                },
+                {
+                  "id": "24d", "tile": "eukaryotes", "type": "short",
+                  "prompt": "Outline the roles of the rough endoplasmic reticulum and the Golgi apparatus in producing and secreting the digestive enzymes.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Rough ER: its ribosomes synthesise the enzymes (proteins), which are transported through the ER / in vesicles to the Golgi apparatus [1]",
+                    "Golgi apparatus: modifies / processes the enzymes and packages them into secretory vesicles, which fuse with the plasma membrane to release them (exocytosis) [1]"
+                  ],
+                  "model": "Ribosomes on the rough ER synthesise the digestive enzymes, which pass into the ER and are carried in vesicles to the Golgi apparatus. The Golgi apparatus modifies the enzymes and packages them into secretory vesicles, which move to the plasma membrane and fuse with it, releasing the enzymes by exocytosis.",
+                  "answer": "", "unit": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

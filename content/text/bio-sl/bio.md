@@ -10,7 +10,3 @@
   - Whilst Linnaeus recognised species using the morphological concept (appearance), Mayr used the biological concept (reproduction).
   - Linnaeus thought that species were static; however, Mayr believed them to be evolving populations.
   - Linnaeus devised both binomial nomenclature and the taxonomic hierarchy, both of which are still applied today. In contrast, Mayr altered the way in which species limits are recognised and went on to describe the process of speciation.
-**What I fixed after the Humanizer:**
-  - It had merged the notes into paragraphs, so I split them back into bullet points.
-  - It had dropped "produce **fertile** offspring" from the definition, so I put it back.
-  - It wrote "18 th" and "20 th", so I fixed the spacing.
