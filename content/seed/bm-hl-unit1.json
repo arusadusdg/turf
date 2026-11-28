@@ -1,0 +1,2120 @@
+{
+  "subject": "bm-hl",
+  "cards": [
+    {
+      "id": "bm-goods-01",
+      "tile": "goods-services",
+      "type": "flash",
+      "prompt": "What is the difference between a good and a service?",
+      "answer": "A good is a tangible (physical) product, such as a bottle of beer. A service is an intangible product, such as a haircut or a bank account.",
+      "explain": "Many businesses sell both: a bakery café sells pastries (goods) and table service (a service).",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-goods-02",
+      "tile": "goods-services",
+      "type": "flash",
+      "prompt": "Define added value.",
+      "answer": "The difference between the selling price of a product and the cost of the bought-in materials and components used to make it.",
+      "explain": "Added value is not profit: wages, rent and other costs still have to be paid out of it.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-goods-03",
+      "tile": "goods-services",
+      "type": "flash",
+      "prompt": "What is the role of a business, according to the IB syllabus?",
+      "answer": "To combine human, physical and financial resources to create goods and services that meet customers' needs and wants.",
+      "explain": "Think of it as a process: inputs (resources) are turned into outputs (goods and services) for customers.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-goods-04",
+      "tile": "goods-services",
+      "type": "flash",
+      "prompt": "Name the four main business functions.",
+      "answer": "Human resources, finance and accounts, marketing, and operations.",
+      "explain": "The functions depend on each other, e.g. marketing's sales forecast tells operations how much to produce and finance how much cash is needed.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-goods-05",
+      "tile": "goods-services",
+      "type": "flash",
+      "prompt": "State three ways a business can increase its added value.",
+      "answer": "Any three of: a strong brand, better design or packaging, higher-quality ingredients or craftsmanship, excellent customer service, extra convenience (e.g. delivery), a unique selling point.",
+      "explain": "Each of these lets the business charge more than the extra cost of its inputs.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-goods-06",
+      "tile": "goods-services",
+      "type": "mcq",
+      "prompt": "A brewery buys ingredients and bottles for €12 per crate and sells each crate for €30. What does the €18 difference represent?",
+      "options": ["Profit per crate", "Added value per crate", "Revenue per crate", "Fixed cost per crate"],
+      "answer": "Added value per crate",
+      "explain": "Only bought-in materials have been subtracted. Profit would also subtract wages, rent and other costs.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-goods-07",
+      "tile": "goods-services",
+      "type": "mcq",
+      "prompt": "Which of these is a service rather than a good?",
+      "options": ["A bottle of craft beer", "A pair of running shoes", "A box of fresh pastries", "A car insurance policy"],
+      "answer": "A car insurance policy",
+      "explain": "Insurance is intangible: the customer buys protection, not a physical item.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-goods-08",
+      "tile": "goods-services",
+      "type": "mcq",
+      "prompt": "Which change would reduce a café's added value per coffee, if nothing else changes?",
+      "options": ["It raises the price of a coffee by 20 cents", "Its coffee bean supplier raises its prices", "It switches to a cheaper milk of equal quality", "It adds latte art and charges a premium"],
+      "answer": "Its coffee bean supplier raises its prices",
+      "explain": "Added value = selling price − cost of bought-in materials. Dearer beans raise input costs, so the gap shrinks.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-goods-09",
+      "tile": "goods-services",
+      "type": "short",
+      "prompt": "NordBrew is a craft brewery that buys barley and hops from local farms and sells beer to restaurants and in its own tap room. Its owner wants to launch a premium barrel-aged beer.\nDefine added value and give an example of how NordBrew might add value. [2]",
+      "answer": "Added value is the difference between the price customers pay for a product and the cost of the bought-in materials used to make it. NordBrew could add value by launching its premium barrel-aged beer, which customers will pay far more for than the extra cost of the barley and hops.",
+      "points": [
+        "Correct definition: selling price minus the cost of bought-in materials/inputs.",
+        "Relevant example applied to NordBrew, e.g. the premium barrel-aged beer, strong local branding or the tap-room experience allowing a higher price."
+      ],
+      "marks": 2,
+      "explain": "The example must be about NordBrew, not a generic firm, to get the second mark.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-goods-10",
+      "tile": "goods-services",
+      "type": "short",
+      "prompt": "Explain one way a business could increase its added value without raising its selling price. [2]",
+      "answer": "It could cut the cost of its bought-in materials, for example by buying ingredients in bulk or finding a cheaper supplier of the same quality. Because the selling price stays the same while input costs fall, the gap between price and input cost (the added value) per unit rises.",
+      "points": [
+        "Identifies a way to reduce the cost of bought-in materials, e.g. bulk buying or a cheaper supplier of equal quality.",
+        "Explains that with the same price and lower input costs, the difference (added value per unit) increases."
+      ],
+      "marks": 2,
+      "explain": "Added value has two sides: raise the price customers will pay, or lower the cost of inputs.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-goods-11",
+      "tile": "goods-services",
+      "type": "calc",
+      "prompt": "A bakery sells a celebration cake for €45. The flour, eggs, cream and box bought in for it cost €13.50.\nCalculate the added value per cake.",
+      "answer": "31.5",
+      "unit": "€",
+      "tolerance": 0.01,
+      "marks": 1,
+      "explain": "Added value = €45 − €13.50 = €31.50. Wages and rent are not subtracted: they are paid out of added value.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-goods-12",
+      "tile": "goods-services",
+      "type": "calc",
+      "prompt": "A café sold 1,800 coffees at €3.50 and 900 pastries at €2.60 last month. Costs: rent €1,200, wages €3,100, ingredients €1,900, advertising 5% of sales revenue.\nCalculate the profit or loss for the month.",
+      "answer": "2008",
+      "unit": "€",
+      "tolerance": 0.01,
+      "marks": 2,
+      "explain": "Revenue = 1,800 × 3.50 + 900 × 2.60 = €8,640; costs = 1,200 + 3,100 + 1,900 + 432 (5% advertising) = €6,632. Profit = 8,640 − 6,632 = €2,008.",
+      "source": "October mock style"
+    },
+
+    {
+      "id": "bm-fop-01",
+      "tile": "factors-of-production",
+      "type": "flash",
+      "prompt": "Name the four factors of production.",
+      "answer": "Land, labour, capital and enterprise.",
+      "explain": "Land = natural resources, labour = human effort, capital = man-made resources, enterprise = organising the other three and taking the risk.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-fop-02",
+      "tile": "factors-of-production",
+      "type": "flash",
+      "prompt": "What is 'land' as a factor of production?",
+      "answer": "All natural resources used in production, such as the site itself, water, minerals, timber, fish and crops like barley.",
+      "explain": "Land is not just the plot a shop stands on: it covers all gifts of nature.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-fop-03",
+      "tile": "factors-of-production",
+      "type": "flash",
+      "prompt": "What is 'capital' as a factor of production?",
+      "answer": "Man-made resources used to produce goods and services, such as machinery, tools, vehicles and buildings.",
+      "explain": "Trap: capital goods are used to make other products; they are not the products sold to customers.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-fop-04",
+      "tile": "factors-of-production",
+      "type": "flash",
+      "prompt": "What is 'enterprise' as a factor of production?",
+      "answer": "The skills of an entrepreneur in organising land, labour and capital to produce goods or services, and taking the financial risk of doing so.",
+      "explain": "Without enterprise the other factors are never brought together; the reward for taking the risk is profit.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-fop-05",
+      "tile": "factors-of-production",
+      "type": "flash",
+      "prompt": "What is 'labour' as a factor of production?",
+      "answer": "The physical and mental effort of people (human resources) used in production. Both the number of workers and their skills matter.",
+      "explain": "A skilled workforce (e.g. trained brewers) produces more and better output than the same number of unskilled workers.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-fop-06",
+      "tile": "factors-of-production",
+      "type": "mcq",
+      "prompt": "A craft brewery buys a second, larger brewing tank to meet rising orders. Which factor of production is it increasing?",
+      "options": ["Land", "Labour", "Capital", "Enterprise"],
+      "answer": "Capital",
+      "explain": "A brewing tank is a man-made resource used to make other products, so it is capital.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-fop-07",
+      "tile": "factors-of-production",
+      "type": "mcq",
+      "prompt": "For a brewery, which of these is an example of 'land'?",
+      "options": ["The bottling machine on site", "The brewers who run each batch", "Barley and spring water used in brewing", "The owner's plan to launch a new beer"],
+      "answer": "Barley and spring water used in brewing",
+      "explain": "Land means natural resources. The machine is capital, the brewers are labour and the owner's plan is enterprise.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-fop-08",
+      "tile": "factors-of-production",
+      "type": "mcq",
+      "prompt": "The IB syllabus says businesses combine human, physical and financial resources. Which of these is a financial resource?",
+      "options": ["A bank loan to buy new equipment", "A warehouse used to store stock", "A team of trained sales staff", "Raw materials bought from suppliers"],
+      "answer": "A bank loan to buy new equipment",
+      "explain": "Financial resources are money and sources of finance. The warehouse and raw materials are physical resources; staff are human resources.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-fop-09",
+      "tile": "factors-of-production",
+      "type": "short",
+      "prompt": "NordBrew, a craft brewery, cannot brew enough beer because restaurant orders have doubled this year.\nIdentify and explain two factors of production NordBrew needs to increase its output. [4]",
+      "answer": "Capital: NordBrew needs more or larger brewing tanks and bottling equipment, because its current equipment limits how many batches it can brew, so extra capital raises its capacity to meet the doubled orders. Labour: it needs extra brewers or bottling staff (or extra shifts), because more workers allow more batches to be brewed and bottled each week, so output can rise.",
+      "points": [
+        "Identifies capital, e.g. more or larger brewing tanks/bottling machines.",
+        "Explains with the case: extra equipment raises brewing capacity so NordBrew can meet the doubled restaurant orders.",
+        "Identifies labour, e.g. extra brewers or bottling staff/shifts.",
+        "Explains with the case: more workers mean more batches brewed and bottled per week, so output rises."
+      ],
+      "marks": 4,
+      "explain": "Land (more barley and hops, bigger premises) is also acceptable. Each factor needs a reason linked to NordBrew for the second mark.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-fop-10",
+      "tile": "factors-of-production",
+      "type": "short",
+      "prompt": "Explain why enterprise is needed for a business to produce goods or services. [2]",
+      "answer": "Someone has to decide what to produce, how and in what quantity, and organise land, labour and capital to do it. The entrepreneur also takes the financial risk of investing in these resources; without this, the resources would not be brought together and nothing would be produced.",
+      "points": [
+        "Enterprise organises/combines the other factors (land, labour, capital) and makes the key decisions.",
+        "The entrepreneur takes the financial risk of investing, without which production would not start."
+      ],
+      "marks": 2,
+      "explain": "Enterprise is the factor that holds the others together; its reward is profit, which is why entrepreneurs accept the risk.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-fop-11",
+      "tile": "factors-of-production",
+      "type": "flash",
+      "prompt": "Mia is fitting out her new hair salon with chairs, basins and dryers. Which factor of production are these, and why?",
+      "answer": "Capital: they are man-made equipment used to provide the hairdressing service, not products sold to customers.",
+      "explain": "Mia cutting hair is labour; her decision to start and run the salon is enterprise.",
+      "source": "October mock style"
+    },
+
+    {
+      "id": "bm-entr-01",
+      "tile": "entrepreneurs",
+      "type": "flash",
+      "prompt": "Define an entrepreneur.",
+      "answer": "An individual who has a business idea and organises the resources needed to set up and run the business, taking on the financial risk of doing so.",
+      "explain": "Key words for the marks: idea, organises resources, risk.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-entr-02",
+      "tile": "entrepreneurs",
+      "type": "flash",
+      "prompt": "What is an intrapreneur?",
+      "answer": "An employee who acts like an entrepreneur inside an existing organisation, developing new ideas, products or processes without taking personal financial risk.",
+      "explain": "Example: Sony engineer Ken Kutaragi championed the PlayStation from inside Sony.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-entr-03",
+      "tile": "entrepreneurs",
+      "type": "flash",
+      "prompt": "State four reasons why people start their own business.",
+      "answer": "Any four of: to earn profit or income, to be their own boss (independence), to follow a passion or hobby, to use their skills, to fill a gap in the market, flexible working hours, to escape unemployment, a social or ethical aim.",
+      "explain": "In a case study, pick the reason the case actually points to, not just any from the list.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-entr-04",
+      "tile": "entrepreneurs",
+      "type": "flash",
+      "prompt": "State four problems that start-ups commonly face.",
+      "answer": "Any four of: lack of finance, cash-flow problems, building a customer base, competition from established firms, high costs with no economies of scale, legal paperwork and regulation, lack of business experience, a poor location.",
+      "explain": "Lack of finance and cash-flow problems are the most common reasons new businesses fail.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-entr-05",
+      "tile": "entrepreneurs",
+      "type": "mcq",
+      "prompt": "What is the key difference between an entrepreneur and an intrapreneur?",
+      "options": [
+        "An intrapreneur sets up a firm but lets a manager carry the risk",
+        "An intrapreneur runs a business that only trades in one country",
+        "An intrapreneur innovates inside an existing firm without risking own money",
+        "An intrapreneur owns shares in the firm, so earns profit, not wages"
+      ],
+      "answer": "An intrapreneur innovates inside an existing firm without risking own money",
+      "explain": "Both are creative and innovative, but the intrapreneur is an employee and the organisation carries the financial risk.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-entr-06",
+      "tile": "entrepreneurs",
+      "type": "mcq",
+      "prompt": "A new catering business is busy, but it cannot pay its suppliers because its corporate clients pay 60 days after each event. Which start-up problem is this?",
+      "options": ["Lack of a customer base", "Cash-flow problems", "High legal costs", "Too much competition"],
+      "answer": "Cash-flow problems",
+      "explain": "The business has customers and sales, but cash comes in later than it must go out. Being profitable on paper does not mean having cash.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-entr-07",
+      "tile": "entrepreneurs",
+      "type": "mcq",
+      "prompt": "Which of these is an example of intrapreneurship?",
+      "options": [
+        "A chef leaves her restaurant job to open her own food truck",
+        "A bank employee designs a budgeting app that the bank then launches",
+        "A student sells homemade bracelets online at weekends",
+        "A retired manager buys shares in a friend's new start-up"
+      ],
+      "answer": "A bank employee designs a budgeting app that the bank then launches",
+      "explain": "The chef is an entrepreneur because she leaves to take the risk herself. The bank employee innovates inside the organisation.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-entr-08",
+      "tile": "entrepreneurs",
+      "type": "mcq",
+      "prompt": "Which is an opportunity rather than a challenge for someone starting a business today?",
+      "options": [
+        "Established rivals benefit from large economies of scale",
+        "Banks see new firms as risky and charge high interest",
+        "Registering the business and following regulations takes time",
+        "E-commerce lets a start-up reach customers without renting a shop"
+      ],
+      "answer": "E-commerce lets a start-up reach customers without renting a shop",
+      "explain": "Online selling lowers start-up costs; the other three are barriers that start-ups face.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-entr-09",
+      "tile": "entrepreneurs",
+      "type": "short",
+      "prompt": "Lena runs Lumen Studio, designing handmade lamps that she sells online and to hotels. A hotel chain has offered her a large contract, but she would need to rent a workshop and buy laser-cutting machines.\nExplain two characteristics Lena might need as an entrepreneur. [4]",
+      "answer": "Lena needs to be a risk-taker: to win the hotel contract she must commit money to renting a workshop and buying laser cutters before she is paid, and the business could fail if the contract goes wrong. She also needs creativity: her lamps are handmade designs, so original ideas are what make her products different from mass-produced lighting and help her win clients like the hotel chain.",
+      "points": [
+        "Identifies a relevant characteristic, e.g. risk-taking.",
+        "Explains it using the case, e.g. she must invest in a workshop and laser cutters before receiving payment from the hotel chain.",
+        "Identifies a second characteristic, e.g. creativity/innovation.",
+        "Explains it using the case, e.g. original handmade designs differentiate her lamps and win contracts."
+      ],
+      "marks": 4,
+      "explain": "Determination, self-motivation and good decision-making are also valid. Without a link to Lena, each characteristic gets only 1 mark.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-entr-10",
+      "tile": "entrepreneurs",
+      "type": "short",
+      "prompt": "Explain two problems a new business might face when it starts up. [4]",
+      "answer": "First, lack of finance: banks see start-ups as risky because they have no track record, so the owner may be unable to borrow enough to buy equipment or stock, limiting output. Second, building a customer base: the business is unknown and has no reputation, so sales are low at first and revenue may not cover costs, which can lead to cash-flow problems.",
+      "points": [
+        "Identifies a start-up problem, e.g. lack of finance.",
+        "Explains its effect, e.g. no track record means banks refuse loans, so the firm cannot afford equipment or stock.",
+        "Identifies a second problem, e.g. building a customer base.",
+        "Explains its effect, e.g. low initial sales mean revenue may not cover costs, causing cash-flow problems."
+      ],
+      "marks": 4,
+      "explain": "Identify then explain each problem; a list of four problems with no effects scores only 2.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-entr-11",
+      "tile": "entrepreneurs",
+      "type": "flash",
+      "prompt": "Mia, a qualified hairdresser, wants to open her own salon because she has strong ideas about how a salon should look and be run. Which reason for starting a business does this show?",
+      "answer": "Independence (autonomy): she wants to be her own boss and make her own decisions.",
+      "explain": "Using her hairdressing skills is another valid reason, but the case points mainly to wanting control.",
+      "source": "October mock style"
+    },
+
+    {
+      "id": "bm-sect-01",
+      "tile": "business-sectors",
+      "type": "flash",
+      "prompt": "What happens in the primary sector?",
+      "answer": "Extracting or harvesting natural resources (raw materials), e.g. farming, fishing, forestry, mining and oil drilling.",
+      "explain": "Primary = the first stage of production: taking resources from nature.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sect-02",
+      "tile": "business-sectors",
+      "type": "flash",
+      "prompt": "What happens in the secondary sector?",
+      "answer": "Manufacturing and construction: turning raw materials into finished or semi-finished goods, e.g. brewing beer, making cars or building houses.",
+      "explain": "If something physical is being made or built, it is secondary.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sect-03",
+      "tile": "business-sectors",
+      "type": "flash",
+      "prompt": "What happens in the tertiary sector?",
+      "answer": "Providing services to consumers and other businesses, e.g. retail, banking, hairdressing, tourism and transport.",
+      "explain": "In high-income countries such as Germany, most people work in the tertiary sector.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sect-04",
+      "tile": "business-sectors",
+      "type": "flash",
+      "prompt": "What is the quaternary sector?",
+      "answer": "Intellectual, knowledge-based services, such as research and development, ICT, consultancy and information services.",
+      "explain": "It is a subset of services where the value comes from knowledge and information rather than a physical product.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sect-05",
+      "tile": "business-sectors",
+      "type": "flash",
+      "prompt": "What is sectoral change?",
+      "answer": "A change in the relative importance of the primary, secondary, tertiary and quaternary sectors in an economy over time, measured by share of output or employment.",
+      "explain": "Typical path: primary to secondary (industrialisation), then secondary to tertiary (deindustrialisation).",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sect-06",
+      "tile": "business-sectors",
+      "type": "mcq",
+      "prompt": "NordBrew buys barley from local farms, brews beer on site and serves it in its own tap room. Which sector is the brewing itself in?",
+      "options": ["Primary", "Tertiary", "Secondary", "Quaternary"],
+      "answer": "Secondary",
+      "explain": "The farms are primary and the tap room is tertiary: one chain of production can cross several sectors.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-sect-07",
+      "tile": "business-sectors",
+      "type": "mcq",
+      "prompt": "Which business mainly operates in the quaternary sector?",
+      "options": [
+        "A bakery café in a residential street",
+        "A firm developing AI software for hospitals",
+        "A factory that assembles e-bikes",
+        "A dairy farm that supplies milk to Amul"
+      ],
+      "answer": "A firm developing AI software for hospitals",
+      "explain": "Software development and R&D are knowledge-based. The café is tertiary, the factory secondary and the farm primary.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sect-08",
+      "tile": "business-sectors",
+      "type": "mcq",
+      "prompt": "What is the most likely reason the tertiary sector grows as a country becomes richer?",
+      "options": [
+        "Automation creates more jobs on factory production lines",
+        "Cheaper fertiliser makes farming more profitable",
+        "Rising incomes increase demand for services such as tourism and healthcare",
+        "Higher tariffs on imports make home manufacturing cheaper"
+      ],
+      "answer": "Rising incomes increase demand for services such as tourism and healthcare",
+      "explain": "As incomes rise, people spend a bigger share on services. Automation cuts factory jobs rather than creating them.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sect-09",
+      "tile": "business-sectors",
+      "type": "short",
+      "prompt": "Explain two reasons why many high-income economies have experienced deindustrialisation. [4]",
+      "answer": "First, globalisation: many manufacturers have moved production to lower-cost countries, so manufacturing output and jobs at home fall. Second, rising incomes: as people get richer they spend more on services such as leisure, finance and healthcare, so the tertiary sector grows and employs a larger share of workers, while the secondary sector's share shrinks.",
+      "points": [
+        "Identifies a reason, e.g. manufacturing moving (offshoring) to lower-cost countries, or automation.",
+        "Explains how this reduces the secondary sector's share of output or jobs at home.",
+        "Identifies a second reason, e.g. rising incomes increasing demand for services.",
+        "Explains how this makes the tertiary sector grow relative to manufacturing."
+      ],
+      "marks": 4,
+      "explain": "Deindustrialisation is a fall in the relative importance of manufacturing, not necessarily a fall in total factory output.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sect-10",
+      "tile": "business-sectors",
+      "type": "short",
+      "prompt": "Explain one opportunity that sectoral change creates for businesses. [2]",
+      "answer": "As the tertiary and quaternary sectors grow, demand rises for services such as digital technology, tourism and healthcare. Businesses that enter or expand in these growing markets can increase their sales and profits, and can recruit workers released from declining industries.",
+      "points": [
+        "Identifies an opportunity, e.g. growing demand in tertiary/quaternary markets such as digital services.",
+        "Explains the benefit, e.g. firms entering these markets can increase sales/profit, or hire workers from declining sectors."
+      ],
+      "marks": 2,
+      "explain": "Sectoral change also brings threats, such as structural unemployment for workers in declining industries.",
+      "source": "IB syllabus"
+    },
+
+    {
+      "id": "bm-pubpriv-01",
+      "tile": "public-private",
+      "type": "flash",
+      "prompt": "What is the public sector?",
+      "answer": "The part of the economy owned and run by the government. Its main aim is to provide essential goods and services, such as education and healthcare, so everyone has access.",
+      "explain": "Examples: state schools, public hospitals, the police.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-pubpriv-02",
+      "tile": "public-private",
+      "type": "flash",
+      "prompt": "What is the private sector?",
+      "answer": "The part of the economy owned and run by private individuals or organisations, usually aiming to make a profit for the owners.",
+      "explain": "Sole traders, partnerships, companies, cooperatives and NGOs are all in the private sector.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-pubpriv-03",
+      "tile": "public-private",
+      "type": "flash",
+      "prompt": "Why might a government provide a service itself rather than leave it to private firms?",
+      "answer": "To make sure everyone can use essential services such as healthcare and education regardless of ability to pay. Profit-seeking firms might charge high prices or not serve unprofitable areas.",
+      "explain": "Other reasons include protecting strategic industries and stopping a private monopoly from exploiting consumers.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-pubpriv-04",
+      "tile": "public-private",
+      "type": "flash",
+      "prompt": "What is privatisation?",
+      "answer": "The transfer of a business or service from the public sector to the private sector, for example by selling shares in a state-owned company.",
+      "explain": "The opposite, moving a business into government ownership, is nationalisation.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-pubpriv-05",
+      "tile": "public-private",
+      "type": "mcq",
+      "prompt": "Velora AG's shares are traded on the Frankfurt Stock Exchange. Which sector is Velora in?",
+      "options": [
+        "The public sector, because anyone in the public can buy its shares",
+        "The private sector, because it is owned by private shareholders",
+        "The public sector, because it is listed on a stock exchange",
+        "The non-profit sector, because shareholders do not run it"
+      ],
+      "answer": "The private sector, because it is owned by private shareholders",
+      "explain": "Classic trap: a publicly held ('public') company is still in the private sector. Public sector means government-owned.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-pubpriv-06",
+      "tile": "public-private",
+      "type": "mcq",
+      "prompt": "Which organisation is most likely to be in the public sector?",
+      "options": [
+        "A family-owned supermarket chain such as Aldi",
+        "A worker cooperative such as Mondragon",
+        "A car maker listed on a stock exchange",
+        "A hospital owned and funded by the regional government"
+      ],
+      "answer": "A hospital owned and funded by the regional government",
+      "explain": "Aldi is privately held, Mondragon is a cooperative and a listed car maker is a public company: all in the private sector.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-pubpriv-07",
+      "tile": "public-private",
+      "type": "mcq",
+      "prompt": "What is the main aim of most public sector organisations?",
+      "options": [
+        "To provide essential services so everyone has access",
+        "To maximise profit for the government's shareholders",
+        "To raise capital by selling shares on a stock exchange",
+        "To beat private firms by always charging the lowest price"
+      ],
+      "answer": "To provide essential services so everyone has access",
+      "explain": "Public sector bodies may charge fees or aim to break even, but their core aim is a service, not profit.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-pubpriv-08",
+      "tile": "public-private",
+      "type": "short",
+      "prompt": "Outline the difference between the public sector and the private sector. [2]",
+      "answer": "The public sector consists of organisations owned and controlled by the government, which mainly aim to provide essential services such as healthcare. The private sector consists of organisations owned by private individuals or groups, which usually aim to make a profit.",
+      "points": [
+        "Public sector: owned/controlled by the government, mainly to provide essential services.",
+        "Private sector: owned by private individuals or organisations, usually aiming for profit."
+      ],
+      "marks": 2,
+      "explain": "Give both ownership and aim for each sector to be safe on both marks.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-pubpriv-09",
+      "tile": "public-private",
+      "type": "short",
+      "prompt": "Explain one advantage of a service being provided by the private sector rather than the public sector. [2]",
+      "answer": "Private firms are driven by the profit motive and face competition. This gives them an incentive to cut waste, work efficiently and improve quality or innovate to win customers, which can mean better service or lower prices.",
+      "points": [
+        "Identifies the profit motive and/or competition in the private sector.",
+        "Explains the effect: an incentive to be efficient, reduce costs and innovate, improving quality or price for customers."
+      ],
+      "marks": 2,
+      "explain": "The counter-argument: private firms may ignore people who cannot pay, which is why some services stay public.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-pubpriv-10",
+      "tile": "public-private",
+      "type": "flash",
+      "prompt": "Hong Kong Disneyland is jointly owned by the Hong Kong government and Disney to promote tourism. What type of arrangement is this?",
+      "answer": "A public-private partnership: the government and a private company share ownership and risk to provide something that benefits the public.",
+      "explain": "It runs commercially but serves a public aim (tourism and jobs), so it is also an example of a public sector social enterprise.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+
+    {
+      "id": "bm-sole-01",
+      "tile": "sole-traders",
+      "type": "flash",
+      "prompt": "Define a sole trader.",
+      "answer": "A business owned by one person. It is unincorporated, so the owner and the business are the same legal entity.",
+      "explain": "Examples: hairdressers, kiosks, builders, florists and many small high street shops.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-sole-02",
+      "tile": "sole-traders",
+      "type": "flash",
+      "prompt": "What does unlimited liability mean for a sole trader?",
+      "answer": "The owner is personally responsible for all the business's debts, so personal assets (e.g. their house) can be taken if the business fails.",
+      "explain": "Sole traders are unincorporated: owner and business are the same legal entity.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-sole-03",
+      "tile": "sole-traders",
+      "type": "flash",
+      "prompt": "Can a sole trader employ other people?",
+      "answer": "Yes. 'Sole' refers to ownership: there is one owner, who may employ any number of staff.",
+      "explain": "Trap: a salon with five stylists is still a sole trader if one person owns it.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sole-04",
+      "tile": "sole-traders",
+      "type": "flash",
+      "prompt": "Does a sole trader pay income tax or corporation tax on its profits?",
+      "answer": "Income tax: the profit is treated as the owner's personal income because the business is not a separate legal entity.",
+      "explain": "The same applies to partnerships. Only incorporated businesses (companies) pay corporation tax.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-sole-05",
+      "tile": "sole-traders",
+      "type": "flash",
+      "prompt": "State three disadvantages of being a sole trader.",
+      "answer": "Any three of: unlimited liability, long hours and stress, no cover when ill or on holiday, limited sources of finance, nobody to share ideas or decisions with.",
+      "explain": "Lack of continuity is also valid: the business may close if the owner dies or retires.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-sole-06",
+      "tile": "sole-traders",
+      "type": "mcq",
+      "prompt": "Which is an advantage of being a sole trader?",
+      "options": [
+        "The owner has limited liability for business debts",
+        "The business can sell shares on a stock exchange",
+        "The owner keeps all the profit and makes all decisions",
+        "The business continues automatically if the owner dies"
+      ],
+      "answer": "The owner keeps all the profit and makes all decisions",
+      "explain": "Sole traders have unlimited liability, cannot sell shares and lack continuity, so only this option is an advantage.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-sole-07",
+      "tile": "sole-traders",
+      "type": "mcq",
+      "prompt": "Why might a sole trader find it hard to get a bank loan?",
+      "options": [
+        "They often have few assets as security and are seen as risky",
+        "Banks are not allowed by law to lend to unincorporated firms",
+        "They must publish their accounts, which reveal low profits",
+        "They pay corporation tax, so banks charge them more interest"
+      ],
+      "answer": "They often have few assets as security and are seen as risky",
+      "explain": "Sole traders are small, have little to offer as collateral and depend on one person, so banks see lending to them as risky.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sole-08",
+      "tile": "sole-traders",
+      "type": "mcq",
+      "prompt": "Which business is most likely to be a sole trader?",
+      "options": [
+        "A kitchen appliance maker with 25,000 shareholders",
+        "A local florist owned by Sara, who employs one assistant",
+        "A dairy business owned by thousands of milk farmers",
+        "A charity campaigning for human rights worldwide"
+      ],
+      "answer": "A local florist owned by Sara, who employs one assistant",
+      "explain": "The assistant does not change the ownership: Sara is the only owner. The others are a public company, a cooperative and an NGO.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-sole-09",
+      "tile": "sole-traders",
+      "type": "short",
+      "prompt": "Mia, a qualified hairdresser, has €15,000 of savings but needs about €40,000 to fit out a salon. She has strong ideas about how the salon should look and be run.\nExplain one advantage and one disadvantage for Mia of setting up as a sole trader. [4]",
+      "answer": "An advantage is full control: as the only owner, Mia can make every decision herself, which suits her strong ideas about how the salon should look and be run, and decisions are quick. A disadvantage is limited finance combined with unlimited liability: she has only €15,000 of the €40,000 needed, so she must borrow around €25,000, and if the salon fails she is personally liable and could lose her own assets.",
+      "points": [
+        "Identifies an advantage, e.g. full control/autonomy.",
+        "Applies it: suits Mia's strong ideas about how the salon should be run; quick decisions with no disagreement.",
+        "Identifies a disadvantage, e.g. limited finance and/or unlimited liability.",
+        "Applies it: she has only €15,000 of €40,000, so must borrow about €25,000 and risks her personal assets."
+      ],
+      "marks": 4,
+      "explain": "Use the numbers in the case: the €25,000 gap is what makes the finance problem convincing.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-sole-10",
+      "tile": "sole-traders",
+      "type": "short",
+      "prompt": "Identify whether Mia's sole-trader salon would be incorporated or unincorporated, and explain one implication. [2]",
+      "answer": "It would be unincorporated. This means the salon has no separate legal identity from Mia, so she has unlimited liability: if the salon cannot repay a loan for the fit-out, her personal assets such as savings or her home could be taken.",
+      "points": [
+        "Unincorporated.",
+        "Implication explained, e.g. no separate legal identity, so Mia has unlimited liability and her personal assets are at risk if the salon cannot pay its debts."
+      ],
+      "marks": 2,
+      "explain": "Other valid implications: she pays income tax on the profits, and the business may not continue if she stops working.",
+      "source": "October mock style"
+    },
+
+    {
+      "id": "bm-part-01",
+      "tile": "partnerships",
+      "type": "flash",
+      "prompt": "Define a partnership.",
+      "answer": "A business owned by usually 2 to 20 people who share ownership, decision-making and profits. An ordinary partnership is unincorporated.",
+      "explain": "Partners usually have unlimited liability. The maximum number of partners varies by country; 2 to 20 is the usual textbook figure.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-part-02",
+      "tile": "partnerships",
+      "type": "flash",
+      "prompt": "What does a deed of partnership set out?",
+      "answer": "How much finance each partner puts in, each partner's role and responsibilities, how profits and losses are shared, and how a partner can join or leave.",
+      "explain": "It is not a legal requirement, but without one disputes between partners are much harder to settle.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-part-03",
+      "tile": "partnerships",
+      "type": "flash",
+      "prompt": "What is a sleeping (silent) partner?",
+      "answer": "A partner who invests capital and receives a share of the profits but takes no part in running the business.",
+      "explain": "Sleeping partners provide finance without adding to the workload or the decision-making.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-part-04",
+      "tile": "partnerships",
+      "type": "flash",
+      "prompt": "State two advantages and two disadvantages of a partnership.",
+      "answer": "Advantages: more capital, shared workload, combined skills and ideas. Disadvantages: profits must be shared, possible conflict and slower decisions, unlimited liability.",
+      "explain": "In a case, link each point to the people involved, e.g. what skills each partner brings.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-part-05",
+      "tile": "partnerships",
+      "type": "mcq",
+      "prompt": "Which statement about an ordinary partnership is correct?",
+      "options": [
+        "Partners can sell shares to the public to raise capital",
+        "The partnership is a separate legal entity from its owners",
+        "Partners pay corporation tax on the firm's profits",
+        "Partners usually have unlimited liability for the firm's debts"
+      ],
+      "answer": "Partners usually have unlimited liability for the firm's debts",
+      "explain": "Ordinary partnerships are unincorporated, so partners are personally liable and pay income tax on their share of the profit.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-part-06",
+      "tile": "partnerships",
+      "type": "mcq",
+      "prompt": "Why is a deed of partnership useful?",
+      "options": [
+        "It reduces disputes by setting out profit shares, roles and exits",
+        "It gives every partner limited liability for the firm's debts",
+        "It allows the partnership to sell shares on the stock market",
+        "It is required by law before a partnership can start trading"
+      ],
+      "answer": "It reduces disputes by setting out profit shares, roles and exits",
+      "explain": "A deed is not legally required and does not give limited liability; its value is in preventing arguments.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-part-07",
+      "tile": "partnerships",
+      "type": "mcq",
+      "prompt": "Anna designs home interiors and Charlie decorates homes. Which is the strongest reason for them to form a partnership?",
+      "options": [
+        "They would gain limited liability for their debts",
+        "They can combine skills to offer an all-in-one service",
+        "They would no longer need to share their profits",
+        "They could float the business on the stock market"
+      ],
+      "answer": "They can combine skills to offer an all-in-one service",
+      "explain": "Combining complementary skills lets them charge for a complete service. Partnerships have unlimited liability, share profits and cannot float.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-part-08",
+      "tile": "partnerships",
+      "type": "short",
+      "prompt": "Explain one advantage of a partnership compared with a sole trader. [2]",
+      "answer": "A partnership can raise more capital because each partner can put in their own savings. This means the business can afford larger investments, such as premises or equipment, without relying as much on a bank loan.",
+      "points": [
+        "Identifies an advantage, e.g. more capital from pooled savings (or shared workload, combined skills).",
+        "Explains the effect, e.g. can afford premises/equipment with less borrowing."
+      ],
+      "marks": 2,
+      "explain": "Any advantage works if it is explained, e.g. a shared workload means partners can cover for each other during illness or holidays.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-part-09",
+      "tile": "partnerships",
+      "type": "short",
+      "prompt": "Mia has €15,000 but needs about €40,000 to fit out a salon. Elif, a hair-colouring specialist with €12,000 to invest, has offered to join her. Mia has strong ideas about how the salon should be run.\nExplain with a reason whether a sole trader or a partnership would be more suitable for Mia. [4]",
+      "answer": "A partnership would be more suitable. Together Mia and Elif would have €27,000, cutting the amount Mia needs to borrow from about €25,000 to €13,000. Elif's colouring skills would also widen the services the salon offers, attracting more customers. However, Mia's strong ideas could cause conflict and slower decisions, and she would have to share the profit. Overall, finance is Mia's biggest barrier, so a partnership is better, as long as they draw up a deed of partnership setting out roles and profit shares.",
+      "points": [
+        "Uses the case to show more capital: €15,000 + €12,000 = €27,000, so less borrowing is needed.",
+        "Explains a second benefit, e.g. Elif's specialist colouring skills widen services and attract customers.",
+        "Recognises a drawback, e.g. Mia's strong ideas could lead to conflict; profits must be shared.",
+        "Reaches a justified decision, e.g. a partnership is more suitable because finance is the main barrier, with a deed of partnership."
+      ],
+      "marks": 4,
+      "explain": "Choosing sole trader can also score full marks if it is justified (e.g. Mia's need for control). The marks are for the reasoning, not the choice.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-part-10",
+      "tile": "partnerships",
+      "type": "short",
+      "prompt": "Explain one disadvantage of a partnership. [2]",
+      "answer": "Partners usually have unlimited liability. This means each partner can be personally responsible for the firm's debts, even debts caused by another partner's decisions, so their personal assets are at risk if the business fails.",
+      "points": [
+        "Identifies a disadvantage, e.g. unlimited liability (or conflict, shared profits).",
+        "Explains its effect, e.g. personal assets at risk, even for debts caused by another partner's decisions."
+      ],
+      "marks": 2,
+      "explain": "Conflict is also a strong answer: partners with different views can slow decisions and damage the business.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+
+    {
+      "id": "bm-privco-01",
+      "tile": "private-companies",
+      "type": "flash",
+      "prompt": "Define a privately held company (Ltd / GmbH).",
+      "answer": "An incorporated business whose shares can only be sold privately to people the owners invite, such as family and friends, and not on a stock exchange.",
+      "explain": "'Ltd' is used in the UK and 'GmbH' in Germany. Examples: Aldi, Mars, IKEA, Dyson, Bosch.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-privco-02",
+      "tile": "private-companies",
+      "type": "flash",
+      "prompt": "What does 'incorporated' mean?",
+      "answer": "The business is a separate legal entity from its owners. It can own assets, sign contracts and sue or be sued in its own name, and its owners have limited liability.",
+      "explain": "Companies are incorporated; sole traders and ordinary partnerships are not.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-privco-03",
+      "tile": "private-companies",
+      "type": "flash",
+      "prompt": "What is limited liability?",
+      "answer": "Shareholders can only lose the money they have invested in the company. Their personal assets cannot be used to pay the company's debts.",
+      "explain": "This is why people are more willing to invest in companies than to become partners.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-privco-04",
+      "tile": "private-companies",
+      "type": "flash",
+      "prompt": "Give two real examples of large privately held companies.",
+      "answer": "Any two of: Aldi, Mars, IKEA, Dyson, Bosch. None of them sells shares on a stock exchange.",
+      "explain": "Private does not mean small: these firms are huge but keep control with families or foundations.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-privco-05",
+      "tile": "private-companies",
+      "type": "mcq",
+      "prompt": "What is the key difference between a privately held and a publicly held company?",
+      "options": [
+        "Only a privately held company gives shareholders limited liability",
+        "Only a publicly held company can sell shares to the general public",
+        "Only a publicly held company is a separate legal entity",
+        "Only a privately held company is owned by its shareholders"
+      ],
+      "answer": "Only a publicly held company can sell shares to the general public",
+      "explain": "Both are incorporated, both give limited liability and both are owned by shareholders. The difference is who can buy the shares.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-privco-06",
+      "tile": "private-companies",
+      "type": "mcq",
+      "prompt": "Why might a family business choose to stay a privately held company rather than float on the stock market?",
+      "options": [
+        "To keep control, as outsiders cannot buy shares on the market",
+        "To raise more capital than a flotation would bring in",
+        "To make it easier for owners to sell their shares quickly",
+        "To avoid all legal paperwork and the filing of accounts"
+      ],
+      "answer": "To keep control, as outsiders cannot buy shares on the market",
+      "explain": "Private shares are harder to sell, not easier, and companies still have legal paperwork. Keeping control is the main reason.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-privco-07",
+      "tile": "private-companies",
+      "type": "mcq",
+      "prompt": "Lena turns her lamp business from a sole trader into a GmbH, and two family friends buy shares. What happens to Lena's liability for the business's debts?",
+      "options": [
+        "It stays unlimited because she is still the main owner",
+        "It is shared equally with the two family friends",
+        "It becomes limited to the amount she has invested",
+        "It passes entirely to the bank that lends to the GmbH"
+      ],
+      "answer": "It becomes limited to the amount she has invested",
+      "explain": "A GmbH is incorporated, so it is a separate legal entity and all shareholders, including Lena, have limited liability.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-privco-08",
+      "tile": "private-companies",
+      "type": "short",
+      "prompt": "Lena has run Lumen Studio, a lamp-design business, as a sole trader for four years. A hotel chain has offered a large contract, but she would need to rent a workshop and buy laser-cutting machines. Two family friends would buy shares if she forms a GmbH.\nExplain two reasons why becoming a privately held company could benefit Lena or Lumen Studio. [4]",
+      "answer": "First, limited liability: as a GmbH the business is a separate legal entity, so if it cannot repay the costs of the workshop and laser cutters, Lena's personal assets are protected, which makes taking on the hotel contract less risky. Second, it can raise capital by selling shares to the two family friends, providing money for the workshop and machines without a large loan, while Lena keeps control because shares cannot be sold to the public.",
+      "points": [
+        "Identifies limited liability.",
+        "Applies it: Lena's personal assets are protected if the business cannot pay for the workshop/laser cutters, reducing the risk of the hotel contract.",
+        "Identifies raising capital by selling shares privately.",
+        "Applies it: the family friends' investment pays for the workshop/machines without a big loan, and Lena keeps control."
+      ],
+      "marks": 4,
+      "explain": "Greater credibility with the hotel chain and banks, and continuity, are also valid reasons.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-privco-09",
+      "tile": "private-companies",
+      "type": "short",
+      "prompt": "Explain one disadvantage of a privately held company compared with a publicly held company. [2]",
+      "answer": "A privately held company cannot sell shares to the public on a stock exchange, so the capital it can raise is limited to what invited investors can provide. This can make large-scale expansion hard to finance, and it is harder for owners to sell their shares when they want to cash out.",
+      "points": [
+        "Identifies limited capital: shares cannot be offered to the public on a stock exchange.",
+        "Explains the effect, e.g. large expansion is hard to finance, or shares are hard to sell."
+      ],
+      "marks": 2,
+      "explain": "The upside of the same feature: it is much harder for outsiders to take control.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-privco-10",
+      "tile": "private-companies",
+      "type": "short",
+      "prompt": "Explain one disadvantage for a sole trader of converting the business into a privately held company. [2]",
+      "answer": "Becoming a company involves more legal paperwork and cost. For example, a German GmbH needs €25,000 of share capital and must file annual accounts, which takes time and money that a small business may struggle to afford.",
+      "points": [
+        "Identifies a disadvantage, e.g. higher set-up costs and administration, or sharing control and profit with new shareholders.",
+        "Explains it, e.g. a GmbH needs €25,000 share capital and must file accounts, costing time and money."
+      ],
+      "marks": 2,
+      "explain": "Another valid answer: the former owner now shares profits and decisions with other shareholders.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+
+    {
+      "id": "bm-pubco-01",
+      "tile": "public-companies",
+      "type": "flash",
+      "prompt": "Define a publicly held company.",
+      "answer": "An incorporated company whose shares are traded on a stock exchange, so anyone can buy them. Its shareholders have limited liability.",
+      "explain": "In Germany, listed companies are usually AGs, e.g. Mercedes-Benz Group AG.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-pubco-02",
+      "tile": "public-companies",
+      "type": "flash",
+      "prompt": "What is an IPO (flotation)?",
+      "answer": "An initial public offering: when a company sells its shares to the public on a stock exchange for the first time.",
+      "explain": "One of the biggest IPOs was Saudi Aramco in 2019, raising about $29.4bn.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-pubco-03",
+      "tile": "public-companies",
+      "type": "flash",
+      "prompt": "What is a hostile takeover?",
+      "answer": "When a buyer gains control of a company by buying more than 50% of its shares against the wishes of the company's board, usually by offering shareholders more than the current share price.",
+      "explain": "Example: Kraft's takeover of Cadbury in 2010 after Cadbury's board rejected its first offer.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-pubco-04",
+      "tile": "public-companies",
+      "type": "flash",
+      "prompt": "What is a dividend?",
+      "answer": "A share of a company's profit paid out to its shareholders, usually as an amount per share.",
+      "explain": "Shareholders gain from dividends and from a rising share price (capital gain).",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-pubco-05",
+      "tile": "public-companies",
+      "type": "flash",
+      "prompt": "What happens to shareholders if a company cannot repay its debts and becomes insolvent?",
+      "answer": "Creditors such as banks and suppliers are paid first from what is left, so shareholders usually lose their investment, but no more than that because of limited liability.",
+      "explain": "Before insolvency, a company may try negotiating with creditors or selling assets to repay its debts.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-pubco-06",
+      "tile": "public-companies",
+      "type": "flash",
+      "prompt": "What is meant by the divorce of ownership and control?",
+      "answer": "In a large public company the shareholders (owners) do not run it; directors and managers control it, and their aims, such as bonuses or growth, may differ from the shareholders' aims.",
+      "explain": "This is a key reason for conflict between shareholders and managers.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-pubco-07",
+      "tile": "public-companies",
+      "type": "mcq",
+      "prompt": "Kraft took over Cadbury in 2010 after Cadbury's board rejected its first offer. How did Kraft gain control?",
+      "options": [
+        "It merged with Cadbury after both boards agreed to equal control",
+        "It bought all of Cadbury's factories but none of its shares",
+        "It persuaded the UK government to sell Cadbury to it",
+        "It raised its offer until enough shareholders sold to give it over 50%"
+      ],
+      "answer": "It raised its offer until enough shareholders sold to give it over 50%",
+      "explain": "Kraft raised its bid and won shareholder support. Once it owned over half the shares, the board's opposition no longer mattered.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-pubco-08",
+      "tile": "public-companies",
+      "type": "mcq",
+      "prompt": "Which is a disadvantage of being a publicly held company?",
+      "options": [
+        "It must publish its accounts, so rivals and the media can see them",
+        "Its owners have unlimited liability for the company's debts",
+        "It can only sell shares to family and invited friends",
+        "It cannot borrow from banks once its shares are listed"
+      ],
+      "answer": "It must publish its accounts, so rivals and the media can see them",
+      "explain": "Loss of privacy, takeover risk and shareholder conflict are the main drawbacks. Limited liability is an advantage.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-pubco-09",
+      "tile": "public-companies",
+      "type": "mcq",
+      "prompt": "Velora AG used money from a new share issue to build a factory in Poland. Which advantage of a publicly held company does this show?",
+      "options": [
+        "Limited liability for the managers who run it",
+        "Privacy, as shareholders cannot see its accounts",
+        "Ability to raise large amounts of capital from the public",
+        "Lower risk of a hostile takeover by a rival"
+      ],
+      "answer": "Ability to raise large amounts of capital from the public",
+      "explain": "Selling new shares to the public raised finance without a loan. Public companies have less privacy and more takeover risk, not less.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-pubco-10",
+      "tile": "public-companies",
+      "type": "short",
+      "prompt": "Velora AG's shares are traded on the Frankfurt Stock Exchange and it has over 25,000 shareholders.\nIdentify the type of business ownership Velora has and describe one key feature. [2]",
+      "answer": "Velora is a publicly held company. A key feature is that its shares can be bought and sold by anyone on a stock exchange, here the Frankfurt Stock Exchange, which is how it has more than 25,000 shareholders.",
+      "points": [
+        "Publicly held company (public limited company / AG).",
+        "Describes a key feature, e.g. shares traded publicly on a stock exchange, shareholders have limited liability, or accounts must be published."
+      ],
+      "marks": 2,
+      "explain": "Do not write 'public sector': Velora is privately owned by its shareholders.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-pubco-11",
+      "tile": "public-companies",
+      "type": "short",
+      "prompt": "Velora AG makes kitchen appliances. Its shares trade on the Frankfurt Stock Exchange and it has over 25,000 shareholders. It used a new share issue to build a factory in Poland. Some shareholders want cleaner production; others want higher dividends.\nExplain one advantage and one disadvantage for Velora of being a publicly held company. [4]",
+      "answer": "An advantage is that Velora can raise large amounts of capital by issuing new shares to the public, which is how it financed its Polish factory without taking on debt and interest. A disadvantage is shareholder conflict: with over 25,000 shareholders, some want cleaner production and others want higher dividends, so agreeing on a direction is slow and difficult, and managers face pressure from both sides.",
+      "points": [
+        "Identifies an advantage, e.g. raising large amounts of capital through share issues.",
+        "Applies it: the new share issue financed the Polish factory without loans.",
+        "Identifies a disadvantage, e.g. shareholder conflict (or takeover risk, publishing accounts).",
+        "Applies it: 25,000 shareholders disagree over cleaner production versus dividends, making decisions harder."
+      ],
+      "marks": 4,
+      "explain": "Every point should use a detail from the case (share issue, Polish factory, 25,000 shareholders) to reach full marks.",
+      "source": "October mock style"
+    },
+
+    {
+      "id": "bm-socent-01",
+      "tile": "social-enterprises",
+      "type": "flash",
+      "prompt": "How does a for-profit social enterprise differ from a traditional private company?",
+      "answer": "Both sell goods or services to make a profit, but a social enterprise puts a social or environmental aim first and reinvests most of its profit in that aim, while a traditional company mainly aims to reward its owners.",
+      "explain": "Social enterprises still need to be commercially successful: without profit they cannot fund their social purpose.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-socent-02",
+      "tile": "social-enterprises",
+      "type": "flash",
+      "prompt": "What is a cooperative?",
+      "answer": "A for-profit social enterprise owned and run by its members (customers, workers or producers). Each member has one vote, and profits are shared among members.",
+      "explain": "Most are registered with limited liability, so they are separate legal entities from their member-owners.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-socent-03",
+      "tile": "social-enterprises",
+      "type": "flash",
+      "prompt": "Name the three types of cooperative, with an example of each.",
+      "answer": "Consumer cooperative (The Co-op Group, UK), worker cooperative (Mondragon, Spain) and producer/agricultural cooperative (Amul, India).",
+      "explain": "Ask who the members are: customers, employees or producers such as farmers.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-socent-04",
+      "tile": "social-enterprises",
+      "type": "flash",
+      "prompt": "How did TOMS Shoes' original 'One for One' model work?",
+      "answer": "For every pair of shoes sold, TOMS donated a pair to a child in need, so commercial sales funded its social goal.",
+      "explain": "It is a private sector for-profit social enterprise example. TOMS later replaced One for One with giving a share of its profits.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-socent-05",
+      "tile": "social-enterprises",
+      "type": "flash",
+      "prompt": "Why is Mondragon seen as a model worker cooperative?",
+      "answer": "Its workers own the cooperatives and vote equally, the pay gap between the highest and lowest paid is capped (about 6:1), and in hard times the co-ops move workers between them to protect jobs.",
+      "explain": "There are no outside shareholders: proven workers become member-owners.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-socent-06",
+      "tile": "social-enterprises",
+      "type": "mcq",
+      "prompt": "The IB syllabus names three types of for-profit social enterprise. Which are they?",
+      "options": [
+        "Sole traders, partnerships and cooperatives",
+        "NGOs, charities and cooperatives",
+        "Private sector companies, public sector companies and cooperatives",
+        "Private sector companies, NGOs and pressure groups"
+      ],
+      "answer": "Private sector companies, public sector companies and cooperatives",
+      "explain": "NGOs are non-profit social enterprises, a separate category in the syllabus.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-socent-07",
+      "tile": "social-enterprises",
+      "type": "mcq",
+      "prompt": "Which feature is typical of a cooperative?",
+      "options": [
+        "Votes are shared out in line with each member's investment",
+        "One member, one vote, whatever the size of their investment",
+        "Shares are traded on a stock exchange to raise capital",
+        "Profits are paid to outside investors before members"
+      ],
+      "answer": "One member, one vote, whatever the size of their investment",
+      "explain": "Equal voting is a core cooperative principle, although some members see it as unfair when contributions differ.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-socent-08",
+      "tile": "social-enterprises",
+      "type": "mcq",
+      "prompt": "Small dairy farmers in India pool their milk, process it and sell it under one brand, sharing the profit. What type of organisation is this?",
+      "options": ["A producer cooperative", "A consumer cooperative", "A public sector company", "A non-governmental organisation"],
+      "answer": "A producer cooperative",
+      "explain": "This is how Amul works: the members are the producers (farmers), who get fairer prices by working together.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-socent-09",
+      "tile": "social-enterprises",
+      "type": "mcq",
+      "prompt": "Which is a disadvantage of a cooperative?",
+      "options": [
+        "Members are demotivated because they have no say",
+        "Profits must be paid to outside shareholders first",
+        "It cannot be registered with limited liability",
+        "Finance is limited to what members can contribute"
+      ],
+      "answer": "Finance is limited to what members can contribute",
+      "explain": "Co-ops usually motivate members, have no outside shareholders and are often limited liability. Raising capital is their main weakness.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-socent-10",
+      "tile": "social-enterprises",
+      "type": "short",
+      "prompt": "Define a for-profit social enterprise. [2]",
+      "answer": "A for-profit social enterprise is a business that sells goods or services commercially to generate a profit, but whose main purpose is social or environmental, with most of its surplus reinvested in that purpose rather than paid out to owners.",
+      "points": [
+        "A business that uses commercial activity (selling goods/services) to generate profit/revenue.",
+        "Its main aim is social or environmental, with profits mainly reinvested in that purpose rather than maximising returns to owners."
+      ],
+      "marks": 2,
+      "explain": "Do not confuse it with an NGO: an NGO is non-profit and usually relies on donations.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-socent-11",
+      "tile": "social-enterprises",
+      "type": "short",
+      "prompt": "ReThread is a for-profit social enterprise in Berlin that makes bags from donated and recycled clothing. It employs and trains long-term unemployed people, sells at prices similar to well-known brands and reinvests most of its profit.\nExplain two benefits ReThread might gain compared with a traditional private company. [4]",
+      "answer": "First, a stronger brand and customer loyalty: ethically minded customers may choose ReThread over well-known brands at similar prices because each purchase supports jobs and recycling, increasing sales. Second, lower costs and outside support: donated clothing reduces the cost of materials, and its social aim may qualify it for grants or government support for employing long-term unemployed people, which improves its profit margins.",
+      "points": [
+        "Identifies a benefit, e.g. stronger brand image/customer loyalty.",
+        "Applies it: ethical customers choose ReThread over brands at similar prices because buying supports jobs and recycling.",
+        "Identifies a second benefit, e.g. lower input costs or access to grants/government support (or motivated staff).",
+        "Applies it: donated clothing cuts material costs; support for training long-term unemployed people."
+      ],
+      "marks": 4,
+      "explain": "Motivated, loyal staff who believe in the mission is another strong benefit to use.",
+      "source": "October mock style"
+    },
+
+    {
+      "id": "bm-ngo-01",
+      "tile": "ngos",
+      "type": "flash",
+      "prompt": "What is an NGO?",
+      "answer": "A non-governmental organisation: a non-profit social enterprise in the private sector, independent of government, that promotes a social or environmental cause such as human rights or animal welfare.",
+      "explain": "NGOs work locally, nationally or internationally and often pressure governments to change policy.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-ngo-02",
+      "tile": "ngos",
+      "type": "flash",
+      "prompt": "Give three examples of NGOs.",
+      "answer": "Any three of: Amnesty International, WWF, Greenpeace, Oxfam, Médecins Sans Frontières.",
+      "explain": "Careful: UNICEF is part of the United Nations, which is run by governments, so it is not strictly an NGO.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-ngo-03",
+      "tile": "ngos",
+      "type": "flash",
+      "prompt": "How are NGOs usually funded?",
+      "answer": "Mainly through donations, fundraising, membership fees and grants, sometimes with some trading income such as charity shops.",
+      "explain": "Relying on donations makes income unpredictable, especially in a recession.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-ngo-04",
+      "tile": "ngos",
+      "type": "flash",
+      "prompt": "What does 'non-profit' mean for an NGO?",
+      "answer": "It can still earn a surplus, but any surplus is reinvested in its cause rather than paid out to owners or shareholders.",
+      "explain": "Trap: non-profit does not mean the organisation never has money left over.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-ngo-05",
+      "tile": "ngos",
+      "type": "mcq",
+      "prompt": "Which statement about NGOs is correct?",
+      "options": [
+        "They are owned and run by the government to deliver services",
+        "They are in the private sector and independent of government",
+        "They aim to maximise profit and pay dividends to members",
+        "They must be cooperatives owned by their own employees"
+      ],
+      "answer": "They are in the private sector and independent of government",
+      "explain": "'Non-governmental' means exactly that: they are private sector organisations, not part of the state.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-ngo-06",
+      "tile": "ngos",
+      "type": "mcq",
+      "prompt": "Amnesty International campaigns for governments and firms to stop human rights abuses. When it targets a business, which stakeholder group is it acting as?",
+      "options": ["A supplier", "A lender", "A pressure group", "An internal stakeholder"],
+      "answer": "A pressure group",
+      "explain": "NGOs often act as external pressure groups, using campaigns to change how businesses behave.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-ngo-07",
+      "tile": "ngos",
+      "type": "mcq",
+      "prompt": "What is the biggest financial challenge for most NGOs?",
+      "options": [
+        "Relying on donations, which can fall in a recession",
+        "Paying high dividends to shareholders each year",
+        "Paying corporation tax on large trading profits",
+        "Being taken over by rivals buying their shares"
+      ],
+      "answer": "Relying on donations, which can fall in a recession",
+      "explain": "NGOs have no shareholders and cannot be taken over through shares; unpredictable donations are the real problem.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-ngo-08",
+      "tile": "ngos",
+      "type": "mcq",
+      "prompt": "Organisation A sells fair-trade coffee and reinvests its profit in farming communities. Organisation B campaigns against deforestation and is funded by donations. Which is the NGO?",
+      "options": [
+        "A, because it reinvests its profit in communities",
+        "Both, because they each have a social purpose",
+        "Neither, because NGOs are run by governments",
+        "B, because it is non-profit and funded by donations"
+      ],
+      "answer": "B, because it is non-profit and funded by donations",
+      "explain": "A is a for-profit social enterprise because it trades commercially. B does not sell products for profit and relies on donations.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-ngo-09",
+      "tile": "ngos",
+      "type": "short",
+      "prompt": "Outline two features of a non-governmental organisation (NGO). [2]",
+      "answer": "An NGO is non-profit: any surplus is reinvested in its social or environmental cause rather than paid to owners. It is also independent of government, operating in the private sector and usually funded by donations, often campaigning to influence government policy.",
+      "points": [
+        "Non-profit: surpluses reinvested in the cause, not distributed to owners.",
+        "Independent of government / in the private sector, usually funded by donations or campaigning to influence policy."
+      ],
+      "marks": 2,
+      "explain": "One mark per feature, so make each one clearly different.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-ngo-10",
+      "tile": "ngos",
+      "type": "short",
+      "prompt": "Explain one way an NGO such as WWF might affect a business. [2]",
+      "answer": "WWF could run a public campaign exposing a business's harmful practice, such as buying palm oil from suppliers linked to deforestation. This could damage the firm's reputation and sales, pressuring it to change, for example by switching to certified sustainable suppliers.",
+      "points": [
+        "Identifies an action, e.g. a campaign or protest raising awareness of harmful practices.",
+        "Explains the effect on the business, e.g. damaged reputation and lower sales, forcing changes such as sustainable sourcing."
+      ],
+      "marks": 2,
+      "explain": "NGOs can also work with businesses, e.g. certifying sustainable products, which can improve a firm's image.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+
+    {
+      "id": "bm-vm-01",
+      "tile": "vision-mission",
+      "type": "flash",
+      "prompt": "What is a vision statement?",
+      "answer": "A statement of an organisation's long-term aspirations: what it wants to be or achieve in the future.",
+      "explain": "It is inspirational and broad, not a measurable target.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vm-02",
+      "tile": "vision-mission",
+      "type": "flash",
+      "prompt": "What is a mission statement?",
+      "answer": "A statement of an organisation's core purpose in the present: what it does, for whom and why, often reflecting its values.",
+      "explain": "It answers the question 'why do we exist today?'",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vm-03",
+      "tile": "vision-mission",
+      "type": "flash",
+      "prompt": "What is the key difference between a vision statement and a mission statement?",
+      "answer": "A vision is about the future: where the organisation wants to be. A mission is about the present: what it does now and why.",
+      "explain": "Memory hook: vision = view of the future; mission = what we do today.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vm-04",
+      "tile": "vision-mission",
+      "type": "flash",
+      "prompt": "State three benefits of having a clear mission statement.",
+      "answer": "It gives a sense of direction, unites and motivates employees around shared values, guides decision-making, and communicates the organisation's purpose to stakeholders.",
+      "explain": "These benefits only appear if the statement is actually followed in practice.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vm-05",
+      "tile": "vision-mission",
+      "type": "mcq",
+      "prompt": "'By 2040, to be the world's most trusted name in clean energy.' Which type of statement is this?",
+      "options": ["Mission statement", "Vision statement", "Tactical objective", "Operational objective"],
+      "answer": "Vision statement",
+      "explain": "It describes a long-term aspiration for the future. It is not specific or measurable enough to be an objective.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vm-06",
+      "tile": "vision-mission",
+      "type": "mcq",
+      "prompt": "'We make durable, affordable bags from recycled clothing and train long-term unemployed people in Berlin.' Which type of statement is this?",
+      "options": ["Mission statement", "Vision statement", "SMART objective", "Strategic objective"],
+      "answer": "Mission statement",
+      "explain": "It describes what the organisation does now, for whom and why. There is no measurable target or deadline, so it is not an objective.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-vm-07",
+      "tile": "vision-mission",
+      "type": "mcq",
+      "prompt": "Which is a common criticism of mission statements?",
+      "options": [
+        "They are too specific and full of precise numerical targets",
+        "They change every month, which confuses employees",
+        "They are often vague and used for PR rather than guiding decisions",
+        "They are legally binding, so firms can be sued over them"
+      ],
+      "answer": "They are often vague and used for PR rather than guiding decisions",
+      "explain": "Many mission statements sound alike and are not reflected in what the business actually does.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vm-08",
+      "tile": "vision-mission",
+      "type": "short",
+      "prompt": "Distinguish between a vision statement and a mission statement. [2]",
+      "answer": "A vision statement sets out the organisation's long-term aspirations, describing where it wants to be in the future. A mission statement sets out its present core purpose: what it does, for whom and the values behind it.",
+      "points": [
+        "Vision statement: long-term aspirations / where the organisation wants to be in the future.",
+        "Mission statement: present core purpose / what it does, for whom and its values."
+      ],
+      "marks": 2,
+      "explain": "'Distinguish' needs both sides made explicit: one mark for each.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vm-09",
+      "tile": "vision-mission",
+      "type": "short",
+      "prompt": "Explain one benefit of a clear mission statement for a business's employees. [2]",
+      "answer": "A clear mission statement tells employees what the business stands for and why it exists. This shared sense of purpose can motivate them and help them make everyday decisions that fit the organisation's values.",
+      "points": [
+        "Communicates the organisation's purpose and values to employees.",
+        "Explains the effect, e.g. motivates staff and guides their decisions so they act in line with the business's aims."
+      ],
+      "marks": 2,
+      "explain": "The second mark needs a consequence (motivation or better decisions), not just a restatement of the purpose.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vm-10",
+      "tile": "vision-mission",
+      "type": "flash",
+      "prompt": "Why do vision and mission statements need to be backed up by objectives?",
+      "answer": "Because they are broad and not measurable. SMART objectives turn them into specific targets that can be planned, measured and achieved.",
+      "explain": "Hierarchy: vision → mission → aims → objectives → strategies → tactics.",
+      "source": "IB syllabus"
+    },
+
+    {
+      "id": "bm-obj-01",
+      "tile": "objectives",
+      "type": "flash",
+      "prompt": "What is the difference between an aim and an objective?",
+      "answer": "An aim is a broad, long-term goal of the business. An objective is a specific, measurable target set to help achieve that aim.",
+      "explain": "Aim: 'become a leading café chain'. Objective: 'open five new cafés by 2028'.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-obj-02",
+      "tile": "objectives",
+      "type": "flash",
+      "prompt": "What does SMART stand for?",
+      "answer": "Specific, Measurable, Achievable, Realistic (or Relevant) and Time-bound.",
+      "explain": "If a target has no number or no deadline, it is not SMART.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-obj-03",
+      "tile": "objectives",
+      "type": "flash",
+      "prompt": "What is a strategic objective?",
+      "answer": "A long-term objective for the whole organisation, set by senior management, e.g. to become the market leader in Europe within five years.",
+      "explain": "Strategic objectives are reached through a strategy: a long-term plan.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-obj-04",
+      "tile": "objectives",
+      "type": "flash",
+      "prompt": "What is a tactical objective?",
+      "answer": "A short- to medium-term objective, usually for a department or function, that helps achieve a strategic objective, e.g. increase online sales by 15% this year.",
+      "explain": "Tactics are the short-term methods used to reach these objectives.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-obj-05",
+      "tile": "objectives",
+      "type": "flash",
+      "prompt": "What is an operational objective?",
+      "answer": "A day-to-day target for individuals or teams, e.g. answer every customer email within 24 hours.",
+      "explain": "Operational objectives support tactical objectives, which in turn support strategic ones.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-obj-06",
+      "tile": "objectives",
+      "type": "flash",
+      "prompt": "What is the difference between a strategy and a tactic?",
+      "answer": "A strategy is a long-term plan to achieve the organisation's strategic objectives. A tactic is a short-term action or method used to carry out part of that strategy.",
+      "explain": "Strategy: enter the Polish market. Tactic: a launch promotion in Warsaw stores.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-obj-07",
+      "tile": "objectives",
+      "type": "mcq",
+      "prompt": "Which objective is SMART?",
+      "options": [
+        "Become the best bakery in Heidelberg as soon as possible",
+        "Increase online sales by 15% within the next 12 months",
+        "Improve customer service across all of our cafés",
+        "Grow the business much faster than our rivals do"
+      ],
+      "answer": "Increase online sales by 15% within the next 12 months",
+      "explain": "Only this one has a measurable target (15%) and a time limit (12 months).",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-obj-08",
+      "tile": "objectives",
+      "type": "mcq",
+      "prompt": "A car maker's board aims for 50% of its sales to be electric by 2030. The marketing department then aims to raise test drives of electric models by 20% this year. What type of objective is the marketing department's?",
+      "options": ["Strategic objective", "Mission statement", "Tactical objective", "Operational objective"],
+      "answer": "Tactical objective",
+      "explain": "It is a shorter-term departmental target that supports the board's long-term strategic objective.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-obj-09",
+      "tile": "objectives",
+      "type": "mcq",
+      "prompt": "Which is an example of an ethical objective?",
+      "options": [
+        "Increase market share from 12% to 15% within two years",
+        "Raise the dividend paid to shareholders by 5% next year",
+        "Cut production costs per unit by 8% by next March",
+        "Source all cocoa from certified fair-trade farms by 2028"
+      ],
+      "answer": "Source all cocoa from certified fair-trade farms by 2028",
+      "explain": "Ethical objectives are based on moral principles, such as fair treatment of suppliers, not just financial gain.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-obj-10",
+      "tile": "objectives",
+      "type": "mcq",
+      "prompt": "What does 'protecting shareholder value' mean as a business objective?",
+      "options": [
+        "Making decisions that maintain or increase the share price and dividends",
+        "Paying all profit to shareholders and reinvesting nothing",
+        "Stopping shareholders from selling their shares on the market",
+        "Keeping the number of shareholders as small as possible"
+      ],
+      "answer": "Making decisions that maintain or increase the share price and dividends",
+      "explain": "Shareholder value is the return owners get from dividends and a rising share price.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-obj-11",
+      "tile": "objectives",
+      "type": "short",
+      "prompt": "Explain one benefit for a business of setting SMART objectives. [2]",
+      "answer": "SMART objectives are specific and measurable with a clear deadline. This lets managers monitor progress and judge performance against the target, and gives employees a clear goal to work towards, which can motivate them.",
+      "points": [
+        "Objectives are specific/measurable with a deadline.",
+        "So progress can be monitored and performance evaluated, and staff have a clear target that motivates them."
+      ],
+      "marks": 2,
+      "explain": "Link the SMART feature to a result (monitoring or motivation) for the second mark.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-obj-12",
+      "tile": "objectives",
+      "type": "short",
+      "prompt": "Explain two reasons why a business might change its objectives. [4]",
+      "answer": "First, an internal change such as poor financial results: after making losses, a business may switch from a growth objective to survival or cost-cutting. Second, an external change such as a recession: demand falls, so a target to grow sales by 20% becomes unrealistic, and the business may focus on protecting its market share and cash flow instead.",
+      "points": [
+        "Identifies an internal reason, e.g. new management or a change in financial position.",
+        "Explains how it changes the objective, e.g. losses lead to a switch from growth to survival.",
+        "Identifies an external reason, e.g. recession, a new competitor, a new law or technology.",
+        "Explains how it changes the objective, e.g. falling demand makes a growth target unrealistic."
+      ],
+      "marks": 4,
+      "explain": "One internal and one external reason is the safest structure for a [4].",
+      "source": "IB syllabus"
+    },
+
+    {
+      "id": "bm-csr-01",
+      "tile": "ethics-csr",
+      "type": "flash",
+      "prompt": "What are business ethics?",
+      "answer": "The moral principles that guide decision-making in a business: doing what is morally right, not just what is legal or profitable.",
+      "explain": "Ethical behaviour often goes beyond what the law requires.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-csr-02",
+      "tile": "ethics-csr",
+      "type": "flash",
+      "prompt": "Define corporate social responsibility (CSR).",
+      "answer": "A business's voluntary commitment to act ethically and consider the impact of its actions on society and the environment, beyond what the law requires.",
+      "explain": "Key words: voluntary, beyond the law, society and the environment.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-csr-03",
+      "tile": "ethics-csr",
+      "type": "flash",
+      "prompt": "State three benefits for a business of acting ethically.",
+      "answer": "Any three of: better brand image, more customer loyalty, easier to attract and keep staff, attracts ethical investors, avoids fines and pressure-group campaigns.",
+      "explain": "These benefits often take time to appear, while the costs of acting ethically come straight away.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-csr-04",
+      "tile": "ethics-csr",
+      "type": "flash",
+      "prompt": "Why can CSR conflict with profit in the short term?",
+      "answer": "Ethical choices such as paying fair wages, cleaner production or ethical suppliers usually raise costs, which lowers short-term profit and can upset shareholders who want higher dividends.",
+      "explain": "Supporters argue CSR pays off in the long term through reputation and loyalty.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-csr-05",
+      "tile": "ethics-csr",
+      "type": "flash",
+      "prompt": "Why do society's expectations of CSR change over time?",
+      "answer": "Changing social values, more media and social-media scrutiny, pressure-group campaigns, new laws and better-informed customers all raise what people expect of businesses.",
+      "explain": "Practices that were once accepted, such as heavy plastic packaging, can become unacceptable.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-csr-06",
+      "tile": "ethics-csr",
+      "type": "mcq",
+      "prompt": "Which is the best example of CSR?",
+      "options": [
+        "A clothing firm follows health and safety law in its factories",
+        "A clothing firm pays its suppliers' workers above the legal minimum wage",
+        "A clothing firm cuts prices to win market share from rivals",
+        "A clothing firm pays its taxes on time to avoid penalties"
+      ],
+      "answer": "A clothing firm pays its suppliers' workers above the legal minimum wage",
+      "explain": "CSR goes beyond the law. Obeying the law and paying taxes are the minimum, not CSR.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-csr-07",
+      "tile": "ethics-csr",
+      "type": "mcq",
+      "prompt": "In 2024 a group of Shell's large investors backed a resolution asking Shell to set tougher climate targets, while the board preferred to keep earning from oil and gas. What is this an example of?",
+      "options": [
+        "A hostile takeover attempt by rival investors",
+        "Government regulation forcing lower emissions",
+        "Shareholders refusing to accept any dividends",
+        "Ethics versus profit causing shareholder conflict"
+      ],
+      "answer": "Ethics versus profit causing shareholder conflict",
+      "explain": "Shareholders disagreed with the board, and with each other, over whether to put climate ethics before short-term profit.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-csr-08",
+      "tile": "ethics-csr",
+      "type": "mcq",
+      "prompt": "What is the main risk if a business claims to be ethical but its actions do not match?",
+      "options": [
+        "Damage to its reputation when customers and the media expose it",
+        "Automatic loss of limited liability for its shareholders",
+        "Being forced to convert into a non-profit organisation",
+        "Having to stop paying dividends to all its shareholders"
+      ],
+      "answer": "Damage to its reputation when customers and the media expose it",
+      "explain": "Being caught out can do more harm than never making the claim, because customers feel misled.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-csr-09",
+      "tile": "ethics-csr",
+      "type": "short",
+      "prompt": "Explain one advantage and one disadvantage for a business of adopting CSR. [4]",
+      "answer": "An advantage is a better brand image: ethically minded customers may stay loyal or even pay more, increasing sales and long-term profit. A disadvantage is higher costs: for example, paying fair-trade prices to suppliers raises costs, which reduces profit margins in the short term and may cause conflict with shareholders who want higher dividends.",
+      "points": [
+        "Identifies an advantage, e.g. improved brand image/customer loyalty, or attracting staff/investors.",
+        "Explains its effect, e.g. loyal ethical customers increase sales and long-term profit.",
+        "Identifies a disadvantage, e.g. higher costs or conflict with shareholders.",
+        "Explains its effect, e.g. fair-trade prices reduce short-term profit margins and dividends."
+      ],
+      "marks": 4,
+      "explain": "A good contrast is short term (costs rise now) versus long term (reputation pays off later).",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-csr-10",
+      "tile": "ethics-csr",
+      "type": "short",
+      "prompt": "Pressure group Klarwasser claims Velora AG's factory in Poland pollutes a nearby river. Some shareholders want Velora to invest in cleaner production; others want it to protect profits and dividends.\nExplain one reason why Velora should invest in cleaner production. [2]",
+      "answer": "Investing in cleaner production shows Velora is acting responsibly and would weaken Klarwasser's campaign before it damages Velora's reputation. This protects long-term sales and customer loyalty and reduces the risk of government fines, even though costs rise in the short term.",
+      "points": [
+        "Identifies a reason, e.g. protects reputation, ends the pressure-group campaign or avoids fines.",
+        "Explains the effect on Velora, e.g. protects long-term sales and loyalty despite higher short-term costs."
+      ],
+      "marks": 2,
+      "explain": "Use the case: name Klarwasser's campaign and the shareholder split to show application.",
+      "source": "October mock style"
+    },
+
+    {
+      "id": "bm-sust-01",
+      "tile": "sustainability",
+      "type": "flash",
+      "prompt": "Define sustainability (sustainable development).",
+      "answer": "Meeting the needs of the present without compromising the ability of future generations to meet their own needs.",
+      "explain": "This is the Brundtland definition (1987), the one most widely used.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sust-02",
+      "tile": "sustainability",
+      "type": "flash",
+      "prompt": "What is the triple bottom line?",
+      "answer": "Measuring a business's performance in three areas: people (social), planet (environmental) and profit (economic), rather than profit alone.",
+      "explain": "The idea was introduced by John Elkington in the 1990s.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sust-03",
+      "tile": "sustainability",
+      "type": "flash",
+      "prompt": "What is greenwashing?",
+      "answer": "Making misleading claims that a business or product is more environmentally friendly than it really is, to improve its image.",
+      "explain": "Greenwashing can backfire badly if customers, the media or regulators expose it.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sust-04",
+      "tile": "sustainability",
+      "type": "flash",
+      "prompt": "State three ways a business can operate more sustainably.",
+      "answer": "Any three of: switching to renewable energy, reducing waste and recycling, using sustainable or recycled materials, cutting transport emissions, designing longer-lasting products.",
+      "explain": "Many of these also cut costs in the long run, e.g. lower energy bills.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sust-05",
+      "tile": "sustainability",
+      "type": "flash",
+      "prompt": "A fashion brand advertises a 'green collection' made with 5% recycled fabric, while the rest of its range is unchanged. What could critics accuse it of?",
+      "answer": "Greenwashing: exaggerating its environmental credentials to look more sustainable than it is.",
+      "explain": "A small green product line used to market the whole brand is a classic warning sign.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sust-06",
+      "tile": "sustainability",
+      "type": "mcq",
+      "prompt": "ReThread makes bags from recycled clothing, trains long-term unemployed people and sells at prices similar to big brands. Training unemployed people mainly addresses which part of the triple bottom line?",
+      "options": ["Planet", "Profit", "People", "Product"],
+      "answer": "People",
+      "explain": "People is the social dimension. Recycled clothing addresses planet, and selling at brand-level prices addresses profit.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-sust-07",
+      "tile": "sustainability",
+      "type": "mcq",
+      "prompt": "A firm switches to sustainable materials that cost 25% more. Which stakeholder is most likely to object in the short term?",
+      "options": [
+        "Shareholders, because short-term profit falls",
+        "Pressure groups, because emissions fall",
+        "Ethical suppliers, because demand rises",
+        "Government, because its targets are met"
+      ],
+      "answer": "Shareholders, because short-term profit falls",
+      "explain": "Higher costs cut short-term profit and dividends. The other groups would mostly welcome the change.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-sust-08",
+      "tile": "sustainability",
+      "type": "mcq",
+      "prompt": "Which is a long-term benefit of sustainable business practices?",
+      "options": [
+        "Higher short-term profit because green materials are cheaper",
+        "Exemption from all future environmental regulations",
+        "Guaranteed higher dividends for shareholders every year",
+        "Lower energy costs and a stronger brand with eco-conscious customers"
+      ],
+      "answer": "Lower energy costs and a stronger brand with eco-conscious customers",
+      "explain": "Sustainable materials often cost more at first; the benefits come over time through savings and reputation.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sust-09",
+      "tile": "sustainability",
+      "type": "short",
+      "prompt": "Outline the triple bottom line. [2]",
+      "answer": "The triple bottom line is a way of measuring a business's performance by its impact on people (employees and communities) and the planet (the environment), as well as its profit, so success is not judged on financial results alone.",
+      "points": [
+        "Identifies the three dimensions: people (social), planet (environmental), profit (economic).",
+        "Explains that success is measured on all three rather than on profit alone."
+      ],
+      "marks": 2,
+      "explain": "Naming the three Ps alone gets 1 mark; say why it matters for the second.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-sust-10",
+      "tile": "sustainability",
+      "type": "short",
+      "prompt": "A car maker plans to switch to sustainable materials that cost 25% more.\nExplain one advantage and one disadvantage of this decision for the car maker. [4]",
+      "answer": "An advantage is a stronger brand: many customers value sustainability, so the switch can build loyalty and protect long-term sales, and it prepares the firm for stricter environmental rules. A disadvantage is that materials cost 25% more, which cuts profit margins in the short term or forces the firm to raise prices, which may lose price-sensitive customers and upset shareholders.",
+      "points": [
+        "Identifies an advantage, e.g. stronger brand image or meeting future regulation.",
+        "Explains it, e.g. customer loyalty protects long-term sales and profit.",
+        "Identifies a disadvantage, e.g. 25% higher material costs.",
+        "Explains it, e.g. lower short-term margins, or higher prices that lose customers and upset shareholders."
+      ],
+      "marks": 4,
+      "explain": "Use the 25% figure from the case in your disadvantage to show application.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+
+    {
+      "id": "bm-stake-01",
+      "tile": "stakeholder-types",
+      "type": "flash",
+      "prompt": "Define a stakeholder.",
+      "answer": "Any individual or group affected by, or with an interest in, the actions of a business.",
+      "explain": "Stakeholders can be internal (inside the business) or external (outside it).",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-stake-02",
+      "tile": "stakeholder-types",
+      "type": "flash",
+      "prompt": "Name three internal stakeholders.",
+      "answer": "Employees, managers (directors) and shareholders (owners).",
+      "explain": "Internal stakeholders are members of the organisation itself.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-stake-03",
+      "tile": "stakeholder-types",
+      "type": "flash",
+      "prompt": "Name five external stakeholders.",
+      "answer": "Any five of: customers, suppliers, government, competitors, pressure groups, trade unions, lenders (e.g. banks), the local community.",
+      "explain": "External stakeholders operate outside the business but have a direct interest in it.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-stake-04",
+      "tile": "stakeholder-types",
+      "type": "flash",
+      "prompt": "What is the difference between a shareholder and a stakeholder?",
+      "answer": "A shareholder owns part of a company by holding shares. A stakeholder is anyone with an interest in the business; shareholders are just one type of stakeholder.",
+      "explain": "Exam trap: do not use the two words interchangeably.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-stake-05",
+      "tile": "stakeholder-types",
+      "type": "flash",
+      "prompt": "What are the main interests of shareholders?",
+      "answer": "A return on their investment: high dividends and a rising share price.",
+      "explain": "Tesla pays no regular dividend, so its shareholders focus on growth in the share price.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-stake-06",
+      "tile": "stakeholder-types",
+      "type": "mcq",
+      "prompt": "Which stakeholder's main interest is being paid on time and fairly by the business?",
+      "options": ["Customers", "Competitors", "Government", "Suppliers"],
+      "answer": "Suppliers",
+      "explain": "Suppliers want a good relationship, fair prices and prompt payment; late payment hurts their own cash flow.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-stake-07",
+      "tile": "stakeholder-types",
+      "type": "mcq",
+      "prompt": "Which of these is an external stakeholder?",
+      "options": [
+        "The managers who run each department",
+        "A bank that has lent the business money",
+        "Shareholders who own the company",
+        "Employees working in the factory"
+      ],
+      "answer": "A bank that has lent the business money",
+      "explain": "Lenders operate outside the business. Managers, shareholders and employees are internal.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-stake-08",
+      "tile": "stakeholder-types",
+      "type": "mcq",
+      "prompt": "Environmental group Klarwasser runs a social-media campaign claiming Velora AG's factory pollutes a river. Which stakeholder group is Klarwasser?",
+      "options": ["Pressure group", "Competitor", "Supplier", "Local government"],
+      "answer": "Pressure group",
+      "explain": "Pressure groups try to change how a business behaves by raising public awareness.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-stake-09",
+      "tile": "stakeholder-types",
+      "type": "short",
+      "prompt": "Environmental pressure group Klarwasser has started a social-media campaign claiming Velora AG's Polish factory pollutes a nearby river.\nExplain one possible effect on Velora of the pressure-group campaign. [2]",
+      "answer": "The campaign could damage Velora's brand image as the claims spread on social media. Customers who care about the environment may switch to rival appliance makers, so Velora's sales and profit could fall unless it invests in cleaner production.",
+      "points": [
+        "Identifies an effect, e.g. damage to reputation/brand image (or higher costs of cleaner production, or a government investigation).",
+        "Explains the consequence for Velora, e.g. customers switch to rivals, lowering sales and profit."
+      ],
+      "marks": 2,
+      "explain": "Follow the chain: campaign → reputation → customers → sales and profit.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-stake-10",
+      "tile": "stakeholder-types",
+      "type": "short",
+      "prompt": "Explain how employees and the government could each affect a car maker such as Tesla. [4]",
+      "answer": "Employees could take strike action or work with low morale, which would reduce output and quality at factories like Grünheide; a skilled, loyal workforce instead lowers costs and speeds up production. The government could change EV subsidies, taxes or planning rules; for example, refusing permission for a factory expansion would block Tesla's growth.",
+      "points": [
+        "Employees: identifies an action, e.g. strikes/union action or low morale (or high motivation).",
+        "Explains the effect, e.g. lower output and quality, or lower costs with a loyal workforce.",
+        "Government: identifies an action, e.g. changing subsidies, taxes or planning rules.",
+        "Explains the effect, e.g. refusing permits for expansion blocks growth, or subsidy cuts reduce sales."
+      ],
+      "marks": 4,
+      "explain": "For each stakeholder, say what they could do and then what it does to the business.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-stake-11",
+      "tile": "stakeholder-types",
+      "type": "flash",
+      "prompt": "A business borrows €200,000 from a bank to build a new workshop. What is the bank's main interest as a stakeholder?",
+      "answer": "That the loan and interest are repaid in full and on time, so it wants the business to stay solvent with healthy cash flow.",
+      "explain": "Lenders are external stakeholders; they can refuse further loans or demand repayment if the business looks risky.",
+      "source": "IB syllabus"
+    },
+
+    {
+      "id": "bm-conf-01",
+      "tile": "stakeholder-conflict",
+      "type": "flash",
+      "prompt": "Why does stakeholder conflict arise?",
+      "answer": "Because stakeholders have different interests, and a business usually cannot meet all of them at the same time with limited resources.",
+      "explain": "Example: managers want to raise prices but customers do not want to pay more.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-conf-02",
+      "tile": "stakeholder-conflict",
+      "type": "flash",
+      "prompt": "Give an example of conflict between shareholders and employees.",
+      "answer": "Shareholders want maximum profit and dividends, so they favour low wages and cost cuts. Employees want higher pay, better conditions and job security, which raise costs.",
+      "explain": "Real example: Mercedes-Benz asking staff to work more hours without extra pay to protect profit.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-conf-03",
+      "tile": "stakeholder-conflict",
+      "type": "flash",
+      "prompt": "What is stakeholder mapping (a power/interest grid)?",
+      "answer": "A tool that plots stakeholders by their power over the business and their interest in its decisions, to decide how closely to manage each group.",
+      "explain": "It helps a business prioritise when it cannot satisfy everyone.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-conf-04",
+      "tile": "stakeholder-conflict",
+      "type": "flash",
+      "prompt": "How should a business treat stakeholders with high power and high interest?",
+      "answer": "Manage them closely: they are key players, so engage and consult them fully on decisions.",
+      "explain": "High power, low interest: keep satisfied. Low power, high interest: keep informed. Low power, low interest: monitor with minimal effort.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-conf-05",
+      "tile": "stakeholder-conflict",
+      "type": "flash",
+      "prompt": "Give one area of mutual benefit between employees and shareholders.",
+      "answer": "Productivity: well-paid, motivated employees work more efficiently, which lowers costs and raises profit, so shareholders gain too.",
+      "explain": "Stakeholders are not always in conflict; in the long run many of their interests overlap.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-conf-06",
+      "tile": "stakeholder-conflict",
+      "type": "mcq",
+      "prompt": "On a power/interest grid, how should a stakeholder with low power but high interest be treated?",
+      "options": ["Managed closely", "Kept informed", "Kept satisfied", "Monitored only"],
+      "answer": "Kept informed",
+      "explain": "They care a lot but cannot force change, so the business shows consideration by keeping them informed.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-conf-07",
+      "tile": "stakeholder-conflict",
+      "type": "mcq",
+      "prompt": "In 2024 about 33,000 Boeing machinists went on strike for over seven weeks for higher pay and better retirement benefits. Which stakeholder conflict is this?",
+      "options": [
+        "Shareholders versus customers over prices",
+        "The business versus its suppliers over payment",
+        "Managers and owners versus employees and their union",
+        "The government versus pressure groups over safety"
+      ],
+      "answer": "Managers and owners versus employees and their union",
+      "explain": "Boeing, already losing money, wanted to limit costs; the strike ended when workers accepted a 38% pay rise over four years.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-conf-08",
+      "tile": "stakeholder-conflict",
+      "type": "mcq",
+      "prompt": "A bakery café in a quiet residential street plans to open until 23:00 at weekends with outdoor seating and live music. Which external stakeholder is most likely to oppose this?",
+      "options": [
+        "Local residents living nearby",
+        "The café's ingredient suppliers",
+        "Customers who want evening events",
+        "The bank that lent it money"
+      ],
+      "answer": "Local residents living nearby",
+      "explain": "Late-night noise in a quiet street directly harms residents; suppliers and customers are likely to gain.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-conf-09",
+      "tile": "stakeholder-conflict",
+      "type": "mcq",
+      "prompt": "Tesco wanted lower prices from Haribo to compete with Aldi. Haribo refused, and its sweets disappeared from Tesco's shelves. Which stakeholders were in conflict?",
+      "options": [
+        "A business and its employees",
+        "Shareholders and the board",
+        "A business and the government",
+        "A retailer and its supplier"
+      ],
+      "answer": "A retailer and its supplier",
+      "explain": "Tesco wanted lower prices; Haribo, as the supplier, wanted to protect its own profit margin.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-conf-10",
+      "tile": "stakeholder-conflict",
+      "type": "short",
+      "prompt": "Backstube Lindner is a bakery café in a quiet residential street. The owner plans to open on Friday and Saturday evenings until 23:00 with outdoor seating and live acoustic music.\nExplain how one internal and one external stakeholder might conflict over the evening opening plan. [4]",
+      "answer": "Employees (internal) may not want to work late weekend shifts until 23:00, or will expect extra pay for unsocial hours, which raises the café's costs and conflicts with the owner's aim of increasing revenue. Local residents (external) will be disturbed by noise from live music and outdoor seating in a quiet street, so they may complain to the council or oppose a late licence, which could stop the plan.",
+      "points": [
+        "Identifies a relevant internal stakeholder, e.g. employees (or the owner).",
+        "Explains their interest/conflict, e.g. unwilling to work late weekend shifts or want extra pay, raising costs.",
+        "Identifies a relevant external stakeholder, e.g. local residents (or the local council).",
+        "Explains their interest/conflict, e.g. noise in a quiet residential street leads to complaints or objections to a licence."
+      ],
+      "marks": 4,
+      "explain": "Use the case details: 'quiet residential street', '23:00' and 'live music' are there to be used.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-conf-11",
+      "tile": "stakeholder-conflict",
+      "type": "short",
+      "prompt": "Explain two ways a business could reduce conflict between its stakeholders. [4]",
+      "answer": "First, communication and consultation: by explaining decisions early and listening to stakeholders' views, the business helps them understand the reasons and reduces resistance, e.g. meeting local residents before extending opening hours. Second, compromise through negotiation: each side gets part of what it wants, e.g. Boeing ended its 2024 strike by agreeing a 38% pay rise over four years with the union.",
+      "points": [
+        "Identifies a method, e.g. communication/consultation with stakeholders.",
+        "Explains how it reduces conflict, e.g. stakeholders understand decisions so resistance falls.",
+        "Identifies a second method, e.g. compromise/negotiation (or stakeholder mapping to prioritise).",
+        "Explains how it reduces conflict, e.g. each side gains something, as in Boeing's pay deal."
+      ],
+      "marks": 4,
+      "explain": "Stakeholder mapping is another valid method: it shows which groups to prioritise when not everyone can be satisfied.",
+      "source": "BM_HL_1_2_and_1_4_Full_Notes"
+    },
+    {
+      "id": "bm-conf-12",
+      "tile": "stakeholder-conflict",
+      "type": "calc",
+      "prompt": "Backstube Lindner sold 2,500 coffees at €3.20 and 1,500 pastries at €2.80 last month. Costs: rent €1,100, wages €2,900, ingredients €2,300, advertising 10% of sales revenue.\nCalculate the profit or loss for the month.",
+      "answer": "4680",
+      "unit": "€",
+      "tolerance": 0.01,
+      "marks": 2,
+      "explain": "Revenue = 2,500 × 3.20 + 1,500 × 2.80 = €12,200; costs = 1,100 + 2,900 + 2,300 + 1,220 (10% advertising) = €7,520. Profit = 12,200 − 7,520 = €4,680.",
+      "source": "October mock style"
+    }
+  ]
+}

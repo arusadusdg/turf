@@ -1,0 +1,579 @@
+{
+  "subject": "bm-hl",
+  "papers": [
+    {
+      "id": "bm-hl-mock-a",
+      "title": "Practice paper A",
+      "minutes": 90,
+      "total": 50,
+      "instructions": "Answer all questions. Use the case study in your answers. Show working for calculations.",
+      "sections": [
+        {
+          "title": "Section A: Units 1.1 to 1.5",
+          "cases": [
+            {
+              "title": "01. Allgäuer Bergmilch eG",
+              "text": "Allgäuer Bergmilch eG is a dairy cooperative in Kempten, Bavaria, owned by 140 family farms. The farmers keep cows on mountain pastures, and every morning the cooperative's tankers collect their milk.\nIn its own dairy, Bergmilch turns the milk into Bergkäse cheese and butter, which it sells to supermarkets across southern Germany and to tourists in its farm shop. Each farm has one vote at the annual general meeting, however many cows it keeps, and profits are shared according to how much milk each farm supplies.\nSupermarket chains are pushing down the price they pay for cheese. Several younger members, who run the largest farms, want to leave and sell their milk directly to a national dairy company.",
+              "questions": [
+                {
+                  "id": "1a",
+                  "tile": "social-enterprises",
+                  "type": "short",
+                  "prompt": "Define the term cooperative.",
+                  "marks": 2,
+                  "markscheme": [
+                    "A business (for-profit social enterprise) that is owned by its members, e.g. producers such as farmers, workers or customers, rather than by outside investors or shareholders [1]",
+                    "It is run democratically by its members (usually one member, one vote), who share the profits or benefits, often in proportion to their contribution, e.g. the milk each farm supplies [1]",
+                    "Note: a partial definition (e.g. only 'owned by its members') earns 1 mark. An example on its own, with no definition, earns no marks."
+                  ],
+                  "model": "A cooperative is a for-profit social enterprise that is owned and controlled by its members, such as producers, workers or customers, rather than by outside investors. Members make decisions democratically, usually on a one member, one vote basis, and share the profits, often according to how much each contributes; at Bergmilch, profits are shared according to how much milk each farm supplies."
+                },
+                {
+                  "id": "1b",
+                  "tile": "business-sectors",
+                  "type": "short",
+                  "prompt": "Identify two different business sectors involved in Bergmilch's chain of production, giving an example of each from the case.",
+                  "marks": 2,
+                  "markscheme": [
+                    "First sector correctly identified with a matching example from the case, e.g. primary sector: the member farms keeping cows on mountain pastures and producing raw milk [1]",
+                    "Second, different sector correctly identified with a matching example, e.g. secondary sector: Bergmilch's dairy manufacturing the milk into Bergkäse cheese and butter; or tertiary sector: selling cheese to tourists in the farm shop, or distributing it to supermarkets [1]",
+                    "Note: a sector named without an example from the case, or with a mismatched example (e.g. 'secondary: the farm shop'), earns no mark for that sector."
+                  ],
+                  "model": "Primary sector: Bergmilch's 140 member farms keep cows on mountain pastures and produce raw milk. Secondary sector: Bergmilch's dairy manufactures the milk into Bergkäse cheese and butter."
+                },
+                {
+                  "id": "1c",
+                  "tile": "social-enterprises",
+                  "type": "short",
+                  "prompt": "Explain one advantage and one disadvantage for the member farms of organising Bergmilch as a cooperative.",
+                  "marks": 4,
+                  "markscheme": [
+                    "Advantage identified, e.g. pooling of resources and costs, greater bargaining power, members keep the added value from processing, democratic control by the farmers [1]",
+                    "Advantage explained in context, e.g. by joining together, 140 small family farms can share the cost of tankers, a dairy and a farm shop that no single farm could afford, so they earn the added value from selling cheese and butter instead of selling raw milk cheaply [1]",
+                    "Disadvantage identified, e.g. slow or difficult decision-making, conflict between members, limited sources of finance (cannot sell shares on a stock exchange), members can leave [1]",
+                    "Disadvantage explained in context, e.g. one farm, one vote gives the largest farms no more say than the smallest even though they supply the most milk, so younger members with large farms feel unrepresented and want to leave; losing their milk would cut the dairy's output and raise its average costs [1]",
+                    "Note: generic points with no reference to Bergmilch earn the identification marks only (maximum 2 marks)."
+                  ],
+                  "model": "Advantage: by pooling their resources, 140 small family farms can share the cost of tankers, a dairy and a farm shop that no single farm could afford. This lets them process their milk into Bergkäse and butter, so the members keep the added value instead of selling raw milk cheaply, and together they have more bargaining power with supermarkets than one farm alone. Disadvantage: decisions are made on a one farm, one vote basis, so the largest farms have no more say than the smallest, even though they supply the most milk. This can cause conflict and slow decision-making, as shown by the younger members with large farms who want to leave; if they sell to a national dairy instead, Bergmilch loses a large share of its milk supply and its average costs rise."
+                }
+              ]
+            },
+            {
+              "title": "02. Grünwerk Solar GmbH",
+              "text": "Grünwerk Solar GmbH installs solar panels and heat pumps on homes around Kassel. Its vision statement is: 'A Germany powered entirely by clean energy.' Its mission statement is: 'We help families in Hessen cut their energy bills and carbon emissions through honest advice and high-quality installation.'\nAt a staff meeting, managing director Katrin Vogel announced a new objective: 'We want to grow a lot and become much more successful.'\nGrünwerk recycles 95% of the packaging and old roofing materials from each job and pays its installers 15% above the industry average. A cheaper competitor has just opened in Kassel. Katrin admits that this approach costs money, but says it is the right thing to do.",
+              "questions": [
+                {
+                  "id": "2a",
+                  "tile": "vision-mission",
+                  "type": "short",
+                  "prompt": "Outline the difference between Grünwerk's vision statement and its mission statement.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Vision statement: the organisation's long-term aspiration, what it ideally wants to achieve or become in the future, e.g. 'A Germany powered entirely by clean energy' is broad, aspirational and does not say how it will be achieved [1]",
+                    "Mission statement: the organisation's current purpose, what it does, for whom and how, e.g. helping families in Hessen cut energy bills and emissions through honest advice and high-quality installation [1]",
+                    "Note: correct general definitions with no reference to Grünwerk's statements earn a maximum of 1 mark."
+                  ],
+                  "model": "Grünwerk's vision statement, 'A Germany powered entirely by clean energy', is its long-term aspiration: what it hopes the future will look like, without saying how this will be achieved. Its mission statement describes its current purpose: what it does (installing solar panels and heat pumps), for whom (families in Hessen) and how (through honest advice and high-quality installation)."
+                },
+                {
+                  "id": "2b",
+                  "tile": "objectives",
+                  "type": "short",
+                  "prompt": "Explain why Katrin's new objective is not a SMART objective.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Identifies at least one SMART criterion the objective fails, e.g. not Specific ('grow a lot' does not say whether revenue, installations or market share should grow), not Measurable (no figure or target), not Time-bound (no deadline) [1]",
+                    "Explains why this matters in context, e.g. Katrin and her installers cannot measure progress or know when the objective has been achieved, so it cannot guide decisions or motivate staff; or rewrites it as a SMART objective, e.g. 'increase heat-pump installations by 20% by December 2027' [1]",
+                    "Note: simply listing what SMART stands for, with no link to Katrin's objective, earns no marks."
+                  ],
+                  "model": "Katrin's objective is not SMART because it is not specific or measurable: 'grow a lot' does not say whether revenue, the number of installations or market share should grow, or by how much, and there is no deadline, so it is not time-bound either. As a result, Katrin and her installers cannot measure progress or know when the objective has been met, so it cannot guide their decisions. A SMART version would be: 'Increase the number of heat-pump installations by 20% by December 2027.'"
+                },
+                {
+                  "id": "2c",
+                  "tile": "ethics-csr",
+                  "type": "short",
+                  "prompt": "Explain one advantage and one disadvantage for Grünwerk of its approach to corporate social responsibility (CSR).",
+                  "marks": 4,
+                  "markscheme": [
+                    "Advantage identified, e.g. better reputation or brand image, customer trust and loyalty, better staff motivation and retention, easier recruitment [1]",
+                    "Advantage explained in context, e.g. recycling 95% of waste fits Grünwerk's mission of cutting carbon emissions and attracts environmentally aware customers, so it can compete with the new cheaper rival on trust and quality rather than price; or paying 15% above average helps keep skilled installers, who are hard to find, and keeps installation quality high [1]",
+                    "Disadvantage identified, e.g. higher costs, lower profit margins, higher prices so less price-competitive [1]",
+                    "Disadvantage explained in context, e.g. above-average wages and recycling old roofing materials raise the cost of every job, so Grünwerk must either charge more than the cheaper competitor in Kassel and risk losing price-sensitive customers, or accept lower profit margins [1]",
+                    "Note: generic CSR points with no reference to Grünwerk earn the identification marks only."
+                  ],
+                  "model": "Advantage: Grünwerk's CSR can improve its reputation and build trust with customers. Recycling 95% of packaging and roofing materials fits its mission of cutting carbon emissions and attracts environmentally aware customers, so it can compete with the new cheaper rival on trust and quality rather than on price. Paying installers 15% above average also helps it keep skilled installers, who are hard to find, which protects installation quality. Disadvantage: CSR raises Grünwerk's costs. Above-average wages and recycling old materials make every job more expensive, so Grünwerk must either charge higher prices than the cheaper competitor and risk losing price-sensitive customers, or accept lower profit margins."
+                }
+              ]
+            },
+            {
+              "title": "03. Dönerwerk GmbH",
+              "text": "Dönerwerk GmbH was founded in 2019 by brothers Emre and Can Aydın and runs six fast-casual döner restaurants in Hamburg. It is known for organic meat, bread baked in each restaurant every morning and a large social-media following. In 2025 its revenue was €4.2 million, and its profit margin was above the industry average.\nThe brothers want 40 restaurants across Germany by 2030. Option 1 is franchising: each franchisee would pay a fee of €45,000 plus 6% of sales, and must follow Dönerwerk's recipes, layout and branding. Option 2 is to open company-owned restaurants, financed by a €3 million bank loan and retained profits.\nEmre worries that franchisees will not keep the quality of the bread and meat. Can points out that head office has only two managers.",
+              "questions": [
+                {
+                  "id": "3a",
+                  "tile": "economies-of-scale",
+                  "type": "short",
+                  "prompt": "Outline one type of economy of scale that Dönerwerk could gain by growing to 40 restaurants.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Identifies a relevant type of economy of scale, e.g. purchasing (bulk-buying), marketing, financial, technical or managerial economies of scale [1]",
+                    "Outlines how it lowers Dönerwerk's average (unit) costs in context, e.g. buying organic meat and flour for 40 restaurants allows bulk-purchase discounts; or one national social-media campaign spread across 40 restaurants lowers the marketing cost per restaurant [1]",
+                    "Note: an answer that does not link the economy of scale to lower average or unit costs earns 1 mark only."
+                  ],
+                  "model": "Purchasing economies of scale: with 40 restaurants instead of six, Dönerwerk would buy far larger quantities of organic meat and flour, so it could negotiate bulk-buying discounts from its suppliers. This lowers the cost of each döner it sells, so its average cost falls."
+                },
+                {
+                  "id": "3b",
+                  "tile": "franchising",
+                  "type": "essay",
+                  "prompt": "Discuss whether Dönerwerk should expand through franchising (Option 1) or by opening company-owned restaurants (Option 2).",
+                  "marks": 10,
+                  "markscheme": [
+                    "Markband 0: The work does not reach a standard described by the descriptors below.",
+                    "Markband 1-2: Little understanding of the demands of the question. Few relevant business management concepts (e.g. franchising, internal growth, economies and diseconomies of scale) are explained or applied, and business terminology is lacking. Little or no reference to the Dönerwerk case.",
+                    "Markband 3-4: Some understanding of the demands of the question. Some relevant concepts are explained or applied, with some appropriate terminology. References to the case are mostly generic and often go no further than naming Dönerwerk or the brothers. The response is largely one-sided, and any judgement is missing or unsupported.",
+                    "Markband 5-6: Understanding of most of the demands of the question. Relevant concepts are explained and applied, and appropriate terminology is used most of the time. Some reference to the case that goes beyond naming the company (e.g. the €45,000 fee, the 6% royalty, the €3 million loan, the two head-office managers). Some evidence of a balanced response. Some judgements are relevant but not substantiated.",
+                    "Markband 7-8: Good understanding of the demands of the question. Relevant concepts are generally well explained and applied, using appropriate terminology. Good use of the case to support arguments for and against both options. Good evidence of a balanced response. Judgements are relevant but not always well substantiated.",
+                    "Markband 9-10: Good understanding of the demands of the question, including its implications (e.g. for quality control, finance and the 2030 target). Relevant concepts are well explained and applied, with appropriate terminology throughout. Effective, integrated use of case evidence in a balanced way. A clear conclusion that answers the question, with judgements that are relevant and well substantiated (e.g. the conditions under which the chosen option would work).",
+                    "Marker guidance: a response that argues only one side cannot score above 4 marks. A balanced response with no final judgement or conclusion cannot score above 5 marks. Definitions of franchising (franchisor sells the right to trade under its brand and business model for a fee and royalties) and internal/organic growth should be present for 5 marks or more.",
+                    "Indicative content, for Option 1 (franchising): fast growth with little capital, because franchisees pay for their own restaurants, so Dönerwerk avoids the €3 million loan, interest payments and higher gearing; reaching 40 restaurants by 2030 becomes more realistic.",
+                    "Indicative content, for Option 1: extra income at low risk, e.g. 34 new franchises x €45,000 = €1.53 million in fees; if each franchise earns the current average revenue of about €700,000 (€4.2 million / 6), a 6% royalty gives about €42,000 per restaurant per year, about €1.43 million a year from 34 restaurants.",
+                    "Indicative content, for Option 1: franchisees are motivated owner-managers with their own money at stake and local market knowledge; this matters because head office has only two managers, so franchising reduces the risk of managerial diseconomies of scale. Faster national brand awareness, and purchasing economies of scale if franchisees must buy meat and ingredients through Dönerwerk.",
+                    "Indicative content, against Option 1: loss of control over quality (Emre's concern); bread baked every morning and organic meat are Dönerwerk's USP and are hard to monitor across 34 independently run restaurants; one poor franchisee can damage the whole brand quickly on social media.",
+                    "Indicative content, against Option 1: Dönerwerk receives only the fee and 6% of sales instead of the whole of its above-average profit; it must build training, inspection and support systems; possible conflict with franchisees; it may be hard to find enough suitable franchisees with the capital required.",
+                    "Indicative content, for Option 2 (company-owned restaurants, internal growth): full control over quality, staff training and the customer experience, protecting the brand that made Dönerwerk successful; Dönerwerk keeps all the profit from each restaurant.",
+                    "Indicative content, against Option 2: slower growth, as retained profits and a €3 million loan may not fund 34 restaurants by 2030; the loan brings interest costs and financial risk if new cities do not accept the brand; only two head-office managers means diseconomies of scale (communication, coordination, control) as the chain grows from 6 to 40; Dönerwerk carries all the risk of failure.",
+                    "Possible judgement: franchising fits the 2030 target and the small head office, provided Dönerwerk protects quality through a strict franchise agreement, central supply of meat and dough, training and regular inspections; or a hybrid approach, opening a few company-owned restaurants in new cities first to perfect these systems before franchising. Any well-substantiated judgement that uses the case should be rewarded, including a recommendation for Option 2.",
+                    "Accept other relevant, case-based arguments, e.g. Ansoff (market development into new German cities), reactions of stakeholders such as existing employees, customers and the bank, or short-term versus long-term effects."
+                  ],
+                  "model": "Franchising is a form of external growth in which the franchisor (Dönerwerk) sells franchisees the right to trade under its brand, using its recipes and business model, in return for an initial fee and a royalty on sales. The alternative, opening company-owned restaurants, is internal (organic) growth, financed here by a €3 million bank loan and retained profits.\nThe main argument for franchising is speed with low financial risk. To reach 40 restaurants by 2030, Dönerwerk needs 34 new outlets in about five years. Franchisees pay to fit out their own restaurants, so Dönerwerk does not need the €3 million loan and avoids interest payments and higher gearing. It also earns income: 34 fees of €45,000 would bring €1.53 million, and if each franchise earned the current average revenue of about €700,000 (€4.2 million / 6), the 6% royalty would bring about €42,000 per restaurant, roughly €1.43 million a year. Franchisees are also owner-managers whose own money is at stake, so they are motivated and know their local markets. This matters because head office has only two managers; running 40 restaurants directly would risk managerial diseconomies of scale such as poor communication and weak control.\nHowever, franchising means Dönerwerk loses direct control over quality. Its USP is organic meat and bread baked every morning, which takes time and skill, and a franchisee under cost pressure might cut corners. Because Dönerwerk's success relies on social media, one badly run franchise could quickly damage the whole brand, as Emre fears. Dönerwerk would also receive only 6% of sales instead of its full above-average profit margin, and it would need to build training and inspection systems.\nCompany-owned restaurants would keep full control of quality and all of the profit, protecting the brand that made Dönerwerk successful. But growth would be slower, because retained profits and a €3 million loan are unlikely to fund 34 restaurants by 2030, and the loan creates interest costs and financial risk if new cities do not accept the brand. Dönerwerk would also carry all the risk and the management workload, which a two-person head office is not ready for.\nOn balance, Dönerwerk should franchise, because it is the only realistic way to reach 40 restaurants by 2030 with such a small head office and without heavy borrowing. This depends, however, on protecting quality: Dönerwerk should use a strict franchise agreement, supply the organic meat and dough centrally, train every franchisee in its Hamburg restaurants and carry out regular inspections, with the right to end the contract if standards fall. A sensible first step would be to open one or two company-owned restaurants in a new city to perfect these systems, and then franchise. In the short term the choice depends on whether the brothers value speed or control more; in the long term, a well-controlled franchise network is likely to give Dönerwerk greater economies of scale and national brand awareness."
+                }
+              ]
+            },
+            {
+              "title": "04. Mosel Papier AG",
+              "text": "Mosel Papier AG runs a paper mill near Trier that employs 900 people, and its shares are traded on the Frankfurt Stock Exchange. To cut its high energy costs, the board plans to build a biomass power plant next to the mill that would burn wood waste.\nShareholders support the plan because it could raise annual profit by €6 million. Residents of the nearby village are worried about smoke and 120 extra lorry journeys a day, and a local environmental group has organised protests. The local council must approve the building permit before work can start. The works council, which represents employees, supports the plan because it protects jobs at the mill.",
+              "questions": [
+                {
+                  "id": "4a",
+                  "tile": "stakeholder-types",
+                  "type": "short",
+                  "prompt": "Outline the difference between an internal and an external stakeholder, using one example of each from the case.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Internal stakeholder: a member of the organisation, with a correct example from the case, e.g. Mosel Papier's employees or works council, the managers or board, or its shareholders [1]",
+                    "External stakeholder: an individual or group outside the organisation that affects or is affected by its activities, with a correct example from the case, e.g. the village residents, the environmental group or the local council [1]",
+                    "Note: in IB Business Management, shareholders are classed as internal stakeholders. A definition with no example from the case, or with a wrong example, earns no mark for that part."
+                  ],
+                  "model": "An internal stakeholder is a member of the organisation, such as Mosel Papier's 900 employees, who are represented by the works council. An external stakeholder is a group outside the organisation that affects or is affected by its activities, such as the residents of the nearby village, who are worried about smoke and lorries from the biomass plant."
+                },
+                {
+                  "id": "4b",
+                  "tile": "stakeholder-conflict",
+                  "type": "short",
+                  "prompt": "Analyse how Mosel Papier could use stakeholder mapping to manage the conflict over the biomass plant.",
+                  "marks": 4,
+                  "markscheme": [
+                    "Explains stakeholder mapping: placing stakeholders on a grid (Mendelow's matrix) according to their power to influence the decision and their interest in it, to decide how to deal with each group and where to focus effort [1]",
+                    "Correctly positions one stakeholder from the case with a reason, e.g. the local council has high power because it must approve the building permit, and high interest, so it is a key player [1]",
+                    "Suggests an appropriate strategy for that stakeholder, e.g. key players must be managed closely: consult the council early and adapt the plan (smoke filters, new lorry routes or times) to win the permit [1]",
+                    "Positions and suggests a strategy for a second stakeholder, e.g. residents have high interest but low power, so keep them informed through public meetings and information on filters and lorry times; or the environmental group could gain power through media protests, so it should be kept informed or kept satisfied; or shareholders are key players who already support the plan [1]",
+                    "Note: a correct description of the grid with no stakeholders from the case earns 1 mark only."
+                  ],
+                  "model": "Stakeholder mapping (Mendelow's matrix) places each stakeholder on a grid according to its power to influence the decision and its interest in it, so that Mosel Papier can decide how much attention to give each group. The local council has high power, because it must approve the building permit, and high interest, so it is a key player. Mosel Papier should manage it closely, for example by consulting it early and adapting the plan with smoke filters or new lorry routes so that the permit is approved. The village residents have high interest but little power, so Mosel Papier should keep them informed, for example through public meetings explaining the filters and lorry times. This matters because the environmental group's protests could increase the residents' power through the media and put pressure on the council, so reducing their concerns early protects the project."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Section B: HL operations and information systems",
+          "cases": [
+            {
+              "title": "05. Brandt Bremsen GmbH",
+              "text": "Brandt Bremsen GmbH makes brake discs in Heilbronn for car manufacturers in southern Germany. Its factory has four production lines, and each line can make up to 4,500 discs per week. Last week the four lines produced 4,200, 3,900, 3,150 and 3,600 discs.\nBrandt keeps about three weeks of cast-iron blanks in its warehouse, delivered once a month by a foundry in the Czech Republic. Managers want to switch to just-in-time (JIT) stock control with daily deliveries, to free up warehouse space and cash.\nBrandt's defect rate is 2.8%, while the best-performing competitor reports 0.9%. Two car-maker customers have warned that they will look for another supplier unless Brandt's quality improves.",
+              "questions": [
+                {
+                  "id": "5a",
+                  "tile": "defect-capacity",
+                  "type": "calc",
+                  "prompt": "Calculate Brandt's capacity utilisation for last week.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Correct working: actual output = 4,200 + 3,900 + 3,150 + 3,600 = 14,850 discs; maximum capacity = 4 x 4,500 = 18,000 discs; capacity utilisation = 14,850 / 18,000 x 100 [1]",
+                    "Correct answer: 82.5% [1]",
+                    "Note: a correct answer with no working earns 1 mark only. Correct method with one arithmetic error (own figure rule) earns 1 mark. Using one line only (e.g. 4,200 / 4,500) earns no marks."
+                  ],
+                  "model": "Actual output = 4,200 + 3,900 + 3,150 + 3,600 = 14,850 discs. Maximum capacity = 4 x 4,500 = 18,000 discs. Capacity utilisation = (14,850 / 18,000) x 100 = 82.5%.",
+                  "answer": "82.5",
+                  "unit": "%"
+                },
+                {
+                  "id": "5b",
+                  "tile": "jit",
+                  "type": "short",
+                  "prompt": "Explain one advantage and one disadvantage for Brandt of switching to just-in-time (JIT) stock control.",
+                  "marks": 4,
+                  "markscheme": [
+                    "Advantage identified, e.g. lower stockholding costs, frees cash (working capital), frees warehouse space, less risk of stock being damaged or becoming obsolete [1]",
+                    "Advantage explained in context, e.g. Brandt would no longer hold three weeks of cast-iron blanks, freeing the cash tied up in that stock and warehouse space that could be used for production [1]",
+                    "Disadvantage identified, e.g. dependence on a reliable supplier, risk of production stopping, higher ordering and transport costs, loss of bulk-buying discounts [1]",
+                    "Disadvantage explained in context, e.g. daily deliveries must come from the Czech Republic, so one lorry delayed by traffic, weather or a strike could stop all four lines; Brandt would then miss deliveries to car makers that already doubt it and could lose them as customers [1]",
+                    "Note: generic JIT points with no reference to Brandt earn the identification marks only."
+                  ],
+                  "model": "Advantage: JIT would cut Brandt's stockholding costs. It currently holds about three weeks of cast-iron blanks; with daily deliveries it would hold only what it needs for the next day, freeing the cash tied up in stock and warehouse space that could be used for production. Disadvantage: Brandt would depend completely on its supplier. The blanks come from a foundry in the Czech Republic, so a single lorry delayed by traffic, bad weather or a strike could stop all four production lines. Brandt would then miss deliveries to car makers that already doubt its reliability, and it could lose them as customers."
+                },
+                {
+                  "id": "5c",
+                  "tile": "quality-circles-benchmarking",
+                  "type": "short",
+                  "prompt": "Describe how Brandt could use benchmarking to improve its quality.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Benchmarking described: comparing Brandt's processes and performance with the best in the industry, e.g. its 2.8% defect rate with the competitor's 0.9% [1]",
+                    "How it improves quality in context: finding out why the competitor makes fewer faulty discs (e.g. its machine maintenance, testing or staff training), adapting those best practices in Brandt's factory and setting targets to close the gap [1]"
+                  ],
+                  "model": "Benchmarking means comparing Brandt's performance and processes with the best in the industry, such as the competitor whose defect rate is 0.9% compared with Brandt's 2.8%. Brandt could find out why that competitor makes fewer faulty discs, for example through better machine maintenance, testing or staff training, then adapt these best practices in its own factory and set targets to close the gap."
+                }
+              ]
+            },
+            {
+              "title": "06. Nordpaket Logistik GmbH",
+              "text": "Nordpaket Logistik GmbH delivers parcels for online retailers across the Ruhr area. Each of its 600 drivers carries a handheld scanner that records every stop, how long each delivery takes and when breaks are taken. Software plans every route and sets a target of 160 parcels per shift, and drivers who fall behind receive automatic warnings.\nNordpaket stores the names, addresses and delivery histories of 2 million customers in a central database. Its analysts mine this data to predict busy periods and to choose locations for new parcel lockers.\nIn September, hackers used a phishing email sent to an office worker to break into the system, and deliveries stopped for two days.",
+              "questions": [
+                {
+                  "id": "6a",
+                  "tile": "data-mining",
+                  "type": "short",
+                  "prompt": "Define the term data mining.",
+                  "marks": 2,
+                  "markscheme": [
+                    "The process of analysing large sets of data (big data), usually with software or algorithms [1]",
+                    "to discover patterns, trends or relationships (e.g. correlations) that help a business make decisions or predictions, e.g. predicting busy delivery periods [1]"
+                  ],
+                  "model": "Data mining is the process of analysing large sets of data, usually with software, to discover patterns, trends and relationships that help a business make decisions, as Nordpaket does when it uses customers' delivery histories to predict busy periods."
+                },
+                {
+                  "id": "6b",
+                  "tile": "digital-taylorism",
+                  "type": "short",
+                  "prompt": "Explain one advantage and one disadvantage for Nordpaket of using digital Taylorism.",
+                  "marks": 4,
+                  "markscheme": [
+                    "Advantage identified, e.g. higher productivity or efficiency, standardised work methods, easy measurement of performance, lower cost per parcel [1]",
+                    "Advantage explained in context, e.g. software-planned routes and the 160-parcel target make every driver follow the most efficient method, so more parcels are delivered per shift and fuel and labour cost per parcel falls [1]",
+                    "Disadvantage identified, e.g. low motivation or stress, higher labour turnover or absenteeism, loss of autonomy, conflict with trade unions, data-privacy concerns [1]",
+                    "Disadvantage explained in context, e.g. tracking every stop and break and sending automatic warnings makes drivers feel distrusted and stressed, raising labour turnover and recruitment and training costs for 600 drivers, or leading drivers to rush and make mistakes or have accidents [1]"
+                  ],
+                  "model": "Digital Taylorism applies Taylor's scientific management through digital technology: work is broken into measured tasks, and workers are monitored and controlled by software. Advantage: software-planned routes and the 160-parcel target make every driver follow the most efficient method, so Nordpaket delivers more parcels per shift and lowers its fuel and labour cost per parcel; the scanners also make each driver's performance easy to measure. Disadvantage: tracking every stop and break and sending automatic warnings can make drivers feel distrusted and stressed. This lowers motivation and can raise absenteeism and labour turnover, increasing recruitment and training costs across 600 drivers, and stressed drivers may rush, causing delivery mistakes or accidents."
+                },
+                {
+                  "id": "6c",
+                  "tile": "cybersecurity",
+                  "type": "short",
+                  "prompt": "Explain one way Nordpaket could reduce the risk of another cyber-attack.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Identifies an appropriate cybersecurity measure, e.g. staff training on phishing, multi-factor authentication, firewalls or anti-malware software, encryption, restricted access rights, regular back-ups [1]",
+                    "Explains how it reduces the risk in context, e.g. training office staff to recognise phishing emails reduces the chance that hackers get in the same way as in September; or multi-factor authentication means a stolen password alone cannot open the system [1]",
+                    "Note: back-ups reduce the damage of an attack (deliveries restart faster) rather than the chance of one; accept if explained this way."
+                  ],
+                  "model": "Nordpaket should train all office staff to recognise phishing emails, for example suspicious links or requests for passwords, and to report them instead of clicking. Because the September attack began with a phishing email sent to an office worker, this training reduces the chance that hackers can break into the system the same way and stop deliveries again."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bm-hl-mock-b",
+      "title": "Practice paper B",
+      "minutes": 90,
+      "total": 50,
+      "instructions": "Answer all questions. Use the case study in your answers. Show working for calculations.",
+      "sections": [
+        {
+          "title": "Section A: Units 1.1 to 1.5",
+          "cases": [
+            {
+              "title": "01. Pilzwerk",
+              "text": "Selin Demir worked for eight years as a food scientist at a large Munich food company, where she led an in-house project developing plant-based snacks. In 2024 she left to start Pilzwerk with her friend Tobias Huber. They grow oyster mushrooms on used coffee grounds collected from 40 cafés, in climate-controlled grow rooms in a rented basement.\nPilzwerk sells fresh mushrooms to restaurants and at weekly markets, and runs paid evening workshops where customers learn to grow mushrooms at home. It is a partnership, so both owners have unlimited liability. An investor has offered €80,000 for a 30% share, but only if Pilzwerk becomes a privately held company (GmbH).",
+              "questions": [
+                {
+                  "id": "1a",
+                  "tile": "entrepreneurs",
+                  "type": "short",
+                  "prompt": "Outline the difference between an entrepreneur and an intrapreneur, using Selin as an example.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Intrapreneur: an employee who acts entrepreneurially within an existing organisation, developing new ideas or products without risking their own money, e.g. Selin leading the plant-based snack project at the Munich food company [1]",
+                    "Entrepreneur: a person who sets up their own business, organising the other factors of production and taking the financial risk in return for possible profit, e.g. Selin co-founding Pilzwerk [1]",
+                    "Note: correct definitions without Selin's examples earn a maximum of 1 mark."
+                  ],
+                  "model": "An intrapreneur is an employee who acts like an entrepreneur inside an existing organisation, developing new ideas without risking their own money, as Selin did when she led the plant-based snack project at the Munich food company. An entrepreneur sets up their own business, organising the factors of production and taking the financial risk in the hope of making a profit, as Selin did when she left to co-found Pilzwerk."
+                },
+                {
+                  "id": "1b",
+                  "tile": "goods-services",
+                  "type": "short",
+                  "prompt": "Using examples from the case, outline the difference between goods and services.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Goods are physical, tangible products that can be seen, touched and stored, e.g. Pilzwerk's fresh oyster mushrooms sold to restaurants and at markets [1]",
+                    "Services are intangible activities performed for a customer that cannot be stored or owned, e.g. Pilzwerk's paid evening workshops on growing mushrooms at home [1]",
+                    "Note: each mark needs both the distinction and a matching example from the case."
+                  ],
+                  "model": "Goods are physical, tangible products that can be touched and stored, such as the fresh oyster mushrooms Pilzwerk sells to restaurants and at weekly markets. Services are intangible activities performed for a customer that cannot be stored or owned, such as Pilzwerk's paid evening workshops where customers learn to grow mushrooms at home."
+                },
+                {
+                  "id": "1c",
+                  "tile": "private-companies",
+                  "type": "short",
+                  "prompt": "Explain two disadvantages for Selin and Tobias of turning Pilzwerk into a privately held company (GmbH) and accepting the investor's offer.",
+                  "marks": 4,
+                  "markscheme": [
+                    "First disadvantage identified, e.g. loss of control, as ownership is diluted [1]",
+                    "First disadvantage explained in context, e.g. the investor would own 30% of the shares with voting rights, so Selin and Tobias would have to win the investor's support for major decisions such as opening a second site [1]",
+                    "Second, different disadvantage identified, e.g. profits must be shared, legal formalities and set-up costs, loss of financial privacy [1]",
+                    "Second disadvantage explained in context, e.g. 30% of any dividends would go to the investor; or a GmbH must be set up through a notary and registered in the commercial register (Handelsregister) with share capital of at least €25,000, and must publish its annual accounts, so competitors can see Pilzwerk's financial information [1]",
+                    "Note: do not credit advantages such as limited liability or extra finance. 'Loss of control' and 'the investor has a say in decisions' count as the same disadvantage."
+                  ],
+                  "model": "First, Selin and Tobias would lose some control. The investor would own 30% of the shares and have voting rights, so major decisions, such as opening a second site, may need the investor's support, and the founders' own vision for Pilzwerk could be diluted. Second, a GmbH brings legal formalities and less privacy. Pilzwerk would have to be set up through a notary and registered in the commercial register (Handelsregister) with share capital of at least €25,000, and it would have to publish its annual accounts. This costs time and money and lets competitors see Pilzwerk's financial information. In addition, 30% of any profits paid out as dividends would go to the investor."
+                }
+              ]
+            },
+            {
+              "title": "02. Essensbrücke Köln e.V.",
+              "text": "Essensbrücke Köln e.V. is a registered non-profit association that collects surplus food from supermarkets and bakeries before it is thrown away. It gives the food to about 2,000 low-income families each week. It has 4 paid staff and 150 volunteers and is funded by private donations and a grant from the city of Cologne.\nDemand has risen by 40% in two years, and its two vans can no longer collect enough food. A large discount supermarket chain has offered €50,000 a year in sponsorship if Essensbrücke puts the chain's logo on its vans and website. The managers want to accept, but several long-serving volunteers have threatened to leave, because the chain has been criticised in the media for paying farmers unfairly low prices.",
+              "questions": [
+                {
+                  "id": "2a",
+                  "tile": "ngos",
+                  "type": "short",
+                  "prompt": "Define the term non-governmental organisation (NGO).",
+                  "marks": 2,
+                  "markscheme": [
+                    "A non-profit organisation that operates independently of government: it is not owned or run by the state, even if it receives some government funding [1]",
+                    "It aims to achieve social, humanitarian or environmental goals rather than profit, and any surplus is reinvested in its purpose, e.g. reducing food poverty and food waste [1]"
+                  ],
+                  "model": "An NGO is a non-profit organisation that operates independently of government: it is not owned or controlled by the state, although it may receive government grants, as Essensbrücke does from the city of Cologne. It pursues social, humanitarian or environmental aims, such as reducing food poverty and food waste, and reinvests any surplus in these aims."
+                },
+                {
+                  "id": "2b",
+                  "tile": "stakeholder-conflict",
+                  "type": "short",
+                  "prompt": "Analyse one possible conflict between two stakeholder groups of Essensbrücke over the sponsorship offer.",
+                  "marks": 4,
+                  "markscheme": [
+                    "First stakeholder group identified with its interest, e.g. the managers (or paid staff) want to accept the €50,000 [1]",
+                    "First interest explained in context, e.g. the money could pay for a third van and its running costs, so Essensbrücke can meet the 40% rise in demand and help more of its 2,000 families [1]",
+                    "Second stakeholder group identified with a conflicting interest, e.g. long-serving volunteers want Essensbrücke to stay independent and keep its ethical values [1]",
+                    "Conflict and its consequence analysed, e.g. volunteers feel the chain's logo links the charity to unfair treatment of farmers; if many leave, Essensbrücke loses the unpaid labour it depends on and may collect less food even with the extra money [1]",
+                    "Note: accept other valid pairs, e.g. families (want more food) versus volunteers, the supermarket chain (wants positive publicity) versus volunteers, or donors versus managers. The two groups must have genuinely conflicting interests."
+                  ],
+                  "model": "The managers want to accept the sponsorship because €50,000 a year could pay for a third van and its running costs, so Essensbrücke could collect more food and cope with the 40% rise in demand from low-income families. However, long-serving volunteers want the charity to keep its ethical values and its independence. They feel that putting the chain's logo on the vans would link Essensbrücke to a company criticised for paying farmers unfairly low prices. This is a serious conflict because Essensbrücke depends on its 150 volunteers to collect and hand out food; if many of them leave, it loses unpaid labour it cannot afford to replace and could end up helping fewer families, even with the extra money."
+                }
+              ]
+            },
+            {
+              "title": "03. Klingenwerk Solingen GmbH",
+              "text": "Klingenwerk Solingen GmbH is a family-owned maker of premium kitchen knives with 85 employees. Its knives sell for €90 to €250 in department stores and online, mainly in Germany, Austria and Switzerland. Sales grew by only 2% in 2025, and the family wants faster growth.\nOption 1: acquire Stahlhammer Remscheid, its main supplier of high-carbon steel, which is in financial difficulty and could be bought for €4.5 million. Klingenwerk would need a large bank loan, and Stahlhammer's 60 workers are used to very different working practices.\nOption 2: form a 50:50 joint venture with Hoshino Cookware, a Japanese company, to sell Klingenwerk's existing knife range in Japan and South Korea through Hoshino's shops and website. Hoshino knows these markets well, but the two companies would share decisions, costs and profits.",
+              "questions": [
+                {
+                  "id": "3a",
+                  "tile": "ansoff",
+                  "type": "short",
+                  "prompt": "Using the Ansoff matrix, identify the growth strategy represented by Option 2 and outline one risk of this strategy for Klingenwerk.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Market development: selling existing products (Klingenwerk's current knife range) in new markets (Japan and South Korea) [1]",
+                    "Risk outlined in context, e.g. Klingenwerk does not know Asian customers' tastes, prices or distribution, and Japan already has strong local knife makers, so sales may be lower than expected [1]",
+                    "Note: the first mark is for market development only (not market penetration, product development or diversification). A generic risk with no link to Klingenwerk or the new markets earns no mark."
+                  ],
+                  "model": "Option 2 is market development, because Klingenwerk would sell its existing knife range in new markets, Japan and South Korea. One risk is that Klingenwerk does not know these customers or markets, and Japan already has strong local knife makers, so sales may be lower than expected and the investment in the joint venture may not pay off."
+                },
+                {
+                  "id": "3b",
+                  "tile": "mergers-integration",
+                  "type": "essay",
+                  "prompt": "Evaluate whether Klingenwerk should choose Option 1 or Option 2 to achieve faster growth.",
+                  "marks": 10,
+                  "markscheme": [
+                    "Markband 0: The work does not reach a standard described by the descriptors below.",
+                    "Markband 1-2: Little understanding of the demands of the question. Few relevant business management concepts (e.g. acquisition, backward vertical integration, joint venture, Ansoff) are explained or applied, and business terminology is lacking. Little or no reference to the Klingenwerk case.",
+                    "Markband 3-4: Some understanding of the demands of the question. Some relevant concepts are explained or applied, with some appropriate terminology. References to the case are mostly generic and often go no further than naming Klingenwerk, Stahlhammer or Hoshino. The response is largely one-sided, and any judgement is missing or unsupported.",
+                    "Markband 5-6: Understanding of most of the demands of the question. Relevant concepts are explained and applied, and appropriate terminology is used most of the time. Some reference to the case that goes beyond naming the companies (e.g. the 2% sales growth, the €4.5 million price and bank loan, the different working practices, the 50:50 split). Some evidence of a balanced response. Some judgements are relevant but not substantiated.",
+                    "Markband 7-8: Good understanding of the demands of the question. Relevant concepts are generally well explained and applied, using appropriate terminology. Good use of the case to support arguments for and against both options. Good evidence of a balanced response. Judgements are relevant but not always well substantiated.",
+                    "Markband 9-10: Good understanding of the demands of the question, including its implications (e.g. whether each option actually delivers faster sales growth, and its financial and cultural risks). Relevant concepts are well explained and applied, with appropriate terminology throughout. Effective, integrated use of case evidence in a balanced way. A clear recommendation with judgements that are relevant and well substantiated (e.g. the conditions under which the chosen option would succeed).",
+                    "Marker guidance: a response that argues only one side cannot score above 4 marks. A balanced response with no final judgement or recommendation cannot score above 5 marks. For 5 marks or more, Option 1 should be identified as an acquisition and backward vertical integration, and Option 2 as a joint venture (a separate business jointly owned by two firms).",
+                    "Indicative content, for Option 1 (acquisition, backward vertical integration): secures the supply of high-carbon steel that is vital to the quality of premium knives, at a time when the main supplier is in financial difficulty and could close; control over steel quality and cost; removes the supplier's profit margin, lowering average costs; a struggling firm may be bought relatively cheaply at €4.5 million; Stahlhammer could also sell steel to other knife makers in the Solingen region, adding revenue; a quick way to grow in size (85 to 145 employees).",
+                    "Indicative content, against Option 1: it does not directly raise knife sales, which is the family's growth problem (sales up only 2%); the large bank loan brings interest costs and higher gearing, risky if Stahlhammer's problems are worse than expected; very different working practices mean a culture clash, integration problems and possible diseconomies of scale; Klingenwerk's managers have no experience of running a steelworks; job cuts could harm its family-firm reputation.",
+                    "Indicative content, for Option 2 (joint venture, market development): directly targets sales growth by entering large new markets; Hoshino's market knowledge, shops, website and customers reduce the risk of entering unfamiliar markets; costs and risks are shared 50:50, so far less finance than €4.5 million is needed and no large loan; premium knives from Solingen may appeal to Asian customers; the joint venture can be ended or deepened later.",
+                    "Indicative content, against Option 2: profits and control are shared, so decisions may be slower and disagreements likely; cultural and language differences between a German family firm and a Japanese company; risk of sharing know-how or designs with a possible future competitor; Japan has strong local knife makers, so demand is uncertain; Klingenwerk's brand reputation depends on Hoshino's service.",
+                    "Possible judgement: Option 2 better fits the objective of faster sales growth and carries lower financial risk, provided there is a clear joint-venture agreement on decision-making, profit sharing, quality standards and protection of designs; supply risk could be handled with a long-term supply contract or strategic alliance with Stahlhammer, or a second steel supplier. A recommendation for Option 1 can also be rewarded if well substantiated, e.g. if Stahlhammer is likely to close and no other supplier can provide the same steel. Reward any well-supported judgement that uses the case.",
+                    "Accept other relevant, case-based arguments, e.g. Ansoff risk levels, reactions of stakeholders such as Stahlhammer's workers, the bank or the family owners, synergy, or short-term versus long-term effects."
+                  ],
+                  "model": "Option 1 is an acquisition and a form of backward vertical integration: Klingenwerk would buy a firm at an earlier stage of its own supply chain. Option 2 is a joint venture, in which two firms set up a new business that they own and run together while remaining separate companies; in Ansoff terms it is market development.\nThe main argument for Option 1 is security and control of supply. High-carbon steel is essential to the quality of premium knives, and Stahlhammer is Klingenwerk's main supplier and is in financial difficulty. If it closed, Klingenwerk could face shortages or higher prices elsewhere. Owning Stahlhammer would protect supply, give control over steel quality and remove the supplier's profit margin, lowering Klingenwerk's average costs. It could also sell steel to other knife makers in the Solingen region, creating a new source of revenue.\nHowever, Option 1 does not solve the family's main problem, slow sales growth of only 2% in 2025. Cheaper steel does not by itself sell more knives in Germany, Austria and Switzerland, where the market may already be saturated. The €4.5 million price needs a large bank loan, raising interest costs and gearing, and a struggling firm may have hidden debts or need further investment. Stahlhammer's 60 workers are used to very different working practices, so a culture clash could reduce productivity, and Klingenwerk's managers have no experience of running a steelworks, which could create diseconomies of scale.\nOption 2 directly targets sales growth. Japan and South Korea are large markets with many customers willing to pay for premium knives, and knives from Solingen have a strong reputation for quality. Market development is risky, but Hoshino reduces that risk because it already knows local tastes and has shops, a website and an established customer base. Costs and risks are shared 50:50, so Klingenwerk needs far less money than €4.5 million and avoids a large loan.\nThe disadvantages are that Klingenwerk would receive only half the profits and share decisions, which could be slow or cause conflict, especially given cultural and language differences between a German family firm and a Japanese company. It may also have to share know-how with a company that could later become a competitor, and Japan has strong local knife makers, so demand is not guaranteed.\nOn balance, Klingenwerk should choose Option 2. The family's objective is faster growth in sales, and the joint venture opens new markets quickly, with shared costs and Hoshino's local expertise, while Option 1 mainly reduces costs and carries high financial and cultural risk. The joint venture should, however, be based on a clear agreement on decision-making, profit sharing, quality standards and protection of Klingenwerk's designs and brand. To reduce the supply risk that makes Option 1 attractive, Klingenwerk could sign a long-term supply contract with Stahlhammer or find a second steel supplier. If Stahlhammer were about to close and no other supplier could provide the same steel, Option 1 would become more important, so the family should first examine Stahlhammer's finances and carry out market research in Japan and South Korea."
+                }
+              ]
+            },
+            {
+              "title": "04. Frische Kiste GmbH",
+              "text": "Frische Kiste GmbH delivers boxes of organic fruit and vegetables from farms in the Vierlande district to homes in Hamburg. Its typical customers are working professionals aged 25 to 40 who live in central districts such as Altona and Eimsbüttel, care about the environment and order through an app. Deliveries are made by electric cargo bikes, and the wooden boxes are collected and reused.\nIn three years, Frische Kiste has grown from 5 to 140 employees. Delivery riders say that instructions from head office often arrive late or contradict each other, and the founders no longer know most staff by name. Its boxes cost about 20% more than organic produce in supermarkets, but the company made its first profit in 2025.",
+              "questions": [
+                {
+                  "id": "4a",
+                  "tile": "segmentation",
+                  "type": "short",
+                  "prompt": "Identify two ways in which Frische Kiste segments its market, using evidence from the case.",
+                  "marks": 2,
+                  "markscheme": [
+                    "First method of segmentation with evidence, e.g. demographic: customers aged 25 to 40; or socio-economic: working professionals [1]",
+                    "Second, different method with evidence, e.g. geographic: central Hamburg districts such as Altona and Eimsbüttel; or psychographic: lifestyle and values, customers who care about the environment [1]",
+                    "Note: if both examples are demographic (e.g. age and occupation), award 1 mark unless the answer clearly separates demographic (age) from socio-economic (occupation or income) segmentation. A method with no evidence from the case earns no mark."
+                  ],
+                  "model": "Demographic segmentation: Frische Kiste targets customers aged 25 to 40. Geographic segmentation: it targets people living in central Hamburg districts such as Altona and Eimsbüttel."
+                },
+                {
+                  "id": "4b",
+                  "tile": "diseconomies-of-scale",
+                  "type": "short",
+                  "prompt": "Explain one diseconomy of scale that Frische Kiste appears to be experiencing.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Identifies a diseconomy of scale shown in the case, e.g. poor communication, coordination or control problems, alienation and lower motivation of staff [1]",
+                    "Explains in context how it raises average costs or lowers efficiency, e.g. late or contradictory instructions from head office lead to wrong or missed deliveries and wasted rider time, raising the cost per box delivered; or riders who feel unknown and unvalued may be less productive or leave, raising recruitment costs [1]"
+                  ],
+                  "model": "Frische Kiste is suffering from poor communication, a diseconomy of scale. With 140 employees instead of 5, messages pass through more people, so instructions from head office arrive late or contradict each other. Riders may then make wrong or late deliveries and waste time, which raises the cost of each box delivered and reduces efficiency."
+                },
+                {
+                  "id": "4c",
+                  "tile": "sustainability",
+                  "type": "short",
+                  "prompt": "Explain two ways in which Frische Kiste's business model contributes to the triple bottom line.",
+                  "marks": 4,
+                  "markscheme": [
+                    "First element of the triple bottom line identified: people, planet or profit [1]",
+                    "First element explained in context, e.g. planet: electric cargo bikes and reusable wooden boxes reduce carbon emissions and packaging waste, and buying from nearby Vierlande farms cuts food miles [1]",
+                    "Second, different element of the triple bottom line identified [1]",
+                    "Second element explained in context, e.g. people: a steady market for local organic farmers, 140 jobs and healthy food for customers; or profit: customers pay about 20% more for the sustainable service, which helped the company make its first profit in 2025 so it can survive and keep investing [1]",
+                    "Note: two planet examples (e.g. bikes and boxes) count as one way only."
+                  ],
+                  "model": "Planet: Frische Kiste delivers by electric cargo bike and collects and reuses its wooden boxes, which cuts carbon emissions and packaging waste, and buying from nearby Vierlande farms reduces food miles. Profit: environmentally aware customers are willing to pay about 20% more than for supermarket organic produce, which helped the company make its first profit in 2025, so it can survive and keep investing in its sustainable model."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Section B: HL operations and information systems",
+          "cases": [
+            {
+              "title": "05. Sitzwerk GmbH",
+              "text": "Sitzwerk GmbH makes ergonomic office chairs in Bielefeld. In October it produced 6,400 chairs. Inspectors at the end of the assembly line rejected 176 of these chairs, and business customers later returned a further 48 faulty chairs from October's production. A leading competitor reports a defect rate of 1.5%.\nThe production director wants to introduce total quality management (TQM), so that every employee, not only the inspectors, is responsible for quality. She also plans weekly Kaizen meetings, where assembly teams suggest small improvements to their work.\nSitzwerk is redesigning its best-selling chair using cradle-to-cradle principles: every part can be separated and recycled, and business customers can return old chairs to Sitzwerk at the end of their life.",
+              "questions": [
+                {
+                  "id": "5a",
+                  "tile": "defect-capacity",
+                  "type": "calc",
+                  "prompt": "Calculate Sitzwerk's defect rate for October.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Correct working: total defective chairs = 176 + 48 = 224; defect rate = 224 / 6,400 x 100 [1]",
+                    "Correct answer: 3.5% [1]",
+                    "Note: a correct answer with no working earns 1 mark only. Correct method but only one source of defects (176 / 6,400 = 2.75% or 48 / 6,400 = 0.75%) earns 1 mark. Correct method with one arithmetic error (own figure rule) earns 1 mark."
+                  ],
+                  "model": "Defective chairs = 176 + 48 = 224. Defect rate = (224 / 6,400) x 100 = 3.5%.",
+                  "answer": "3.5",
+                  "unit": "%"
+                },
+                {
+                  "id": "5b",
+                  "tile": "tqm",
+                  "type": "short",
+                  "prompt": "Explain one advantage and one disadvantage for Sitzwerk of introducing total quality management (TQM).",
+                  "marks": 4,
+                  "markscheme": [
+                    "Advantage identified, e.g. fewer defects and higher quality, lower costs of waste, rework and returns, better reputation, more motivated and involved staff [1]",
+                    "Advantage explained in context, e.g. if every worker is responsible for quality at each stage, faults are prevented rather than found at the end of the line, so Sitzwerk's 3.5% defect rate could fall towards the competitor's 1.5%, reducing costly returns from business customers [1]",
+                    "Disadvantage identified, e.g. high cost and time of training, needs a change of culture, staff resistance, short-term disruption to production [1]",
+                    "Disadvantage explained in context, e.g. all employees must be trained and roles changed, which is expensive and may take years before defects fall; staff used to leaving quality to the inspectors may resist the extra responsibility [1]",
+                    "Note: accept the 3.5% figure from 5a, or the student's own figure from 5a, as application."
+                  ],
+                  "model": "Advantage: TQM makes every employee responsible for quality at every stage, so faults are prevented rather than found by inspectors at the end of the line. This could bring Sitzwerk's 3.5% defect rate closer to the competitor's 1.5%, cutting the cost of rejected chairs and of returns from business customers, and protecting its reputation. Disadvantage: TQM is expensive and slow to introduce. All employees must be trained and the culture of the factory must change, which may take years and disrupt production in the short term, and workers who are used to leaving quality to the inspectors may resist the extra responsibility."
+                },
+                {
+                  "id": "5c",
+                  "tile": "lean-kaizen",
+                  "type": "short",
+                  "prompt": "Describe one benefit for Sitzwerk of holding weekly Kaizen meetings.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Kaizen described: continuous improvement through small, frequent changes, usually suggested by employees [1]",
+                    "Benefit described in context, e.g. assembly teams know their work best, so small changes (such as moving tools closer to cut wasted movement or adding a simple check to prevent a common fault) reduce waste and defects at low cost; being involved also raises workers' motivation [1]"
+                  ],
+                  "model": "Kaizen means continuous improvement through small, frequent changes suggested by the workers themselves. In weekly meetings, assembly teams, who know their jobs best, could suggest simple changes such as moving tools closer to reduce wasted movement or adding a quick check to prevent a common fault. Over time these small changes cut waste and defects at low cost, and being listened to motivates the workers."
+                },
+                {
+                  "id": "5d",
+                  "tile": "cradle-to-cradle",
+                  "type": "short",
+                  "prompt": "Outline one benefit for Sitzwerk of cradle-to-cradle design.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Cradle-to-cradle shown: products are designed so that all materials can be recovered and reused at the end of their life, so nothing becomes waste (a closed loop) [1]",
+                    "Benefit outlined in context, e.g. returned chairs give Sitzwerk materials it can reuse, lowering raw material costs; or a unique selling point and better reputation with business customers that have their own sustainability targets; or customers who return old chairs may buy new ones, building loyalty [1]"
+                  ],
+                  "model": "Cradle-to-cradle design means a product is designed so that all of its materials can be recovered and reused at the end of its life, so nothing becomes waste. Because business customers return their old chairs, Sitzwerk gets back metal and plastic parts it can reuse in new chairs, lowering its raw material costs, and it gains a strong selling point with businesses that have their own sustainability targets."
+                }
+              ]
+            },
+            {
+              "title": "06. Küchenwelt Berger GmbH",
+              "text": "Küchenwelt Berger GmbH designs and sells fitted kitchens from two showrooms in Nuremberg. Customers put on a virtual reality (VR) headset and walk through a 3D model of their planned kitchen before they order, changing colours and layouts on the spot.\nBerger keeps a database of 18,000 past and current customers, recording their contact details, what they bought and when. Its kitchens are installed by its own team of 25 fitters, but the managing director is considering outsourcing all installation work to independent fitting companies to cut costs.",
+              "questions": [
+                {
+                  "id": "6a",
+                  "tile": "databases",
+                  "type": "short",
+                  "prompt": "Outline one way Berger could use its customer database to increase sales.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Identifies a use of the database, e.g. searching, sorting or filtering records by purchase date or product, targeted or personalised marketing to existing customers [1]",
+                    "Outlines how it increases sales in context, e.g. finding customers whose kitchens were bought more than 10 years ago and sending them personalised offers for a new kitchen or appliance upgrades, which are more likely to lead to orders than general advertising [1]"
+                  ],
+                  "model": "Berger could search its database for customers who bought a kitchen more than 10 years ago and send them personalised offers for a new kitchen or upgraded appliances. Because these customers already know Berger and are likely to need a replacement soon, a targeted offer is more likely to lead to sales than general advertising."
+                },
+                {
+                  "id": "6b",
+                  "tile": "virtual-reality",
+                  "type": "short",
+                  "prompt": "Outline one benefit to Berger of using virtual reality (VR) in its showrooms.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Identifies a benefit, e.g. customers can visualise the finished kitchen, more showroom visits turn into orders, fewer changes or complaints after installation, less space needed for display kitchens [1]",
+                    "Outlines the benefit in context, e.g. walking through their own design and changing colours and layouts on the spot gives customers the confidence to order, and design mistakes are found before the kitchen is made, reducing costly changes [1]"
+                  ],
+                  "model": "VR lets customers see and walk through their own kitchen before they order and change colours and layouts on the spot. This gives them the confidence to place an order, and design mistakes are spotted before the kitchen is made, reducing costly changes and complaints after installation."
+                },
+                {
+                  "id": "6c",
+                  "tile": "outsourcing",
+                  "type": "short",
+                  "prompt": "Explain one disadvantage for Berger of outsourcing its installation work.",
+                  "marks": 2,
+                  "markscheme": [
+                    "Identifies a disadvantage, e.g. loss of control over quality, damage to reputation, dependence on outside firms' availability, redundancies and lower morale, loss of in-house expertise [1]",
+                    "Explains in context, e.g. installation is the last part of the customer's experience, so if an independent fitter does poor work, customers blame Berger and its reputation, built on its VR design service, suffers; or the 25 fitters may be made redundant, with redundancy costs and the loss of their expertise [1]"
+                  ],
+                  "model": "Berger would lose direct control over the quality of installation. Installation is the last part of the customer's experience, so if an independent fitter damages a worktop or fits cupboards badly, customers will blame Berger rather than the fitting company. This would harm the reputation Berger has built with its VR design service and reduce recommendations and repeat sales."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

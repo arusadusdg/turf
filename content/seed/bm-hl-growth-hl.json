@@ -1,0 +1,2734 @@
+{
+  "subject": "bm-hl",
+  "cards": [
+    {
+      "id": "bm-eos-01",
+      "tile": "economies-of-scale",
+      "type": "flash",
+      "prompt": "Define economies of scale.",
+      "answer": "The cost advantages a business gains from growing larger: average (unit) cost falls as the scale of output increases.",
+      "explain": "The key word is average cost. Total cost usually still rises as output grows; it is the cost per unit that falls.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-eos-02",
+      "tile": "economies-of-scale",
+      "type": "flash",
+      "prompt": "How do you calculate average (unit) cost?",
+      "answer": "Average cost = total cost ÷ output (number of units produced).",
+      "explain": "If average cost falls as output rises, the firm has economies of scale; if it rises, diseconomies of scale.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-eos-03",
+      "tile": "economies-of-scale",
+      "type": "flash",
+      "prompt": "Name six types of internal economies of scale.",
+      "answer": "Purchasing, technical, managerial, marketing, financial and risk-bearing.",
+      "explain": "Memory hook: 'Really Fun Mums Try Making Pies' = Risk-bearing, Financial, Managerial, Technical, Marketing, Purchasing.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-eos-04",
+      "tile": "economies-of-scale",
+      "type": "flash",
+      "prompt": "Internal vs external economies of scale: what is the difference?",
+      "answer": "Internal economies come from the growth of the firm itself (e.g. bulk buying). External economies come from the growth of the industry or area around it, e.g. better local transport, a skilled workforce nearby or key suppliers moving closer.",
+      "explain": "Ask: did the firm itself grow (internal) or did its surroundings improve (external)?",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-eos-05",
+      "tile": "economies-of-scale",
+      "type": "mcq",
+      "prompt": "A shop pays 10c per bottle when it orders 100 bottles, but only 8c per bottle when it orders 500. Which economy of scale is this?",
+      "options": [
+        "Purchasing economies",
+        "Technical economies",
+        "Marketing economies",
+        "Financial economies"
+      ],
+      "answer": "Purchasing economies",
+      "explain": "Bulk-buying discounts from suppliers are purchasing economies. Financial economies are about cheaper borrowing, not cheaper supplies.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-eos-06",
+      "tile": "economies-of-scale",
+      "type": "mcq",
+      "prompt": "Samsung sells phones, TVs, chips and appliances in many countries, so a slump in one market does not sink the business. Which economy of scale is this?",
+      "options": [
+        "Technical economies",
+        "Managerial economies",
+        "Purchasing economies",
+        "Risk-bearing economies"
+      ],
+      "answer": "Risk-bearing economies",
+      "explain": "Spreading risk across many products and markets is a risk-bearing economy, as in the Samsung example.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-eos-07",
+      "tile": "economies-of-scale",
+      "type": "mcq",
+      "prompt": "A large retailer can borrow at 4% interest, while a small rival is charged 9%. Which economy of scale is this?",
+      "options": [
+        "Financial economies",
+        "Purchasing economies",
+        "Marketing economies",
+        "Risk-bearing economies"
+      ],
+      "answer": "Financial economies",
+      "explain": "Banks see large firms as less risky, so they lend to them more cheaply. That is a financial economy, even though the reason is lower risk.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-eos-08",
+      "tile": "economies-of-scale",
+      "type": "calc",
+      "prompt": "A firm's total cost is €500,000 for 100,000 units. It doubles output to 200,000 units and total cost rises to €700,000. Calculate the new average cost per unit.",
+      "answer": "3.5",
+      "unit": "€",
+      "tolerance": 0.01,
+      "marks": 2,
+      "explain": "New average cost = €700,000 ÷ 200,000 = €3.50 (down from €500,000 ÷ 100,000 = €5.00). Average cost fell as output rose, so the firm gained economies of scale.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-eos-09",
+      "tile": "economies-of-scale",
+      "type": "calc",
+      "prompt": "A restaurant chain grows from 1 to 10 stores and its average cost per meal falls from $12.50 to $7.80. Calculate the percentage fall in average cost.",
+      "answer": "37.6",
+      "unit": "%",
+      "tolerance": 0.1,
+      "marks": 2,
+      "explain": "Fall = $12.50 − $7.80 = $4.70. Percentage fall = 4.70 ÷ 12.50 × 100 = 37.6%. Always divide by the original value.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-eos-10",
+      "tile": "economies-of-scale",
+      "type": "calc",
+      "prompt": "A firm's total cost is €360,000 and its output is 48,000 units. Calculate the average cost per unit.",
+      "answer": "7.5",
+      "unit": "€",
+      "tolerance": 0.01,
+      "marks": 2,
+      "gen": "average_cost",
+      "explain": "Average cost = total cost ÷ output. Divide total cost by the number of units; do not multiply by 100.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-eos-11",
+      "tile": "economies-of-scale",
+      "type": "short",
+      "prompt": "An Italian restaurant chain in 3 cities plans to expand to 6. Explain two internal economies of scale it could gain. [4]",
+      "answer": "Purchasing economies: with 6 restaurants it will order far more flour, tomatoes and cheese, so suppliers give it bulk discounts. This lowers the ingredient cost per meal, so average cost falls and profit per meal rises. Marketing economies: one advert or website can promote all 6 restaurants, so the advertising cost is spread over many more customers and the marketing cost per meal falls.",
+      "points": [
+        "Identifies one internal economy, e.g. purchasing: larger orders of ingredients earn bulk discounts",
+        "Explains how it lowers average cost in context, e.g. lower ingredient cost per meal, so profit per meal rises",
+        "Identifies a second economy, e.g. marketing (one advert/website for all 6 restaurants) or managerial (affording an area manager or head chef)",
+        "Explains how the second economy lowers average cost in context, e.g. advertising cost spread over more customers, so marketing cost per meal falls"
+      ],
+      "marks": 4,
+      "explain": "Each economy earns 1 mark for identifying it and 1 for explaining how it cuts average cost for this restaurant. Answers with no restaurant context usually lose the explanation marks.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-eos-12",
+      "tile": "economies-of-scale",
+      "type": "short",
+      "prompt": "Explain one technical economy of scale for a large car manufacturer. [2]",
+      "answer": "A large car manufacturer can afford automated production lines and robots that a small firm could not. These produce many more cars per hour, so the high fixed cost of the machinery is spread over a much larger output and the average cost per car falls.",
+      "points": [
+        "Identifies a technical economy: a large firm can afford advanced machinery or automated production lines",
+        "Explains the effect: much higher output, so the fixed cost of the equipment is spread over more units and average cost falls"
+      ],
+      "marks": 2,
+      "explain": "Link the technology to output and then to average cost. 'Better machines' on its own only gets 1 mark.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-dos-01",
+      "tile": "diseconomies-of-scale",
+      "type": "flash",
+      "prompt": "Define diseconomies of scale.",
+      "answer": "The cost disadvantages of growing too large: average (unit) cost rises as the scale of output increases.",
+      "explain": "Diseconomies are the opposite of economies of scale. They usually appear when a firm grows beyond its most efficient size.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-dos-02",
+      "tile": "diseconomies-of-scale",
+      "type": "flash",
+      "prompt": "Name three internal diseconomies of scale.",
+      "answer": "Communication problems (more layers, so messages are slower), coordination problems (harder to get every site working together) and lower employee motivation.",
+      "explain": "All three come from the firm itself being too big, so they are internal.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-dos-03",
+      "tile": "diseconomies-of-scale",
+      "type": "flash",
+      "prompt": "What are external diseconomies of scale? Give an example.",
+      "answer": "Rising costs caused by the growth of the whole industry or area, e.g. congestion, higher rents and higher wages when too many firms crowd into one location.",
+      "explain": "External diseconomies hit every firm in the area, not just one that has grown.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-dos-04",
+      "tile": "diseconomies-of-scale",
+      "type": "flash",
+      "prompt": "Why do extra layers of hierarchy cause a diseconomy of scale?",
+      "answer": "Messages pass through more people, so communication is slower and can be distorted. Decisions take longer and mistakes are spotted later, which raises average cost.",
+      "explain": "Use the chain: more layers → slower communication → slow decisions and mistakes → higher average cost.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-dos-05",
+      "tile": "diseconomies-of-scale",
+      "type": "flash",
+      "prompt": "A firm's average cost falls as it grows, then starts to rise. What has happened?",
+      "answer": "It first gained economies of scale, then grew past its most efficient size and began to suffer diseconomies of scale.",
+      "explain": "The lowest point of average cost is the firm's most efficient scale of output.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-dos-06",
+      "tile": "diseconomies-of-scale",
+      "type": "mcq",
+      "prompt": "After opening factories in four countries, a firm finds that its sites duplicate each other's work and struggle to work together. Which diseconomy of scale is this?",
+      "options": [
+        "Risk-bearing problems",
+        "Loss of bulk discounts",
+        "Higher local rents",
+        "Coordination problems"
+      ],
+      "answer": "Coordination problems",
+      "explain": "Getting many sites to work together is a coordination problem. Higher local rents would be an external diseconomy.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-dos-07",
+      "tile": "diseconomies-of-scale",
+      "type": "mcq",
+      "prompt": "Many tech firms cluster in one city, so office rents and wages rise for all of them. This is an example of:",
+      "options": [
+        "an external economy of scale",
+        "an internal diseconomy of scale",
+        "a technical economy of scale",
+        "an external diseconomy of scale"
+      ],
+      "answer": "an external diseconomy of scale",
+      "explain": "The cost rise comes from the area becoming crowded, not from one firm's own size, so it is external.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-dos-08",
+      "tile": "diseconomies-of-scale",
+      "type": "mcq",
+      "prompt": "What happens when a firm experiences diseconomies of scale?",
+      "options": [
+        "Average cost falls as output rises",
+        "Total cost falls as output rises",
+        "Average cost stays the same as output rises",
+        "Average cost rises as output rises"
+      ],
+      "answer": "Average cost rises as output rises",
+      "explain": "Diseconomies are measured by average (unit) cost, not total cost. Total cost almost always rises with output.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-dos-09",
+      "tile": "diseconomies-of-scale",
+      "type": "calc",
+      "prompt": "A bakery chain's total cost was €420,000 for 100,000 loaves. After expanding, its total cost is €693,000 for 150,000 loaves. Calculate the new average cost per loaf.",
+      "answer": "4.62",
+      "unit": "€",
+      "tolerance": 0.01,
+      "marks": 2,
+      "explain": "New average cost = €693,000 ÷ 150,000 = €4.62. The old average cost was €420,000 ÷ 100,000 = €4.20, so average cost rose: a sign of diseconomies of scale.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-dos-10",
+      "tile": "diseconomies-of-scale",
+      "type": "short",
+      "prompt": "An Italian restaurant chain is expanding from 3 to 6 cities. Explain one diseconomy of scale it might face. [2]",
+      "answer": "Communication problems: with 6 restaurants in different cities, messages pass through more layers of management and decisions take longer. Mistakes, such as falling food quality in one city, may not be noticed quickly, which raises costs and damages the brand.",
+      "points": [
+        "Identifies a relevant diseconomy, e.g. communication, coordination or motivation problems",
+        "Explains the effect in context, e.g. decisions take longer across 6 cities, so mistakes are noticed late and average cost rises"
+      ],
+      "marks": 2,
+      "explain": "Name the diseconomy, then link it to the restaurant's higher costs or falling quality.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-dos-11",
+      "tile": "diseconomies-of-scale",
+      "type": "short",
+      "prompt": "Explain two internal diseconomies of scale a large business may face. [4]",
+      "answer": "Communication: as the firm grows there are more layers of hierarchy, so messages are slower and can be distorted, leading to slow decisions and costly mistakes. Motivation: workers in a large firm may feel distant from senior managers and less valued, so they work less hard or leave, raising recruitment and training costs and pushing up average cost.",
+      "points": [
+        "Identifies a first diseconomy, e.g. communication problems from more layers of hierarchy",
+        "Explains how it raises average cost, e.g. slower decisions and more mistakes",
+        "Identifies a second diseconomy, e.g. lower motivation or coordination problems",
+        "Explains how it raises average cost, e.g. lower productivity, or higher staff turnover and recruitment costs"
+      ],
+      "marks": 4,
+      "explain": "For each diseconomy: 1 mark to identify it and 1 to explain how it pushes up average cost.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-organic-01",
+      "tile": "internal-growth",
+      "type": "flash",
+      "prompt": "Define internal (organic) growth.",
+      "answer": "Growth that comes from a business's own resources and activities, e.g. selling more or opening new outlets funded by retained profit, without joining with another firm.",
+      "explain": "Organic growth is slower but lower risk than external growth such as mergers or takeovers.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-organic-02",
+      "tile": "internal-growth",
+      "type": "flash",
+      "prompt": "Give four ways a business can grow internally.",
+      "answer": "Launching new products, increasing distribution (selling online, through more stockists or by opening new stores), lowering prices and increasing promotion.",
+      "explain": "All four use the firm's own resources, so none of them involves another business.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-organic-03",
+      "tile": "internal-growth",
+      "type": "flash",
+      "prompt": "Give four reasons why some businesses choose to stay small.",
+      "answer": "They are easier to manage and control, can adapt quickly to customers, can offer a more personal service, and have lower costs.",
+      "explain": "Staying small also avoids diseconomies of scale and lets the owner keep full control.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-organic-04",
+      "tile": "internal-growth",
+      "type": "flash",
+      "prompt": "Internal vs external growth: what is the key difference?",
+      "answer": "Internal growth uses the firm's own resources and is slower. External growth involves other businesses, through mergers, acquisitions, joint ventures, strategic alliances or franchising, and is usually faster.",
+      "explain": "In IB Business Management, franchising counts as an external growth method.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-organic-05",
+      "tile": "internal-growth",
+      "type": "flash",
+      "prompt": "Give four reasons why businesses want to grow.",
+      "answer": "More profit, a larger market share with less competition, spreading risk, and gaining internal economies of scale.",
+      "explain": "Good to quote when asked to explain why a firm is pursuing growth.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-organic-06",
+      "tile": "internal-growth",
+      "type": "mcq",
+      "prompt": "Which of these is an example of internal growth?",
+      "options": [
+        "A bakery opens a second shop using retained profit",
+        "A bakery buys the mill that supplies its flour",
+        "Two bakeries merge to form one company",
+        "A bakery sells franchises to new owners"
+      ],
+      "answer": "A bakery opens a second shop using retained profit",
+      "explain": "Only the second shop uses the firm's own resources. Buying a supplier, merging and franchising all involve other businesses.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-organic-07",
+      "tile": "internal-growth",
+      "type": "mcq",
+      "prompt": "Which is an advantage of internal growth compared with a takeover?",
+      "options": [
+        "It removes a competitor from the market at once",
+        "It gives instant access to another firm's staff",
+        "It is usually the fastest way to grow market share",
+        "Lower risk, and the firm keeps control and its culture"
+      ],
+      "answer": "Lower risk, and the firm keeps control and its culture",
+      "explain": "Internal growth avoids culture clash and the cost of buying another firm, but it is slow.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-organic-08",
+      "tile": "internal-growth",
+      "type": "mcq",
+      "prompt": "Which is a disadvantage of internal growth?",
+      "options": [
+        "It causes culture clash between two workforces",
+        "Growth is slow and limited by the firm's own finance",
+        "The owners lose control to another company",
+        "Regulators may block it to protect competition"
+      ],
+      "answer": "Growth is slow and limited by the firm's own finance",
+      "explain": "The other three are drawbacks of mergers and takeovers, not organic growth.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-organic-09",
+      "tile": "internal-growth",
+      "type": "short",
+      "prompt": "Explain one advantage for a small hairdressing salon of staying small. [2]",
+      "answer": "A small salon can offer a more personal service because the owner knows regular customers and their preferences. This builds customer loyalty and repeat visits, so the salon can compete with large chains even if its prices are higher.",
+      "points": [
+        "Identifies a relevant advantage, e.g. more personal service, easier control, flexibility or lower costs",
+        "Explains with context, e.g. the owner knows regular clients, building loyalty and repeat business"
+      ],
+      "marks": 2,
+      "explain": "Always tie the advantage back to the salon, not to small businesses in general.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-organic-10",
+      "tile": "internal-growth",
+      "type": "short",
+      "prompt": "Explain one disadvantage of internal growth for a business. [2]",
+      "answer": "Internal growth is slow because it relies on the firm's own resources, such as retained profit. Rivals that grow through mergers or takeovers may gain market share and economies of scale first, leaving the business at a cost disadvantage.",
+      "points": [
+        "Identifies a disadvantage, e.g. slow growth or limited by the firm's own finance",
+        "Explains the consequence, e.g. rivals that grow externally gain market share or economies of scale first"
+      ],
+      "marks": 2,
+      "explain": "'Slow' alone is 1 mark; the second mark is for saying why that matters.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-merge-01",
+      "tile": "mergers-integration",
+      "type": "flash",
+      "prompt": "Merger vs acquisition: what is the difference?",
+      "answer": "A merger is when two firms agree to combine into one new business. An acquisition (takeover) is when one company buys a controlling interest (more than 50% of the shares) in another.",
+      "explain": "A takeover is often hostile: the target's managers do not agree to it.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-merge-02",
+      "tile": "mergers-integration",
+      "type": "flash",
+      "prompt": "Define horizontal integration and give an example.",
+      "answer": "Joining with a firm in the same industry at the same stage of production, e.g. Mars and Kellanova (both snack makers).",
+      "explain": "Horizontal = same level. Typical benefits: larger market share, economies of scale and cost synergy.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-merge-03",
+      "tile": "mergers-integration",
+      "type": "flash",
+      "prompt": "Define backward vertical integration and give an example.",
+      "answer": "Joining with a supplier at an earlier stage of the supply chain, e.g. Edeka buying a dairy or Netflix buying a film studio.",
+      "explain": "Backward = towards the raw materials. Main benefit: control of supply and fewer stock-outs.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-merge-04",
+      "tile": "mergers-integration",
+      "type": "flash",
+      "prompt": "Define forward vertical integration and give an example.",
+      "answer": "Joining with a distributor or retailer at a later stage of the supply chain, e.g. an oil producer buying petrol stations or a film studio buying cinemas.",
+      "explain": "Forward = towards the customer. Main benefit: control of distribution and extra profit from the retail stage.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-merge-05",
+      "tile": "mergers-integration",
+      "type": "flash",
+      "prompt": "Define conglomerate integration and give an example.",
+      "answer": "Joining with a firm in an unrelated industry, e.g. Amazon buying the supermarket chain Whole Foods.",
+      "explain": "Conglomerates spread risk across different markets, but managers may lack knowledge of the new industry.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-merge-06",
+      "tile": "mergers-integration",
+      "type": "flash",
+      "prompt": "Define synergy and its two types.",
+      "answer": "Synergy is when the combined business is worth more than the two separate firms. Cost synergy comes from cutting duplicated costs; revenue synergy comes from combining technology, staff and distribution to sell more.",
+      "explain": "Often summarised as 2 + 2 = 5.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-merge-07",
+      "tile": "mergers-integration",
+      "type": "mcq",
+      "prompt": "Netflix buys a film production studio. What type of integration is this?",
+      "options": [
+        "Backward vertical integration",
+        "Horizontal integration",
+        "Forward vertical integration",
+        "Conglomerate integration"
+      ],
+      "answer": "Backward vertical integration",
+      "explain": "Netflix distributes films and the studio supplies them, so Netflix is moving back up the supply chain.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-merge-08",
+      "tile": "mergers-integration",
+      "type": "mcq",
+      "prompt": "A dairy cooperative buys a chain of supermarkets that sells its milk. What type of integration is this?",
+      "options": [
+        "Horizontal integration",
+        "Conglomerate integration",
+        "Forward vertical integration",
+        "Backward vertical integration"
+      ],
+      "answer": "Forward vertical integration",
+      "explain": "The dairy moves forward towards the final customer by owning the retailer.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-merge-09",
+      "tile": "mergers-integration",
+      "type": "mcq",
+      "prompt": "Two rival chocolate makers merge. Which is the most likely drawback?",
+      "options": [
+        "Managers will lack knowledge of the industry",
+        "The firms will lose control of their suppliers",
+        "Risk rises from entering an unrelated market",
+        "Competition regulators may investigate or block it"
+      ],
+      "answer": "Competition regulators may investigate or block it",
+      "explain": "Horizontal mergers increase market share, which attracts regulators. Lack of industry knowledge is a conglomerate problem.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-merge-10",
+      "tile": "mergers-integration",
+      "type": "mcq",
+      "prompt": "Which type of integration best spreads risk?",
+      "options": [
+        "Conglomerate integration",
+        "Forward vertical integration",
+        "Horizontal integration",
+        "Backward vertical integration"
+      ],
+      "answer": "Conglomerate integration",
+      "explain": "Operating in unrelated industries means a slump in one market can be offset by others. The other three keep the firm in the same industry.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-merge-11",
+      "tile": "mergers-integration",
+      "type": "short",
+      "prompt": "A supermarket chain plans to buy a dairy. Explain one advantage and one disadvantage of this backward vertical integration. [4]",
+      "answer": "Advantage: the supermarket controls its milk supply, so it suffers fewer stock-outs and can guarantee quality and freshness, while keeping the profit the supplier used to make. Disadvantage: buying the dairy is expensive, and the supermarket's managers may lack knowledge of dairy farming, so the dairy could be run inefficiently and raise costs.",
+      "points": [
+        "Identifies an advantage, e.g. control of supply or fewer stock-outs",
+        "Explains the advantage in context, e.g. guaranteed milk quality and availability, and keeps the supplier's profit margin",
+        "Identifies a disadvantage, e.g. high cost or lack of knowledge of the new industry",
+        "Explains the disadvantage in context, e.g. supermarket managers lack dairy expertise, so costs could rise"
+      ],
+      "marks": 4,
+      "explain": "Advantage and disadvantage each need a point plus an explanation linked to the supermarket and the dairy.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-merge-12",
+      "tile": "mergers-integration",
+      "type": "short",
+      "prompt": "Explain how cultural differences could reduce the success of a merger. [2]",
+      "answer": "Employees from the two firms are used to different ways of working and values, and must adapt to a new culture. This can demotivate staff, lowering productivity and raising staff turnover, so the expected synergies are not achieved.",
+      "points": [
+        "Identifies that staff must adapt to different values or ways of working",
+        "Explains the effect: demotivation, lower productivity or staff leaving, so the expected synergies are not achieved"
+      ],
+      "marks": 2,
+      "explain": "Culture clash is the most common reason mergers disappoint.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-fran-01",
+      "tile": "franchising",
+      "type": "flash",
+      "prompt": "Define franchising.",
+      "answer": "An arrangement where a franchisor sells the right to use its brand name, products and business model to a franchisee, in return for an initial fee and ongoing royalties.",
+      "explain": "The franchisee owns and runs the outlet; the franchisor owns the brand.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-fran-02",
+      "tile": "franchising",
+      "type": "flash",
+      "prompt": "What are royalties in franchising?",
+      "answer": "Ongoing payments from the franchisee to the franchisor, usually a percentage of sales revenue.",
+      "explain": "Royalties are based on sales, not profit, so they must be paid even when an outlet makes little profit.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-fran-03",
+      "tile": "franchising",
+      "type": "flash",
+      "prompt": "What does a franchisor usually provide to its franchisees?",
+      "answer": "Training, equipment and the brand, including national advertising.",
+      "explain": "This support is why a franchisee is more likely to succeed than a brand-new independent business.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-fran-04",
+      "tile": "franchising",
+      "type": "flash",
+      "prompt": "Give two advantages of franchising for the franchisor.",
+      "answer": "The brand grows faster and becomes better known without the franchisor funding every outlet, and it earns an initial fee plus royalties. Franchisees are also motivated because they own their outlets.",
+      "explain": "Compare with internal growth, where the firm would have to fund and staff every new outlet itself.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-fran-05",
+      "tile": "franchising",
+      "type": "mcq",
+      "prompt": "Which is a disadvantage of franchising for the franchisor?",
+      "options": [
+        "One badly run outlet can damage the whole brand",
+        "It must fund the full cost of each new outlet",
+        "Franchisees are less motivated than managers",
+        "It receives no income from franchisees' sales"
+      ],
+      "answer": "One badly run outlet can damage the whole brand",
+      "explain": "Franchisees fund their own outlets, pay royalties and are usually well motivated. The real risks are less control and damage to reputation.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-fran-06",
+      "tile": "franchising",
+      "type": "mcq",
+      "prompt": "Which is a disadvantage of franchising for the franchisee?",
+      "options": [
+        "They must build brand awareness from nothing",
+        "Royalties must be paid even if profit is low",
+        "They must fund the franchisor's head office",
+        "They receive no training from the franchisor"
+      ],
+      "answer": "Royalties must be paid even if profit is low",
+      "explain": "Franchisees get a known brand and training, but have little flexibility and pay a share of their sales.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-fran-07",
+      "tile": "franchising",
+      "type": "mcq",
+      "prompt": "Sofia wants to open a coffee shop but has no business experience. What is the strongest reason for her to buy a franchise?",
+      "options": [
+        "She keeps all of the outlet's sales revenue",
+        "She can freely change the menu and branding",
+        "A known brand and training make failure less likely",
+        "She will pay no further fees once it opens"
+      ],
+      "answer": "A known brand and training make failure less likely",
+      "explain": "The main benefit to a franchisee is a proven, recognised brand plus support. She will still pay royalties and must follow the franchisor's rules.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-fran-08",
+      "tile": "franchising",
+      "type": "calc",
+      "prompt": "A franchisee's annual sales revenue is €400,000. The royalty is 6% of sales. Calculate the royalty paid to the franchisor.",
+      "answer": "24000",
+      "unit": "€",
+      "tolerance": 0.5,
+      "marks": 2,
+      "explain": "Royalty = 6% × €400,000 = 0.06 × 400,000 = €24,000. It is based on sales revenue, not profit.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-fran-09",
+      "tile": "franchising",
+      "type": "short",
+      "prompt": "Explain one advantage and one disadvantage of franchising for the franchisor. [4]",
+      "answer": "Advantage: the brand can grow quickly because franchisees pay to open new outlets, while the franchisor earns an initial fee and royalties on their sales. Disadvantage: the franchisor has less control over each outlet, so if one franchisee gives poor service or has a hygiene scandal, it can damage the reputation and sales of the whole brand.",
+      "points": [
+        "Identifies an advantage, e.g. fast growth funded by franchisees, or income from fees and royalties",
+        "Explains the advantage, e.g. the brand spreads quickly with little capital from the franchisor",
+        "Identifies a disadvantage, e.g. less control or reputation risk",
+        "Explains the disadvantage, e.g. one poorly run outlet damages the image and sales of all outlets"
+      ],
+      "marks": 4,
+      "explain": "Make sure both points are from the franchisor's side, not the franchisee's.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-fran-10",
+      "tile": "franchising",
+      "type": "short",
+      "prompt": "Explain one disadvantage of franchising for a franchisee. [2]",
+      "answer": "The franchisee must pay a high initial fee and then royalties on sales. Because royalties are taken even when profit is low, the franchisee keeps less of the reward for their effort, which can reduce their motivation.",
+      "points": [
+        "Identifies a disadvantage, e.g. high initial fee, royalties, little flexibility or the poor reputation of other franchisees",
+        "Explains the effect on the franchisee, e.g. lower profit and motivation, or cannot adapt products to local tastes"
+      ],
+      "marks": 2,
+      "explain": "Royalties on sales (not profit) is the detail that earns the explanation mark.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-alliance-01",
+      "tile": "alliances-jv",
+      "type": "flash",
+      "prompt": "Define a joint venture.",
+      "answer": "When two or more businesses work together on a project by creating a new, independent business that they jointly own, sharing its costs, risks and profits.",
+      "explain": "Example: Sony and Honda created a jointly owned company to develop electric vehicles.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-alliance-02",
+      "tile": "alliances-jv",
+      "type": "flash",
+      "prompt": "Define a strategic alliance.",
+      "answer": "An agreement, usually short term, between businesses to share resources and work towards a shared goal. No new company is formed, and it can be with a competitor.",
+      "explain": "The firms cooperate but stay fully independent.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-alliance-03",
+      "tile": "alliances-jv",
+      "type": "flash",
+      "prompt": "Joint venture vs strategic alliance: what is the key difference?",
+      "answer": "A joint venture creates a new, separate business owned by the partners. A strategic alliance does not create a new company; each firm stays fully independent.",
+      "explain": "Ask: is there a new company? Yes = joint venture. No = strategic alliance.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-alliance-04",
+      "tile": "alliances-jv",
+      "type": "flash",
+      "prompt": "Give two real examples of strategic alliances.",
+      "answer": "Spotify and Uber (riders can play their own Spotify music in the car), Starbucks cafés inside Barnes & Noble bookshops, and Red Bull and GoPro.",
+      "explain": "In each case the firms share resources or customers but stay separate companies.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-alliance-05",
+      "tile": "alliances-jv",
+      "type": "mcq",
+      "prompt": "Sony and Honda set up a new company, owned by both, to make electric cars. This is:",
+      "options": [
+        "a horizontal merger",
+        "a joint venture",
+        "a strategic alliance",
+        "a franchise agreement"
+      ],
+      "answer": "a joint venture",
+      "explain": "A new, jointly owned business means a joint venture. In a merger the two parent firms would combine completely.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-alliance-06",
+      "tile": "alliances-jv",
+      "type": "mcq",
+      "prompt": "Starbucks runs cafés inside Barnes & Noble bookshops, and no new company is formed. This is:",
+      "options": [
+        "forward vertical integration",
+        "a joint venture",
+        "an acquisition",
+        "a strategic alliance"
+      ],
+      "answer": "a strategic alliance",
+      "explain": "Both firms share customers and space but stay independent, with no new company, so it is a strategic alliance.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-alliance-07",
+      "tile": "alliances-jv",
+      "type": "mcq",
+      "prompt": "Which is a common disadvantage of a joint venture?",
+      "options": [
+        "Neither partner shares any of the costs",
+        "The two parent firms must fully merge",
+        "Partners may disagree over objectives or control",
+        "It is only allowed between non-competitors"
+      ],
+      "answer": "Partners may disagree over objectives or control",
+      "explain": "Joint ventures share cost and risk, but two owners with different goals and cultures can clash over decisions.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-alliance-08",
+      "tile": "alliances-jv",
+      "type": "mcq",
+      "prompt": "Two car makers want to share the high research cost of hydrogen engines but do not want to set up a new company. Which option fits best?",
+      "options": [
+        "A joint venture",
+        "A conglomerate merger",
+        "A franchise agreement",
+        "A strategic alliance"
+      ],
+      "answer": "A strategic alliance",
+      "explain": "Sharing resources without forming a new company is a strategic alliance. A joint venture would create a new, jointly owned business.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-alliance-09",
+      "tile": "alliances-jv",
+      "type": "short",
+      "prompt": "Explain two advantages of a joint venture for the businesses involved. [4]",
+      "answer": "First, costs and risks are shared: developing electric vehicles is very expensive, so each partner risks less of its own money if the project fails. Second, the partners combine their expertise and resources, for example Sony's electronics and software with Honda's car manufacturing, so they can develop a better product faster than either could alone.",
+      "points": [
+        "Identifies sharing of costs and risks",
+        "Explains, e.g. each partner's financial exposure is lower on an expensive project",
+        "Identifies combining expertise and resources, or access to new markets",
+        "Explains, e.g. Sony's technology plus Honda's manufacturing skills produce a better product faster"
+      ],
+      "marks": 4,
+      "explain": "Use a real example like Sony and Honda to add context to each point.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-alliance-10",
+      "tile": "alliances-jv",
+      "type": "short",
+      "prompt": "Explain one disadvantage of a strategic alliance. [2]",
+      "answer": "Each firm has less control, because it depends on its partner to deliver its share. If the partner behaves badly or gets a poor reputation, customers may link this to both brands, and the partner could also use shared knowledge to compete later.",
+      "points": [
+        "Identifies a disadvantage, e.g. less control, conflict, reputation risk or sharing confidential knowledge",
+        "Explains the effect, e.g. a partner's scandal damages both brands, or the partner later competes using shared knowledge"
+      ],
+      "marks": 2,
+      "explain": "Identify the drawback, then show what it could cost the business.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-ansoff-01",
+      "tile": "ansoff",
+      "type": "flash",
+      "prompt": "What does the Ansoff matrix show?",
+      "answer": "Four growth strategies, based on whether a firm sells existing or new products in existing or new markets, and how risky each one is.",
+      "explain": "The further a strategy moves from existing products and markets, the riskier it is.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-ansoff-02",
+      "tile": "ansoff",
+      "type": "flash",
+      "prompt": "Define market penetration.",
+      "answer": "Selling more of an existing product in an existing market, e.g. by lowering prices or increasing promotion. It is the lowest-risk strategy.",
+      "explain": "Same product, same market.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-ansoff-03",
+      "tile": "ansoff",
+      "type": "flash",
+      "prompt": "Define product development.",
+      "answer": "Creating new products for the firm's existing market (its current customers).",
+      "explain": "New product, same market.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-ansoff-04",
+      "tile": "ansoff",
+      "type": "flash",
+      "prompt": "Define market development.",
+      "answer": "Selling existing products in a new market, e.g. a new country or a new customer segment.",
+      "explain": "Same product, new market.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-ansoff-05",
+      "tile": "ansoff",
+      "type": "flash",
+      "prompt": "Define diversification.",
+      "answer": "Selling new products in new markets. It is the highest-risk Ansoff strategy.",
+      "explain": "Risk is highest because the firm has little experience of either the product or the market.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-ansoff-06",
+      "tile": "ansoff",
+      "type": "mcq",
+      "prompt": "A German sportswear brand starts selling its existing trainers in Brazil. Which Ansoff strategy is this?",
+      "options": [
+        "Product development",
+        "Diversification",
+        "Market development",
+        "Market penetration"
+      ],
+      "answer": "Market development",
+      "explain": "Same product, new market (a new country) = market development.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-ansoff-07",
+      "tile": "ansoff",
+      "type": "mcq",
+      "prompt": "A cereal maker launches a protein bar aimed at its existing supermarket customers. Which Ansoff strategy is this?",
+      "options": [
+        "Product development",
+        "Market penetration",
+        "Diversification",
+        "Market development"
+      ],
+      "answer": "Product development",
+      "explain": "A new product for the same market = product development.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-ansoff-08",
+      "tile": "ansoff",
+      "type": "mcq",
+      "prompt": "A café cuts the price of its coffee and starts a loyalty card to get existing customers to visit more often. Which Ansoff strategy is this?",
+      "options": [
+        "Product development",
+        "Market development",
+        "Diversification",
+        "Market penetration"
+      ],
+      "answer": "Market penetration",
+      "explain": "Same product, same customers, buying more of it = market penetration.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-ansoff-09",
+      "tile": "ansoff",
+      "type": "mcq",
+      "prompt": "Which Ansoff strategy is usually the riskiest?",
+      "options": [
+        "Market development",
+        "Diversification",
+        "Market penetration",
+        "Product development"
+      ],
+      "answer": "Diversification",
+      "explain": "Diversification means new products in new markets. A conglomerate takeover is a common way to diversify.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-ansoff-10",
+      "tile": "ansoff",
+      "type": "short",
+      "prompt": "Explain one reason why diversification is the riskiest Ansoff strategy. [2]",
+      "answer": "With diversification the firm is selling a new product in a new market, so it has no experience of either. It may misjudge customer needs or lack the expertise to make the product well, so the chance of failure and large financial losses is higher.",
+      "points": [
+        "Identifies that the firm has no experience of the product or the market",
+        "Explains the consequence, e.g. it may misjudge demand or lack expertise, so there is a higher chance of failure and losses"
+      ],
+      "marks": 2,
+      "explain": "The 'two unknowns' (product and market) are the reason; the consequence is a higher chance of failure.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-ansoff-11",
+      "tile": "ansoff",
+      "type": "short",
+      "prompt": "Explain one advantage and one disadvantage of market penetration. [4]",
+      "answer": "Advantage: it is low risk, because the firm already knows its product and customers, so it can use existing resources and market knowledge instead of spending on new research. Disadvantage: growth is limited if the market is saturated, and cutting prices to win sales reduces profit margins and may start a price war with rivals.",
+      "points": [
+        "Identifies an advantage, e.g. lowest risk",
+        "Explains, e.g. the firm already knows the product and customers, so needs little new investment",
+        "Identifies a disadvantage, e.g. limited growth in a saturated market, or lower margins",
+        "Explains, e.g. price cuts reduce profit per unit or trigger a price war"
+      ],
+      "marks": 4,
+      "explain": "One point plus explanation for each side.",
+      "source": "Unit 1.5 Growth and Evolution"
+    },
+    {
+      "id": "bm-seg-01",
+      "tile": "segmentation",
+      "type": "flash",
+      "prompt": "Define market segmentation.",
+      "answer": "Dividing a market into distinct groups (segments) of customers with similar characteristics or needs, so each group can be targeted with a suitable marketing mix.",
+      "explain": "Segmentation comes first; choosing which segment to aim at is targeting.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-seg-02",
+      "tile": "segmentation",
+      "type": "flash",
+      "prompt": "Name four bases for segmenting a market.",
+      "answer": "Demographic (age, gender, income), geographic (location, climate), psychographic (lifestyle, values, personality) and behavioural (usage, loyalty, benefits sought).",
+      "explain": "Tip: psychographic = how people think and live; demographic = measurable facts about them.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-seg-03",
+      "tile": "segmentation",
+      "type": "flash",
+      "prompt": "Define a target market.",
+      "answer": "The market segment or segments that a business chooses to aim its products and marketing at.",
+      "explain": "A firm can target one niche segment or several segments with different marketing mixes.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-seg-04",
+      "tile": "segmentation",
+      "type": "flash",
+      "prompt": "Niche market vs mass market?",
+      "answer": "A niche market is a small, specific segment with distinct needs, e.g. vegan running shoes. A mass market is large and broad, with products aimed at most customers, e.g. toothpaste.",
+      "explain": "Niche: fewer rivals and higher prices but few economies of scale. Mass: large economies of scale but more competition.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-seg-05",
+      "tile": "segmentation",
+      "type": "flash",
+      "prompt": "How does segmentation link to the Ansoff matrix?",
+      "answer": "Targeting a new segment (e.g. a new age group or a new country) with an existing product is market development.",
+      "explain": "Segmentation helps a firm spot new markets for its current products.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-seg-06",
+      "tile": "segmentation",
+      "type": "mcq",
+      "prompt": "A clothing firm sells thick winter coats in Scandinavia and lighter coats in Spain. Which segmentation basis is it using?",
+      "options": [
+        "Demographic",
+        "Psychographic",
+        "Geographic",
+        "Behavioural"
+      ],
+      "answer": "Geographic",
+      "explain": "Segmenting by location and climate is geographic segmentation.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-seg-07",
+      "tile": "segmentation",
+      "type": "mcq",
+      "prompt": "A bank designs a current account for students aged 18 to 25. Which segmentation basis is it using?",
+      "options": [
+        "Demographic",
+        "Psychographic",
+        "Behavioural",
+        "Geographic"
+      ],
+      "answer": "Demographic",
+      "explain": "Age is a demographic characteristic.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-seg-08",
+      "tile": "segmentation",
+      "type": "mcq",
+      "prompt": "A travel company targets 'eco-conscious adventurers' who value sustainability. Which segmentation basis is it using?",
+      "options": [
+        "Behavioural",
+        "Geographic",
+        "Psychographic",
+        "Demographic"
+      ],
+      "answer": "Psychographic",
+      "explain": "Values and lifestyle are psychographic. Behavioural segmentation is based on how people buy or use a product.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-seg-09",
+      "tile": "segmentation",
+      "type": "mcq",
+      "prompt": "Which is an advantage of targeting a niche market?",
+      "options": [
+        "Lower risk, as demand is spread over many segments",
+        "Large economies of scale from mass production",
+        "Advertising reaches the largest possible audience",
+        "Less competition, and customers may pay a premium price"
+      ],
+      "answer": "Less competition, and customers may pay a premium price",
+      "explain": "Niche markets are small, so economies of scale are limited, but firms face fewer rivals and can charge more.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-seg-10",
+      "tile": "segmentation",
+      "type": "short",
+      "prompt": "Define market segmentation. [2]",
+      "answer": "Market segmentation is dividing a market into distinct groups of customers who share similar characteristics or needs, such as age, location or lifestyle, so that the business can target each group with a suitable marketing mix.",
+      "points": [
+        "Dividing a market into distinct groups or segments of customers",
+        "who share similar characteristics or needs (e.g. age, location, lifestyle), so they can be targeted"
+      ],
+      "marks": 2,
+      "explain": "Both parts are needed: dividing the market, and what the groups have in common.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-seg-11",
+      "tile": "segmentation",
+      "type": "short",
+      "prompt": "Explain two benefits to a business of market segmentation. [4]",
+      "answer": "First, the firm can design a marketing mix that matches one segment's needs, so advertising is aimed at likely buyers and less money is wasted. Second, segmentation can reveal gaps in the market, such as an under-served age group, giving the firm new growth opportunities through market development.",
+      "points": [
+        "Identifies a benefit, e.g. a better-targeted marketing mix",
+        "Explains, e.g. less wasted promotion spending and higher sales or customer satisfaction",
+        "Identifies a second benefit, e.g. spotting gaps or new segments, or charging different prices to different segments",
+        "Explains, e.g. leads to growth through market development, or higher revenue"
+      ],
+      "marks": 4,
+      "explain": "Each benefit: 1 mark to identify it, 1 mark to show how it helps the business.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-lean-01",
+      "tile": "lean-kaizen",
+      "type": "flash",
+      "prompt": "Define lean production.",
+      "answer": "An approach to operations that aims to minimise waste (of time, materials, space, energy and labour) while keeping or improving quality, so the business is more efficient.",
+      "explain": "Lean is about doing more with less: same or better output and quality, with less waste.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-lean-02",
+      "tile": "lean-kaizen",
+      "type": "flash",
+      "prompt": "What are the seven types of waste in lean production? (TIMWOOD)",
+      "answer": "Transport, Inventory (excess stock), Motion, Waiting, Over-production, Over-processing and Defects.",
+      "explain": "Some texts add an eighth: unused employee talent.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-lean-03",
+      "tile": "lean-kaizen",
+      "type": "flash",
+      "prompt": "Define Kaizen.",
+      "answer": "Japanese for 'continuous improvement': making small, frequent improvements to processes, with ideas coming from all employees, especially shop-floor workers.",
+      "explain": "Each Kaizen gain is small on its own, but the gains add up over time.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-lean-04",
+      "tile": "lean-kaizen",
+      "type": "flash",
+      "prompt": "Name the two methods of lean production in the IB syllabus.",
+      "answer": "Continuous improvement (Kaizen) and just-in-time (JIT) stock control.",
+      "explain": "The syllabus also links lean production to cradle-to-cradle design and to quality management.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-lean-05",
+      "tile": "lean-kaizen",
+      "type": "flash",
+      "prompt": "Motion waste vs transport waste?",
+      "answer": "Motion is unnecessary movement of people, e.g. walking to fetch tools. Transport is unnecessary movement of materials or products, e.g. moving parts between distant warehouses.",
+      "explain": "People moving = motion. Things moving = transport.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-lean-06",
+      "tile": "lean-kaizen",
+      "type": "mcq",
+      "prompt": "Kessler Bikes keeps large stocks of parts in two warehouses, tying up cash and space. Which lean tool fits this problem best?",
+      "options": [
+        "Quality circles",
+        "Benchmarking",
+        "Just-in-time stock control",
+        "Cradle-to-cradle design"
+      ],
+      "answer": "Just-in-time stock control",
+      "explain": "Excess inventory is a lean waste. JIT has parts delivered only when needed, so the warehouses and storage costs can be cut.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-lean-07",
+      "tile": "lean-kaizen",
+      "type": "mcq",
+      "prompt": "Assembly workers walk across the factory several times an hour to fetch tools. Which type of lean waste is this?",
+      "options": [
+        "Inventory",
+        "Over-processing",
+        "Motion",
+        "Transport"
+      ],
+      "answer": "Motion",
+      "explain": "Unnecessary movement of people is motion; transport waste is moving materials or products.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-lean-08",
+      "tile": "lean-kaizen",
+      "type": "mcq",
+      "prompt": "A factory makes 5,000 units 'just in case' they sell, and many end up unsold. Which type of lean waste is this?",
+      "options": [
+        "Defects",
+        "Over-production",
+        "Over-processing",
+        "Waiting"
+      ],
+      "answer": "Over-production",
+      "explain": "Making more than customers have ordered is over-production, which also creates excess inventory.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-lean-09",
+      "tile": "lean-kaizen",
+      "type": "mcq",
+      "prompt": "Which is a disadvantage of Kaizen?",
+      "options": [
+        "It excludes workers from decision-making",
+        "Small gains may not be enough when radical change is needed",
+        "It needs very large one-off capital investment",
+        "It increases the amount of stock held"
+      ],
+      "answer": "Small gains may not be enough when radical change is needed",
+      "explain": "Kaizen is cheap and involves staff, but improvements are gradual, and staff may tire of constant change.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-lean-10",
+      "tile": "lean-kaizen",
+      "type": "short",
+      "prompt": "Kessler Bikes has rising costs, late deliveries, faulty batteries and large stocks of parts in two warehouses. Explain two ways lean production could help improve efficiency. [4]",
+      "answer": "First, just-in-time stock control would have parts delivered only when needed, so Kessler could reduce or close its two warehouses. This cuts storage costs and frees cash and space, lowering production costs. Second, Kaizen would involve assembly workers suggesting small improvements, such as one standard assembly method for every line. This reduces wasted time and faults such as badly fitted brakes, so more bikes are delivered on time.",
+      "points": [
+        "Identifies a lean method, e.g. JIT: parts arrive only when needed",
+        "Explains the efficiency gain in context, e.g. fewer warehouses, so lower storage costs and cash freed",
+        "Identifies a second method, e.g. Kaizen: workers suggest small, continuous improvements",
+        "Explains the efficiency gain in context, e.g. standard assembly methods cut wasted time and faults, so fewer late deliveries"
+      ],
+      "marks": 4,
+      "explain": "This is the October mock question. Use Kessler's own problems (two warehouses, late deliveries, faults) in each explanation.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-lean-11",
+      "tile": "lean-kaizen",
+      "type": "short",
+      "prompt": "Explain one advantage of Kaizen for a business. [2]",
+      "answer": "Kaizen uses ideas from shop-floor workers who know the processes best, so many small improvements can be made at low cost. Because staff feel their ideas are valued, motivation rises, which further increases productivity.",
+      "points": [
+        "Identifies an advantage, e.g. low cost, higher motivation, or efficiency gains that add up over time",
+        "Explains, e.g. workers' ideas are used so they feel valued, raising productivity at low cost"
+      ],
+      "marks": 2,
+      "explain": "Link the advantage to a result: lower costs or higher productivity.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-jit-01",
+      "tile": "jit",
+      "type": "flash",
+      "prompt": "Define just-in-time (JIT).",
+      "answer": "A stock control method where materials and components arrive exactly when they are needed in production, and goods are made to order, so little or no buffer stock is held.",
+      "explain": "JIT is one of the two IB methods of lean production (with Kaizen).",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-jit-02",
+      "tile": "jit",
+      "type": "flash",
+      "prompt": "Define just-in-case (JIC).",
+      "answer": "A stock control method where a business holds large buffer stocks of materials and finished goods in case of supply problems or sudden rises in demand.",
+      "explain": "JIC is the traditional opposite of JIT.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-jit-03",
+      "tile": "jit",
+      "type": "flash",
+      "prompt": "Give two advantages of JIT.",
+      "answer": "Lower storage costs and less waste from damaged or out-of-date stock. Cash is not tied up in stock, so cash flow improves and space is freed.",
+      "explain": "These are also the main disadvantages of JIC.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-jit-04",
+      "tile": "jit",
+      "type": "flash",
+      "prompt": "Give two disadvantages of JIT.",
+      "answer": "The firm depends on reliable suppliers, so one late delivery can stop production. It also loses bulk-buying discounts and struggles to meet sudden rises in demand.",
+      "explain": "These are the main advantages of JIC.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-jit-05",
+      "tile": "jit",
+      "type": "flash",
+      "prompt": "What does a business need for JIT to work well?",
+      "answer": "Reliable suppliers (often located nearby), good IT links with them, flexible multi-skilled staff and fairly predictable demand.",
+      "explain": "Without these, the risk of stopping production outweighs the savings.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-jit-06",
+      "tile": "jit",
+      "type": "flash",
+      "prompt": "What is Kanban?",
+      "answer": "A JIT signalling system, originally using cards, that tells the previous stage or the supplier to send more parts only when the current ones have been used.",
+      "explain": "Kanban was developed at Toyota as part of its JIT system.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-jit-07",
+      "tile": "jit",
+      "type": "mcq",
+      "prompt": "Why might JIT raise the price a firm pays per component?",
+      "options": [
+        "It needs a bigger warehouse for its components",
+        "It must pay to store large buffer stocks",
+        "More of its stock becomes damaged or out of date",
+        "It orders in small batches and loses bulk discounts"
+      ],
+      "answer": "It orders in small batches and loses bulk discounts",
+      "explain": "JIT means frequent small orders, so purchasing economies of scale are lost. The other options describe costs of JIC.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-jit-08",
+      "tile": "jit",
+      "type": "mcq",
+      "prompt": "A pharmacy chain must never run out of vital medicines, even if suppliers are disrupted. Which approach suits it best?",
+      "options": [
+        "Just-in-case stock control",
+        "Kaizen",
+        "Benchmarking",
+        "Just-in-time stock control"
+      ],
+      "answer": "Just-in-case stock control",
+      "explain": "When a stock-out is very costly or dangerous, holding buffer stock (JIC) is worth the storage cost.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-jit-09",
+      "tile": "jit",
+      "type": "mcq",
+      "prompt": "In 2021 many car makers had to pause production because computer chips arrived late. Which JIT risk does this show?",
+      "options": [
+        "High storage costs",
+        "Loss of control over quality",
+        "Dependence on reliable suppliers",
+        "Too much buffer stock"
+      ],
+      "answer": "Dependence on reliable suppliers",
+      "explain": "With little buffer stock, any supply disruption stops the production line.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-jit-10",
+      "tile": "jit",
+      "type": "short",
+      "prompt": "Kessler Bikes keeps large stocks of parts in two warehouses. Explain one advantage and one disadvantage for Kessler of switching to JIT. [4]",
+      "answer": "Advantage: Kessler would no longer need two warehouses of parts, cutting storage costs and freeing the cash tied up in stock, which lowers production costs. Disadvantage: Kessler would depend on suppliers delivering on time; if a battery supplier is late, the assembly line stops, making its already late deliveries even worse.",
+      "points": [
+        "Identifies an advantage, e.g. lower storage costs or improved cash flow",
+        "Explains in context, e.g. the two warehouses could be cut, freeing cash tied up in parts",
+        "Identifies a disadvantage, e.g. dependence on reliable suppliers",
+        "Explains in context, e.g. a late battery delivery stops assembly and worsens late deliveries"
+      ],
+      "marks": 4,
+      "explain": "Kessler already has late deliveries, so supplier reliability is the key risk to mention.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-jit-11",
+      "tile": "jit",
+      "type": "short",
+      "prompt": "Distinguish between JIT and JIC stock control. [2]",
+      "answer": "With JIT, a business holds little or no buffer stock because materials arrive just when they are needed. With JIC, it holds large buffer stocks in case of supply disruptions or sudden rises in demand.",
+      "points": [
+        "JIT: little or no buffer stock; materials arrive just as they are needed",
+        "JIC: large buffer stocks held in case of supply problems or demand surges"
+      ],
+      "marks": 2,
+      "explain": "'Distinguish' needs a clear difference: one mark for each side.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-qcqa-01",
+      "tile": "quality-control-assurance",
+      "type": "flash",
+      "prompt": "Define quality control (QC).",
+      "answer": "Inspecting or testing products, usually at the end of production and often only a sample, to find and remove faulty items before they reach customers.",
+      "explain": "QC detects defects after they happen; it does not prevent them.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-qcqa-02",
+      "tile": "quality-control-assurance",
+      "type": "flash",
+      "prompt": "Define quality assurance (QA).",
+      "answer": "A process-based approach that checks quality at every stage of production to prevent defects and make sure products meet agreed standards, with all staff responsible.",
+      "explain": "QA is proactive: it stops faults happening instead of finding them at the end.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-qcqa-03",
+      "tile": "quality-control-assurance",
+      "type": "flash",
+      "prompt": "QC vs QA in one line?",
+      "answer": "QC finds defects after production (reactive, product-focused); QA prevents defects during production (proactive, process-focused).",
+      "explain": "Detect (QC) vs prevent (QA).",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-qcqa-04",
+      "tile": "quality-control-assurance",
+      "type": "flash",
+      "prompt": "What is ISO 9001?",
+      "answer": "An internationally recognised quality assurance standard. Certification shows a firm has effective quality management systems, which reassures customers and is sometimes required by business buyers.",
+      "explain": "ISO 9001 is part of the ISO 9000 family; it certifies the system, not each individual product.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-qcqa-05",
+      "tile": "quality-control-assurance",
+      "type": "flash",
+      "prompt": "Give one drawback of relying only on quality control.",
+      "answer": "Faults are found only at the end, so materials and time have already been wasted. If only a sample is checked, faulty products can still reach customers.",
+      "explain": "This is exactly Kessler Bikes' problem in the October mock.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-qcqa-06",
+      "tile": "quality-control-assurance",
+      "type": "mcq",
+      "prompt": "Kessler Bikes' inspectors check a sample of finished bikes, but many faults are found only after the bikes reach shops. What does this suggest?",
+      "options": [
+        "Benchmarking has raised customer expectations",
+        "End-of-line quality control is failing to stop faults",
+        "Quality assurance is causing too many checks",
+        "The firm holds too little buffer stock"
+      ],
+      "answer": "End-of-line quality control is failing to stop faults",
+      "explain": "Sample inspection at the end of the line misses faults. Checking quality at every stage (QA) would prevent them.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-qcqa-07",
+      "tile": "quality-control-assurance",
+      "type": "mcq",
+      "prompt": "Which is a feature of quality assurance rather than quality control?",
+      "options": [
+        "Faulty goods are rejected at the end of the line",
+        "A separate department is responsible for quality",
+        "Workers check their own work at each stage",
+        "Inspectors test a sample of finished goods"
+      ],
+      "answer": "Workers check their own work at each stage",
+      "explain": "QA builds checks into every stage and makes all staff responsible. The other three describe traditional QC.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-qcqa-08",
+      "tile": "quality-control-assurance",
+      "type": "mcq",
+      "prompt": "Which is an advantage of quality control?",
+      "options": [
+        "It stops many faulty goods reaching customers",
+        "It prevents defects from happening at all",
+        "It needs no inspection staff or testing",
+        "It makes every worker responsible for quality"
+      ],
+      "answer": "It stops many faulty goods reaching customers",
+      "explain": "QC catches many faults before dispatch, but it detects rather than prevents them, and it needs inspectors.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-qcqa-09",
+      "tile": "quality-control-assurance",
+      "type": "short",
+      "prompt": "Kessler Bikes' inspectors check a sample of finished bikes, but many faults in batteries and brakes are found only after the bikes reach shops. Explain one reason why introducing quality assurance could be more beneficial than relying on quality control. [2]",
+      "answer": "Quality assurance checks quality at every stage, for example testing each battery and brake as it is fitted, so faults are prevented rather than found at the end. This means fewer faulty bikes reach shops, cutting the cost of returns and repairs and protecting Kessler's reputation.",
+      "points": [
+        "QA checks quality at every stage of production (e.g. batteries and brakes as they are fitted), preventing faults rather than detecting them at the end",
+        "So fewer faulty bikes reach shops, reducing return and repair costs and protecting Kessler's reputation"
+      ],
+      "marks": 2,
+      "explain": "This is the October mock question. Contrast prevent (QA) with detect (QC) and use the bike shops detail.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-qcqa-10",
+      "tile": "quality-control-assurance",
+      "type": "short",
+      "prompt": "Define quality assurance. [2]",
+      "answer": "Quality assurance is a system of checking quality at every stage of the production process, aiming to prevent defects so that products meet agreed quality standards.",
+      "points": [
+        "A system or process of checking quality at every stage of production",
+        "Aims to prevent defects so products meet agreed standards (e.g. ISO 9001)"
+      ],
+      "marks": 2,
+      "explain": "Both 'every stage' and 'prevent' are needed for full marks.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-circle-01",
+      "tile": "quality-circles-benchmarking",
+      "type": "flash",
+      "prompt": "Define a quality circle.",
+      "answer": "A small group of workers (often 5 to 10) from the same work area who meet regularly to identify, analyse and solve quality and production problems, then present their solutions to management.",
+      "explain": "Quality circles use shop-floor knowledge that managers often lack.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-circle-02",
+      "tile": "quality-circles-benchmarking",
+      "type": "flash",
+      "prompt": "Define benchmarking.",
+      "answer": "Comparing a business's processes or performance with the best in the industry (or best in class) to find gaps and adopt best practice.",
+      "explain": "The firm compared with does not have to be a direct competitor.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-circle-03",
+      "tile": "quality-circles-benchmarking",
+      "type": "flash",
+      "prompt": "Process vs performance benchmarking?",
+      "answer": "Process benchmarking compares how things are done, e.g. a rival's assembly methods. Performance benchmarking compares results, e.g. defect rates, delivery times, costs or customer satisfaction.",
+      "explain": "Process = methods. Performance = numbers and outcomes.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-circle-04",
+      "tile": "quality-circles-benchmarking",
+      "type": "flash",
+      "prompt": "List the main steps in benchmarking.",
+      "answer": "Decide what to benchmark, choose who to compare with, collect and compare data, identify the gap and its causes, set targets and make changes, then review.",
+      "explain": "Benchmarking is a cycle: after reviewing, the firm benchmarks again.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-circle-05",
+      "tile": "quality-circles-benchmarking",
+      "type": "flash",
+      "prompt": "Why can quality circles improve motivation?",
+      "answer": "Workers are given responsibility and their ideas are recognised and acted on, which links to Herzberg's motivators and Mayo's human relations findings.",
+      "explain": "If managers ignore the circle's ideas, the effect can reverse and motivation falls.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-circle-06",
+      "tile": "quality-circles-benchmarking",
+      "type": "mcq",
+      "prompt": "Kessler Bikes' managers are studying a competitor with much lower fault rates to learn from its methods. This is an example of:",
+      "options": [
+        "A quality circle",
+        "Benchmarking",
+        "Kaizen",
+        "Quality control"
+      ],
+      "answer": "Benchmarking",
+      "explain": "Comparing with a better-performing firm in order to adopt its best practice is benchmarking.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-circle-07",
+      "tile": "quality-circles-benchmarking",
+      "type": "mcq",
+      "prompt": "A firm compares its delivery times and defect rate with those of the industry leader. Which type of benchmarking is this?",
+      "options": [
+        "Performance benchmarking",
+        "Total quality management",
+        "Process benchmarking",
+        "Quality assurance"
+      ],
+      "answer": "Performance benchmarking",
+      "explain": "Delivery times and defect rates are results (performance). Comparing methods would be process benchmarking.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-circle-08",
+      "tile": "quality-circles-benchmarking",
+      "type": "mcq",
+      "prompt": "Which is a drawback of quality circles?",
+      "options": [
+        "Meeting time takes workers away from production",
+        "They can only be used in service businesses",
+        "They exclude shop-floor workers from decisions",
+        "They require buying data from competitors"
+      ],
+      "answer": "Meeting time takes workers away from production",
+      "explain": "Circles involve workers, but meetings cost production time, and ignored suggestions can demotivate.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-circle-09",
+      "tile": "quality-circles-benchmarking",
+      "type": "mcq",
+      "prompt": "Which is a limitation of benchmarking?",
+      "options": [
+        "It always requires a merger with the rival firm",
+        "It never compares a firm with other businesses",
+        "It can only be used by manufacturing firms",
+        "Rivals may not share data, and copied methods may not fit"
+      ],
+      "answer": "Rivals may not share data, and copied methods may not fit",
+      "explain": "Good data can be hard to get, and best practice from one firm may not suit another's culture or resources.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-circle-10",
+      "tile": "quality-circles-benchmarking",
+      "type": "short",
+      "prompt": "Kessler Bikes' assembly workers say managers ignore their suggestions, and each production line assembles bikes in its own way. Describe one reason quality circles could be beneficial for Kessler. [2]",
+      "answer": "Quality circles would bring assembly workers together regularly to discuss problems such as faulty brakes and the different assembly methods. Because these workers know the process best, they can suggest practical fixes, and being listened to would make them feel valued, raising motivation and reducing faults.",
+      "points": [
+        "Workers meet regularly to identify and solve problems (e.g. faulty brakes, inconsistent assembly methods)",
+        "Uses their shop-floor knowledge and makes them feel valued, so motivation rises and faults fall"
+      ],
+      "marks": 2,
+      "explain": "This is the October mock question. The detail that workers feel ignored is the hook for the motivation point.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-circle-11",
+      "tile": "quality-circles-benchmarking",
+      "type": "short",
+      "prompt": "Explain two benefits of benchmarking for a business. [4]",
+      "answer": "First, benchmarking shows the gap between the firm and the best in the industry, so managers can set realistic, evidence-based targets, such as cutting the defect rate to a rival's level. Second, the firm can learn and adopt proven best practice instead of inventing new methods, improving quality and efficiency faster and keeping it competitive.",
+      "points": [
+        "Identifies a benefit, e.g. identifies performance gaps or sets realistic targets",
+        "Explains, e.g. targets are based on what a rival actually achieves, like a lower defect rate",
+        "Identifies a second benefit, e.g. learns proven best practice",
+        "Explains, e.g. faster improvements in quality and efficiency, keeping the firm competitive"
+      ],
+      "marks": 4,
+      "explain": "Each benefit needs a point and a consequence for the business.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-tqm-01",
+      "tile": "tqm",
+      "type": "flash",
+      "prompt": "Define total quality management (TQM).",
+      "answer": "An organisation-wide approach where every employee, in every department and at every stage, is responsible for quality, aiming for zero defects and full customer satisfaction through continuous improvement.",
+      "explain": "TQM is a culture, not a single inspection method.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-tqm-02",
+      "tile": "tqm",
+      "type": "flash",
+      "prompt": "Name four principles of TQM.",
+      "answer": "Customer focus (internal and external customers), continuous improvement, involvement of all employees, and zero defects ('right first time').",
+      "explain": "Quality circles, Kaizen and benchmarking are tools that support TQM.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-tqm-03",
+      "tile": "tqm",
+      "type": "flash",
+      "prompt": "What is an 'internal customer' in TQM?",
+      "answer": "The next person or department in the process that receives your work, e.g. the painting team is the internal customer of the welding team.",
+      "explain": "TQM asks every stage to meet its internal customer's needs, so quality is built in all the way through.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-tqm-04",
+      "tile": "tqm",
+      "type": "flash",
+      "prompt": "TQM vs quality assurance: what is the difference?",
+      "answer": "QA is a system of checks at each stage of production to meet set standards. TQM goes further: it is a company-wide culture in which every department, not just production, is committed to continuously improving quality.",
+      "explain": "All TQM firms use QA, but not every firm with QA has TQM.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-tqm-05",
+      "tile": "tqm",
+      "type": "flash",
+      "prompt": "What does 'zero defects' (right first time) mean?",
+      "answer": "Aiming to make every product correctly the first time, with no faults, so no time or materials are wasted on reworking or scrapping products.",
+      "explain": "It is a TQM principle and a target, even if 0% is rarely reached.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-tqm-06",
+      "tile": "tqm",
+      "type": "mcq",
+      "prompt": "Which statement best describes TQM?",
+      "options": [
+        "Copying the methods of the best firm in the industry",
+        "Inspecting finished products at the end of the production line",
+        "A company-wide culture where every worker is responsible for quality",
+        "A small group of workers meeting to solve quality problems"
+      ],
+      "answer": "A company-wide culture where every worker is responsible for quality",
+      "explain": "The other options describe quality control, benchmarking and quality circles, which can be part of TQM but are not the whole approach.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-tqm-07",
+      "tile": "tqm",
+      "type": "mcq",
+      "prompt": "Which is a disadvantage of introducing TQM?",
+      "options": [
+        "It usually increases the number of defects made",
+        "It is costly and slow, needing training and culture change",
+        "It reduces employee involvement in decisions",
+        "It makes one inspection team responsible for quality"
+      ],
+      "answer": "It is costly and slow, needing training and culture change",
+      "explain": "TQM needs every employee trained and committed, so benefits take time and staff may resist the change.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-tqm-08",
+      "tile": "tqm",
+      "type": "mcq",
+      "prompt": "Kessler Bikes wants 'a company-wide approach to quality' after complaints about faulty batteries and brakes. Which approach matches this?",
+      "options": [
+        "Offshoring",
+        "Quality control",
+        "Total quality management",
+        "Just-in-case stock control"
+      ],
+      "answer": "Total quality management",
+      "explain": "A company-wide commitment to quality, with everyone responsible, is TQM.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-tqm-09",
+      "tile": "tqm",
+      "type": "short",
+      "prompt": "Explain two benefits of TQM for a manufacturer. [4]",
+      "answer": "First, with everyone responsible for getting work right first time, there are fewer defects, so the firm spends less on scrap, rework and customer returns, lowering average cost. Second, higher and more consistent quality improves customer satisfaction and the firm's reputation, leading to repeat sales and possibly allowing a higher price.",
+      "points": [
+        "Identifies a benefit, e.g. fewer defects or less waste",
+        "Explains, e.g. lower costs of scrap, rework and returns",
+        "Identifies a second benefit, e.g. better reputation and customer satisfaction, or more motivated staff",
+        "Explains, e.g. repeat sales and loyalty, or higher productivity"
+      ],
+      "marks": 4,
+      "explain": "Link each benefit to costs, sales or reputation.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-tqm-10",
+      "tile": "tqm",
+      "type": "short",
+      "prompt": "Explain one disadvantage of TQM for a business. [2]",
+      "answer": "TQM requires a change of culture across the whole organisation, with training for every employee. This is expensive and slow, and staff may resist the extra responsibility, so costs rise in the short term before any benefits appear.",
+      "points": [
+        "Identifies a disadvantage, e.g. high training cost, time needed or staff resistance",
+        "Explains, e.g. costs rise in the short term and benefits are slow because the whole culture must change"
+      ],
+      "marks": 2,
+      "explain": "The key idea is that TQM changes the whole culture, which costs time and money.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-defect-01",
+      "tile": "defect-capacity",
+      "type": "flash",
+      "prompt": "What is the formula for capacity utilisation?",
+      "answer": "Capacity utilisation = (actual output ÷ productive capacity) × 100. It shows the percentage of the maximum possible output that is being used.",
+      "explain": "Productive capacity is the maximum output a firm can produce with its current resources.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-defect-02",
+      "tile": "defect-capacity",
+      "type": "flash",
+      "prompt": "What is the formula for defect rate?",
+      "answer": "Defect rate = (number of defective units ÷ total units produced) × 100. A lower defect rate means better quality.",
+      "explain": "Some texts write number of defects ÷ total output × 100; it is the same idea.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-defect-03",
+      "tile": "defect-capacity",
+      "type": "flash",
+      "prompt": "What does low capacity utilisation mean for a business?",
+      "answer": "Machines, buildings and staff are under-used, so fixed costs are spread over fewer units and average cost is higher. It may also signal weak demand.",
+      "explain": "To raise it, a firm can increase sales or reduce capacity, e.g. by selling or renting out spare space.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-defect-04",
+      "tile": "defect-capacity",
+      "type": "flash",
+      "prompt": "Why can operating at or near 100% capacity utilisation cause problems?",
+      "answer": "There is no time for maintenance, so breakdowns are more likely; staff may be overworked; quality may fall; and the firm cannot take on extra or urgent orders.",
+      "explain": "Many firms aim slightly below 100% (often around 90%). In the short term they may use overtime or subcontract extra work.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-defect-05",
+      "tile": "defect-capacity",
+      "type": "mcq",
+      "prompt": "A factory's capacity utilisation rises from 60% to 85%. What is most likely to happen to its average cost?",
+      "options": [
+        "It rises, as fixed costs increase with output",
+        "It falls, as fixed costs are spread over more units",
+        "It rises, as the defect rate must increase",
+        "It stays the same, as capacity has not changed"
+      ],
+      "answer": "It falls, as fixed costs are spread over more units",
+      "explain": "Fixed costs stay the same while output rises, so fixed cost per unit, and therefore average cost, falls.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-defect-06",
+      "tile": "defect-capacity",
+      "type": "mcq",
+      "prompt": "A firm's defect rate rises from 1.5% to 4%. What is the most likely consequence?",
+      "options": [
+        "Less spending needed on quality checks",
+        "Higher costs of scrap and rework, and reputation damage",
+        "Higher capacity utilisation, as output rises",
+        "Lower average costs, as more units are produced"
+      ],
+      "answer": "Higher costs of scrap and rework, and reputation damage",
+      "explain": "More faulty units waste materials and labour and may reach customers, raising costs and hurting the brand.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-defect-07",
+      "tile": "defect-capacity",
+      "type": "calc",
+      "prompt": "A factory produced 8,000 units, of which 200 were defective. Calculate the defect rate.",
+      "answer": "2.5",
+      "unit": "%",
+      "tolerance": 0.05,
+      "marks": 2,
+      "gen": "defect_rate",
+      "explain": "Defect rate = defective units ÷ total units produced × 100. Divide first, then multiply by 100.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-defect-08",
+      "tile": "defect-capacity",
+      "type": "calc",
+      "prompt": "A plant can make 12,000 units a month but made 9,000 units. Calculate its capacity utilisation.",
+      "answer": "75",
+      "unit": "%",
+      "tolerance": 0.05,
+      "marks": 2,
+      "gen": "capacity_utilisation",
+      "explain": "Capacity utilisation = actual output ÷ productive capacity × 100. Actual output goes on top.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-defect-09",
+      "tile": "defect-capacity",
+      "type": "calc",
+      "prompt": "A bakery can produce 5,000 loaves a week. How many loaves must it produce to reach 80% capacity utilisation?",
+      "answer": "4000",
+      "unit": "units",
+      "tolerance": 0.5,
+      "marks": 2,
+      "gen": "capacity_output_needed",
+      "explain": "Output needed = target capacity utilisation (%) ÷ 100 × productive capacity.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-defect-10",
+      "tile": "defect-capacity",
+      "type": "calc",
+      "prompt": "Kessler Bikes assembled 1,950 e-bikes in October. 117 of them had faulty batteries or brakes. Calculate the defect rate.",
+      "answer": "6",
+      "unit": "%",
+      "tolerance": 0.05,
+      "marks": 2,
+      "explain": "Defect rate = 117 ÷ 1,950 × 100 = 6%.",
+      "source": "October mock style"
+    },
+    {
+      "id": "bm-defect-11",
+      "tile": "defect-capacity",
+      "type": "calc",
+      "prompt": "A factory can produce 40,000 units a month and is working at 65% capacity utilisation. How many extra units a month must it produce to reach 90% capacity utilisation?",
+      "answer": "10000",
+      "unit": "units",
+      "tolerance": 0.5,
+      "marks": 3,
+      "explain": "Current output = 65% × 40,000 = 26,000. Target output = 90% × 40,000 = 36,000. Extra units = 36,000 − 26,000 = 10,000.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-defect-12",
+      "tile": "defect-capacity",
+      "type": "calc",
+      "prompt": "Factory A made 6,000 units, of which 120 were defective. Factory B made 3,000 units, of which 90 were defective. By how many percentage points is Factory B's defect rate higher than Factory A's?",
+      "answer": "1",
+      "unit": "percentage points",
+      "tolerance": 0.05,
+      "marks": 3,
+      "explain": "A: 120 ÷ 6,000 × 100 = 2%. B: 90 ÷ 3,000 × 100 = 3%. Difference = 3 − 2 = 1 percentage point. B has fewer defects but a higher defect rate because it made fewer units.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-defect-13",
+      "tile": "defect-capacity",
+      "type": "short",
+      "prompt": "Explain one disadvantage for a business of operating at very high capacity utilisation. [2]",
+      "answer": "At close to 100% capacity there is little time for maintenance, so machines are more likely to break down. A breakdown would halt production, causing late deliveries and lost orders, and the firm also has no spare capacity to accept new orders.",
+      "points": [
+        "Identifies a disadvantage, e.g. no time for maintenance, overworked staff, falling quality or no spare capacity for new orders",
+        "Explains the consequence, e.g. breakdowns halt production and cause late deliveries, or stressed staff make more errors"
+      ],
+      "marks": 2,
+      "explain": "High capacity utilisation lowers average cost, so the question is testing the trade-off: what goes wrong near 100%.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-c2c-01",
+      "tile": "cradle-to-cradle",
+      "type": "flash",
+      "prompt": "Define cradle-to-cradle (C2C) design.",
+      "answer": "A design and manufacturing approach in which products are designed so that, at the end of their life, all their materials can be safely returned to nature or fully reused to make new products, so nothing becomes waste.",
+      "explain": "The idea comes from McDonough and Braungart's book Cradle to Cradle (2002).",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-c2c-02",
+      "tile": "cradle-to-cradle",
+      "type": "flash",
+      "prompt": "What are biological nutrients in C2C design?",
+      "answer": "Materials designed to biodegrade safely and return to the soil, e.g. natural fibres or compostable packaging, without harming the environment.",
+      "explain": "Biological nutrients go round the natural (biological) cycle.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-c2c-03",
+      "tile": "cradle-to-cradle",
+      "type": "flash",
+      "prompt": "What are technical nutrients in C2C design?",
+      "answer": "Synthetic or mineral materials, e.g. metals and some plastics, designed to be recovered and reused in new products again and again without losing quality.",
+      "explain": "Technical nutrients stay in a closed industrial loop instead of going to landfill.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-c2c-04",
+      "tile": "cradle-to-cradle",
+      "type": "flash",
+      "prompt": "Cradle-to-cradle vs cradle-to-grave?",
+      "answer": "Cradle-to-grave is a linear 'take, make, dispose' model in which products end up in landfill. Cradle-to-cradle is circular: materials go back into nature or into new products.",
+      "explain": "C2C is closely linked to the idea of a circular economy.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-c2c-05",
+      "tile": "cradle-to-cradle",
+      "type": "flash",
+      "prompt": "What does the C2C principle 'waste equals food' mean?",
+      "answer": "Everything left at the end of a product's life should become 'food' (an input) for a natural or industrial cycle, so the idea of waste disappears.",
+      "explain": "Biological nutrients feed nature; technical nutrients feed industry.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-c2c-06",
+      "tile": "cradle-to-cradle",
+      "type": "mcq",
+      "prompt": "A trainer brand makes shoes with a compostable upper and a plastic sole that customers return so it can be made into new soles. Which part is a technical nutrient?",
+      "options": [
+        "The energy used in the factory",
+        "The returned plastic sole",
+        "The landfill that takes old shoes",
+        "The compostable upper"
+      ],
+      "answer": "The returned plastic sole",
+      "explain": "The sole is recovered and remade into new products in a closed loop (technical cycle). The compostable upper is a biological nutrient.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-c2c-07",
+      "tile": "cradle-to-cradle",
+      "type": "mcq",
+      "prompt": "Which is a likely disadvantage for a business adopting C2C design?",
+      "options": [
+        "It cannot be used by manufacturing businesses",
+        "High redesign costs plus the cost of take-back systems",
+        "It always lowers the quality of the product",
+        "It increases the amount of waste sent to landfill"
+      ],
+      "answer": "High redesign costs plus the cost of take-back systems",
+      "explain": "Redesigning materials and collecting old products back from customers costs money, which may mean higher prices.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-c2c-08",
+      "tile": "cradle-to-cradle",
+      "type": "mcq",
+      "prompt": "How does cradle-to-cradle design link to lean production?",
+      "options": [
+        "Both aim to reduce or eliminate waste",
+        "Both are based on inspecting finished goods",
+        "Both rely on holding large buffer stocks",
+        "Both require production to be outsourced"
+      ],
+      "answer": "Both aim to reduce or eliminate waste",
+      "explain": "Lean cuts waste inside the production process; C2C designs waste out of the product's whole life cycle.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-c2c-09",
+      "tile": "cradle-to-cradle",
+      "type": "short",
+      "prompt": "Explain one advantage of cradle-to-cradle design for a furniture manufacturer. [2]",
+      "answer": "If old chairs are returned and their metal and plastic parts reused, the firm needs to buy fewer new raw materials, lowering costs in the long run. It also improves its image with environmentally aware customers, which can be a unique selling point and increase sales.",
+      "points": [
+        "Identifies an advantage, e.g. lower raw material costs, a better brand image or USP, or meeting environmental regulations",
+        "Explains in context, e.g. returned chairs' parts are reused so fewer new materials are bought, or eco-conscious buyers choose the brand"
+      ],
+      "marks": 2,
+      "explain": "Tie the advantage to the furniture firm: returned chairs, reused parts or eco-conscious buyers.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-c2c-10",
+      "tile": "cradle-to-cradle",
+      "type": "short",
+      "prompt": "Explain two disadvantages of cradle-to-cradle design for a business. [4]",
+      "answer": "First, redesigning products so every material can be safely reused needs heavy research and development spending, which raises costs and may force higher prices. Second, the firm must set up take-back and recycling systems and rely on customers returning old products; if they do not, materials are lost and the extra logistics costs are wasted.",
+      "points": [
+        "Identifies a disadvantage, e.g. high R&D and redesign costs",
+        "Explains, e.g. raises costs or prices, or reduces profit margins in the short term",
+        "Identifies a second disadvantage, e.g. the need for take-back systems or reliance on customers returning products",
+        "Explains, e.g. extra logistics costs, and materials are lost if customers do not cooperate"
+      ],
+      "marks": 4,
+      "explain": "Each disadvantage: 1 mark to identify, 1 mark to explain the effect on the business.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-outsrc-01",
+      "tile": "outsourcing",
+      "type": "flash",
+      "prompt": "Define outsourcing (subcontracting).",
+      "answer": "Transferring a business activity that was done in-house to an external firm that specialises in it, e.g. hiring an outside company to run IT support or payroll.",
+      "explain": "Outsourcing is about who does the work, not where. It can be in the same country.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-outsrc-02",
+      "tile": "outsourcing",
+      "type": "flash",
+      "prompt": "Define offshoring.",
+      "answer": "Relocating business activities, such as production or customer service, to another country. It can be done by the firm itself or by outsourcing to a foreign firm.",
+      "explain": "Offshoring is about where the work is done, not who does it.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-outsrc-03",
+      "tile": "outsourcing",
+      "type": "flash",
+      "prompt": "Define reshoring.",
+      "answer": "Bringing business activities that had been moved abroad (offshored) back to the home country.",
+      "explain": "Reshoring is the reverse of offshoring.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-outsrc-04",
+      "tile": "outsourcing",
+      "type": "flash",
+      "prompt": "Define insourcing.",
+      "answer": "Bringing an activity that had been outsourced back in-house, so it is done by the business's own employees.",
+      "explain": "Insourcing is the reverse of outsourcing.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-outsrc-05",
+      "tile": "outsourcing",
+      "type": "mcq",
+      "prompt": "A German car maker moves its customer service centre from Leipzig to its own office in Poland. This is:",
+      "options": [
+        "Reshoring",
+        "Outsourcing",
+        "Offshoring",
+        "Insourcing"
+      ],
+      "answer": "Offshoring",
+      "explain": "The work moves to another country but stays within the company, so it is offshoring, not outsourcing.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-outsrc-06",
+      "tile": "outsourcing",
+      "type": "mcq",
+      "prompt": "A Portuguese clothing brand stops using a factory in Bangladesh and moves production to a supplier in Portugal. This is:",
+      "options": [
+        "Reshoring",
+        "Vertical integration",
+        "Offshoring",
+        "Insourcing"
+      ],
+      "answer": "Reshoring",
+      "explain": "Production returns to the home country. It is not insourcing because another firm still makes the clothes.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-outsrc-07",
+      "tile": "outsourcing",
+      "type": "mcq",
+      "prompt": "A hotel chain stops paying an outside firm to clean its rooms and employs its own cleaners instead. This is:",
+      "options": [
+        "Offshoring",
+        "Reshoring",
+        "Insourcing",
+        "Outsourcing"
+      ],
+      "answer": "Insourcing",
+      "explain": "The activity is brought back in-house; nothing moves country.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-outsrc-08",
+      "tile": "outsourcing",
+      "type": "mcq",
+      "prompt": "What is the main risk of outsourcing production to another firm?",
+      "options": [
+        "Losing access to specialist expertise",
+        "Less control over quality and reliance on the supplier",
+        "Having to hire many more permanent staff",
+        "Higher fixed costs from building new factories"
+      ],
+      "answer": "Less control over quality and reliance on the supplier",
+      "explain": "Outsourcing usually lowers costs and adds expertise, but the firm cannot directly control the supplier's quality or reliability.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-outsrc-09",
+      "tile": "outsourcing",
+      "type": "short",
+      "prompt": "Explain one advantage and one disadvantage of outsourcing for a business. [4]",
+      "answer": "Advantage: specialist firms can often do the work more cheaply and to a higher standard, for example because of their own economies of scale, which lowers costs and lets the business focus on its core activities. Disadvantage: the business has less control over quality and delivery; if the supplier makes mistakes or is late, customers blame the business and its reputation suffers.",
+      "points": [
+        "Identifies an advantage, e.g. lower costs, access to specialist expertise or focus on core activities",
+        "Explains the advantage, e.g. the specialist has economies of scale, so the work costs less",
+        "Identifies a disadvantage, e.g. loss of control over quality or reliance on the supplier",
+        "Explains the disadvantage, e.g. supplier errors or delays damage the business's reputation"
+      ],
+      "marks": 4,
+      "explain": "One point plus explanation on each side.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-outsrc-10",
+      "tile": "outsourcing",
+      "type": "short",
+      "prompt": "Explain one reason why a business might reshore its production. [2]",
+      "answer": "Wages in many offshore locations have risen, while long shipping times and supply-chain disruptions have made offshore production less reliable. Producing closer to home shortens lead times and makes quality easier to control, so the cost saving from offshoring may no longer be worth it.",
+      "points": [
+        "Identifies a reason, e.g. rising wages abroad, long lead times, supply-chain risk, quality problems or 'made in' branding",
+        "Explains, e.g. shorter lead times and easier quality control now outweigh the smaller cost savings from offshoring"
+      ],
+      "marks": 2,
+      "explain": "Name the reason, then show why producing at home now makes more sense.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dmine-01",
+      "tile": "data-mining",
+      "type": "flash",
+      "prompt": "Define data analytics.",
+      "answer": "The process of collecting, organising and analysing data to find trends and draw conclusions that help managers make better decisions.",
+      "explain": "Data analytics turns raw data into information for decision-making.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dmine-02",
+      "tile": "data-mining",
+      "type": "flash",
+      "prompt": "Define data mining.",
+      "answer": "Using software to search very large data sets (big data) to discover hidden patterns, correlations and anomalies that can be used to predict behaviour.",
+      "explain": "The key word is 'discover': data mining finds patterns nobody was looking for.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dmine-03",
+      "tile": "data-mining",
+      "type": "flash",
+      "prompt": "Data mining vs data analytics: what is the difference?",
+      "answer": "Data mining discovers previously unknown patterns in large data sets. Data analytics is the wider process of interpreting data, including those patterns, to answer questions and inform decisions.",
+      "explain": "Data mining is one technique within data analytics.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dmine-04",
+      "tile": "data-mining",
+      "type": "flash",
+      "prompt": "Give three business uses of data mining.",
+      "answer": "Finding products often bought together (to plan store layout or offers), sending personalised offers based on loyalty-card data, detecting fraud and forecasting demand.",
+      "explain": "Each use turns a pattern in past data into a decision about the future.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dmine-05",
+      "tile": "data-mining",
+      "type": "flash",
+      "prompt": "What is big data?",
+      "answer": "Extremely large and complex data sets, collected at high speed from many sources, that are too big for traditional software and are analysed to reveal patterns and trends.",
+      "explain": "Big data is the raw material for data mining.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dmine-06",
+      "tile": "data-mining",
+      "type": "mcq",
+      "prompt": "A supermarket's software finds that shoppers who buy barbecue charcoal often also buy ice and sausages. This is an example of:",
+      "options": [
+        "Digital Taylorism",
+        "Data mining",
+        "Quality control",
+        "Benchmarking"
+      ],
+      "answer": "Data mining",
+      "explain": "Software discovering a hidden pattern in large sales data is data mining. The firm could then place these products together.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dmine-07",
+      "tile": "data-mining",
+      "type": "mcq",
+      "prompt": "Which is an ethical concern of mining customer data?",
+      "options": [
+        "It always reduces the firm's sales revenue",
+        "It increases the defect rate in production",
+        "It prevents personalised marketing offers",
+        "Customers' privacy may be invaded without consent"
+      ],
+      "answer": "Customers' privacy may be invaded without consent",
+      "explain": "Collecting and combining personal data can feel intrusive and may break data-protection laws such as the GDPR.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dmine-08",
+      "tile": "data-mining",
+      "type": "mcq",
+      "prompt": "How does a customer loyalty card scheme help a retailer?",
+      "options": [
+        "It guarantees customers pay higher prices",
+        "It removes the need for any market research",
+        "It reduces the need to protect customer data",
+        "It collects purchase data to personalise offers"
+      ],
+      "answer": "It collects purchase data to personalise offers",
+      "explain": "Loyalty schemes reward customers in exchange for data on what, when and where they buy, which can be mined for targeted marketing.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dmine-09",
+      "tile": "data-mining",
+      "type": "short",
+      "prompt": "Explain two ways data mining could help a supermarket chain make decisions. [4]",
+      "answer": "First, mining sales data can reveal products that are often bought together, so the supermarket can place them near each other or bundle them in offers, increasing sales. Second, patterns in past sales by day, season and weather help it forecast demand more accurately, so it orders the right amount of stock and reduces waste and stock-outs.",
+      "points": [
+        "Identifies a use, e.g. finding products that are bought together",
+        "Explains the decision, e.g. store layout or bundle offers to raise sales",
+        "Identifies a second use, e.g. demand forecasting or personalised offers",
+        "Explains the decision, e.g. orders the right stock to cut waste and stock-outs, or targets offers to build loyalty"
+      ],
+      "marks": 4,
+      "explain": "Each way needs the pattern found and the decision it leads to.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dmine-10",
+      "tile": "data-mining",
+      "type": "short",
+      "prompt": "Explain one risk to a business of using data mining. [2]",
+      "answer": "If customers feel their personal data is being used without their consent, they may lose trust in the business. If the firm breaks data-protection laws such as the GDPR, it could also face large fines and damage to its reputation.",
+      "points": [
+        "Identifies a risk, e.g. privacy concerns, breaking data-protection law, high cost or misleading correlations",
+        "Explains the consequence, e.g. loss of customer trust and sales, or fines and reputational damage"
+      ],
+      "marks": 2,
+      "explain": "Identify the risk, then the cost to the business.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dbase-01",
+      "tile": "databases",
+      "type": "flash",
+      "prompt": "Define a database.",
+      "answer": "An organised, structured collection of data stored electronically, which can be easily searched, sorted, updated and shared.",
+      "explain": "A spreadsheet of customer contacts is a simple database; most firms use dedicated database software.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dbase-02",
+      "tile": "databases",
+      "type": "flash",
+      "prompt": "Give three benefits of a database for a business.",
+      "answer": "Information can be found and updated quickly; data is stored once and shared between departments, reducing duplication and errors; and it supports decisions such as targeted marketing.",
+      "explain": "Databases are also the source of the data used in data mining.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dbase-03",
+      "tile": "databases",
+      "type": "flash",
+      "prompt": "Give three risks or limitations of databases.",
+      "answer": "Set-up, maintenance and training costs; the risk of data breaches and legal penalties if personal data is not protected; and poor decisions if inaccurate data is entered ('garbage in, garbage out').",
+      "explain": "This links databases to cybersecurity.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dbase-04",
+      "tile": "databases",
+      "type": "flash",
+      "prompt": "What is a relational database?",
+      "answer": "A database that stores data in linked tables (e.g. customers, orders, products) connected by common fields, so information can be combined without repeating it.",
+      "explain": "Storing each fact once reduces duplication and errors.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dbase-05",
+      "tile": "databases",
+      "type": "flash",
+      "prompt": "What must businesses in the EU do with personal data under the GDPR?",
+      "answer": "Collect it only for a lawful reason (often consent), keep it accurate and secure, let people see or delete their data, and report data breaches. Fines can reach €20 million or 4% of global turnover.",
+      "explain": "Holding personal data in a database brings legal responsibilities as well as benefits.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dbase-06",
+      "tile": "databases",
+      "type": "mcq",
+      "prompt": "A dental practice moves its patient records from paper files into a database. Which benefit is most likely?",
+      "options": [
+        "Records can be found and updated much faster",
+        "Staff no longer need any training",
+        "The records can no longer be hacked",
+        "Data-protection laws no longer apply to it"
+      ],
+      "answer": "Records can be found and updated much faster",
+      "explain": "Databases speed up searching and updating, but they bring new cybersecurity and legal responsibilities.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dbase-07",
+      "tile": "databases",
+      "type": "mcq",
+      "prompt": "What does 'garbage in, garbage out' mean for a database?",
+      "options": [
+        "Databases create waste that must be recycled",
+        "Only paper records ever contain errors",
+        "Old records must be deleted every month",
+        "Inaccurate data entered leads to poor decisions"
+      ],
+      "answer": "Inaccurate data entered leads to poor decisions",
+      "explain": "A database is only as useful as the accuracy of the data put into it.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dbase-08",
+      "tile": "databases",
+      "type": "mcq",
+      "prompt": "Which is the best example of a database used for customer relationship management (CRM)?",
+      "options": [
+        "An online shop storing purchase histories to send tailored offers",
+        "A firm comparing its costs with a rival's costs",
+        "A factory inspecting a sample of its finished goods",
+        "A bakery holding extra flour in case of shortages"
+      ],
+      "answer": "An online shop storing purchase histories to send tailored offers",
+      "explain": "CRM databases hold customer details and history so the firm can personalise contact and build loyalty.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dbase-09",
+      "tile": "databases",
+      "type": "short",
+      "prompt": "Explain one advantage of a customer database for a retailer. [2]",
+      "answer": "A customer database stores each customer's details and purchase history in one place. The retailer can use it to send personalised offers to the right customers, which makes promotions more effective and builds loyalty and repeat sales.",
+      "points": [
+        "Identifies an advantage, e.g. quick access to customer information or targeted marketing",
+        "Explains, e.g. personalised offers based on purchase history increase repeat sales and loyalty"
+      ],
+      "marks": 2,
+      "explain": "Link the database to a business result such as sales or loyalty.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dbase-10",
+      "tile": "databases",
+      "type": "short",
+      "prompt": "Explain two risks for a business of storing customer data in a database. [4]",
+      "answer": "First, the database could be hacked, exposing customers' personal and payment details; the business could be fined under data-protection law and lose customer trust. Second, if staff enter inaccurate or out-of-date data, managers may make poor decisions, such as sending offers to the wrong customers, wasting money.",
+      "points": [
+        "Identifies a risk, e.g. a data breach or hacking",
+        "Explains, e.g. fines under data-protection law (GDPR) and loss of customer trust",
+        "Identifies a second risk, e.g. inaccurate data, or high set-up and maintenance costs",
+        "Explains, e.g. poor decisions and wasted marketing spending, or lower profit"
+      ],
+      "marks": 4,
+      "explain": "Each risk: identify it, then explain the cost to the business.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-cyber-01",
+      "tile": "cybersecurity",
+      "type": "flash",
+      "prompt": "Define cybersecurity.",
+      "answer": "The technologies, processes and practices used to protect an organisation's networks, devices, software and data from attack, damage or unauthorised access.",
+      "explain": "Cybersecurity is the defence; cybercrime is the threat.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-cyber-02",
+      "tile": "cybersecurity",
+      "type": "flash",
+      "prompt": "Define cybercrime.",
+      "answer": "Criminal activity carried out using computers or the internet, e.g. hacking, phishing, ransomware, identity theft and data theft.",
+      "explain": "Businesses are targets because they hold valuable data and money.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-cyber-03",
+      "tile": "cybersecurity",
+      "type": "flash",
+      "prompt": "Cybersecurity vs cybercrime: what is the difference?",
+      "answer": "Cybercrime is the threat: the illegal act, such as a ransomware attack. Cybersecurity is the defence: the measures a business uses to prevent or limit such attacks.",
+      "explain": "Threat vs defence.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-cyber-04",
+      "tile": "cybersecurity",
+      "type": "flash",
+      "prompt": "What is phishing?",
+      "answer": "Fake emails or messages that pretend to come from a trusted source to trick people into revealing passwords or bank details, or into clicking harmful links.",
+      "explain": "Phishing targets people rather than technology, which is why staff training matters.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-cyber-05",
+      "tile": "cybersecurity",
+      "type": "flash",
+      "prompt": "What is ransomware?",
+      "answer": "Malicious software that locks or encrypts a business's files or systems until a ransom is paid.",
+      "explain": "Regular offline backups let a firm recover without paying.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-cyber-06",
+      "tile": "cybersecurity",
+      "type": "flash",
+      "prompt": "Name four cybersecurity measures a business can use.",
+      "answer": "Firewalls and antivirus software; encryption; strong passwords with multi-factor authentication; regular software updates and backups; staff training; and limiting who can access data.",
+      "explain": "Staff training matters because many attacks, such as phishing, rely on human error.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-cyber-07",
+      "tile": "cybersecurity",
+      "type": "mcq",
+      "prompt": "An employee clicks a link in a fake 'IT department' email and types in her password. Which type of cybercrime is this?",
+      "options": [
+        "Data mining",
+        "Ransomware",
+        "Phishing",
+        "A DDoS attack"
+      ],
+      "answer": "Phishing",
+      "explain": "Tricking someone into giving away login details with a fake message is phishing.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-cyber-08",
+      "tile": "cybersecurity",
+      "type": "mcq",
+      "prompt": "Which measure most directly helps a business recover from a ransomware attack?",
+      "options": [
+        "Paying for a faster internet connection",
+        "Encrypting all of its outgoing emails",
+        "Giving all staff administrator access",
+        "Keeping regular offline backups of its data"
+      ],
+      "answer": "Keeping regular offline backups of its data",
+      "explain": "With backups, the firm can restore its files without paying the ransom.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-cyber-09",
+      "tile": "cybersecurity",
+      "type": "mcq",
+      "prompt": "Which is a likely consequence of a customer data breach?",
+      "options": [
+        "Higher customer loyalty to the brand",
+        "Fines under data-protection law and lost trust",
+        "Lower spending on IT security afterwards",
+        "Lower insurance premiums the next year"
+      ],
+      "answer": "Fines under data-protection law and lost trust",
+      "explain": "Breaches can bring GDPR fines, legal claims and lasting damage to reputation.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-cyber-10",
+      "tile": "cybersecurity",
+      "type": "short",
+      "prompt": "Explain two consequences of cybercrime for a business. [4]",
+      "answer": "First, a ransomware attack can shut down systems, so the business cannot take orders or produce goods, losing revenue and paying recovery costs. Second, if customer data is stolen, customers lose trust and may switch to rivals, and the business may be fined under data-protection laws such as the GDPR.",
+      "points": [
+        "Identifies a consequence, e.g. financial loss or disruption to operations",
+        "Explains, e.g. systems shut down so orders are lost and recovery costs rise",
+        "Identifies a second consequence, e.g. reputational damage or legal fines",
+        "Explains, e.g. customers switch to rivals, or GDPR fines reduce profit"
+      ],
+      "marks": 4,
+      "explain": "Use two different consequences (e.g. operational and reputational), not the same one twice.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-cyber-11",
+      "tile": "cybersecurity",
+      "type": "short",
+      "prompt": "Explain one way a business can improve its cybersecurity. [2]",
+      "answer": "The business can train staff to recognise phishing emails and use strong passwords with multi-factor authentication. Because many attacks rely on human error, this makes it much harder for criminals to get into its systems and data.",
+      "points": [
+        "Identifies a measure, e.g. staff training, multi-factor authentication, firewalls, encryption or backups",
+        "Explains how it reduces risk, e.g. many attacks rely on human error, so trained staff block phishing attempts"
+      ],
+      "marks": 2,
+      "explain": "Name the measure, then explain which threat it stops.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dtay-01",
+      "tile": "digital-taylorism",
+      "type": "flash",
+      "prompt": "Define digital Taylorism.",
+      "answer": "The use of digital technology, such as software, sensors, GPS and algorithms, to break work into standardised tasks and to monitor, measure and control employees' performance in detail.",
+      "explain": "It is a modern, digital version of F.W. Taylor's scientific management.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dtay-02",
+      "tile": "digital-taylorism",
+      "type": "flash",
+      "prompt": "What was F.W. Taylor's scientific management?",
+      "answer": "An early 1900s approach that used time-and-motion studies to find the 'one best way' to do each task, then standardised jobs, closely supervised workers and paid piece rates, assuming workers are motivated mainly by money.",
+      "explain": "Digital Taylorism replaces Taylor's stopwatch with software and sensors.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dtay-03",
+      "tile": "digital-taylorism",
+      "type": "flash",
+      "prompt": "Give three examples of digital Taylorism.",
+      "answer": "Warehouse scanners that set and track pick rates; call-centre software that times calls and scripts replies; GPS tracking of delivery drivers; and keystroke or screen monitoring of remote workers.",
+      "explain": "In each case technology sets the task and measures the worker.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dtay-04",
+      "tile": "digital-taylorism",
+      "type": "flash",
+      "prompt": "How does digital Taylorism link to employee surveillance?",
+      "answer": "It relies on constantly collecting data on what workers do (location, speed, keystrokes), which raises ethical issues of privacy, consent and trust.",
+      "explain": "This links digital Taylorism to the ethics of data collection in MIS.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dtay-05",
+      "tile": "digital-taylorism",
+      "type": "mcq",
+      "prompt": "Which motivation theory does digital Taylorism most closely build on?",
+      "options": [
+        "Herzberg's two-factor theory",
+        "Taylor's scientific management",
+        "Maslow's hierarchy of needs",
+        "Pink's autonomy, mastery and purpose"
+      ],
+      "answer": "Taylor's scientific management",
+      "explain": "Digital Taylorism uses technology to do what Taylor did with a stopwatch: standardise tasks and measure output.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dtay-06",
+      "tile": "digital-taylorism",
+      "type": "mcq",
+      "prompt": "A delivery firm's app gives each driver a fixed route, times every drop to the second and flags drivers below target. This is an example of:",
+      "options": [
+        "A quality circle",
+        "Cradle-to-cradle design",
+        "Digital Taylorism",
+        "Kaizen"
+      ],
+      "answer": "Digital Taylorism",
+      "explain": "Technology is used to standardise the task and monitor each worker's performance.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dtay-07",
+      "tile": "digital-taylorism",
+      "type": "mcq",
+      "prompt": "Which is the most likely negative effect of digital Taylorism on employees?",
+      "options": [
+        "Stress and lower motivation from losing autonomy",
+        "Greater job enrichment and variety",
+        "More control over how tasks are done",
+        "Fewer performance targets to meet"
+      ],
+      "answer": "Stress and lower motivation from losing autonomy",
+      "explain": "Constant monitoring and rigid targets remove autonomy (Pink) and responsibility (a Herzberg motivator).",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dtay-08",
+      "tile": "digital-taylorism",
+      "type": "mcq",
+      "prompt": "Which is a benefit to the business of digital Taylorism?",
+      "options": [
+        "Productivity can be measured precisely and improved",
+        "Workers gain more control over their own jobs",
+        "It removes the need for any managers",
+        "It always improves staff morale and loyalty"
+      ],
+      "answer": "Productivity can be measured precisely and improved",
+      "explain": "Detailed data shows exactly where time is lost, but the gains can be offset by low morale and high staff turnover.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dtay-09",
+      "tile": "digital-taylorism",
+      "type": "short",
+      "prompt": "Explain one advantage and one disadvantage of digital Taylorism for a warehouse business. [4]",
+      "answer": "Advantage: handheld scanners measure each worker's pick rate, so managers can spot slow processes and set clear targets, raising productivity and cutting the labour cost per order. Disadvantage: constant monitoring and tight targets can make workers feel stressed and distrusted, lowering motivation and raising staff turnover, so recruitment and training costs rise.",
+      "points": [
+        "Identifies an advantage, e.g. higher productivity or precise performance data",
+        "Explains in context, e.g. pick rates are tracked so slow processes are fixed and labour cost per order falls",
+        "Identifies a disadvantage, e.g. stress, demotivation or high staff turnover",
+        "Explains in context, e.g. workers feel distrusted, so turnover and recruitment costs rise"
+      ],
+      "marks": 4,
+      "explain": "Strong answers link the disadvantage to motivation theory (loss of autonomy or responsibility).",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-dtay-10",
+      "tile": "digital-taylorism",
+      "type": "short",
+      "prompt": "Explain one ethical issue of using digital technology to monitor employees. [2]",
+      "answer": "Tracking workers' location, keystrokes or screens can invade their privacy, especially if they have not clearly agreed to it or it continues outside working hours. This can damage trust between staff and managers and may break data-protection laws.",
+      "points": [
+        "Identifies an ethical issue, e.g. invasion of privacy, lack of consent or treating workers like machines",
+        "Explains, e.g. it damages trust and morale, or may break data-protection laws"
+      ],
+      "marks": 2,
+      "explain": "Ethics questions want the issue (privacy, consent) and its effect on people.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vr-01",
+      "tile": "virtual-reality",
+      "type": "flash",
+      "prompt": "Define virtual reality (VR).",
+      "answer": "A computer-generated, three-dimensional environment that a user can explore and interact with as if it were real, usually through a headset and hand controllers.",
+      "explain": "VR is listed in the IB syllabus as one of the critical infrastructures in management information systems.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vr-02",
+      "tile": "virtual-reality",
+      "type": "flash",
+      "prompt": "Virtual reality vs augmented reality (AR)?",
+      "answer": "VR replaces the real world with a fully simulated one. AR adds digital images or information on top of the real world, e.g. seeing a virtual sofa in your room through a phone camera.",
+      "explain": "VR = fully virtual world. AR = real world plus digital layer.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vr-03",
+      "tile": "virtual-reality",
+      "type": "flash",
+      "prompt": "Give three business uses of VR.",
+      "answer": "Training staff safely in simulated situations, designing and testing product prototypes virtually, and offering virtual showrooms, property tours or immersive marketing.",
+      "explain": "Most business uses either save money (training, prototyping) or attract customers (marketing).",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vr-04",
+      "tile": "virtual-reality",
+      "type": "flash",
+      "prompt": "Define the Internet of Things (IoT).",
+      "answer": "A network of physical objects, such as machines, vehicles and devices, fitted with sensors and software that connect to the internet and share data with each other.",
+      "explain": "IoT is another critical infrastructure in the IB syllabus.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vr-05",
+      "tile": "virtual-reality",
+      "type": "flash",
+      "prompt": "Give two ways the IoT can improve operations.",
+      "answer": "Sensors on machines can warn of faults before they break down (predictive maintenance), and smart shelves or bins can trigger automatic reordering, supporting JIT stock control.",
+      "explain": "Less downtime also helps capacity utilisation.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vr-06",
+      "tile": "virtual-reality",
+      "type": "mcq",
+      "prompt": "An airline trains cabin crew to deal with an engine fire using VR headsets in a simulated cabin. What is the main benefit?",
+      "options": [
+        "It removes all of the airline's training costs",
+        "Crew no longer need any real-world practice",
+        "It lets managers monitor crew more closely",
+        "Staff can practise dangerous situations safely"
+      ],
+      "answer": "Staff can practise dangerous situations safely",
+      "explain": "VR makes rare or risky scenarios safe and repeatable, but it supplements rather than replaces real practice.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vr-07",
+      "tile": "virtual-reality",
+      "type": "mcq",
+      "prompt": "A car maker tests the interior of a new model in VR before building a physical prototype. What is the main benefit?",
+      "options": [
+        "No further need for any market research",
+        "Lower prototyping costs and faster design changes",
+        "Higher capacity utilisation in the factory",
+        "Guaranteed zero defects in mass production"
+      ],
+      "answer": "Lower prototyping costs and faster design changes",
+      "explain": "Changes can be made in software instead of rebuilding expensive physical models.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vr-08",
+      "tile": "virtual-reality",
+      "type": "mcq",
+      "prompt": "Which is the main drawback of VR for a small business?",
+      "options": [
+        "It always lowers customer engagement",
+        "It can only be used by the marketing team",
+        "High set-up cost of headsets and custom content",
+        "It cannot simulate realistic environments"
+      ],
+      "answer": "High set-up cost of headsets and custom content",
+      "explain": "Hardware, software and creating content are expensive, and some users get motion sickness.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vr-09",
+      "tile": "virtual-reality",
+      "type": "mcq",
+      "prompt": "Which is a key risk of connecting factory machines to the IoT?",
+      "options": [
+        "It prevents predictive maintenance",
+        "Machines can no longer share any data",
+        "It increases the need for buffer stock",
+        "More entry points for cyber-attacks"
+      ],
+      "answer": "More entry points for cyber-attacks",
+      "explain": "Every connected device is a possible way in for hackers, so the IoT increases the need for cybersecurity.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vr-10",
+      "tile": "virtual-reality",
+      "type": "short",
+      "prompt": "Explain one advantage of virtual reality for training employees. [2]",
+      "answer": "VR lets staff practise dangerous or rare situations, such as a fire evacuation, in a realistic simulation without any real risk. They can repeat the training until they are confident, so they perform better and more safely on the job.",
+      "points": [
+        "Identifies an advantage, e.g. safe practice of dangerous situations, repeatable training, or lower travel and equipment costs",
+        "Explains, e.g. staff can repeat realistic scenarios without risk, so performance and safety improve"
+      ],
+      "marks": 2,
+      "explain": "Name the advantage, then link it to better or safer performance at work.",
+      "source": "IB syllabus"
+    },
+    {
+      "id": "bm-vr-11",
+      "tile": "virtual-reality",
+      "type": "short",
+      "prompt": "Explain one advantage and one disadvantage of virtual reality for an estate agent. [4]",
+      "answer": "Advantage: buyers can take virtual tours of homes from anywhere, so the agent reaches more buyers, including those abroad, and saves time on viewings of unsuitable homes. Disadvantage: creating high-quality VR tours needs expensive cameras, software and skills, which a small agent may struggle to afford, and some buyers may not use them.",
+      "points": [
+        "Identifies an advantage, e.g. virtual tours reach more buyers or save time",
+        "Explains in context, e.g. buyers abroad can view homes, and fewer viewings are wasted",
+        "Identifies a disadvantage, e.g. high cost of equipment and content",
+        "Explains in context, e.g. a small agent may not afford it, or some buyers will not use it"
+      ],
+      "marks": 4,
+      "explain": "Keep both points about the estate agent, not VR in general.",
+      "source": "IB syllabus"
+    }
+  ]
+}
