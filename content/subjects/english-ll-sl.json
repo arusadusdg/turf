@@ -152,26 +152,32 @@
     {
       "id": "guiding-thesis",
       "region": "wa",
-      "name": "Guiding question and thesis",
+      "name": "The question and the thesis",
       "short": "Thesis"
+    },
+    {
+      "id": "essay-structure",
+      "region": "wa",
+      "name": "Essay structure: introduction, body, conclusion",
+      "short": "Essay shape"
     },
     {
       "id": "paragraph-method",
       "region": "wa",
-      "name": "Paragraph method: point, evidence, analysis, link",
+      "name": "Paragraph method: claim, evidence, analysis, significance",
       "short": "Paragraphs"
     },
     {
       "id": "embedding-evidence",
       "region": "wa",
-      "name": "Embedding evidence and quotations",
+      "name": "Integrating quotations as evidence",
       "short": "Quotations"
     },
     {
       "id": "audience-effect",
       "region": "wa",
-      "name": "Analysing effect on the reader",
-      "short": "Effect"
+      "name": "Precise, defensible effects",
+      "short": "Effects"
     },
     {
       "id": "criteria",
@@ -182,7 +188,7 @@
     {
       "id": "timing-planning",
       "region": "wa",
-      "name": "Timing, annotating and planning",
+      "name": "Exam technique: timing, three readings, planning",
       "short": "Timing & plan"
     }
   ]

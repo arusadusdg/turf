@@ -412,6 +412,21 @@
    "source": "Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
+   "id": "eng-bas-12",
+   "tile": "basil",
+   "type": "mcq",
+   "prompt": "“Dorian Gray is to me simply a motive in art.” What is the most defensible reading of Basil’s claim?",
+   "options": [
+    "He frames his devotion as artistic, perhaps to make a forbidden feeling speakable",
+    "He is admitting that he has no real feelings for Dorian as a person at all",
+    "He means Dorian has no talent of his own and is useful only as a model",
+    "He is joking, in imitation of Lord Henry’s habit of witty paradox"
+   ],
+   "answer": "He frames his devotion as artistic, perhaps to make a forbidden feeling speakable",
+   "explain": "Basil adds “I see everything in him”: the ‘simply’ claims too little, which is why the line reads as concealment.",
+   "source": "Course study guide: A Noise Within, A Picture of Dorian Gray (2018); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
    "id": "eng-lh-01",
    "tile": "lord-henry",
    "type": "flash",
@@ -547,6 +562,15 @@
    "marks": 4,
    "explain": "Say what an epigram attacks: here, Victorian respect for intellect and the Church.",
    "source": "Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
+   "id": "eng-lh-12",
+   "tile": "lord-henry",
+   "type": "flash",
+   "prompt": "Which mythic roles does Lord Henry play in chapters 1-2?",
+   "answer": "The tempter in a garden (the serpent in Eden, or Mephistopheles to Dorian’s Faust), offering a fuller life for the soul; and a Pygmalion-like maker, who calls Dorian “a wonderful creation” and watches the effect of his words as an experiment.",
+   "explain": "Use the myths briefly to sharpen a claim about the passage, e.g. the garden setting of the temptation in chapter 2.",
+   "source": "Course study guide: A Noise Within, A Picture of Dorian Gray (2018); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-dor-01",
@@ -727,7 +751,7 @@
    "type": "flash",
    "prompt": "What might Basil’s signature in “long vermilion letters” suggest?",
    "answer": "It completes the work and marks Basil’s ownership of it, but vermilion is a bright blood-red, so the detail can also be read as an ominous hint of violence.",
-   "explain": "Use cautious phrasing for symbolic readings of small details: “may suggest”, “could hint at”.",
+   "explain": "Use cautious phrasing for symbolic readings of small details: ‘may suggest’, ‘could hint at’.",
    "source": "Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
@@ -1118,11 +1142,20 @@
    "source": "Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
+   "id": "eng-ifl-13",
+   "tile": "influence",
+   "type": "flash",
+   "prompt": "Does Lord Henry create Dorian’s vanity, or awaken something already there?",
+   "answer": "Both readings are defensible. His words “touched some secret chord that had never been touched before”, which suggests something already present, and the influences “seemed to him to have come really from himself”; yet Lord Henry had called the sitter “a Narcissus” before even meeting him.",
+   "explain": "A strong answer weighs the two: Lord Henry draws out a vanity that Dorian experiences as his own discovery.",
+   "source": "Course study guide: A Noise Within, A Picture of Dorian Gray (2018); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
    "id": "eng-art-01",
    "tile": "art-life",
    "type": "flash",
    "prompt": "What is Aestheticism?",
-   "answer": "A late-Victorian movement summed up as “art for art’s sake”: art should be valued for its beauty, not for teaching morals or being useful. Wilde’s Preface ends, “All art is quite useless.”",
+   "answer": "A late-Victorian movement summed up as ‘art for art’s sake’: art should be valued for its beauty, not for teaching morals or being useful. Wilde’s Preface ends, “All art is quite useless.”",
    "explain": "The novel both celebrates beauty and tests what happens when someone lives only for it.",
    "source": "Wilde, The Picture of Dorian Gray (1891), Preface and ch. 1-2"
   },
@@ -1148,7 +1181,7 @@
    "id": "eng-art-04",
    "tile": "art-life",
    "type": "flash",
-   "prompt": "What “new school” of art does Basil say Dorian has inspired?",
+   "prompt": "What “fresh school” of art does Basil say Dorian has inspired?",
    "answer": "One with “all the passion of the romantic spirit, all the perfection of the spirit that is Greek”: “The harmony of soul and body”, which modern art has split into “a realism that is vulgar, an ideality that is void.”",
    "explain": "Basil’s ideal unites soul and body; the novel will split them, as the portrait takes on what the soul does.",
    "source": "Wilde, The Picture of Dorian Gray (1891), Preface and ch. 1-2"
@@ -1184,7 +1217,7 @@
    "id": "eng-art-08",
    "tile": "art-life",
    "type": "mcq",
-   "prompt": "Which line from the Preface most directly expresses “art for art’s sake”?",
+   "prompt": "Which line from the Preface most directly expresses ‘art for art’s sake’?",
    "options": [
     "“All art is quite useless.”",
     "“The artist is the creator of beautiful things.”",
@@ -1411,7 +1444,7 @@
    "type": "flash",
    "prompt": "Who says “The only way to get rid of a temptation is to yield to it”, and to whom?",
    "answer": "Lord Henry, to Dorian while Basil paints. The paradox reverses the Christian duty to resist temptation.",
-   "explain": "One of the most quotable lines in the novel: always analyse it as a paradox, not just “an epigram”.",
+   "explain": "One of the most quotable lines in the novel: always analyse it as a paradox, not just ‘an epigram’.",
    "source": "Wilde, The Picture of Dorian Gray (1891), ch. 2"
   },
   {
@@ -1792,7 +1825,7 @@
    "tile": "context",
    "type": "flash",
    "prompt": "Who was Oscar Wilde?",
-   "answer": "An Irish writer (born Dublin 1854, died Paris 1900), educated at Trinity College Dublin and Oxford, famous as a wit and leader of the Aesthetic movement. In 1895 he was convicted of “gross indecency” and sentenced to two years’ hard labour.",
+   "answer": "An Irish writer (born Dublin 1854, died Paris 1900), educated at Trinity College Dublin and Oxford, famous as a wit and leader of the Aesthetic movement. In 1895 he was convicted of ‘gross indecency’ and sentenced to two years’ hard labour.",
    "explain": "Use biography carefully: link it to a feature of the extract, never as a replacement for analysis.",
    "source": "Background: Wilde, Aestheticism and late-Victorian London; IB L&L guide"
   },
@@ -1801,7 +1834,7 @@
    "tile": "context",
    "type": "flash",
    "prompt": "How did Wilde himself describe his three main characters?",
-   "answer": "In an 1894 letter he wrote that Basil is what he thought he was, Lord Henry what the world thought him, and Dorian what he would like to be, “in other ages, perhaps”.",
+   "answer": "In an 1894 letter he wrote that Basil is what he thought he was, Lord Henry what the world thought him, and Dorian what he would like to be, ‘in other ages, perhaps’.",
    "explain": "A useful way to see the three men as parts of one personality: artist, wit and beautiful youth.",
    "source": "Background: Wilde, Aestheticism and late-Victorian London; IB L&L guide"
   },
@@ -1813,6 +1846,33 @@
    "answer": "The Faust legend, in which a man sells his soul to the devil for youth, knowledge or pleasure, and the Gothic tradition of the double, as in Stevenson’s Dr Jekyll and Mr Hyde (1886).",
    "explain": "“I would give my soul for that!” sounds like a Faustian pact, though no devil appears.",
    "source": "Background: Wilde, Aestheticism and late-Victorian London; IB L&L guide"
+  },
+  {
+   "id": "eng-ctx-13",
+   "tile": "context",
+   "type": "flash",
+   "prompt": "How was the text of the novel censored, and why does it matter for chapter 1?",
+   "answer": "Before the 1890 magazine version appeared, its editor, J. M. Stoddart, cut passages, especially about Basil’s feelings for Dorian, and Wilde toned them down further for the 1891 book. In chapter 1, Basil’s love survives only in veiled words such as “idolatry” and “the secret of my own soul”.",
+   "explain": "Censorship explains why the text hints rather than states: analyse the veiling itself as a choice.",
+   "source": "Course study guide: A Noise Within, A Picture of Dorian Gray (2018); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
+   "id": "eng-ctx-14",
+   "tile": "context",
+   "type": "flash",
+   "prompt": "The study guide calls the Victorian age ‘an era of contradiction’. What does it mean, and where does chapter 2 attack it?",
+   "answer": "Society demanded a strict appearance of morality while hungering for sensation and scandal. Lord Henry targets the gap: “The terror of society, which is the basis of morals, the terror of God, which is the secret of religion—these are the two things that govern us.”",
+   "explain": "Link it to Lord Henry’s mockery of philanthropy: respectable virtue as fear and pose rather than conviction.",
+   "source": "Course study guide: A Noise Within, A Picture of Dorian Gray (2018); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
+   "id": "eng-ctx-15",
+   "tile": "context",
+   "type": "flash",
+   "prompt": "Wilde said the novel’s moral was that ‘all excess, as well as all renunciation, brings its own punishment’. How might this apply to chapters 1-2?",
+   "answer": "Basil’s excess is his worship of beauty (“curious artistic idolatry”); Lord Henry’s is detachment, enjoying “other people’s emotions” as a spectator; Dorian is about to swap renunciation for excess in his wish.",
+   "explain": "Wilde made the remark in a letter to a newspaper defending the book in 1890. Use it as context, not as a reading that overrides the passage.",
+   "source": "Wilde, letter to the Daily Chronicle (30 June 1890); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-img-01",
@@ -1935,7 +1995,7 @@
     "Links to the reader or wider meaning, e.g. foreshadows Dorian’s corruption; influence enters him as the bee enters the flower."
    ],
    "marks": 4,
-   "explain": "Use tentative language for symbols: “can be read as”, “suggests”.",
+   "explain": "Use tentative language for symbols: ‘can be read as’, ‘suggests’.",
    "source": "LitLearn Paper 1 guide; Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
@@ -2181,7 +2241,7 @@
     "“answered”"
    ],
    "answer": "“faltered”",
-   "explain": "“‘Stop!’ faltered Dorian Gray”: the verb shows his voice failing as he tries to resist.",
+   "explain": "In “Stop!” faltered Dorian Gray, the verb shows his voice failing as he tries to resist.",
    "source": "LitLearn Paper 1 guide; Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
@@ -2349,7 +2409,7 @@
     "Links to the reader or wider meaning, e.g. the power of language and influence; Lord Henry shaping Dorian’s identity; irony that a novel is also made of words."
    ],
    "marks": 4,
-   "explain": "Free indirect style lets you write: “the narration adopts Dorian’s own voice”.",
+   "explain": "Free indirect style lets you write: ‘the narration adopts Dorian’s own voice’.",
    "source": "LitLearn Paper 1 guide; Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
@@ -2537,9 +2597,9 @@
    "tile": "tone-register",
    "type": "flash",
    "prompt": "What is the difference between tone and mood?",
-   "answer": "Tone is the attitude of the writer, narrator or speaker towards the subject or characters (e.g. Lord Henry’s languid mockery). Mood, or atmosphere, is the feeling created in the reader (e.g. drowsy unease in the studio).",
-   "explain": "Diction is the best clue to tone: ask what the word choices suggest beyond their literal meaning.",
-   "source": "LitLearn Paper 1 guide; Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+   "answer": "Tone is the ‘speaking’ voice of the writer, narrator or a character: the attitude it conveys (e.g. Lord Henry’s languid mockery). Mood, or atmosphere, is the feeling the passage creates (e.g. drowsy unease in the studio).",
+   "explain": "The essay guide’s questions for tone: ‘What attitude is conveyed? Does it change?’",
+   "source": "Textual analysis handout, ch. 1: tone (shared by Mr Attree); DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-ton-02",
@@ -2572,10 +2632,10 @@
    "id": "eng-ton-05",
    "tile": "tone-register",
    "type": "flash",
-   "prompt": "Why should you use a precise adjective when you name a tone? Give useful tone words for chapters 1-2.",
-   "answer": "“Tone” on its own says nothing. Useful words: languid, sardonic, flippant, cynical, earnest, ominous, sensuous, seductive, wistful, melancholy, mocking, provocative.",
-   "explain": "Tone is a means, not the purpose: say what the tone achieves.",
-   "source": "LitLearn Paper 1 guide; Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+   "prompt": "Which tone words do the textual analysis handouts use, and which others suit chapters 1-2?",
+   "answer": "Handouts: sympathetic, aggressive, mocking, amused; angry, horrified, chilling, sinister, tense, threatening, anguished, desperate, excited. Also useful for chapters 1-2: languid, flippant, cynical, earnest, ominous, sensuous, seductive, wistful.",
+   "explain": "Always pair the tone word with the words that create it: a tone word on its own is not analysis.",
+   "source": "Textual analysis handout, ch. 1: tone (shared by Mr Attree)"
   },
   {
    "id": "eng-ton-06",
@@ -2658,10 +2718,10 @@
    "id": "eng-ton-11",
    "tile": "tone-register",
    "type": "flash",
-   "prompt": "Define tone (as on a “Definition of Tone” handout).",
-   "answer": "Tone is the attitude a writer, narrator or speaker takes towards the subject, the characters or the reader, created through diction, imagery, syntax and detail. It can shift within a passage.",
-   "explain": "Always back a tone word with the words that create it, and note any shift.",
-   "source": "LitLearn Paper 1 guide; Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+   "prompt": "How does the textual analysis handout define tone?",
+   "answer": "The ‘speaking’ voice of the writer or a character. Like our spoken tones, written tones change with the situation and range widely, ‘from sympathetic to aggressive, from mocking to amused’. Tone is one of the tools that shapes meaning.",
+   "explain": "Back every tone word with quoted evidence, and note any shift across the extract.",
+   "source": "Textual analysis handout, ch. 1: tone (shared by Mr Attree)"
   },
   {
    "id": "eng-ton-12",
@@ -2677,6 +2737,54 @@
    "answer": "Passionate and seductive",
    "explain": "Exclamations and imperatives make the speech an urgent invitation to pleasure.",
    "source": "LitLearn Paper 1 guide; Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
+   "id": "eng-ton-13",
+   "tile": "tone-register",
+   "type": "flash",
+   "prompt": "What does the handout suggest if you are unsure of a tone?",
+   "answer": "Speak the words aloud (or in your head) and listen to their rhythm and emphasis, which help to determine tone. E.g. the halting rhythm of “Stop! […] stop! you bewilder me” sounds anguished.",
+   "explain": "Rhythm and emphasis come from syntax and punctuation, so they give you something concrete to analyse.",
+   "source": "Textual analysis handout, ch. 1: tone (shared by Mr Attree); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
+   "id": "eng-ton-14",
+   "tile": "tone-register",
+   "type": "flash",
+   "prompt": "What two questions does the essay guide ask about tone, and why does the second matter?",
+   "answer": "‘What attitude is conveyed? Does it change?’ A shift in tone across the extract is often central to its meaning, so it can organise your claims (e.g. Basil’s light opening turning to “terror”).",
+   "explain": "The guide’s exam technique: notice shifts in tone, perspective, imagery or behaviour between the opening and the ending.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
+   "id": "eng-ton-15",
+   "tile": "tone-register",
+   "type": "mcq",
+   "prompt": "“For that—for that—I would give everything! Yes, there is nothing in the whole world I would not give! I would give my soul for that!” Which handout tone words fit best?",
+   "options": [
+    "Desperate and anguished",
+    "Calm and sympathetic",
+    "Mocking and amused",
+    "Cold and threatening"
+   ],
+   "answer": "Desperate and anguished",
+   "explain": "Broken syntax (“For that—for that—”), exclamations and rising hyperbole create desperation.",
+   "source": "Textual analysis handout, ch. 1: tone (shared by Mr Attree); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
+   "id": "eng-ton-16",
+   "tile": "tone-register",
+   "type": "mcq",
+   "prompt": "The narrator mentions Basil’s “sudden disappearance some years ago”, which gave rise to “so many strange conjectures”. Which handout tone word fits best?",
+   "options": [
+    "Sinister",
+    "Amused",
+    "Excited",
+    "Aggressive"
+   ],
+   "answer": "Sinister",
+   "explain": "The calm narration hints at an unexplained, probably dark event, which gives the sunny opening a sinister undertone.",
+   "source": "Textual analysis handout, ch. 1: tone (shared by Mr Attree); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-iro-01",
@@ -2813,7 +2921,7 @@
    "id": "eng-str-01",
    "tile": "structure",
    "type": "flash",
-   "prompt": "What does “structure” mean when you analyse a prose extract?",
+   "prompt": "What does ‘structure’ mean when you analyse a prose extract?",
    "answer": "How the passage is organised: its opening, shifts between description and dialogue, turning points, changes of pace and its ending, and where the extract sits in the chapter.",
    "explain": "Structure controls how the reader’s response develops; say what changes and where.",
    "source": "LitLearn Paper 1 guide; Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
@@ -2947,335 +3055,575 @@
    "source": "LitLearn Paper 1 guide; Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
+   "id": "eng-str-12",
+   "tile": "structure",
+   "type": "flash",
+   "prompt": "Which three sentence types does the textual analysis handout name, and what can a simple sentence do?",
+   "answer": "Simple: one main point. Compound: two or more linked main points. Complex: a main point plus one or more subordinate points. A simple sentence can emphasise an important point, shock or surprise, or create tension, e.g. “He had never felt it before.”",
+   "explain": "Name the sentence type only when you can say what it does at that point in the passage.",
+   "source": "Textual analysis handout, ch. 1: structure and punctuation (shared by Mr Attree); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
+   "id": "eng-str-13",
+   "tile": "structure",
+   "type": "flash",
+   "prompt": "According to the handout, how can punctuation and repeated key words shape meaning?",
+   "answer": "Commas can break a long, loose sentence into stages of action or feeling; exclamation and question marks show a speaker’s state of mind; a dash can break off a thought (“Then—but I don’t know how to explain it to you”). Repeated words track a growing idea or emotion, e.g. Dorian’s “Stop!” and “stop!”",
+   "explain": "Punctuation is evidence of tone and pace: quote it and say what it does.",
+   "source": "Textual analysis handout, ch. 1: structure and punctuation (shared by Mr Attree); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
+   "id": "eng-str-14",
+   "tile": "structure",
+   "type": "mcq",
+   "prompt": "“He was unconscious of the silence.” What sentence type is this, and what does it do here?",
+   "options": [
+    "A simple sentence that isolates Basil’s blindness at a key moment",
+    "A complex sentence that slows the pace with subordinate detail",
+    "A compound sentence that links two equal ideas about Basil",
+    "A long, loose sentence that piles up Basil’s actions one by one"
+   ],
+   "answer": "A simple sentence that isolates Basil’s blindness at a key moment",
+   "explain": "One main clause, set apart after a longer sentence: its brevity makes Basil’s failure to notice stand out.",
+   "source": "Textual analysis handout, ch. 1: structure and punctuation (shared by Mr Attree); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
    "id": "eng-the-01",
    "tile": "guiding-thesis",
    "type": "flash",
-   "prompt": "What is the guiding question in a Paper 1-style textual analysis?",
-   "answer": "A question printed with the extract that points to a technical or formal aspect worth analysing, e.g. “How does Wilde use the setting to present the world of the studio?” You may use it or propose your own clear focus.",
-   "explain": "The question was written for that extract, so it usually signals the most productive way in.",
-   "source": "IB L&L guide"
+   "prompt": "In Mr Attree’s essay guide, what is a thesis, and what three things must it do?",
+   "answer": "The central interpretation your essay will demonstrate. It must address the question, be specific to the passage and provide direction.",
+   "explain": "If one of the three is missing, the essay has no clear argument to prove, which costs marks under Criterion C as well as A.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-the-02",
    "tile": "guiding-thesis",
    "type": "flash",
-   "prompt": "Can you ignore the guiding question?",
-   "answer": "Yes, but only if you replace it with another clear formal or technical focus. In a 75-minute test it is usually safest to use it, because it points to what the passage does best.",
-   "explain": "Without a focus, the essay drifts into a general commentary on everything, which wastes time and costs Criterion C marks.",
-   "source": "IB L&L teacher support material"
+   "prompt": "What is the central question of a critical analysis, according to the essay guide?",
+   "answer": "‘How does the writer’s choice create meaning, and why is that choice significant?’ The task is not to explain what happens or list themes, but to examine how the text works and build a convincing interpretation supported by evidence.",
+   "explain": "Your thesis is your answer to this question for the passage in front of you.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-the-03",
    "tile": "guiding-thesis",
    "type": "flash",
-   "prompt": "What should a thesis for a literary extract contain?",
-   "answer": "One clear sentence that answers the guiding question: how Wilde writes (two or three key methods) and what this reveals (an interpretation of the character, relationship or theme), using the question’s key words.",
-   "explain": "Keep it to about 30-40 words so the examiner can find your argument instantly.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "Why does the essay guide call this thesis weak?\n‘Wilde uses repetition and descriptive language to show that Dorian is interested in beauty.’",
+   "answer": "It lists choices but offers little interpretation: it names techniques and a surface point without saying what they reveal.",
+   "explain": "The cure is to say what the choices expose or suggest, in the terms of the question.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-the-04",
    "tile": "guiding-thesis",
    "type": "flash",
-   "prompt": "Give a simple thesis template for an extract from The Picture of Dorian Gray.",
-   "answer": "In this extract from chapter [1/2], Wilde uses [method 1], [method 2] and [method 3] to present [character / idea] as [interpretation], suggesting [wider implication].",
-   "explain": "Use the template as stabilisers at first; once fluent, vary the phrasing.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "What pattern does the guide’s ‘stronger’ thesis follow? Turn it into a template.",
+   "answer": "‘Wilde [contrasts / presents] [X and Y], using [authorial choice] to [expose / suggest] [interpretation].’ The guide’s model: ‘Wilde contrasts Dorian’s growing fascination with his appearance and his increasing moral corruption, using parallel phrasing to expose the separation between outward beauty and inner character.’",
+   "explain": "Analytical verb + what the passage does + the choice that does it + what it reveals: interpretation, not a list.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-the-05",
    "tile": "guiding-thesis",
    "type": "mcq",
-   "prompt": "Guiding question: “How does Wilde use the setting to present the world of the studio?”\nWhich thesis is strongest?",
+   "prompt": "Guiding question: ‘How does Wilde use the setting to present the world of the studio?’\nWhich thesis best meets the guide’s three tests?",
    "options": [
-    "Wilde fills the studio with heavy scents, exotic objects and an “oppressive” stillness to present it as a beautiful but stifling refuge where art matters more than life.",
-    "Wilde uses the setting of the studio and the garden in order to present the world of the studio to the reader of the novel.",
-    "In this essay I will analyse the setting of the studio and explain how Wilde uses it to present the world of the studio.",
-    "The studio has lots of flowers and Wilde uses many techniques such as imagery and similes to describe what it is like."
+    "Wilde contrasts the studio’s luxurious scents with its “oppressive” stillness, using sensory imagery and personification to suggest that beauty here is seductive but stifling.",
+    "Wilde uses the setting of the studio and its garden, with all of its many flowers, scents and colours, in order to present the world of the studio to the reader.",
+    "In this essay I will analyse the setting of the studio and its garden and explain the different ways in which Wilde uses it to present the world of the studio.",
+    "The studio is full of flowers and scents, and Wilde uses many techniques such as imagery, similes and personification to describe what it is like to be there."
    ],
-   "answer": "Wilde fills the studio with heavy scents, exotic objects and an “oppressive” stillness to present it as a beautiful but stifling refuge where art matters more than life.",
-   "explain": "It answers the question, names specific methods and states an interpretation of the setting.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "Wilde contrasts the studio’s luxurious scents with its “oppressive” stillness, using sensory imagery and personification to suggest that beauty here is seductive but stifling.",
+   "explain": "It answers the question, names choices from this passage and gives an interpretation the body can develop; the others restate the question or list devices.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-the-06",
    "tile": "guiding-thesis",
    "type": "mcq",
-   "prompt": "Why is “Wilde uses imagery to create a beautiful mood” a weak thesis?",
+   "prompt": "Why is ‘Wilde uses imagery to create a beautiful mood’ a weak thesis?",
    "options": [
-    "It names a technique and an effect but gives no interpretation of meaning",
+    "It names a choice and a vague effect but offers no interpretation",
     "It is far too long and detailed for an introduction",
-    "It mentions imagery, which is not allowed in a literary essay",
-    "It answers a different question from the one set"
+    "It mentions imagery, which should not appear in a thesis",
+    "It answers a different question from the one that was set"
    ],
-   "answer": "It names a technique and an effect but gives no interpretation of meaning",
-   "explain": "Mood is a means, not the point. Ask what the beauty reveals about the characters or themes.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "It names a choice and a vague effect but offers no interpretation",
+   "explain": "The guide’s test: a thesis that only names choices ‘offers little interpretation’. Ask what the beauty reveals about the characters or the novel’s concerns.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-the-07",
    "tile": "guiding-thesis",
    "type": "mcq",
-   "prompt": "What is wrong with this thesis? “Wilde uses lots of techniques such as similes, metaphors, personification, dialogue and alliteration to describe the garden.”",
+   "prompt": "What is wrong with this thesis?\n‘Wilde uses lots of techniques such as similes, metaphors, personification, dialogue and alliteration to describe the garden.’",
    "options": [
-    "It lists devices without saying what idea they serve",
-    "It is far too short to count as a thesis",
-    "It should not mention any techniques at all",
-    "It uses a formal academic register"
+    "It lists techniques instead of offering an interpretation",
+    "It is far too short to count as a thesis at all",
+    "It should not mention any techniques by name",
+    "It uses too formal an academic register for an essay"
    ],
-   "answer": "It lists devices without saying what idea they serve",
-   "explain": "A thesis is an argument about meaning, not a shopping list of devices.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "It lists techniques instead of offering an interpretation",
+   "explain": "From the guide’s common-mistakes table: instead of listing techniques, explain effects and wider significance.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-the-08",
    "tile": "guiding-thesis",
    "type": "short",
    "prompt": "Write a thesis that answers the guiding question for this extract. [3]\n\n“Let us go and sit in the shade,” said Lord Henry. “Parker has brought out the drinks, and if you stay any longer in this glare, you will be quite spoiled, and Basil will never paint you again. You really must not allow yourself to become sunburnt. It would be unbecoming.”\n“What can it matter?” cried Dorian Gray, laughing, as he sat down on the seat at the end of the garden.\n“It should matter everything to you, Mr. Gray.”\n“Why?”\n“Because you have the most marvellous youth, and youth is the one thing worth having.”\n“I don’t feel that, Lord Henry.”\n\nGuiding question: How does Wilde present Lord Henry’s influence over Dorian in this exchange?",
-   "answer": "In this exchange, Wilde presents Lord Henry’s influence as gentle but insistent persuasion: his caring imperatives about the sun and his confident superlatives about “the most marvellous youth” turn a trivial warning into a lesson that Dorian’s beauty is his only value, a lesson Dorian does not yet feel but will soon accept.",
+   "answer": "Wilde contrasts Lord Henry’s confident absolutes with Dorian’s short, doubting replies, using imperatives (“You really must not”) and the claim that youth is “the one thing worth having” to expose how a trivial warning about sunburn becomes a lesson that Dorian’s only value is his youth.",
    "points": [
-    "Answers the guiding question directly, using its key words (Lord Henry’s influence over Dorian).",
-    "Identifies key methods, e.g. imperatives (“You really must not”), superlatives and absolute claims (“the one thing worth having”), Dorian’s short, doubting replies.",
-    "States an interpretation or implication, e.g. trivial concern disguising a dangerous philosophy; influence that is not yet accepted but soon will be."
+    "Addresses the question in its own terms (Lord Henry’s influence over Dorian).",
+    "Is specific to the passage: names choices from this exchange, e.g. imperatives, the absolute “the one thing worth having”, Dorian’s brief questions (“Why?”).",
+    "Provides direction: an interpretation the paragraphs can prove, e.g. a casual warning that hides a dangerous lesson about beauty and worth."
    ],
    "marks": 3,
-   "explain": "A strong thesis is one sentence: methods plus interpretation, in the question’s own terms.",
-   "source": "LitLearn Paper 1 guide"
+   "explain": "These are the guide’s three tests for a thesis: address the question, be specific to the passage, provide direction.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-the-09",
    "tile": "guiding-thesis",
    "type": "short",
-   "prompt": "Improve this weak thesis. [3]\n\nExtract: the opening of chapter 1 (the studio, the scents, the laburnum, the bees, the portrait on the easel).\nGuiding question: How does Wilde use the setting to introduce the novel’s concerns?\nWeak thesis: “Wilde describes the studio and the garden and says there are lots of flowers.”",
-   "answer": "In the opening of chapter 1, Wilde turns the studio into a lush, overpowering world of scent and colour, in which even the laburnum struggles under “the burden of a beauty”, to introduce the novel’s concern with beauty, art and its hidden dangers.",
+   "prompt": "Improve this weak thesis using the guide’s pattern. [3]\n\nExtract: the opening of chapter 1 (the studio, the scents, the laburnum, the bees, the portrait on the easel).\nGuiding question: How does Wilde use the setting to introduce the novel’s concerns?\nWeak thesis: ‘Wilde describes the studio and the garden and says there are lots of flowers.’",
+   "answer": "Wilde contrasts the lush beauty of the studio and garden with signs of heaviness and strain, using sensory imagery and personification, such as the laburnum that can hardly “bear the burden of a beauty so flamelike”, to suggest that beauty, the novel’s central concern, is as oppressive and dangerous as it is seductive.",
    "points": [
-    "Replaces vague verbs (describes, says) with analytical ones and the question’s key words, e.g. “introduces”, “presents”.",
-    "Names the methods that answer “how”, e.g. sensory imagery, personification of nature, the portrait placed at the centre.",
-    "States the concern precisely, e.g. beauty as a burden or danger; art and life; the stillness that feels “oppressive”."
+    "Replaces description (‘describes’, ‘says’) with interpretation, in the question’s terms (setting, the novel’s concerns).",
+    "Specific to the passage: names choices from the opening, e.g. sensory imagery, the personified laburnum, the “oppressive” stillness, the portrait at the centre.",
+    "Provides direction: a clear interpretation of the concern, e.g. beauty as seductive but burdensome or dangerous."
    ],
    "marks": 3,
-   "explain": "Replace description (says, describes) with interpretation (presents, suggests, introduces).",
-   "source": "LitLearn Paper 1 guide"
+   "explain": "Weak theses describe; strong ones contrast, suggest or expose.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-the-10",
    "tile": "guiding-thesis",
    "type": "flash",
-   "prompt": "How can a thesis show insight into “larger implications” (Criterion A)?",
-   "answer": "By linking the extract to a bigger idea in the novel, e.g. that Lord Henry’s charm makes corruption attractive, or that the portrait already reveals hidden souls. One clause is enough: “…, suggesting that beauty is as dangerous as it is admired.”",
-   "explain": "Implications should grow from the extract, not from plot summary of later chapters.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "What does it mean for a thesis to ‘provide direction’?",
+   "answer": "It shows where the essay is going: the central interpretation that your two or three body claims will each develop, ideally in the order you will write them.",
+   "explain": "If a body paragraph does not prove part of the thesis, either the paragraph or the thesis needs to change.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-the-11",
    "tile": "guiding-thesis",
    "type": "mcq",
-   "prompt": "Guiding question: “How does Wilde present the relationship between Basil and Lord Henry?” Which thesis uses the question best?",
+   "prompt": "Guiding question: ‘How does Wilde present the relationship between Basil and Lord Henry?’ Which thesis uses the question best?",
    "options": [
-    "Wilde presents the relationship as a friendship of opposites, in which Basil’s earnest confessions are met by Lord Henry’s teasing paradoxes, so that sincerity is always on the defensive.",
-    "Basil and Lord Henry are both important characters in the first chapter, and they talk to each other a great deal in the studio and the garden.",
-    "Wilde presents Lord Henry as a witty and charming character who says many funny epigrams that the reader enjoys throughout the novel.",
-    "The relationship between Basil and Lord Henry is presented in many different ways by Wilde, as this essay will show in detail."
+    "Wilde contrasts Basil’s earnest confessions with Lord Henry’s teasing paradoxes, using their opposed styles of speech to suggest a friendship in which sincerity is always on the defensive.",
+    "Basil and Lord Henry are both very important characters in the first chapter, and they talk to each other a great deal, first in the studio and then in the garden.",
+    "Wilde presents Lord Henry as a witty and charming character who says a great many funny epigrams that the reader enjoys throughout the whole of the novel.",
+    "The relationship between Basil and Lord Henry is presented in many different and interesting ways by Wilde, as the rest of this essay will now show in detail."
    ],
-   "answer": "Wilde presents the relationship as a friendship of opposites, in which Basil’s earnest confessions are met by Lord Henry’s teasing paradoxes, so that sincerity is always on the defensive.",
-   "explain": "It addresses the relationship (not one character), names methods and gives an interpretation.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "Wilde contrasts Basil’s earnest confessions with Lord Henry’s teasing paradoxes, using their opposed styles of speech to suggest a friendship in which sincerity is always on the defensive.",
+   "explain": "It addresses the relationship (not one character), names the choice that creates it and states an interpretation.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-the-12",
+   "tile": "guiding-thesis",
+   "type": "flash",
+   "prompt": "When should you write your thesis, according to the guide’s three readings?",
+   "answer": "After the third reading, once you have found two or three important ideas. The thesis is the central interpretation that connects them, so it grows out of your annotations.",
+   "explain": "First reading: understand. Second: find patterns in the choices. Third: settle the ideas that become paragraphs, then the thesis.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-the-13",
+   "tile": "guiding-thesis",
+   "type": "mcq",
+   "prompt": "Guiding question: ‘How does Wilde present Dorian’s response to the finished portrait?’ Which thesis is specific to the passage?",
+   "options": [
+    "Wilde contrasts Dorian’s first flush of “pleasure” with the “hand of ice” on his heart, using religious and Gothic imagery to expose how discovering his beauty becomes a fear of losing it.",
+    "Wilde’s novel shows that beauty and youth are dangerous things, and that people should not be too obsessed with the way that they look, because looks never last.",
+    "Dorian looks at the portrait and has a very strong reaction to it, which Wilde presents to the reader using a great many different literary techniques in the passage.",
+    "Throughout The Picture of Dorian Gray, Wilde presents the slow corruption of Dorian, which begins at the moment when he first sees the portrait that Basil has painted."
+   ],
+   "answer": "Wilde contrasts Dorian’s first flush of “pleasure” with the “hand of ice” on his heart, using religious and Gothic imagery to expose how discovering his beauty becomes a fear of losing it.",
+   "explain": "Only the first names choices from this passage and interprets them; the others could be written without reading the extract.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
+   "id": "eng-ess-01",
+   "tile": "essay-structure",
+   "type": "flash",
+   "prompt": "What are the three parts of a critical analysis essay in Mr Attree’s guide, and what does each do?",
+   "answer": "Introduction: briefly establish the passage’s context, central concern and thesis. Body: develop about three distinct analytical claims, each supported by evidence and close analysis. Conclusion: draw together your findings and explain the overall significance of the passage.",
+   "explain": "Three parts, three jobs each: this is the organisation that Criterion C rewards.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-ess-02",
+   "tile": "essay-structure",
+   "type": "flash",
+   "prompt": "What three things does the introduction contain, and what should it avoid?",
+   "answer": "The passage’s context (where it comes in chapters 1-2, who is present), its central concern, and your thesis. Keep it brief and avoid lengthy plot summary.",
+   "explain": "One or two sentences of context are enough; the thesis is the sentence that matters.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-ess-03",
+   "tile": "essay-structure",
+   "type": "flash",
+   "prompt": "Give a model introduction for the passage in chapter 2 where Dorian first sees the finished portrait.",
+   "answer": "Near the end of chapter 2, after Lord Henry’s speech on youth, Dorian sees Basil’s finished portrait for the first time. The passage dramatises the moment his beauty becomes an obsession and ageing a terror. Wilde contrasts Dorian’s first “pleasure” with his growing horror, using religious and Gothic imagery to expose how self-discovery turns into the wish that will cost him his soul.",
+   "explain": "Context, central concern, thesis: three short moves and no retelling.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
+   "id": "eng-ess-04",
+   "tile": "essay-structure",
+   "type": "flash",
+   "prompt": "How many body paragraphs does the guide recommend?",
+   "answer": "About three distinct analytical claims. Three body paragraphs are ‘a useful starting point, not an IB requirement’: quality matters more than quantity.",
+   "explain": "Two well-developed claims beat five thin ones; a fourth is fine if it is distinct and developed.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-ess-05",
+   "tile": "essay-structure",
+   "type": "flash",
+   "prompt": "How should you organise the body of the essay?",
+   "answer": "Around interpretative claims, not a list of techniques. Each paragraph develops one distinct claim, and together the claims build a coherent argument, not a collection of disconnected observations.",
+   "explain": "Avoid ‘Paragraph 1: imagery, Paragraph 2: dialogue’. Decide what each paragraph argues, then use whichever choices prove it.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-ess-06",
+   "tile": "essay-structure",
+   "type": "flash",
+   "prompt": "How does the guide show paragraphs building a coherent argument?",
+   "answer": "Each claim takes the argument a step further. Its example on Dorian’s divided identity moves from (1) the intensification suggested by repetition, to (2) the contrast between beauty and corruption, to (3) the implications of presenting the two in parallel.",
+   "explain": "Link each paragraph to the last: what is shown, then how it is contrasted, then what it implies.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-ess-07",
+   "tile": "essay-structure",
+   "type": "flash",
+   "prompt": "What does ‘consider the passage’s own progression’ mean for structure?",
+   "answer": "Shifts in tone, perspective or behaviour across the extract can be central to its meaning, so ordering your claims to follow them (e.g. Dorian’s wonder, then horror, then the wish) can make the argument coherent. Always examine the opening and the ending.",
+   "explain": "Following the passage’s movement is a way to order claims, not permission to retell it line by line.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-ess-08",
+   "tile": "essay-structure",
+   "type": "flash",
+   "prompt": "What should the conclusion do, according to the guide?",
+   "answer": "Synthesise rather than merely repeat: draw together the choices you analysed and what they reveal, then explain the overall significance of the passage. Do not add new evidence.",
+   "explain": "The guide’s model shape: ‘Through [choices], Wilde presents [interpretation]. The passage challenges the assumption that [idea].’",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-ess-09",
+   "tile": "essay-structure",
+   "type": "mcq",
+   "prompt": "Which introduction follows the guide?",
+   "options": [
+    "In chapter 1, Basil explains to Lord Henry why he will not exhibit his portrait. Wilde contrasts Basil’s hesitant confession with Lord Henry’s flippant wit to suggest that art reveals what its maker hides.",
+    "Oscar Wilde was born in Dublin in 1854 and wrote many famous plays. The Picture of Dorian Gray was published in 1890 and caused a scandal. This essay will look at an extract from it.",
+    "In this extract Lord Henry visits Basil, they talk in the studio, they go out into the garden, Basil tells a story about a party, and Lord Henry plucks a daisy and listens to him.",
+    "This extract uses imagery, dialogue, symbolism, tone, structure and characterisation. In my essay I will analyse each of these techniques in turn, in the order that they appear."
+   ],
+   "answer": "In chapter 1, Basil explains to Lord Henry why he will not exhibit his portrait. Wilde contrasts Basil’s hesitant confession with Lord Henry’s flippant wit to suggest that art reveals what its maker hides.",
+   "explain": "It gives brief context, the central concern and a thesis; the others give biography, plot summary or a list of techniques.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-ess-10",
+   "tile": "essay-structure",
+   "type": "mcq",
+   "prompt": "Which conclusion synthesises rather than repeats?",
+   "options": [
+    "Through sensory imagery, personification and a movement inward to the portrait, Wilde presents the studio as a refuge where beauty is fixed and guarded, suggesting that beauty is already a burden.",
+    "In conclusion, Wilde uses imagery, personification and structure in this extract. These techniques are all very effective and make the reader want to read on to find out more.",
+    "In conclusion, the studio is full of flowers, Lord Henry smokes his cigarettes, Basil looks at his portrait and then the two men talk about sending it to the Grosvenor.",
+    "In conclusion, there is also an important simile about London near the start, which I did not have enough time to analyse properly in the body of my essay."
+   ],
+   "answer": "Through sensory imagery, personification and a movement inward to the portrait, Wilde presents the studio as a refuge where beauty is fixed and guarded, suggesting that beauty is already a burden.",
+   "explain": "It draws the choices together and states the passage’s overall significance; the others repeat with a vague effect, retell, or add new evidence.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-ess-11",
+   "tile": "essay-structure",
+   "type": "mcq",
+   "prompt": "A student plans six body paragraphs, one for each technique. What would the guide advise?",
+   "options": [
+    "Combine them into about three interpretative claims and develop each more deeply",
+    "Keep all six, because covering more techniques always earns more marks",
+    "Cut the conclusion so that there is time to write all six paragraphs",
+    "Add a summary of the whole passage first, then analyse each technique"
+   ],
+   "answer": "Combine them into about three interpretative claims and develop each more deeply",
+   "explain": "The guide’s final reminder: ‘Make fewer observations, but develop them more convincingly.’",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-ess-12",
+   "tile": "essay-structure",
+   "type": "short",
+   "prompt": "Write an introduction that follows the guide. [3]\n\nExtract: the end of chapter 1, from the butler’s announcement that Dorian is in the studio to Lord Henry almost leading Basil into the house. Basil begs, “Don’t spoil him. Don’t try to influence him.”\nGuiding question: How does Wilde present the relationship between Basil and Lord Henry at the end of chapter 1?",
+   "answer": "At the end of chapter 1, just after Basil has confessed his devotion to Dorian, the butler announces that Dorian has arrived, and Basil makes a last plea to Lord Henry. The passage is concerned with power and trust between the two friends. Wilde contrasts Basil’s pleading imperatives with Lord Henry’s smiling dismissal, using dialogue and small physical actions to suggest that Basil has lost control of Dorian, and of the friendship, before the meeting has even begun.",
+   "points": [
+    "Briefly establishes the context of the passage (end of chapter 1, Dorian’s arrival, Basil’s plea) without lengthy plot summary.",
+    "States the passage’s central concern, e.g. power, trust or influence between Basil and Lord Henry.",
+    "Gives a thesis that addresses the question, names choices from the passage (e.g. imperatives, Lord Henry’s actions) and states an interpretation."
+   ],
+   "marks": 3,
+   "explain": "Context, central concern, thesis: the guide’s three moves for an introduction.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
+   "id": "eng-ess-13",
+   "tile": "essay-structure",
+   "type": "short",
+   "prompt": "Your essay on the opening of chapter 1 argued: (1) the sensory description makes the studio luxurious; (2) Lord Henry’s gaze turns nature into art; (3) signs of strain lead inward to the portrait. Write a conclusion that follows the guide. [3]",
+   "answer": "Through heavy sensory description, Lord Henry’s aesthetic gaze and a movement inward to the portrait “In the centre of the room”, Wilde presents the studio as a refuge in which beauty is luxurious, fixed and quietly oppressive. The opening therefore does more than set a scene: it challenges the assumption that beauty is simply a pleasure, and prepares a novel in which beauty becomes a burden and a danger.",
+   "points": [
+    "Synthesises the three claims into one judgement instead of repeating each one.",
+    "Explains the overall significance of the passage, e.g. for the novel’s concern with beauty, art and danger.",
+    "Adds no new evidence and stays clear, precise and formal."
+   ],
+   "marks": 3,
+   "explain": "Synthesise, then say why the passage matters: the guide’s two jobs for a conclusion.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
+   "id": "eng-ess-14",
+   "tile": "essay-structure",
+   "type": "flash",
+   "prompt": "Common mistakes (1): what does the guide say to do instead of retelling the plot, listing techniques, writing ‘this makes the reader want to read on’ and making unsupported claims?",
+   "answer": "Analyse how the writer presents events and ideas; explain effects and wider significance; identify a precise, defensible effect; use specific textual evidence.",
+   "explain": "Each of these mistakes pulls a response down under Criterion B.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-ess-15",
+   "tile": "essay-structure",
+   "type": "flash",
+   "prompt": "Common mistakes (2): what does the guide say to do instead of long quotations, repetition, ignoring the question and overcomplicated vocabulary?",
+   "answer": "Select shorter phrases for close analysis; develop fresh implications or interpretations; connect each claim to the task; prioritise clarity and precision.",
+   "explain": "These cost marks under Criteria C and D as well as B.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-par-01",
    "tile": "paragraph-method",
    "type": "flash",
-   "prompt": "What are the three parts of a body paragraph in a textual analysis?",
-   "answer": "1) A topic sentence stating the point and how it answers the question; 2) analysis of two or three short, embedded quotations from the extract; 3) a link back to the thesis or guiding question.",
-   "explain": "The link should add insight, not repeat the topic sentence word for word.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "What four stages does Mr Attree’s guide use for an analytical paragraph?",
+   "answer": "Claim → Evidence → Analysis → Significance. It is ‘a flexible thinking framework, not a rigid formula’: in a finished paragraph the stages flow naturally, and you may use several quotations and layers of analysis.",
+   "explain": "If a paragraph is missing a stage, it is usually Significance.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-par-02",
    "tile": "paragraph-method",
    "type": "flash",
-   "prompt": "What makes a strong topic sentence? Give a Wilde example.",
-   "answer": "It is analytical, not descriptive: it says what Wilde does and why, e.g. “In the opening, Wilde saturates the studio with heavy scents to present it as beautiful but oppressive.” Not: “The first paragraph is about the studio.”",
-   "explain": "Phrases such as “to present … as …” build the interpretation into the topic sentence.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "What makes a good Claim? Give a chapter 2 example.",
+   "answer": "An interpretative point that answers the question, not a description of events. E.g. ‘Wilde presents Lord Henry’s influence as a seduction that Dorian mistakes for self-discovery.’ Not: ‘Next, Lord Henry talks to Dorian.’",
+   "explain": "Like the guide’s model claim, it says what Wilde presents and how two things relate, so the paragraph has something to prove.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-par-03",
    "tile": "paragraph-method",
    "type": "flash",
-   "prompt": "What is the technique–evidence–effect–link chain?",
-   "answer": "For each piece of evidence: name the technique, quote the words, explain the effect on meaning (what it suggests about character or theme), and link it to the reader or the wider novel. Blend the steps into flowing sentences.",
-   "explain": "Four robotic sentences per quotation sound mechanical; combine steps where they fit naturally.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "What counts as good Evidence in the guide’s method? Continue the chapter 2 example.",
+   "answer": "A short, relevant quotation, integrated into your own sentence: Dorian feels that the new influences “seemed to him to have come really from himself”.",
+   "explain": "‘Quotations are evidence, not analysis’: the real work starts after the quotation.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-par-04",
    "tile": "paragraph-method",
    "type": "flash",
-   "prompt": "Should you organise body paragraphs by technique?",
-   "answer": "Usually not. Organise by idea or by section of the extract (e.g. description, then dialogue, then the turn). This shows how several techniques work together; technique paragraphs (“Paragraph 2: similes”) tend to become device-spotting.",
-   "explain": "Section-by-section suits prose, because Wilde develops ideas as a scene unfolds; never analyse line by line.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "What happens at the Analysis stage? Continue the chapter 2 example.",
+   "answer": "Examine how the words make meaning: the verb “seemed” and the emphatic “really from himself” show Dorian taking Lord Henry’s ideas as his own, while the narrator’s “entirely fresh influences” makes clear that they come from outside him.",
+   "explain": "Analysis looks closely at specific words, patterns and contrasts, not at the plot.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-par-05",
    "tile": "paragraph-method",
-   "type": "mcq",
-   "prompt": "Which topic sentence is the most analytical?",
-   "options": [
-    "Wilde first presents Dorian through Lord Henry’s admiring gaze, making him an object of beauty before he is a person.",
-    "In the next part of the extract, Dorian is at the piano and then Lord Henry looks at him for a while.",
-    "Next, I am going to talk about all of the similes and metaphors that Wilde uses in the extract.",
-    "Wilde uses a lot of interesting and effective techniques to describe Dorian in this part of the extract."
-   ],
-   "answer": "Wilde first presents Dorian through Lord Henry’s admiring gaze, making him an object of beauty before he is a person.",
-   "explain": "It makes a claim about meaning that the paragraph can then prove with quotations.",
-   "source": "LitLearn Paper 1 guide"
+   "type": "flash",
+   "prompt": "What does the Significance stage add? Finish the chapter 2 example.",
+   "answer": "Why the point matters to the question and the argument: ‘Wilde suggests that the most dangerous influence is the one that feels like freedom, which is why Lord Henry hardly needs to argue.’",
+   "explain": "The guide’s model significance widens the point (it ‘complicat[es] any easy link’ between two ideas) instead of repeating it.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-par-06",
    "tile": "paragraph-method",
-   "type": "mcq",
-   "prompt": "A paragraph ends: “Therefore Wilde uses imagery and dialogue.” What is the weakness?",
-   "options": [
-    "It repeats the techniques without adding insight about their combined effect",
-    "It is far too analytical and detailed for the end of a paragraph",
-    "It introduces brand-new evidence right at the end of the paragraph",
-    "It quotes the text incorrectly and should use square brackets instead"
-   ],
-   "answer": "It repeats the techniques without adding insight about their combined effect",
-   "explain": "A good link explains how the evidence together answers the guiding question.",
-   "source": "LitLearn Paper 1 guide"
+   "type": "flash",
+   "prompt": "What is the difference between descriptive, analytical and sophisticated writing in the guide?",
+   "answer": "Descriptive says what happens (‘This shows that he is changing’). Analytical names a choice and its effect. Sophisticated explores precisely how choices work together and what they imply. ‘The difference is depth and precision of thinking, not complicated vocabulary.’",
+   "explain": "To move up a level, ask HOW and SO WHAT again; do not add long words.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-par-07",
    "tile": "paragraph-method",
    "type": "mcq",
-   "prompt": "Which is the best order for a paragraph about Lord Henry’s speech on youth?",
+   "prompt": "Which sentence is ‘sophisticated’ in the guide’s sense?",
    "options": [
-    "Claim about how the speech persuades → embedded quotations → effect on Dorian and the reader → link to the question",
-    "Quotation of the whole speech → summary of the plot → definition of rhetoric → new point",
-    "Link to the question → list of devices → quotation from another chapter → conclusion",
-    "Definition of youth → personal opinion of Lord Henry → evidence → no link"
+    "Lord Henry’s cry “Youth! Youth!” turns his argument into an incantation, and the absolute claim that there is “nothing in the world but youth” leaves Dorian nothing to value once it has gone.",
+    "Lord Henry repeats the exclamation “Youth! Youth!”, which emphasises how very important youth is to him at this point in the passage, and shows his strong feelings.",
+    "Lord Henry talks about youth a lot in this part of the chapter, and Dorian listens to him very carefully the whole time, which shows that Dorian is beginning to change.",
+    "Lord Henry uses repetition, exclamation and hyperbole in this part of the passage, which are all very effective techniques for persuading Dorian and also the reader."
    ],
-   "answer": "Claim about how the speech persuades → embedded quotations → effect on Dorian and the reader → link to the question",
-   "explain": "Claim first, then prove it, then show how it answers the question.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "Lord Henry’s cry “Youth! Youth!” turns his argument into an incantation, and the absolute claim that there is “nothing in the world but youth” leaves Dorian nothing to value once it has gone.",
+   "explain": "The second is analytical (choice + effect), the third descriptive and the fourth a list; the first explores how the choices work and what they imply.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-par-08",
    "tile": "paragraph-method",
    "type": "short",
-   "prompt": "Rewrite this descriptive sentence as analysis. [3]\n\n“In the extract Dorian looks at the painting and is happy and then he is sad and starts crying.”",
-   "answer": "When Dorian first sees the portrait, the sudden flush of “pleasure” and the simile “like a revelation” present a moment of self-discovery, but the shift to the conditional “there would be a day” turns joy into horror, and the simile of “a hand of ice” on his heart shows how quickly vanity becomes fear of ageing.",
+   "prompt": "Rewrite this descriptive sentence as analysis, at the guide’s ‘analytical’ or ‘sophisticated’ level. [3]\n\n‘In the extract Dorian looks at the painting and is happy and then he is sad and starts crying.’",
+   "answer": "When Dorian first sees the portrait, the flush of “pleasure” and the simile “like a revelation” present a moment of almost religious self-discovery, but the shift to the conditional “there would be a day” turns joy into horror, and the simile of “a hand of ice” on his heart shows how quickly vanity becomes a fear of ageing.",
    "points": [
-    "Names techniques precisely, e.g. simile (“like a revelation”, “a hand of ice”), the shift in tense or mood, contrast between joy and pain.",
-    "Embeds short, precise evidence instead of retelling.",
-    "Explains the effect or meaning, e.g. self-discovery turning into fear; vanity linked to the fear of ageing that leads to the wish."
+    "Makes an interpretative claim instead of retelling, e.g. self-discovery turning into horror or vanity into fear.",
+    "Integrates short, precise evidence, e.g. “like a revelation”, “there would be a day”, “a hand of ice”.",
+    "Analyses how the choices create meaning, e.g. religious simile, shift to the conditional, Gothic image of cold, and says why it matters."
    ],
    "marks": 3,
-   "explain": "Description says what happens; analysis says how Wilde presents it and what that means.",
-   "source": "LitLearn Paper 1 guide"
+   "explain": "Description says what happens; analysis says how Wilde presents it and what that reveals.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-par-09",
    "tile": "paragraph-method",
    "type": "short",
-   "prompt": "Analyse how Wilde presents Basil as an artist in this extract, as you would in one body paragraph. [4]\n\nHallward painted away with that marvellous bold touch of his, that had the true refinement and perfect delicacy that in art, at any rate comes only from strength. He was unconscious of the silence.",
-   "answer": "Wilde presents Basil as a gifted, absorbed artist who is blind to what is happening around him. The narrator’s admiring diction, “marvellous bold touch”, “true refinement and perfect delicacy”, praises his skill, and the paradox that delicacy “comes only from strength” suggests that his gentle art depends on moral and artistic seriousness. The phrasal verb “painted away” implies steady, contented absorption. The short final sentence, “He was unconscious of the silence”, isolates his blindness: Dorian has just been transformed, but Basil notices nothing. This contrast creates dramatic irony, since the painter who captures Dorian’s face cannot see the change in his soul.",
+   "prompt": "Write one analytical paragraph (Claim → Evidence → Analysis → Significance) on how Wilde presents Basil as an artist in this extract. [4]\n\nHallward painted away with that marvellous bold touch of his, that had the true refinement and perfect delicacy that in art, at any rate comes only from strength. He was unconscious of the silence.",
+   "answer": "Wilde presents Basil as a gifted, absorbed artist who is blind to what is happening in front of him. The narrator’s admiring diction, “marvellous bold touch” and “true refinement and perfect delicacy”, praises his skill, and the paradox that delicacy “comes only from strength” suggests that his gentle art rests on seriousness. The phrasal verb “painted away” implies contented absorption, and the short final sentence, “He was unconscious of the silence”, isolates his blindness: Dorian has just been transformed by Lord Henry’s words, but Basil notices nothing. Wilde thus creates dramatic irony, suggesting that the painter who captures Dorian’s face cannot see the change in his soul.",
    "points": [
-    "Names a technique, e.g. admiring diction, paradox, verb choice, short sentence, dramatic irony.",
-    "Uses precise, embedded evidence, e.g. “marvellous bold touch”, “perfect delicacy”, “comes only from strength”, “unconscious of the silence”.",
-    "Explains the effect: Basil seems skilled and sincere but blind to Lord Henry’s influence.",
-    "Links to the reader or wider meaning: the reader sees more than Basil; art captures surface, not soul."
+    "Claim: an interpretative point that answers the question, e.g. Basil is gifted but blind to what is happening.",
+    "Evidence: short, integrated quotations, e.g. “marvellous bold touch”, “perfect delicacy”, “unconscious of the silence”.",
+    "Analysis: how the choices work, e.g. admiring diction, the paradox that delicacy “comes only from strength”, the isolated short sentence.",
+    "Significance: why it matters, e.g. dramatic irony; art captures Dorian’s surface but not the change in his soul."
    ],
    "marks": 4,
-   "explain": "Notice the paragraph shape in the model: claim, evidence with analysis, effect, wider link.",
-   "source": "LitLearn Paper 1 guide"
+   "explain": "Check the model against the four stages: each one is there, but they flow as continuous prose.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-par-10",
    "tile": "paragraph-method",
    "type": "flash",
-   "prompt": "Give useful verbs and linking phrases from an academic writing phrase bank.",
-   "answer": "Verbs: suggests, implies, evokes, conveys, foregrounds, underscores, juxtaposes, subverts, reinforces. Links: Furthermore, Similarly, In contrast, However, Consequently, This is reinforced by…",
-   "explain": "A precise verb (“subverts”, “foregrounds”) does more work than “shows”.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "Which analytical verbs does the guide recommend, and on what condition?",
+   "answer": "Suggests, reinforces, undermines, contrasts, exposes, ‘when accurate’. The guide’s own model sentences also use implies, emphasises, links, complicates and challenges.",
+   "explain": "Choose the verb that is true of the choice: ‘undermines’ only if something is undermined. ‘Shows’ is rarely the most precise option.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-par-11",
    "tile": "paragraph-method",
    "type": "mcq",
-   "prompt": "Which phrase best introduces a contrasting point about Basil after a paragraph on Lord Henry?",
+   "prompt": "After discussing a quotation, which question from the guide’s three-question test checks your Significance?",
    "options": [
-    "“In contrast, Basil’s earnest confessions…”",
-    "“Furthermore, Basil’s earnest confessions…”",
-    "“Similarly, Basil’s earnest confessions…”",
-    "“For example, Basil’s earnest confessions…”"
+    "SO WHAT? Why does it matter to the question and my argument?",
+    "WHAT? What authorial choice have I identified in the quotation?",
+    "HOW? How does the choice that I have identified create meaning?",
+    "WHERE? Where in the passage does the quotation actually appear?"
    ],
-   "answer": "“In contrast, Basil’s earnest confessions…”",
-   "explain": "Linking words signal the logic of your argument: contrast, addition, example or result.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "SO WHAT? Why does it matter to the question and my argument?",
+   "explain": "WHAT? names the choice, HOW? explains how it creates meaning, SO WHAT? says why it matters.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-par-12",
    "tile": "paragraph-method",
    "type": "flash",
-   "prompt": "What should the conclusion of a textual analysis do?",
-   "answer": "Answer the guiding question directly, pull the paragraphs together into one overall judgement and add a final insight (e.g. how the extract prepares the novel’s tragedy). It should not add new quotations or retell the passage.",
-   "explain": "Never skip the conclusion: even three sentences help Criterion C.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "What is the guide’s three-question test?",
+   "answer": "After discussing a quotation, ask: WHAT? What authorial choice have I identified? HOW? How does it create meaning? SO WHAT? Why does it matter to the question and my overall argument?",
+   "explain": "If you cannot answer SO WHAT?, the quotation is not yet earning its place.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-par-13",
+   "tile": "paragraph-method",
+   "type": "mcq",
+   "prompt": "A paragraph ends: ‘Therefore Wilde uses imagery and dialogue.’ What is the weakness?",
+   "options": [
+    "It repeats the techniques instead of stating the significance of the point",
+    "It is far too analytical and detailed for the end of a paragraph",
+    "It introduces brand-new evidence right at the end of the paragraph",
+    "It should quote the passage again rather than name the techniques"
+   ],
+   "answer": "It repeats the techniques instead of stating the significance of the point",
+   "explain": "End on Significance: why the point matters to the question and the argument.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-par-14",
+   "tile": "paragraph-method",
+   "type": "mcq",
+   "prompt": "Which order follows the guide for a paragraph on Lord Henry’s speech on youth?",
+   "options": [
+    "Claim about how the speech persuades → short quotation → analysis of its words → why it matters to the question",
+    "Long quotation of the whole speech → summary of the plot → definition of rhetoric → a new point",
+    "Why it matters to the question → list of devices → quotation from another chapter → a new claim",
+    "Definition of youth → personal opinion of Lord Henry → short quotation → no link to the question"
+   ],
+   "answer": "Claim about how the speech persuades → short quotation → analysis of its words → why it matters to the question",
+   "explain": "Claim, Evidence, Analysis, Significance: the stages may blend, but this is the logic.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-quo-01",
    "tile": "embedding-evidence",
    "type": "flash",
-   "prompt": "What does it mean to embed a quotation?",
-   "answer": "To weave a short quotation into your own sentence so it reads smoothly, e.g. Lord Henry dismisses Dorian as “some brainless beautiful creature”, revealing that he equates beauty with emptiness. Not: The text says: “He is some brainless beautiful creature…”",
-   "explain": "Embedding lets you analyse in the same sentence instead of stopping after the quotation.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "What is Mr Attree’s rule for using quotations?",
+   "answer": "‘Quotations are evidence, not analysis.’ Choose short, relevant phrases, integrate them grammatically into your own sentence, and examine the significant words.",
+   "explain": "Three verbs to remember: choose, integrate, examine.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-quo-02",
    "tile": "embedding-evidence",
    "type": "flash",
-   "prompt": "How long should quotations be in a textual analysis?",
-   "answer": "Usually one to about ten words: quote only the words you are going to analyse. Long quotations waste time and show less careful selection.",
-   "explain": "Selecting the exact words is part of the analysis.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "Weak: ‘Lord Henry says youth is “the one thing worth having”. This shows he likes youth.’ How would the guide improve it?",
+   "answer": "Integrate and examine: ‘The absolute phrase “the one thing worth having” reduces Dorian’s worth to a single quality that he is bound to lose.’ Then analyse the pattern, e.g. how the claim builds to “Youth! Youth!”",
+   "explain": "As in the guide’s ‘better’ example, the quotation becomes part of an analytical sentence, and the analysis continues after it.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-quo-03",
    "tile": "embedding-evidence",
    "type": "flash",
-   "prompt": "How do you show you have changed or cut words in a quotation?",
+   "prompt": "How do you show that you have changed or cut words in a quotation?",
    "answer": "Use square brackets for added or changed words and an ellipsis in brackets for cut words, e.g. Basil admits he has “put into [the portrait] some expression of all this curious artistic idolatry”, or “Words! […] How terrible they were!”",
-   "explain": "Small adjustments let a quotation fit your grammar without misquoting.",
-   "source": "LitLearn Paper 1 guide"
+   "explain": "Small adjustments let a quotation fit your grammar, which is what ‘integrate them grammatically’ requires.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-quo-04",
    "tile": "embedding-evidence",
    "type": "flash",
    "prompt": "Why must you distinguish between Wilde, the narrator and the characters when you quote?",
-   "answer": "A character’s opinion is not necessarily Wilde’s. Write “Lord Henry claims that …” for his speech, “the narrator describes …” for narration, and “Wilde presents Lord Henry as …” for the author’s choices.",
-   "explain": "Treating Lord Henry’s epigrams as Wilde’s own beliefs is a common misreading.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "A character’s opinion is not necessarily Wilde’s. Write ‘Lord Henry claims that …’ for his speech, ‘the narrator describes …’ for narration, and ‘Wilde presents Lord Henry as …’ for the author’s choices.",
+   "explain": "The guide’s first reading asks ‘Who speaks? Whose perspective is represented?’ Treating Lord Henry’s epigrams as Wilde’s own beliefs is a common misreading.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-quo-05",
    "tile": "embedding-evidence",
    "type": "mcq",
-   "prompt": "Which sentence embeds evidence most effectively?",
+   "prompt": "Which sentence integrates evidence most effectively?",
    "options": [
     "Lord Henry’s claim that “youth is the one thing worth having” reduces Dorian’s worth to his looks.",
-    "Lord Henry says this quote: “youth is the one thing worth having.” This is an important line in the text.",
+    "Lord Henry says this quote: “youth is the one thing worth having.” This is an important line.",
     "“Youth is the one thing worth having.” This quotation shows that Lord Henry likes youth.",
-    "Lord Henry has a line about youth (chapter 2) which is about how youth is worth having."
+    "Lord Henry has a line about youth in chapter 2, which is about how youth is worth having."
    ],
    "answer": "Lord Henry’s claim that “youth is the one thing worth having” reduces Dorian’s worth to his looks.",
    "explain": "The quotation sits inside the student’s own sentence, which goes straight on to analyse it.",
-   "source": "LitLearn Paper 1 guide"
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-quo-06",
@@ -3283,74 +3631,74 @@
    "type": "mcq",
    "prompt": "A student quotes a 40-word sentence from Lord Henry’s speech and then writes one line of comment. What is the main problem?",
    "options": [
-    "Too little selection and analysis: the quotation should be cut to the key words",
-    "Nothing: longer quotations always show better understanding",
-    "The quotation needs a footnote with its page number",
-    "It should have been paraphrased instead of quoted"
+    "Too little selection and analysis: cut it to the key words and examine them",
+    "Nothing: longer quotations always show a better understanding of the text",
+    "The quotation needs a footnote giving the chapter and the page number",
+    "It should have been paraphrased in the student’s own words instead"
    ],
-   "answer": "Too little selection and analysis: the quotation should be cut to the key words",
-   "explain": "Quote less, analyse more: the balance should favour your own analysis.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "Too little selection and analysis: cut it to the key words and examine them",
+   "explain": "The guide’s common-mistakes table: instead of long quotations, select shorter phrases for close analysis.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-quo-07",
    "tile": "embedding-evidence",
    "type": "mcq",
-   "prompt": "Why should you contextualise a quotation (say briefly where it comes in the extract or who is speaking)?",
+   "prompt": "Which approach to evidence does the guide’s exam technique recommend?",
    "options": [
-    "So the examiner knows its place in the passage before you analyse it",
-    "So you can use longer quotations without losing marks",
-    "Because the examiner has not read the novel before",
-    "Because every quotation must have a footnote"
+    "A few closely analysed quotations rather than many barely explained ones",
+    "As many quotations as possible, to prove that you know the passage well",
+    "Long quotations, so that the examiner can see the full context of each",
+    "Paraphrase rather than quotation, so that you save time in the exam"
    ],
-   "answer": "So the examiner knows its place in the passage before you analyse it",
-   "explain": "e.g. “As Dorian gazes at the finished portrait, he realises…” makes the evidence clear and shows understanding.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "A few closely analysed quotations rather than many barely explained ones",
+   "explain": "‘Prioritise depth. A few closely analysed quotations are better than many barely explained ones.’",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-quo-08",
    "tile": "embedding-evidence",
    "type": "short",
-   "prompt": "Rewrite this student sentence so the evidence is embedded and analysed. [3]\n\nStudent sentence: The text says: “Time is jealous of you, and wars against your lilies and your roses.” This is personification. It is effective.",
-   "answer": "By claiming that “Time is jealous of you” and “wars against your lilies and your roses”, Lord Henry personifies time as a jealous enemy attacking Dorian’s white and red complexion, so ageing feels like a deliberate assault that Dorian must resist, which makes him anxious and ready to be persuaded.",
+   "prompt": "Rewrite this student sentence so the evidence is integrated and analysed. [3]\n\nStudent sentence: ‘The text says: “Time is jealous of you, and wars against your lilies and your roses.” This is personification. It is effective.’",
+   "answer": "By claiming that “Time is jealous of you” and “wars against your lilies and your roses”, Lord Henry personifies time as a jealous enemy attacking Dorian’s white and red complexion, so that ageing becomes a deliberate assault and his warning sounds like a threat Dorian must act on.",
    "points": [
-    "Shortens and embeds the quotation within the student’s own sentence.",
-    "Names the technique precisely and unpacks it, e.g. personification of time as jealous and warlike; lilies and roses as complexion.",
-    "Explains the effect or meaning instead of saying “it is effective”, e.g. ageing as an attack; Dorian made anxious; Lord Henry persuading."
+    "Shortens the quotation and integrates it grammatically into the student’s own sentence.",
+    "Names and unpacks the choice precisely, e.g. time personified as jealous and warlike; lilies and roses as Dorian’s complexion.",
+    "Replaces ‘it is effective’ with a precise, defensible effect, e.g. ageing as an attack; the warning as a threat that pushes Dorian to act."
    ],
    "marks": 3,
-   "explain": "“It is effective” is never analysis. Say what effect, on whom, and why.",
-   "source": "LitLearn Paper 1 guide"
+   "explain": "‘It is effective’ is never analysis: say what the choice does and why it matters.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-quo-09",
    "tile": "embedding-evidence",
    "type": "short",
-   "prompt": "Rewrite this paragraph so it uses short embedded quotations and analyses them. [3]\n\nStudent paragraph: Lord Henry says “Every impulse that we strive to strangle broods in the mind and poisons us. The body sins once, and has done with its sin, for action is a mode of purification.” This shows he thinks sin is good.",
+   "prompt": "Rewrite this paragraph so it uses short, integrated quotations and analyses them. [3]\n\nStudent paragraph: ‘Lord Henry says “Every impulse that we strive to strangle broods in the mind and poisons us. The body sins once, and has done with its sin, for action is a mode of purification.” This shows he thinks sin is good.’",
    "answer": "Lord Henry presents self-denial as the real danger: the violent verbs in “strive to strangle” and the personified impulse that “broods in the mind and poisons us” make resistance sound like slow self-harm. By contrast, sin becomes quick and clean, since the body “has done with its sin”, and the paradox that action is “a mode of purification” borrows religious language to make sin sound healthy.",
    "points": [
-    "Selects short phrases and embeds them in the student’s own sentences.",
-    "Names techniques precisely, e.g. violent verbs, personification, paradox, religious diction.",
-    "Develops the interpretation beyond “sin is good”, e.g. self-denial as poison; sin made to sound purifying."
+    "Selects short phrases and integrates them into the student’s own sentences.",
+    "Examines significant words precisely, e.g. violent verbs, personification, paradox, religious diction.",
+    "Develops the interpretation beyond ‘sin is good’, e.g. self-denial as poison; sin made to sound purifying."
    ],
    "marks": 3,
    "explain": "Breaking a long quotation into two or three precise phrases gives you more to analyse.",
-   "source": "LitLearn Paper 1 guide"
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-quo-10",
    "tile": "embedding-evidence",
    "type": "flash",
    "prompt": "When is it worth quoting a single word?",
-   "answer": "When its connotations carry the meaning, e.g. Basil’s “idolatry” (religious worship of a false god) or Lord Henry’s “opium-tainted” cigarette (“tainted” suggests corruption). Quote the word and unpack its associations.",
-   "explain": "Single-word analysis shows close reading, which examiners reward under Criterion B.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "When its connotations carry the meaning, e.g. Basil’s “idolatry” (worship of a false god) or Lord Henry’s “opium-tainted” cigarette (“tainted” suggests corruption). Quote the word and unpack its associations.",
+   "explain": "This is what the guide means by ‘examine significant words’, and it is close reading that Criterion B rewards.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-quo-11",
    "tile": "embedding-evidence",
    "type": "mcq",
-   "prompt": "Claim: “Lord Henry treats Dorian as an experiment.” Which quotation is the best evidence?",
+   "prompt": "Claim: ‘Lord Henry treats Dorian as an experiment.’ Which quotation is the best evidence?",
    "options": [
     "“He knew the precise psychological moment when to say nothing.”",
     "“Let us go and sit in the shade”",
@@ -3358,195 +3706,219 @@
     "“I will go out to the garden with you.”"
    ],
    "answer": "“He knew the precise psychological moment when to say nothing.”",
-   "explain": "The scientific diction (“precise psychological moment”) directly supports the claim.",
-   "source": "LitLearn Paper 1 guide"
+   "explain": "The scientific diction (“precise psychological moment”) directly supports the claim: evidence must be relevant, not just nearby.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
+   "id": "eng-quo-12",
+   "tile": "embedding-evidence",
+   "type": "flash",
+   "prompt": "How do you keep an ambitious interpretation ‘defensible’?",
+   "answer": "Anchor it in specific words from the passage. The claim that Basil’s feeling is a love he cannot name is defensible because of “the secret of my own soul” and “curious artistic idolatry”; without such evidence it is speculation.",
+   "explain": "The guide: ‘An ambitious claim still needs convincing textual support.’",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-eff-01",
    "tile": "audience-effect",
    "type": "flash",
-   "prompt": "Why is “this makes the reader want to read on” a weak comment on effect?",
-   "answer": "It could be said about almost any text. An effect comment must be specific: what exactly does the reader feel, think or suspect at this point, and how does that shape the meaning of the passage?",
-   "explain": "Replace it with a precise verb: the line unsettles, amuses, seduces, alarms…",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "Why does the guide reject ‘This makes the reader want to read on’?",
+   "answer": "It is vague and could be said of any text. The guide’s fix is to ‘identify a precise, defensible effect’: say exactly what the choice does to the meaning of this passage.",
+   "explain": "E.g. the narrator’s mention of Basil’s “sudden disappearance” casts an ominous shadow over the sunny opening.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-eff-02",
    "tile": "audience-effect",
    "type": "flash",
-   "prompt": "Give precise verbs for describing an effect on the reader of a novel.",
-   "answer": "For example: unsettles, intrigues, amuses, seduces, disturbs, implicates, alienates, foreshadows. Precise verbs make analysis sharper than “makes the reader feel emotions”.",
-   "explain": "Pair the verb with a reason: “amuses the reader, so Lord Henry’s cruelty seems harmless at first”.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "What does ‘avoid speculative reader effects’ mean?",
+   "answer": "Explain how an effect is constructed rather than asserting how every reader feels. Not ‘The reader is terrified’, but ‘The Gothic simile of “a hand of ice” on Dorian’s heart turns his realisation into an image of cold and death.’",
+   "explain": "Name the words and the effect they build; you cannot prove what every reader feels.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-eff-03",
    "tile": "audience-effect",
    "type": "flash",
-   "prompt": "What does “positioning the reader” mean in a novel?",
-   "answer": "How the narrative leads the reader to see events or characters in a certain way, e.g. free indirect style places us inside Lord Henry’s amused mind, so we share his enjoyment of Basil’s feelings and must then judge it.",
-   "explain": "Ask: whose eyes am I seeing through, and do I trust them?",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "What does ‘positioning the reader’ mean in a novel?",
+   "answer": "How the narration shapes or limits our understanding, e.g. free indirect style places us inside Lord Henry’s amused mind, so we see Basil’s distress through his enjoyment and must judge it for ourselves.",
+   "explain": "The guide’s question for narrative perspective: ‘How is our understanding shaped or limited?’ Answer it from the narration, not from feelings.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-eff-04",
    "tile": "audience-effect",
    "type": "flash",
-   "prompt": "Should you consider how different readers might respond?",
-   "answer": "Yes. A Victorian reader might be shocked by Lord Henry’s attacks on morality, while a modern reader may find them witty or read Basil’s devotion as same-sex love. Noting this shows evaluation and insight into the extract’s implications.",
-   "explain": "Keep it grounded in the extract; one well-supported alternative reading is enough.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "Can you offer more than one interpretation of a line?",
+   "answer": "Yes, if each is defensible from the text. Basil’s “secret” can be read as artistic obsession or, given Victorian taboos, as a love that could not be named. Present each as a reading the words support, not as how all readers feel.",
+   "explain": "The guide: ‘Keep interpretations defensible.’ One well-supported alternative reading shows insight into implications (Criterion A).",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-eff-05",
    "tile": "audience-effect",
    "type": "mcq",
-   "prompt": "Which comment on effect is the most precise?",
+   "prompt": "Which comment on effect is the most precise and defensible?",
    "options": [
-    "The personification of time as “jealous” alarms Dorian and the reader, making ageing feel like a deliberate attack.",
-    "The personification is very effective and has a really big impact on the reader of the novel.",
-    "This makes the reader feel lots of different emotions and think more deeply about time.",
-    "The reader will want to read on to find out what happens next to Dorian in the novel."
+    "Personifying time as “jealous” makes ageing a deliberate enemy, so Lord Henry’s warning sounds like a threat Dorian must act on.",
+    "The personification in this line is very effective and has a really big impact on the reader of the novel.",
+    "This makes the reader feel lots of different emotions at once and think more deeply about time and ageing.",
+    "Every reader will be frightened by this line and will want to read on to find out what happens to Dorian."
    ],
-   "answer": "The personification of time as “jealous” alarms Dorian and the reader, making ageing feel like a deliberate attack.",
-   "explain": "It names who is affected, how, and what the feature does to the meaning.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "Personifying time as “jealous” makes ageing a deliberate enemy, so Lord Henry’s warning sounds like a threat Dorian must act on.",
+   "explain": "It says how the effect is built (the personification) and what it does to the meaning; the last option asserts how every reader feels.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-eff-06",
    "tile": "audience-effect",
    "type": "mcq",
-   "prompt": "Lord Henry’s epigrams make the reader laugh. What deeper effect might this have?",
+   "prompt": "Lord Henry’s epigrams are funny. Which deeper effect can you defend from the text?",
    "options": [
-    "The reader is charmed, as Dorian is, and so feels the pull of dangerous ideas",
-    "The reader decides that the novel is a comedy with no serious themes",
-    "The reader dislikes Lord Henry immediately and ignores what he says",
-    "The reader is bored by the long speeches and skips them"
+    "Their wit makes dangerous ideas charming, so the scene enacts the seduction it describes",
+    "They prove that the novel is a light comedy with no serious themes at all",
+    "They show that Wilde himself agrees with everything Lord Henry says",
+    "They are decoration only and have no effect on the meaning of the scene"
    ],
-   "answer": "The reader is charmed, as Dorian is, and so feels the pull of dangerous ideas",
-   "explain": "Wit makes the reader partly complicit in the seduction of Dorian.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "Their wit makes dangerous ideas charming, so the scene enacts the seduction it describes",
+   "explain": "Dorian’s fascination with Lord Henry’s “low languid voice” supports it: the charm is part of the influence.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-eff-07",
    "tile": "audience-effect",
    "type": "mcq",
-   "prompt": "The narrator mentions Basil’s “sudden disappearance” in the first pages. What is the main effect on the reader?",
+   "prompt": "The narrator mentions Basil’s “sudden disappearance” in the first pages. What is the most defensible effect?",
    "options": [
-    "It creates intrigue and unease about what will happen to Basil",
-    "It makes the reader trust Basil more than the other characters",
-    "It shows that the novel is set many years before Wilde wrote it",
-    "It tells the reader that Basil is the narrator of the story"
+    "It casts an ominous shadow over the sunny scene and hints at danger to come",
+    "It makes the reader trust Basil more than any of the other characters",
+    "It shows that the novel is set many years before Wilde actually wrote it",
+    "It tells the reader that Basil is the narrator of the whole story"
    ],
-   "answer": "It creates intrigue and unease about what will happen to Basil",
-   "explain": "A mystery is planted under the sunny surface of the scene.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "It casts an ominous shadow over the sunny scene and hints at danger to come",
+   "explain": "A precise effect: the prolepsis plants a mystery under the bright surface of the opening.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-eff-08",
    "tile": "audience-effect",
    "type": "short",
-   "prompt": "Analyse the effect of this extract on the reader. [4]\n\n“You, Mr. Gray, you yourself, with your rose-red youth and your rose-white boyhood, you have had passions that have made you afraid, thoughts that have filled you with terror, day-dreams and sleeping dreams whose mere memory might stain your cheek with shame—”\n“Stop!” faltered Dorian Gray, “stop! you bewilder me. I don’t know what to say. There is some answer to you, but I cannot find it. Don’t speak. Let me think. Or, rather, let me try not to think.”",
-   "answer": "Wilde makes the reader feel the intrusive force of Lord Henry’s words through Dorian’s reaction. The direct address and repetition, “You, Mr. Gray, you yourself”, single Dorian out, and the alliterative “rose-red youth” and “rose-white boyhood” flatter his innocence even as Lord Henry exposes hidden “passions” and “thoughts that have filled you with terror”. The image of dreams that might “stain your cheek with shame” suggests guilt, and the dash shows Dorian interrupting. His broken reply, the repeated “Stop!” and the admission “you bewilder me”, shows panic. The self-correction “Let me think. Or, rather, let me try not to think” is unsettling: Dorian chooses not to examine what he hears. The reader is disturbed, seeing innocence invaded and resistance collapsing.",
+   "prompt": "Analyse how Wilde makes Lord Henry’s words feel intrusive in this extract. Explain how each effect is constructed. [4]\n\n“You, Mr. Gray, you yourself, with your rose-red youth and your rose-white boyhood, you have had passions that have made you afraid, thoughts that have filled you with terror, day-dreams and sleeping dreams whose mere memory might stain your cheek with shame—”\n“Stop!” faltered Dorian Gray, “stop! you bewilder me. I don’t know what to say. There is some answer to you, but I cannot find it. Don’t speak. Let me think. Or, rather, let me try not to think.”",
+   "answer": "Wilde makes Lord Henry’s words feel like an invasion of Dorian’s private self. The direct address and repetition, “You, Mr. Gray, you yourself”, single Dorian out, and the alliterative “rose-red youth” and “rose-white boyhood” flatter his innocence even as Lord Henry names hidden “passions” and “thoughts that have filled you with terror”. The image of dreams that might “stain your cheek with shame” suggests guilt marking the body, and the dash shows Dorian cutting him off. His broken reply, the repeated “Stop!” and the admission “you bewilder me”, enacts panic, and the self-correction “Let me think. Or, rather, let me try not to think” shows his resistance giving way: he chooses not to examine what he hears. The exchange suggests that influence works by making Dorian ashamed of what he has never admitted.",
    "points": [
-    "Names a technique, e.g. direct address and repetition, alliteration and colour imagery, metaphor of staining, interruption, self-correction.",
-    "Uses precise evidence, e.g. “You, Mr. Gray, you yourself”, “rose-red youth”, “stain your cheek with shame”, “Stop!”, “let me try not to think”.",
-    "Explains the effect on the reader: unease and disturbance; we watch innocence being invaded and resistance fail.",
-    "Links to wider meaning, e.g. the beginning of corruption; influence working through flattery and shame."
+    "Identifies choices precisely, e.g. direct address and repetition, alliteration and colour imagery, the metaphor of staining, the dash, the self-correction.",
+    "Uses short, integrated evidence, e.g. “You, Mr. Gray, you yourself”, “rose-red youth”, “stain your cheek with shame”, “Stop!”, “let me try not to think”.",
+    "Explains how each effect is constructed (not how every reader feels), e.g. flattery and exposure combined; broken syntax enacting panic.",
+    "States the significance, e.g. influence working through shame; the beginning of Dorian’s corruption."
    ],
    "marks": 4,
-   "explain": "Effect answers should name both what the character feels and what the reader feels.",
-   "source": "LitLearn Paper 1 guide"
+   "explain": "The guide: explain how an effect is constructed rather than asserting how every reader feels.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-eff-09",
    "tile": "audience-effect",
    "type": "short",
-   "prompt": "Explain how two different readers might respond to this line. [3]\n\n“I like persons better than principles, and I like persons with no principles better than anything else in the world.” (Lord Henry, ch. 1)",
-   "answer": "The line builds through parallel clauses to a shocking twist, celebrating people “with no principles” as the best thing in the world. A reader who enjoys Wilde’s wit may find it a playful attack on Victorian moral seriousness and admire Lord Henry’s charm. A more morally serious reader, Victorian or modern, may feel uneasy, seeing in it a careless rejection of ethics that makes Lord Henry dangerous to someone as impressionable as Dorian.",
+   "prompt": "Give two defensible interpretations of this line, each supported by its wording. [3]\n\n“I like persons better than principles, and I like persons with no principles better than anything else in the world.” (Lord Henry, ch. 1)",
+   "answer": "The line builds through parallel clauses to a twist that celebrates people “with no principles” as the best thing in the world. Read as wit, it is a playful attack on Victorian moral seriousness: the balanced syntax and the comic escalation make Lord Henry charming. Read in the context of the novel’s concern with influence, it is a careless rejection of ethics, and the absolute “better than anything else in the world” makes him dangerous to someone as impressionable as Dorian.",
    "points": [
-    "Identifies the technique, e.g. parallelism building to a twist, inversion of moral values.",
-    "Explains one reader’s response with a reason, e.g. amused by the wit and the attack on Victorian earnestness.",
-    "Explains a contrasting response with a reason, e.g. disturbed by the rejection of ethics and its danger to Dorian."
+    "Identifies the choice, e.g. parallel clauses building to a twist; an inversion of moral values.",
+    "Gives one interpretation supported by the wording, e.g. a witty attack on Victorian earnestness.",
+    "Gives a contrasting interpretation supported by the wording, e.g. a rejection of ethics that makes him dangerous to Dorian."
    ],
    "marks": 3,
-   "explain": "Considering readers who resist a text is a quick way to show evaluation.",
-   "source": "LitLearn Paper 1 guide"
+   "explain": "Present readings as interpretations the words support, not as what every reader feels.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-eff-10",
    "tile": "audience-effect",
    "type": "flash",
-   "prompt": "What is the difference between the effect on a character and the effect on the reader?",
-   "answer": "A line can do different things to each. Lord Henry’s speech on youth frightens and excites Dorian; the reader may be amused by its wit but alarmed by what it is doing to him. Dramatic irony widens the gap.",
-   "explain": "Strong answers comment on both, and show how the gap creates meaning.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "What is the difference between the effect on a character and the effect of the passage?",
+   "answer": "A line can work differently on each. Lord Henry’s speech on youth frightens and excites Dorian; the passage, through dramatic irony, also lets us see what the speech is doing to him while he cannot.",
+   "explain": "Strong answers comment on both and show how the gap creates meaning.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-eff-11",
    "tile": "audience-effect",
    "type": "mcq",
-   "prompt": "Which sentence best links a technique to a wider implication?",
+   "prompt": "Which sentence best links a choice to a wider implication?",
    "options": [
     "The simile “like a revelation” makes Dorian’s vanity feel almost religious, hinting that beauty is becoming his new faith.",
-    "The simile “like a revelation” is a simile because it uses the word “like” to compare two things.",
+    "The simile “like a revelation” is a simile because it uses the word “like” to compare two different things.",
     "The simile “like a revelation” is very effective and makes the reader want to keep reading the novel.",
     "The simile “like a revelation” is used in chapter 2 when Dorian looks at his finished portrait."
    ],
    "answer": "The simile “like a revelation” makes Dorian’s vanity feel almost religious, hinting that beauty is becoming his new faith.",
-   "explain": "It moves from technique to effect to a wider idea about the novel.",
-   "source": "LitLearn Paper 1 guide"
+   "explain": "It moves from choice to effect to a wider idea: WHAT, HOW and SO WHAT in one sentence.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
+  },
+  {
+   "id": "eng-eff-12",
+   "tile": "audience-effect",
+   "type": "mcq",
+   "prompt": "Which is a speculative reader effect that the guide warns against?",
+   "options": [
+    "Every reader feels sorry for Basil and hates Lord Henry at this point in the chapter.",
+    "The short sentence “He was unconscious of the silence” isolates Basil’s blindness to Dorian’s change.",
+    "The dash in “Then—but” breaks Basil’s sentence, enacting a feeling he cannot put into words.",
+    "Repeating “exquisite” binds beauty to pain in Basil’s sense of what fate has in store for him."
+   ],
+   "answer": "Every reader feels sorry for Basil and hates Lord Henry at this point in the chapter.",
+   "explain": "It asserts how every reader feels; the other three explain how an effect is constructed.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-cri-01",
    "tile": "criteria",
    "type": "flash",
-   "prompt": "What are the four criteria for the semester test (the Paper 1 criteria) and their marks?",
-   "answer": "A Understanding and interpretation (5), B Analysis and evaluation (5), C Focus and organisation (5), D Language (5): 20 marks in total.",
+   "prompt": "What are the four criteria for the semester test and their marks?",
+   "answer": "A Understanding and interpretation (5), B Analysis and evaluation (5), C Focus and organization (5), D Language (5): 20 marks in total, on the IB 1-7 scale.",
    "explain": "Each criterion is marked separately, so a weak area cannot be hidden by a strong one.",
-   "source": "Semester test brief (Toddle, Nov 2026); IB L&L guide"
+   "source": "Teacher’s Paper 1 rubric (Toddle assessment tool, Nov 2026)"
   },
   {
    "id": "eng-cri-02",
    "tile": "criteria",
    "type": "flash",
-   "prompt": "What does Criterion A (Understanding and interpretation) reward in an extract from Dorian Gray?",
-   "answer": "Understanding of what literally happens in the passage, interpretation of its implications (e.g. Basil’s hidden love, Lord Henry’s manipulation), and well-chosen references to the extract that support your ideas.",
-   "explain": "Top marks need insight into larger implications and subtleties, not just the surface events.",
-   "source": "IB L&L guide"
+   "prompt": "What does Criterion A (Understanding and interpretation) reward at the top level?",
+   "answer": "‘A thorough and perceptive understanding of the literal meaning of the text’, ‘a convincing and insightful interpretation of larger implications and subtleties’, and references that are ‘well-chosen and effectively support the candidate’s ideas’.",
+   "explain": "In the guide’s terms: a clear thesis (interpretation), defensible implications and precise evidence.",
+   "source": "Teacher’s Paper 1 rubric (Toddle assessment tool, Nov 2026); DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-cri-03",
    "tile": "criteria",
    "type": "flash",
    "prompt": "What does Criterion B (Analysis and evaluation) reward?",
-   "answer": "Analysis of how Wilde’s choices (imagery, dialogue, narrative voice, syntax and so on) shape meaning, and evaluation of how they work. A response that mainly retells the passage stays in the low bands.",
-   "explain": "Evaluation means judging effect, e.g. how techniques combine, or how wit makes a dangerous idea charming.",
-   "source": "IB L&L guide"
+   "answer": "Analysis and evaluation of ‘how textual features and/or authorial choices shape meaning’. Level 1 is ‘descriptive’, level 2 ‘reliant on description’; level 5 is ‘insightful and convincing’ analysis with ‘a very good evaluation’ of how the choices shape meaning.",
+   "explain": "The guide’s Claim → Evidence → Analysis → Significance and its three-question test are designed for this criterion.",
+   "source": "Teacher’s Paper 1 rubric (Toddle assessment tool, Nov 2026); DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-cri-04",
    "tile": "criteria",
    "type": "flash",
-   "prompt": "What does Criterion C (Focus and organisation) reward?",
-   "answer": "A well-organised, coherent response that stays focused on the guiding question, with paragraphs that build a clear line of argument.",
-   "explain": "A clear thesis, topic sentences and linking phrases are the easiest Criterion C wins.",
-   "source": "IB L&L guide"
+   "prompt": "What does Criterion C (Focus and organization) reward?",
+   "answer": "‘How well organized, coherent and focused is the presentation of ideas?’ Level 5: ‘effectively organized and coherent’, with analysis that is ‘well focused’.",
+   "explain": "In the guide’s terms: a clear thesis, about three distinct claims that build an argument, links between paragraphs, and a conclusion that synthesises.",
+   "source": "Teacher’s Paper 1 rubric (Toddle assessment tool, Nov 2026); DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-cri-05",
    "tile": "criteria",
    "type": "flash",
    "prompt": "What does Criterion D (Language) reward?",
-   "answer": "Clear, varied and accurate language, and a register suited to formal literary analysis: precise vocabulary, correct grammar and punctuation, and confident use of terms such as free indirect style, epigram or foreshadowing.",
-   "explain": "Avoid slang and abbreviations; write “Lord Henry”, not “LH”.",
-   "source": "IB L&L teacher support material"
+   "answer": "Language that is clear, varied, accurate and ‘carefully chosen and precise’, with register and style ‘effective and appropriate to the task’: formal vocabulary, accurate grammar, and terms such as free indirect style or epigram used correctly.",
+   "explain": "The guide: ‘Prioritise clarity and precision’ over overcomplicated vocabulary; the final checklist asks for writing that is ‘clear, precise and formal’.",
+   "source": "Teacher’s Paper 1 rubric (Toddle assessment tool, Nov 2026); DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-cri-06",
    "tile": "criteria",
    "type": "mcq",
-   "prompt": "“The analysis is appropriate and at times insightful, with a good evaluation of how the features shape meaning.”\nWhich criterion and mark does this describe?",
+   "prompt": "‘The response demonstrates an appropriate and at times insightful analysis of textual features and/or authorial choices. There is a good evaluation of how such features and/or choices shape meaning.’\nWhich criterion and mark is this?",
    "options": [
     "B, 4 marks",
     "A, 4 marks",
@@ -3554,14 +3926,14 @@
     "B, 2 marks"
    ],
    "answer": "B, 4 marks",
-   "explain": "At-times-insightful analysis with good evaluation is the B4 level; B5 is insightful and convincing with very good evaluation.",
-   "source": "IB L&L guide"
+   "explain": "This is the B4 descriptor; B5 needs ‘insightful and convincing’ analysis and ‘a very good evaluation’.",
+   "source": "Teacher’s Paper 1 rubric (Toddle assessment tool, Nov 2026)"
   },
   {
    "id": "eng-cri-07",
    "tile": "criteria",
    "type": "mcq",
-   "prompt": "“The essay has some visible organisation, but there is little focus in the analysis.”\nWhich criterion and mark does this describe?",
+   "prompt": "‘Some organization is apparent in the presentation of ideas. There is little focus in the analysis.’\nWhich criterion and mark is this?",
    "options": [
     "C, 2 marks",
     "C, 4 marks",
@@ -3569,8 +3941,8 @@
     "A, 2 marks"
    ],
    "answer": "C, 2 marks",
-   "explain": "Organisation and focus belong to Criterion C; some organisation with little focus is the second level.",
-   "source": "IB L&L guide"
+   "explain": "Organisation and focus belong to Criterion C; this is the C2 descriptor.",
+   "source": "Teacher’s Paper 1 rubric (Toddle assessment tool, Nov 2026)"
   },
   {
    "id": "eng-cri-08",
@@ -3580,12 +3952,12 @@
    "options": [
     "B: Analysis and evaluation",
     "D: Language",
-    "C: Focus and organisation",
+    "C: Focus and organization",
     "All four criteria equally"
    ],
    "answer": "B: Analysis and evaluation",
-   "explain": "Retelling is description; Criterion B needs analysis of how Wilde’s choices create meaning.",
-   "source": "IB L&L guide"
+   "explain": "A response ‘reliant on description’ is B2 at best: the guide’s first common mistake is retelling the plot.",
+   "source": "Teacher’s Paper 1 rubric (Toddle assessment tool, Nov 2026); DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-cri-09",
@@ -3594,37 +3966,37 @@
    "prompt": "Which improvement would most directly raise a Criterion A mark?",
    "options": [
     "Interpreting what the extract implies, not just what happens",
-    "Using more semicolons and longer sentences",
-    "Adding a longer introduction about Wilde’s life",
-    "Writing a separate paragraph for every technique"
+    "Using more semicolons and longer sentences throughout",
+    "Adding a longer introduction about Wilde’s life and times",
+    "Writing a separate paragraph for every technique used"
    ],
    "answer": "Interpreting what the extract implies, not just what happens",
-   "explain": "Criterion A moves up from literal understanding to convincing interpretation of implications.",
-   "source": "IB L&L guide"
+   "explain": "A rises from ‘understanding of the literal meaning’ to ‘convincing interpretation of many implications’.",
+   "source": "Teacher’s Paper 1 rubric (Toddle assessment tool, Nov 2026)"
   },
   {
    "id": "eng-cri-10",
    "tile": "criteria",
    "type": "short",
-   "prompt": "Read this paragraph from a student response. Identify the criterion it would score lowest on, explain why, and suggest one specific improvement. [3]\n\n“In this extract Dorian looks at the painting. He sees that he is beautiful. Then he thinks that he will get old. He is very sad and starts to cry. Then Basil asks him if he likes it.”",
-   "answer": "It would score lowest on Criterion B, because it only retells events (Dorian looks, thinks, cries, Basil asks) without naming or analysing any of Wilde’s choices. To improve it, the student should analyse a feature, for example arguing that the simile “like a revelation” makes Dorian’s discovery of his beauty almost religious, and that the shift to “there would be a day” turns that joy into horror.",
+   "prompt": "Read this paragraph from a student response. Identify the criterion it would score lowest on, explain why, and suggest one specific improvement. [3]\n\n‘In this extract Dorian looks at the painting. He sees that he is beautiful. Then he thinks that he will get old. He is very sad and starts to cry. Then Basil asks him if he likes it.’",
+   "answer": "It would score lowest on Criterion B, because it is entirely descriptive: it retells events (Dorian looks, thinks, cries, Basil asks) without analysing any of Wilde’s choices. To improve it, the student should open with a claim and analyse a choice, e.g. that the simile “like a revelation” makes Dorian’s discovery of his beauty almost religious, and that the shift to “there would be a day” turns that joy into horror.",
    "points": [
     "Identifies Criterion B (Analysis and evaluation) as the weakest.",
-    "Explains why with reference to the paragraph: it retells the plot with no analysis of techniques or their effects.",
-    "Suggests a specific improvement, e.g. analysing the simile “like a revelation” or the shift to the future conditional."
+    "Explains why with reference to the paragraph: it retells the plot (descriptive) with no analysis of authorial choices.",
+    "Suggests a specific improvement, e.g. a claim plus analysis of “like a revelation” or the shift to the conditional."
    ],
    "marks": 3,
-   "explain": "Plot retelling without analysis is the classic B1-B2 response.",
-   "source": "IB L&L guide"
+   "explain": "Retelling the plot is the guide’s first common mistake and the classic B1-B2 response.",
+   "source": "Teacher’s Paper 1 rubric (Toddle assessment tool, Nov 2026); DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-cri-11",
    "tile": "criteria",
    "type": "flash",
-   "prompt": "What does “evaluation” mean in Criterion B for a literary extract?",
-   "answer": "Judging how well and how Wilde’s choices work together, e.g. how the beauty of the setting makes its threat more unsettling, or how Lord Henry’s wit makes his dangerous ideas attractive. It is not giving your opinion of the characters.",
-   "explain": "Phrases such as “crucially”, “more subtly” or “the combined effect is” signal evaluation.",
-   "source": "IB L&L guide"
+   "prompt": "What does ‘evaluation’ mean in Criterion B for a literary extract?",
+   "answer": "Judging how, and how well, Wilde’s choices shape meaning: e.g. how the beauty of the setting makes its threat more unsettling, or how Lord Henry’s wit makes dangerous ideas attractive. It is not giving your opinion of the characters.",
+   "explain": "In the guide’s method this is the SO WHAT? of each paragraph: why the choice matters.",
+   "source": "Teacher’s Paper 1 rubric (Toddle assessment tool, Nov 2026); DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-cri-12",
@@ -3633,73 +4005,82 @@
    "prompt": "Which sentence would earn the most credit under Criterion D (Language)?",
    "options": [
     "Wilde’s free indirect style lets Lord Henry’s delight in Basil’s distress emerge without comment, which quietly condemns him.",
-    "Wilde is really good at showing that Lord Henry is kind of mean to Basil and doesn’t care about him.",
-    "LH is happy that B is sad, which is shown by the narrator in the text in a good way.",
+    "Wilde is really good at showing that Lord Henry is kind of mean to Basil and doesn’t really care about him.",
+    "LH is happy that B is sad, which is shown by the narrator in the text in quite a good way.",
     "Wilde use free indirect style for showing Lord Henry thoughts, it show he enjoy Basil feeling."
    ],
    "answer": "Wilde’s free indirect style lets Lord Henry’s delight in Basil’s distress emerge without comment, which quietly condemns him.",
    "explain": "Precise vocabulary, accurate grammar and a formal register are what Criterion D rewards.",
-   "source": "IB L&L guide"
+   "source": "Teacher’s Paper 1 rubric (Toddle assessment tool, Nov 2026)"
+  },
+  {
+   "id": "eng-cri-13",
+   "tile": "criteria",
+   "type": "flash",
+   "prompt": "How does Mr Attree’s essay guide map onto the four criteria?",
+   "answer": "A: a clear thesis and defensible interpretations backed by well-chosen evidence. B: Claim → Evidence → Analysis → Significance, depth over breadth, no description. C: introduction, about three distinct claims that build, links, a synthesising conclusion. D: clear, precise, formal writing with accurate analytical verbs.",
+   "explain": "Following the guide’s structure and checklist is the most direct route to the rubric’s top levels.",
+   "source": "Teacher’s Paper 1 rubric (Toddle assessment tool, Nov 2026); DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-tim-01",
    "tile": "timing-planning",
    "type": "flash",
-   "prompt": "How should you divide the 75 minutes of the semester test?",
-   "answer": "Roughly 15-20 minutes reading, annotating and planning, about 50 minutes writing and 5 minutes checking. A good plan saves time later.",
-   "explain": "Keep the introduction quick (under 5 minutes) and never skip the conclusion.",
-   "source": "Semester test brief (Toddle, Nov 2026); LitLearn Paper 1 guide"
+   "prompt": "How does the guide divide the 75 minutes of the critical analysis exam?",
+   "answer": "15 minutes reading, annotating and planning; 55 minutes writing; 5 minutes reviewing.",
+   "explain": "Fifteen minutes is enough for three readings and a plan; the review is for the thesis, links and conclusion.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-tim-02",
    "tile": "timing-planning",
    "type": "flash",
-   "prompt": "What should you work out before you annotate techniques in the extract?",
-   "answer": "The basics: where the passage comes in chapters 1-2, who is present, what literally happens, whose perspective it follows, and what the guiding question asks you to focus on.",
-   "explain": "Knowing the context of the extract stops you analysing techniques in a vacuum.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "What should the first reading establish, according to the guide?",
+   "answer": "Understanding of the passage: What is happening? Who speaks? Whose perspective is represented? What central tension emerges?",
+   "explain": "In an extract from chapters 1-2, also place it: what has just happened and who is present.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-tim-03",
    "tile": "timing-planning",
    "type": "flash",
-   "prompt": "How should you annotate the extract?",
-   "answer": "Read the guiding question first. Divide the passage into two to four sections (e.g. description, dialogue, the turn); for each, note the main idea, the tone and the key techniques, with a few words on their effect.",
-   "explain": "Annotations should already point towards your thesis; avoid circling every device without a purpose.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "What is the second reading for, and which choices does the guide tell you to look at?",
+   "answer": "Identifying meaningful patterns in authorial choices, annotating selectively rather than highlighting every technique. Look at diction, imagery and symbolism, tone, characterisation, narrative perspective, structure and dialogue.",
+   "explain": "Each choice comes with a question, e.g. Diction: why these particular words? Structure: where are the contrasts, shifts and repetitions?",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-tim-04",
    "tile": "timing-planning",
    "type": "flash",
-   "prompt": "How long should your analysis be?",
-   "answer": "There is no word limit. LitLearn suggests about 800-1,000 words for SL, with balanced body paragraphs; depth of analysis matters more than length.",
-   "explain": "A common mistake is a huge first paragraph and rushed final points.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "What is the third reading for?",
+   "answer": "Establishing two or three important ideas that could become analytical paragraphs, organised around interpretative claims, not a list of techniques. Your thesis connects them.",
+   "explain": "If your plan reads ‘imagery, dialogue, structure’, turn each into a claim about meaning.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-tim-05",
    "tile": "timing-planning",
    "type": "flash",
-   "prompt": "In which order should you analyse a prose extract?",
-   "answer": "Usually section by section, following how the passage develops (e.g. calm description, then the conversation, then the shift in tone), or by idea. Never go line by line.",
-   "explain": "Following the extract’s movement gives the essay a natural structure and makes shifts easy to analyse.",
-   "source": "LitLearn Paper 1 guide"
+   "prompt": "Why does the guide say ‘read the question first’?",
+   "answer": "So you annotate with the task in mind. You do not need to identify every technique, only the choices that help you answer the question.",
+   "explain": "Selective annotation is faster and leads straight to a focused thesis (Criterion C).",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-tim-06",
    "tile": "timing-planning",
    "type": "mcq",
-   "prompt": "You have 75 minutes for one textual analysis. Which plan is most sensible?",
+   "prompt": "You have 75 minutes for one critical analysis. Which plan matches the guide?",
    "options": [
-    "15 min annotate and plan, 55 min write, 5 min check",
-    "5 min read, 70 min write, no time for checking",
-    "40 min annotate, 30 min write, 5 min check",
-    "Start writing straight away and plan as you go"
+    "15 min reading, annotating and planning; 55 min writing; 5 min reviewing",
+    "5 min reading; 70 min writing; no time left for reviewing at the end",
+    "40 min annotating and planning; 30 min writing; 5 min reviewing",
+    "Start writing at once and plan as you go, reviewing if there is time"
    ],
-   "answer": "15 min annotate and plan, 55 min write, 5 min check",
-   "explain": "Enough planning for a focused thesis, enough writing time for depth, and time to fix errors for Criterion D.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "15 min reading, annotating and planning; 55 min writing; 5 min reviewing",
+   "explain": "This is the guide’s exact timing for a 75-minute critical analysis.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-tim-07",
@@ -3707,14 +4088,14 @@
    "type": "mcq",
    "prompt": "Halfway through, you realise you have written 500 words on your first body paragraph. What should you do?",
    "options": [
-    "Close the point with a link and move on, so later points are not rushed",
-    "Keep going, because one long paragraph shows depth",
-    "Cross everything out and start the essay again",
-    "Plan to skip the conclusion entirely to save time"
+    "Finish the point with its significance and move on to your next claim",
+    "Keep going, because one very long paragraph always shows more depth",
+    "Cross everything out and start the whole essay again from the beginning",
+    "Plan to skip the conclusion so that you have enough time to finish"
    ],
-   "answer": "Close the point with a link and move on, so later points are not rushed",
-   "explain": "Balanced paragraphs and a finished essay with a conclusion help Criterion C.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "Finish the point with its significance and move on to your next claim",
+   "explain": "The guide wants about three distinct claims and a conclusion that synthesises; balance matters for Criterion C.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-tim-08",
@@ -3722,54 +4103,81 @@
    "type": "mcq",
    "prompt": "Which annotation is the most useful?",
    "options": [
-    "“Personification: time ‘jealous’ → youth under attack, urgency”",
-    "“Personification is used here in the text”",
-    "“Interesting language in this section”",
-    "“Important part, read again later”"
+    "‘Personification: time “jealous” → youth under attack, urgency’",
+    "‘Personification used here: an important technique’",
+    "‘Interesting language in this section of the passage’",
+    "‘Important part about time, read it again later’"
    ],
-   "answer": "“Personification: time ‘jealous’ → youth under attack, urgency”",
-   "explain": "A useful annotation names the technique and its effect in a few words.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "‘Personification: time “jealous” → youth under attack, urgency’",
+   "explain": "A useful annotation names the choice, the words and their effect, so it can become part of a claim.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-tim-09",
    "tile": "timing-planning",
    "type": "short",
-   "prompt": "Write a brief plan (a thesis plus three paragraph points) for this extract and guiding question. [4]\n\nDorian Gray stepped up on the dais with the air of a young Greek martyr, and made a little moue of discontent to Lord Henry, to whom he had rather taken a fancy. He was so unlike Basil. They made a delightful contrast. And he had such a beautiful voice. After a few moments he said to him, “Have you really a very bad influence, Lord Henry? As bad as Basil says?”\n“There is no such thing as a good influence, Mr. Gray. All influence is immoral—immoral from the scientific point of view.”\n\nGuiding question: How does Wilde present the beginning of Lord Henry’s influence over Dorian?",
-   "answer": "Thesis: Wilde presents the start of Lord Henry’s influence as a subtle attraction, built through Dorian’s admiring perspective and Lord Henry’s calm paradox, so that corruption begins as charm.\n1. Dorian’s pose: the simile “the air of a young Greek martyr” idealises him and hints at sacrifice; the “moue of discontent” shows playful complicity with Lord Henry.\n2. Dorian’s perspective: free indirect style (“He was so unlike Basil. They made a delightful contrast.”) shows him already preferring Lord Henry and charmed by his “beautiful voice”.\n3. Lord Henry’s reply: the paradox “There is no such thing as a good influence” and the scientific phrase “from the scientific point of view” present influence as an experiment, ironically at the moment it begins.",
+   "prompt": "Write a brief plan (a thesis plus three claims) for this extract and guiding question. [4]\n\nDorian Gray stepped up on the dais with the air of a young Greek martyr, and made a little moue of discontent to Lord Henry, to whom he had rather taken a fancy. He was so unlike Basil. They made a delightful contrast. And he had such a beautiful voice. After a few moments he said to him, “Have you really a very bad influence, Lord Henry? As bad as Basil says?”\n“There is no such thing as a good influence, Mr. Gray. All influence is immoral—immoral from the scientific point of view.”\n\nGuiding question: How does Wilde present the beginning of Lord Henry’s influence over Dorian?",
+   "answer": "Thesis: Wilde contrasts Dorian’s playful attraction with Lord Henry’s calm paradox, using free indirect style and scientific diction to suggest that corruption begins as charm.\n1. Claim: Dorian is idealised and already complicit. Evidence: “the air of a young Greek martyr”, “a little moue of discontent”. Significance: beauty marked for sacrifice.\n2. Claim: Dorian’s perspective shows the attraction. Evidence: “He was so unlike Basil. They made a delightful contrast.” Significance: Basil is displaced before Lord Henry argues.\n3. Claim: Lord Henry denies influence while exercising it. Evidence: “There is no such thing as a good influence”, “from the scientific point of view”. Significance: Dorian becomes an experiment.",
    "points": [
-    "Gives a thesis that answers the guiding question and states an interpretation (e.g. influence beginning as charm).",
-    "Plans a point on Dorian’s pose or appearance, e.g. the Greek martyr simile, the moue.",
-    "Plans a point on perspective, e.g. free indirect style showing Dorian’s attraction and the contrast with Basil.",
-    "Plans a point on Lord Henry’s speech, e.g. the paradox about influence and the scientific diction; each point linked to the question."
+    "Gives a thesis that addresses the question, is specific to the passage and states an interpretation (e.g. influence beginning as charm).",
+    "Plans a distinct claim on Dorian’s pose, e.g. the Greek martyr simile or the moue, with evidence and significance.",
+    "Plans a distinct claim on perspective, e.g. free indirect style showing Dorian’s attraction and the contrast with Basil.",
+    "Plans a distinct claim on Lord Henry’s reply, e.g. the paradox and scientific diction; each claim linked to the question."
    ],
    "marks": 4,
-   "explain": "A plan is short notes, not full sentences; but each point should already contain an effect and a link to the question.",
-   "source": "LitLearn Paper 1 guide"
+   "explain": "A plan is notes, not full sentences, but each claim should already have its evidence and its SO WHAT.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder); Wilde, The Picture of Dorian Gray (1891), ch. 1-2"
   },
   {
    "id": "eng-tim-10",
    "tile": "timing-planning",
    "type": "flash",
    "prompt": "How should you prepare when you know the extract will come from chapters 1-2?",
-   "answer": "Reread both chapters; learn 20-30 short key quotations; know what comes just before and after each likely passage; practise timed analyses on three or four extracts; and revise tone words and phrase-bank expressions.",
-   "explain": "Knowing the context of the extract helps Criterion A, but always analyse the printed passage first.",
-   "source": "Semester test brief (Toddle, Nov 2026)"
+   "answer": "Reread both chapters so you can place any passage; learn short quotations; practise timed essays with the guide’s 15/55/5 split and its introduction, three-claim body and conclusion; revise tone words and analytical verbs.",
+   "explain": "In the exam itself, stay close to the printed passage: use wider knowledge only when it clarifies the extract.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   },
   {
    "id": "eng-tim-11",
    "tile": "timing-planning",
    "type": "mcq",
-   "prompt": "You are given an extract from chapter 2. How much should you write about events in later chapters of the novel?",
+   "prompt": "You are given an extract from chapter 2. How much should you write about later chapters?",
    "options": [
-    "Very little: a brief link at most, because the task is to analyse the extract",
-    "A full paragraph summarising the rest of the plot",
-    "Nothing at all, even if it helps explain foreshadowing",
-    "As much as possible, to show you have read the whole novel"
+    "Very little: only when it clarifies the extract and your argument",
+    "A full paragraph summarising the rest of the novel’s plot",
+    "Nothing at all, even when it would explain foreshadowing",
+    "As much as possible, to show that you have read the whole novel"
    ],
-   "answer": "Very little: a brief link at most, because the task is to analyse the extract",
-   "explain": "A short reference can support an interpretation of foreshadowing; the analysis must stay on the passage.",
-   "source": "LitLearn Paper 1 guide"
+   "answer": "Very little: only when it clarifies the extract and your argument",
+   "explain": "The guide: ‘Stay close to the passage. Use wider knowledge of the novel only when it clarifies the extract and your argument.’",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-tim-12",
+   "tile": "timing-planning",
+   "type": "flash",
+   "prompt": "What should you do in the final 5-minute review?",
+   "answer": "Review your argument: check the thesis, the paragraph links and the conclusion, and fix unclear sentences first.",
+   "explain": "Clarity first: an unclear sentence costs more under Criteria C and D than a missed comma.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-tim-13",
+   "tile": "timing-planning",
+   "type": "flash",
+   "prompt": "What eight points are on the guide’s final checklist?",
+   "answer": "Clear thesis in the introduction; a distinct claim in each body paragraph; precise evidence and analysis of choices; I explain why observations matter; the paragraphs develop a coherent argument; structure considered as well as language; a conclusion that synthesises; clear, precise, formal writing.",
+   "explain": "Use it in the review minutes, and when you self-mark practice papers.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
+  },
+  {
+   "id": "eng-tim-14",
+   "tile": "timing-planning",
+   "type": "flash",
+   "prompt": "What does the guide mean by ‘look for patterns’ and ‘examine the opening and ending’?",
+   "answer": "Connected choices (repeated words, linked images, contrasts) often matter more than isolated devices. Compare how the extract starts and ends, and notice shifts in tone, perspective, imagery or character behaviour across it.",
+   "explain": "A pattern or a shift is often the best basis for a claim, e.g. Dorian’s move from silent wonder to a spoken wish.",
+   "source": "DP1 Critical Analysis Essay Guide, Exam Edition (Mr Attree, Course Introduction folder)"
   }
  ]
 }
