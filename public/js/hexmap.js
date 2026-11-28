@@ -204,18 +204,27 @@ export function mountMap(container, data, opts) {
       refs.append(s('line', { x1: sh.x + 14, y1: sh.y + 14 + ((sh.h - 28) / ny) * j, x2: sh.x + 19, y2: sh.y + 14 + ((sh.h - 28) / ny) * j, stroke: '#1F2A30', 'stroke-width': 0.6 }));
     }
     svg.append(refs);
-    // compass + scale bar in the bottom-right corner of the sheet
-    const cx = sh.x + sh.w - 46, cy = sh.y + 62;
-    svg.append(s('g', { 'aria-hidden': 'true' },
-      s('circle', { cx, cy, r: 17, fill: 'none', stroke: '#56636A', 'stroke-width': 0.7 }),
-      s('path', { d: `M${cx} ${cy - 24}L${cx + 4} ${cy}L${cx} ${cy + 24}L${cx - 4} ${cy}Z`, fill: '#1F2A30' }),
-      s('path', { d: `M${cx - 24} ${cy}L${cx} ${cy - 3}L${cx + 24} ${cy}L${cx} ${cy + 3}Z`, fill: 'none', stroke: '#1F2A30', 'stroke-width': 0.8 }),
-      s('text', { x: cx, y: cy - 28, class: 'frame-ref', 'text-anchor': 'middle' }, 'N')));
-    const sx = sh.x + sh.w - 30 - SIZE * SQ3 * 2, sy = sh.y + 112;
-    svg.append(s('g', { 'aria-hidden': 'true' },
-      s('rect', { x: sx, y: sy - 4, width: SIZE * SQ3, height: 4, fill: '#1F2A30' }),
-      s('rect', { x: sx + SIZE * SQ3, y: sy - 4, width: SIZE * SQ3, height: 4, fill: '#ECE5D4', stroke: '#1F2A30', 'stroke-width': 0.8 }),
-      s('text', { x: sx + SIZE * SQ3 * 2, y: sy + 13, class: 'frame-ref', 'text-anchor': 'end' }, '1 HEX = 1 TOPIC')));
+    // compass + scale bar: in whichever sheet corner has no tiles under it
+    const gw = SIZE * SQ3 * 2 + 70, gh = 96;
+    const corners = [
+      { x: sh.x + sh.w - 22 - gw, y: sh.y + 22 }, { x: sh.x + 22, y: sh.y + 22 },
+      { x: sh.x + sh.w - 22 - gw, y: sh.y + sh.h - 22 - gh }, { x: sh.x + 22, y: sh.y + sh.h - 22 - gh },
+    ];
+    const free = (c) => ![...L.pos.values()].some((p) => p.x + SIZE > c.x && p.x - SIZE < c.x + gw && p.y + SIZE > c.y && p.y - SIZE < c.y + gh);
+    const spot = corners.find(free);
+    if (spot) {
+      const cx = spot.x + gw - 24, cy = spot.y + 40;
+      svg.append(s('g', { 'aria-hidden': 'true' },
+        s('circle', { cx, cy, r: 17, fill: 'none', stroke: '#56636A', 'stroke-width': 0.7 }),
+        s('path', { d: `M${cx} ${cy - 24}L${cx + 4} ${cy}L${cx} ${cy + 24}L${cx - 4} ${cy}Z`, fill: '#1F2A30' }),
+        s('path', { d: `M${cx - 24} ${cy}L${cx} ${cy - 3}L${cx + 24} ${cy}L${cx} ${cy + 3}Z`, fill: 'none', stroke: '#1F2A30', 'stroke-width': 0.8 }),
+        s('text', { x: cx, y: cy - 28, class: 'frame-ref', 'text-anchor': 'middle' }, 'N')));
+      const sx = spot.x, sy = spot.y + 86;
+      svg.append(s('g', { 'aria-hidden': 'true' },
+        s('rect', { x: sx, y: sy - 4, width: SIZE * SQ3, height: 4, fill: '#1F2A30' }),
+        s('rect', { x: sx + SIZE * SQ3, y: sy - 4, width: SIZE * SQ3, height: 4, fill: '#ECE5D4', stroke: '#1F2A30', 'stroke-width': 0.8 }),
+        s('text', { x: sx, y: sy - 9, class: 'frame-ref' }, '1 HEX = 1 TOPIC')));
+    }
 
     // islands: coast halo then coastline
     for (const rg of L.regions) {
