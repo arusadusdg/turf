@@ -746,9 +746,9 @@
       "tile": "nucleotides",
       "type": "flash",
       "prompt": "What is the genetic material of all living organisms?",
-      "answer": "DNA. Some viruses use RNA as their genetic material instead, but viruses are not considered to be living.",
-      "explain": "This is why DNA is described as the genetic material of all living organisms.",
-      "source": "IB syllabus"
+      "answer": "DNA (deoxyribonucleic acid). It stores the genetic information of all living organisms, and this universality is evidence for common ancestry among all life on Earth.",
+      "explain": "The IB guide adds that some viruses use RNA as their genetic material, but viruses are not considered to be living. That point was not on the class slides.",
+      "source": "Teacher slides: A1.2 Nucleic acids; IB Biology guide 2025, A1.2.1"
     },
     {
       "id": "bio-nuc-04",
@@ -857,6 +857,39 @@
       "answer": "Both the circle and the rectangle",
       "explain": "The pentose sugar (pentagon) is in the middle: the phosphate (circle) is bonded on one side and the base (rectangle) on the other.",
       "source": "IB Biology guide 2025, A1.2.2"
+    },
+    {
+      "id": "bio-nuc-12",
+      "tile": "nucleotides",
+      "type": "flash",
+      "prompt": "Define polymer and monomer, and state the monomer of DNA and RNA.",
+      "answer": "A polymer is a large molecule made up of many repeating smaller units called monomers. DNA and RNA are polymers of nucleotides.",
+      "explain": "Nucleotides are joined by condensation to make the polymer; the same idea applies to proteins (amino acids) and polysaccharides (monosaccharides).",
+      "source": "Teacher slides: A1.2 Nucleic acids"
+    },
+    {
+      "id": "bio-nuc-13",
+      "tile": "nucleotides",
+      "type": "flash",
+      "prompt": "In DNA, what are the genetic messages, or genes?",
+      "answer": "The sequences of nitrogenous bases (adenine, thymine, cytosine and guanine) attached along the length of the molecule.",
+      "explain": "The sugars and phosphates form the structural framework; only the order of the bases carries information.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
+    },
+    {
+      "id": "bio-nuc-14",
+      "tile": "nucleotides",
+      "type": "mcq",
+      "prompt": "Which describes the sugar in a nucleotide?",
+      "options": [
+        "A five-carbon monosaccharide (pentose)",
+        "A six-carbon monosaccharide (hexose)",
+        "A disaccharide made of two pentoses",
+        "A three-carbon sugar bonded to the phosphate"
+      ],
+      "answer": "A five-carbon monosaccharide (pentose)",
+      "explain": "The sugar is a pentose: deoxyribose in DNA and ribose in RNA. Glucose is a hexose and is not found in nucleotides.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
     },
     {
       "id": "bio-bb-01",
@@ -1002,13 +1035,49 @@
       "source": "IB Biology guide 2025, A1.2.3 and A1.2.5"
     },
     {
+      "id": "bio-bb-13",
+      "tile": "sugar-phosphate",
+      "type": "calc",
+      "prompt": "An RNA molecule contains 322 nucleotides. How many molecules of water are released during its synthesis?",
+      "answer": "321",
+      "unit": "molecules",
+      "tolerance": 0,
+      "marks": 1,
+      "explain": "One water molecule is released for each bond formed between nucleotides. 322 nucleotides in a chain are joined by 322 − 1 = 321 bonds, so 321 water molecules are released.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
+    },
+    {
+      "id": "bio-bb-14",
+      "tile": "sugar-phosphate",
+      "type": "flash",
+      "prompt": "What is condensation of nucleotides?",
+      "answer": "The process by which two nucleotides join to form a dinucleotide (or a longer chain) with the release of a water molecule. The bond forms between the sugar of one nucleotide and the phosphate group of the next.",
+      "explain": "Covalent bonds between the phosphate and the sugar form a strong backbone in the molecule.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
+    },
+    {
+      "id": "bio-bb-15",
+      "tile": "sugar-phosphate",
+      "type": "mcq",
+      "prompt": "When an RNA molecule is synthesised, the number of water molecules produced is equal to:",
+      "options": [
+        "the number of bonds formed between nucleotides",
+        "the number of nucleotides in the molecule",
+        "twice the number of nucleotides in the molecule",
+        "the number of uracil bases in the molecule"
+      ],
+      "answer": "the number of bonds formed between nucleotides",
+      "explain": "Each condensation reaction forms one bond and releases one water molecule. A chain of n nucleotides has n − 1 bonds, e.g. 322 nucleotides release 321 water molecules.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
+    },
+    {
       "id": "bio-helix-01",
       "tile": "double-helix",
       "type": "flash",
       "prompt": "Describe the structure of DNA in one sentence.",
       "answer": "A double helix made of two antiparallel strands of nucleotides, linked by hydrogen bonds between complementary base pairs (A with T, C with G).",
       "explain": "Learn the key words: double helix, antiparallel, hydrogen bonds, complementary base pairs.",
-      "source": "IB syllabus"
+      "source": "Teacher slides: A1.2 Nucleic acids; IB syllabus"
     },
     {
       "id": "bio-helix-02",
@@ -1024,9 +1093,9 @@
       "tile": "double-helix",
       "type": "flash",
       "prompt": "State the complementary base pairing rules in DNA.",
-      "answer": "Adenine pairs with thymine, and cytosine pairs with guanine.",
-      "explain": "In RNA, adenine pairs with uracil instead. A–T pairs have two hydrogen bonds and C–G pairs three, but the IB guide says you do not need to memorise these numbers.",
-      "source": "Mock Exam Biology SL Paper 1 (A1.1, A1.2, A2.2)"
+      "answer": "Adenine pairs with thymine (A = T, two hydrogen bonds) and cytosine pairs with guanine (C ≡ G, three hydrogen bonds).",
+      "explain": "In RNA, adenine pairs with uracil instead. The class slides teach the numbers of hydrogen bonds; the IB guide says SL students do not have to recall them, so learn them for the class test.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
     },
     {
       "id": "bio-helix-04",
@@ -1128,14 +1197,14 @@
       "tile": "double-helix",
       "type": "short",
       "prompt": "Explain why the two strands of DNA can be separated easily but the base sequence of each strand stays stable. [2]",
-      "answer": "The two strands are held together by hydrogen bonds between bases, which are individually weak and can be broken, for example by enzymes during replication. The nucleotides within each strand are joined by strong covalent bonds in the sugar–phosphate backbone, so the base sequence is not changed when the strands separate.",
+      "answer": "The two strands are held together by hydrogen bonds between bases, which are strong enough to hold the strands together but weak enough to be unzipped by enzymes, for example during replication. The nucleotides within each strand are joined by strong covalent bonds in the sugar–phosphate backbone, so the base sequence is not changed when the strands separate.",
       "points": [
         "Strands held together by hydrogen bonds, which are weak / easily broken.",
         "Nucleotides within a strand joined by strong covalent bonds (sugar–phosphate backbone), so the sequence is kept."
       ],
       "marks": 2,
       "explain": "Name both bond types and say which is weak and which is strong.",
-      "source": "IB syllabus"
+      "source": "Teacher slides: A1.2 Nucleic acids; IB syllabus"
     },
     {
       "id": "bio-helix-12",
@@ -1157,6 +1226,45 @@
       "marks": 1,
       "explain": "Every base pair is either A–T or C–G, so C–G pairs = 80 − 50 = 30 million. A 2025 markscheme rejected the bare number without 'million', so always give the unit.",
       "source": "IB Biology guide 2025, A1.2.6; 2025 IB SL markschemes (accepted/rejected answers, paraphrased)"
+    },
+    {
+      "id": "bio-helix-14",
+      "tile": "double-helix",
+      "type": "flash",
+      "prompt": "DNA is often described as a twisted ladder. What are the sides and the rungs of the ladder?",
+      "answer": "The sides are the two sugar–phosphate backbones: alternating sugars and phosphates held by strong covalent bonds. The rungs are pairs of nitrogenous bases (A, T, C, G) connected by hydrogen bonds. The ladder is twisted into a double helix, and its two strands run in opposite directions (antiparallel).",
+      "explain": "Strong covalent bonds along each side, weaker hydrogen bonds across the rungs.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
+    },
+    {
+      "id": "bio-helix-15",
+      "tile": "double-helix",
+      "type": "mcq",
+      "prompt": "How many hydrogen bonds join cytosine to guanine in a DNA base pair?",
+      "options": [
+        "Three",
+        "Two",
+        "One",
+        "Four"
+      ],
+      "answer": "Three",
+      "explain": "The slides write C ≡ G (three hydrogen bonds) and A = T (two hydrogen bonds).",
+      "source": "Teacher slides: A1.2 Nucleic acids"
+    },
+    {
+      "id": "bio-helix-16",
+      "tile": "double-helix",
+      "type": "mcq",
+      "prompt": "In the twisted-ladder model of DNA, what forms the rungs of the ladder?",
+      "options": [
+        "Pairs of nitrogenous bases joined by hydrogen bonds",
+        "Alternating sugars and phosphates joined by covalent bonds",
+        "Phosphate groups joined to each other by hydrogen bonds",
+        "Deoxyribose sugars joined to each other by covalent bonds"
+      ],
+      "answer": "Pairs of nitrogenous bases joined by hydrogen bonds",
+      "explain": "The sugar–phosphate backbones form the sides of the ladder; the complementary base pairs form the rungs.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
     },
     {
       "id": "bio-rna-01",
@@ -1306,22 +1414,31 @@
       "source": "2025 IB SL markschemes (accepted/rejected answers, paraphrased)"
     },
     {
+      "id": "bio-rna-13",
+      "tile": "dna-vs-rna",
+      "type": "flash",
+      "prompt": "Class task (A1.2.7): what should a table comparing DNA and RNA show?",
+      "answer": "Sugar: deoxyribose in DNA, ribose in RNA. Bases: adenine, thymine, cytosine and guanine in DNA; adenine, uracil, cytosine and guanine in RNA. Strands: DNA has two antiparallel strands (double helix); RNA usually has one. Both are polymers of nucleotides with a sugar–phosphate backbone.",
+      "explain": "Write each row as a pair (DNA ... / RNA ...), and use the full names of the bases. Adenine pairs with thymine in DNA but with uracil in RNA.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
+    },
+    {
       "id": "bio-code-01",
       "tile": "genetic-code",
       "type": "flash",
       "prompt": "Why can DNA store an almost limitless amount of information?",
-      "answer": "Any base can follow any other along a strand, so a sequence n bases long has 4ⁿ possible base sequences. Even short sequences have huge numbers of combinations, and DNA molecules are millions of bases long.",
-      "explain": "For example, a sequence only 10 bases long has 4¹⁰ = 1 048 576 possible sequences.",
-      "source": "IB syllabus"
+      "answer": "DNA has only four bases (A, C, T and G), but the order in which they can be arranged is almost immeasurable, and any length of DNA molecule with any base sequence is possible. This diversity gives DNA a limitless capacity for storing genetic information.",
+      "explain": "Base pairing between strands is fixed (A with T, C with G), but the order of bases along a strand is not. The slides measure information storage by the number of genes an organism has.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
     },
     {
       "id": "bio-code-02",
       "tile": "genetic-code",
       "type": "flash",
       "prompt": "What does it mean that the genetic code is universal?",
-      "answer": "The same codons code for the same amino acids in almost all organisms, from bacteria to humans. Only a few minor variations are known.",
-      "explain": "That is why a human gene inserted into a bacterium can be used to make the human protein.",
-      "source": "IB syllabus"
+      "answer": "The genetic code (the way triplets of bases, codons, specify amino acids) is nearly identical in all living organisms, from bacteria to humans. For example, the codon AUG codes for methionine, the start codon, in almost all species.",
+      "explain": "That is why a human gene inserted into bacteria still makes the correct human protein.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
     },
     {
       "id": "bio-code-03",
@@ -1329,8 +1446,8 @@
       "type": "flash",
       "prompt": "Why is the universal genetic code evidence for universal common ancestry?",
       "answer": "The code is arbitrary, so it is very unlikely that exactly the same code evolved independently many times. The simplest explanation is that all organisms inherited it from one common ancestor.",
-      "explain": "It is not evidence for convergent evolution, which would produce similar features independently.",
-      "source": "Mock Exam Biology SL Paper 1 (A1.1, A1.2, A2.2)"
+      "explain": "Evolution modified genes, but the basic code remained unchanged. The shared code is not evidence for convergent evolution, which would produce similar features independently.",
+      "source": "Teacher slides: A1.2 Nucleic acids; Mock Exam Biology SL Paper 1 (A1.1, A1.2, A2.2)"
     },
     {
       "id": "bio-code-04",
@@ -1339,18 +1456,6 @@
       "prompt": "How does complementary base pairing allow genetic information to be expressed?",
       "answer": "During transcription, free RNA nucleotides pair with the bases of a DNA template strand (A with U, T with A, C with G, G with C), so the mRNA carries a copy of the gene's information that can be translated into a protein.",
       "explain": "Replication copies DNA; expression (transcription then translation) uses the information to make proteins.",
-      "source": "IB syllabus"
-    },
-    {
-      "id": "bio-code-05",
-      "tile": "genetic-code",
-      "type": "calc",
-      "prompt": "How many different base sequences are possible for a DNA strand that is 5 bases long?",
-      "answer": "1024",
-      "unit": "sequences",
-      "tolerance": 0,
-      "marks": 1,
-      "explain": "There are 4 choices of base at each position, so 4⁵ = 4 × 4 × 4 × 4 × 4 = 1 024.",
       "source": "IB syllabus"
     },
     {
@@ -1393,21 +1498,6 @@
       ],
       "answer": "Bases can be arranged in any sequence along very long strands",
       "explain": "Base pairing is fixed (A–T, C–G), but the order along a strand is not restricted.",
-      "source": "IB syllabus"
-    },
-    {
-      "id": "bio-code-09",
-      "tile": "genetic-code",
-      "type": "mcq",
-      "prompt": "How many different base sequences are possible for a DNA strand that is 4 bases long?",
-      "options": [
-        "16",
-        "64",
-        "256",
-        "1 024"
-      ],
-      "answer": "256",
-      "explain": "4⁴ = 256. 16 is 4 × 4 (wrong method) and 64 is 4³.",
       "source": "IB syllabus"
     },
     {
@@ -1455,9 +1545,9 @@
       "tile": "genetic-code",
       "type": "flash",
       "prompt": "What does it mean that DNA stores information 'with great economy'?",
-      "answer": "A huge amount of information fits into a tiny space: a human cell's DNA has over 6 billion base pairs, about 2 m of DNA, yet it fits inside a nucleus only a few micrometres across.",
+      "answer": "A huge amount of information fits into a very small space: just four bases, arranged in any order along very long molecules, are enough to hold all of an organism's genes (about 20,000 in humans) inside a nucleus only a few micrometres across.",
       "explain": "Any length of DNA with any base sequence is possible, so its capacity for storing information is effectively limitless.",
-      "source": "IB Biology guide 2025, A1.2.9"
+      "source": "Teacher slides: A1.2 Nucleic acids; IB Biology guide 2025, A1.2.9"
     },
     {
       "id": "bio-code-14",
@@ -1473,6 +1563,84 @@
       "answer": "The code is arbitrary, so identical codes are unlikely to arise independently",
       "explain": "Many different codes would work equally well, so sharing one code is best explained by inheritance from a common ancestor. Organisms share the code, not the same genes.",
       "source": "IB Biology guide 2025, A1.2.10"
+    },
+    {
+      "id": "bio-code-15",
+      "tile": "genetic-code",
+      "type": "flash",
+      "prompt": "Give the approximate number of genes in E. coli, the fruit fly, humans and the water flea, and what these numbers show.",
+      "answer": "E. coli about 4,000; fruit fly (Drosophila) about 14,000; human (Homo sapiens) about 20,000; water flea (Daphnia) about 31,000. Different species have different numbers of genes, and the water flea has more genes than a human, so gene count is not the only factor determining complexity.",
+      "explain": "The slides use the number of genes as one way to measure how much information an organism's DNA holds.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
+    },
+    {
+      "id": "bio-code-16",
+      "tile": "genetic-code",
+      "type": "mcq",
+      "prompt": "Which of these organisms has the most genes?",
+      "options": [
+        "Water flea (Daphnia)",
+        "Human (Homo sapiens)",
+        "Fruit fly (Drosophila)",
+        "Bacterium (E. coli)"
+      ],
+      "answer": "Water flea (Daphnia)",
+      "explain": "Water flea about 31,000 genes, human about 20,000, fruit fly about 14,000, E. coli about 4,000. More genes does not always mean more complex.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
+    },
+    {
+      "id": "bio-code-17",
+      "tile": "genetic-code",
+      "type": "short",
+      "prompt": "Approximate gene numbers: E. coli 4,000; fruit fly 14,000; human 20,000; water flea 31,000.\nEvaluate the claim that organisms with more genes are more complex. [2]",
+      "answer": "The data partly support the claim: the human has more genes than E. coli and the fruit fly. However, the water flea has more genes than a human (31,000 compared with 20,000), so having more genes does not always mean an organism is more complex: gene number is not the only factor determining complexity.",
+      "points": [
+        "Supporting evidence: humans have more genes than E. coli / the fruit fly.",
+        "Against: the water flea has more genes than humans (31,000 vs 20,000).",
+        "So gene number is not the only factor that determines complexity / the claim is not fully supported."
+      ],
+      "marks": 2,
+      "explain": "Evaluate needs evidence for and against, then a judgement. Quote the numbers from the data.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
+    },
+    {
+      "id": "bio-code-18",
+      "tile": "genetic-code",
+      "type": "flash",
+      "prompt": "Give the example of a codon used to show that the genetic code is universal.",
+      "answer": "The codon AUG codes for methionine, and acts as the start codon, in almost all species.",
+      "explain": "The same codon meaning the same amino acid in bacteria and humans is what makes the code universal, and supports a common evolutionary origin.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
+    },
+    {
+      "id": "bio-code-19",
+      "tile": "genetic-code",
+      "type": "calc",
+      "prompt": "A water flea has about 31,000 genes and a human about 20,000. How many more genes does the water flea have?",
+      "answer": "11000",
+      "unit": "genes",
+      "tolerance": 0,
+      "marks": 1,
+      "explain": "31,000 − 20,000 = 11,000 genes. The water flea has more genes than a human, so gene number is not the only factor that determines complexity.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
+    },
+    {
+      "id": "bio-code-20",
+      "tile": "genetic-code",
+      "type": "flash",
+      "prompt": "How does the strength of the hydrogen bonds between base pairs allow DNA to be used as a template?",
+      "answer": "The hydrogen bonds are strong enough to hold the two strands together, but weak enough to be unzipped by enzymes. Once separated, each strand can act as a template for replication or transcription.",
+      "explain": "The slides call this functional stability. Specific pairing (A with T, G with C) makes the copying accurate.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
+    },
+    {
+      "id": "bio-code-21",
+      "tile": "genetic-code",
+      "type": "flash",
+      "prompt": "What is the genetic code?",
+      "answer": "The system by which triplets of bases (codons) in DNA or mRNA specify amino acids. It is nearly identical in all living organisms.",
+      "explain": "Example: AUG codes for methionine (the start codon) in almost all species.",
+      "source": "Teacher slides: A1.2 Nucleic acids"
     },
     {
       "id": "bio-theory-01",

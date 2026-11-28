@@ -168,12 +168,12 @@
                   "id": "12",
                   "tile": "genetic-code",
                   "type": "short",
-                  "prompt": "How many different base sequences are possible for a section of DNA that is 6 nucleotides long?\nA. 24\nB. 1 296\nC. 4 096\nD. 46 656",
+                  "prompt": "The approximate numbers of genes in four organisms are: E. coli 4 000; fruit fly (Drosophila) 14 000; human (Homo sapiens) 20 000; water flea (Daphnia) 31 000. Which conclusion is supported by these data?\nA. The number of genes is not the only factor that determines how complex an organism is\nB. Organisms with more genes are always more complex than organisms with fewer genes\nC. Humans have more genes than any other animal\nD. Bacteria have more genes than animals",
                   "marks": 1,
                   "markscheme": [
-                    "C"
+                    "A"
                   ],
-                  "model": "C, because there are 4 possible bases at each of the 6 positions: 4⁶ = 4 096. 1 296 is 6⁴ and 24 is 4 × 6.",
+                  "model": "A, because the water flea has more genes than a human (31 000 compared with 20 000), so having more genes does not always mean an organism is more complex. B and C are contradicted by the water flea, and D by E. coli having the fewest genes.",
                   "answer": "",
                   "unit": ""
                 },
@@ -401,18 +401,18 @@
                 },
                 {
                   "id": "23c",
-                  "tile": "genetic-code",
+                  "tile": "sugar-phosphate",
                   "type": "calc",
-                  "prompt": "Calculate how many different base sequences are possible for a section of DNA of this length. Show your working.",
+                  "prompt": "A double-stranded DNA molecule of 9 base pairs, including this sequence, is built from free nucleotides. Calculate the number of water molecules released by condensation reactions. Show your working.",
                   "marks": 2,
                   "markscheme": [
-                    "a. 9 bases with 4 possible bases at each position, so 4⁹;",
-                    "b. 262 144;",
-                    "Award 2 marks for the correct final answer."
+                    "a. each strand of 9 nucleotides is joined by 9 − 1 = 8 bonds, and each condensation releases one water molecule;",
+                    "b. 2 × 8 = 16 (water molecules);",
+                    "Award 2 marks for the correct final answer. Award 1 mark for 8 (one strand only). Do not accept 18: the number of bonds is one fewer than the number of nucleotides. Hydrogen bonds between the strands do not release water."
                   ],
-                  "model": "The section is 9 bases long and each position can be any of 4 bases, so the number of possible sequences is 4⁹ = 262 144.",
-                  "answer": "262144",
-                  "unit": "sequences"
+                  "model": "The number of water molecules released equals the number of bonds formed between nucleotides. Each strand has 9 nucleotides, so 9 − 1 = 8 bonds and 8 water molecules. Two strands: 2 × 8 = 16 water molecules.",
+                  "answer": "16",
+                  "unit": "molecules"
                 },
                 {
                   "id": "23d",
