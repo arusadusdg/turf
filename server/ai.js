@@ -26,6 +26,13 @@ function usedTodayAll() {
   const start = Date.parse(dayOf(now()) + 'T00:00:00+01:00');
   return db.prepare('SELECT COUNT(*) AS n FROM ai_usage WHERE at >= ? AND kind != ?').get(start, 'grade').n;
 }
+/** Tokens (input + output) used by the whole group since the 1st of this month. */
+export function monthTokens() {
+  const d = new Date();
+  const start = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1);
+  return db.prepare('SELECT COALESCE(SUM(input_tokens + output_tokens), 0) AS t FROM ai_usage WHERE at >= ?').get(start).t;
+}
+
 const LIMIT_KEYS = { generate: 'genPerDay', grade: 'gradePerDay', mockgen: 'mockGenPerDay', mockmark: 'mockMarkPerDay' };
 
 export function quota(userId, kind) {
@@ -37,6 +44,8 @@ export function quota(userId, kind) {
 
 export function assertQuota(userId, kind, isAdmin = false) {
   if (!aiInfo().enabled) throw new AiUnavailable('AI is not set up on the server yet.');
+  const cap = settings().monthlyTokenCapK * 1000;
+  if (cap > 0 && monthTokens() >= cap) throw new QuotaError('The group has used this month\'s AI allowance. It resets on the 1st, or Elliot can raise it in Admin.');
   if (isAdmin) return;
   const q = quota(userId, kind);
   if (q.left <= 0) throw new QuotaError(`Daily limit reached (${q.limit}). It resets at midnight.`);
@@ -119,8 +128,18 @@ async function geminiJson({ system, prompt, schema, maxTokens, files }) {
     body: JSON.stringify(body(withSchema)),
     signal: AbortSignal.timeout(240000),
   });
-  let res = await call(true);
-  if (res.status === 400) res = await call(false); // older models: schema only in the prompt
+  // Free tier: back off and retry when Google says "too many requests" or is briefly overloaded.
+  const withRetry = async (withSchema) => {
+    for (let attempt = 0; ; attempt++) {
+      const r = await call(withSchema);
+      if ((r.status !== 429 && r.status !== 503) || attempt >= 2) return r;
+      const wait = Math.min(30, Number(r.headers.get('retry-after')) || 8 * (attempt + 1));
+      await new Promise((ok) => setTimeout(ok, wait * 1000));
+    }
+  };
+  let res = await withRetry(true);
+  if (res.status === 400) res = await withRetry(false); // older models: schema only in the prompt
+  if (res.status === 429) throw new Error('The free Gemini allowance is used up for now. Try again later.');
   if (!res.ok) throw new Error(`Gemini error ${res.status}: ${(await res.text()).slice(0, 300)}`);
   const data = await res.json();
   const cand = data.candidates?.[0];

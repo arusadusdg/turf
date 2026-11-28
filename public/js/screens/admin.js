@@ -23,7 +23,8 @@ export default async function adminScreen(main) {
 
     fill(page, 
       h('h1', { class: 'page-title' }, 'Admin'),
-      h('p', { class: 'page-sub' }, `AI: ${d.ai.enabled ? `${d.ai.provider} · ${d.ai.model}` : 'off (add the key to the server .env and restart)'}`),
+      h('p', { class: 'page-sub' }, `AI: ${d.ai.enabled ? `${d.ai.provider} · ${d.ai.model}` : 'off (run deploy/set-ai-key.sh on the server)'}`),
+      h('p', { class: 'hint' }, `This month: ${Math.round(d.monthTokens / 1000).toLocaleString()}k of ${Number(d.settings.monthlyTokenCapK).toLocaleString()}k tokens used (monthlyTokenCapK; 0 = no cap). All AI stops at the cap until the 1st.`),
 
       h('p', { class: 'section-title' }, 'Invite codes'),
       h('div', { style: { display: 'flex', gap: '8px', flexWrap: 'wrap', alignItems: 'center' } },
@@ -63,7 +64,7 @@ export default async function adminScreen(main) {
           h('td', { class: 'data' }, `${(u.input_tokens || 0).toLocaleString()} / ${(u.output_tokens || 0).toLocaleString()}`), h('td', { class: 'data' }, String(u.failed)))))) : h('p', { class: 'muted' }, 'None yet.'),
 
       h('p', { class: 'section-title' }, 'Rules and limits'), settingsForm,
-      h('p', { class: 'hint' }, 'genPerDay, gradePerDay, mockGenPerDay and mockMarkPerDay are per player per day; aiDailyBudget caps all non-grading AI calls for the group per day. Admin calls skip the per-player limits.'));
+      h('p', { class: 'hint' }, 'genPerDay, gradePerDay, mockGenPerDay and mockMarkPerDay are per player per day; aiDailyBudget caps all non-grading AI calls for the group per day; monthlyTokenCapK is a hard monthly cap on all AI use in thousands of tokens. Admin calls skip the per-player limits but not the monthly cap.'));
   }
   page.append(h('p', { class: 'plotting' }, 'Opening the ledger…'));
   await draw();

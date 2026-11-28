@@ -1,6 +1,6 @@
 import { db, settings, saveSettings, now } from './db.js';
 import { inviteCode, hashPassword, token } from './auth.js';
-import { aiInfo } from './ai.js';
+import { aiInfo, monthTokens } from './ai.js';
 import { emit } from './game.js';
 
 export function registerAdmin(app) {
@@ -25,7 +25,7 @@ export function registerAdmin(app) {
         WHERE x.at > ? GROUP BY x.user_id, x.kind ORDER BY calls DESC`).all(since);
     const counts = db.prepare(`SELECT s.id, s.short, (SELECT COUNT(*) FROM cards c WHERE c.subject_id = s.id AND c.status = 'active') AS cards,
         (SELECT COUNT(*) FROM tiles t WHERE t.subject_id = s.id AND t.retired = 0) AS tiles FROM subjects s ORDER BY s.exam_at`).all();
-    return { users, invites, reports, usage, settings: settings(), ai: aiInfo(), counts };
+    return { users, invites, reports, usage, settings: settings(), ai: aiInfo(), counts, monthTokens: monthTokens() };
   });
 
   app.post('/api/admin/invites', { preHandler: admin }, async (req) => {

@@ -219,6 +219,7 @@ const DEFAULT_SETTINGS = {
   mockMarkPerDay: 4,
   maxMaterialChars: 150000,
   aiDailyBudget: 400,
+  monthlyTokenCapK: 3000,
   reportsToHide: 2,
   streakAnswers: 10,
 };
