@@ -33,8 +33,8 @@
       "tile": "water-polarity",
       "type": "flash",
       "prompt": "How should a hydrogen bond be shown in a diagram of water molecules?",
-      "answer": "Label δ− on each oxygen and δ+ on each hydrogen, and draw the hydrogen bond as a dashed line from the hydrogen of one molecule to the oxygen of a different molecule.",
-      "explain": "A common mistake is drawing the dashed line between the H and O of the same molecule: that is the covalent bond, drawn as a solid line.",
+      "answer": "Draw at least two V-shaped (bent) water molecules with solid lines for the single covalent O–H bonds. Mark δ− on each oxygen and δ+ on each hydrogen, and draw a dashed line labelled 'hydrogen bond' from a hydrogen of one molecule to the oxygen of a different molecule.",
+      "explain": "Marks go for the V shape, the δ+ and δ− signs and a labelled dashed bond between molecules. A dashed line between the H and O of the same molecule is wrong: that is the covalent bond.",
       "source": "IB syllabus"
     },
     {
@@ -120,6 +120,31 @@
       "answer": "Water molecules are held together by hydrogen bonds, which need a lot of energy to break, so water has a high boiling point (100 °C). Methane is non-polar and forms no hydrogen bonds, so it boils at about −160 °C.",
       "explain": "This is why liquid water is available as a medium for life across the range of temperatures found on Earth.",
       "source": "IB syllabus"
+    },
+    {
+      "id": "bio-pol-11",
+      "tile": "water-polarity",
+      "type": "flash",
+      "prompt": "Exam trap: 'Water is polar because of the hydrogen bonds between its H and O atoms.' What is wrong?",
+      "answer": "The H and O atoms in one molecule are joined by polar covalent bonds. Polarity comes from unequal sharing of electrons in those bonds; hydrogen bonds are the attractions between neighbouring molecules that result from the polarity.",
+      "explain": "Hydrogen bonds are a consequence of polarity, not its cause, and they never form within one water molecule.",
+      "source": "IB Biology guide 2025, A1.1.2; 2025 IB SL markschemes (accepted/rejected answers, paraphrased)"
+    },
+    {
+      "id": "bio-pol-12",
+      "tile": "water-polarity",
+      "type": "short",
+      "prompt": "Outline what a labelled diagram of hydrogen bonding between water molecules must show. [3]",
+      "answer": "At least two water molecules, each drawn as H–O–H with single covalent bonds in a V shape. Each oxygen is labelled δ− and each hydrogen δ+. A dashed line labelled 'hydrogen bond' joins a hydrogen of one molecule to the oxygen of another molecule.",
+      "points": [
+        "At least two molecules, each H–O–H with single covalent bonds (solid lines).",
+        "V-shaped / bent molecules.",
+        "δ− on oxygen and δ+ on hydrogen to show polarity.",
+        "Dashed / dotted line labelled hydrogen bond between O of one molecule and H of another."
+      ],
+      "marks": 3,
+      "explain": "Markschemes look for these four features. A hydrogen bond drawn inside one molecule, or between two oxygens, scores nothing.",
+      "source": "IB Biology guide 2025, A1.1.2; 2025 IB SL markschemes (accepted/rejected answers, paraphrased)"
     },
     {
       "id": "bio-coh-01",
@@ -216,7 +241,7 @@
       "tile": "cohesion-adhesion",
       "type": "short",
       "prompt": "Explain how cohesion and adhesion contribute to the movement of water in plants. [4]",
-      "answer": "Cohesion is the attraction between water molecules caused by hydrogen bonds. Transpiration pulls water up the xylem under tension, and cohesion keeps the column of water continuous so it does not break. Adhesion is the attraction of water to polar or charged materials such as the cellulose and lignin in xylem and cell walls. Adhesion causes capillary action, drawing water along narrow xylem vessels, through cell walls in the leaf and through soil pores.",
+      "answer": "Cohesion is the attraction between water molecules caused by hydrogen bonds. Transpiration pulls water up the xylem under tension, and cohesion keeps the column of water continuous so it does not break. Adhesion is the attraction of water to polar or charged materials, such as the cellulose in cell walls and in the walls of xylem vessels. Adhesion causes capillary action, drawing water along narrow xylem vessels, through cell walls in the leaf and through soil pores.",
       "points": [
         "Cohesion: water molecules attracted to each other by hydrogen bonds.",
         "Transpiration pulls water up the xylem under tension.",
@@ -241,6 +266,30 @@
       "marks": 2,
       "explain": "A named organism and how it uses the surface earns the second mark.",
       "source": "IB syllabus"
+    },
+    {
+      "id": "bio-coh-11",
+      "tile": "cohesion-adhesion",
+      "type": "flash",
+      "prompt": "Exam trap: 'Cohesion pushes water up the xylem.' Correct this statement.",
+      "answer": "Water is pulled up the xylem under tension, created by transpiration from the leaves. Cohesion (hydrogen bonding between water molecules) keeps the column continuous so it does not break as it is pulled.",
+      "explain": "Cohesion is not the force that moves the water: it stops the column breaking. Use the words tension, transpiration pull and continuous column.",
+      "source": "IB Biology guide 2025, A1.1.3; 2025 IB SL markschemes (accepted/rejected answers, paraphrased)"
+    },
+    {
+      "id": "bio-coh-12",
+      "tile": "cohesion-adhesion",
+      "type": "short",
+      "prompt": "Outline the importance of adhesion for plants. [2]",
+      "answer": "Water adheres to polar materials such as cellulose by hydrogen bonding. This causes capillary action, which draws water through the cellulose cell walls of leaf cells and through narrow pores in the soil towards the roots.",
+      "points": [
+        "Adhesion: water is attracted to / hydrogen bonds with polar or charged materials, e.g. cellulose.",
+        "Capillary action draws water through (cellulose) cell walls, e.g. in leaves.",
+        "Capillary action moves water through narrow spaces in soil (towards roots)."
+      ],
+      "marks": 2,
+      "explain": "The guide names capillary action in soil and in plant cell walls. 'Water sticks to things' is too vague: say polar or charged.",
+      "source": "IB Biology guide 2025, A1.1.4"
     },
     {
       "id": "bio-solv-01",
@@ -314,7 +363,7 @@
         "Water's δ+ hydrogens repel the triglyceride molecules"
       ],
       "answer": "Glucose has polar –OH groups that form hydrogen bonds with water; triglycerides are mostly non-polar",
-      "explain": "Solubility depends on polarity, not size. Water does not repel non-polar molecules; it just cannot form attractions with them.",
+      "explain": "Here the difference is polarity: glucose forms hydrogen bonds with water and triglycerides cannot. Water does not repel non-polar molecules; it just cannot form attractions with them.",
       "source": "IB syllabus"
     },
     {
@@ -364,6 +413,30 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bio-solv-11",
+      "tile": "water-solvent",
+      "type": "mcq",
+      "prompt": "Which molecule's function depends on it being hydrophobic and insoluble in water?",
+      "options": [
+        "Phospholipid tails forming the core of a membrane",
+        "Glucose carried in the blood plasma",
+        "Urea removed from the body in urine",
+        "Sodium ions moving in and out of neurons"
+      ],
+      "answer": "Phospholipid tails forming the core of a membrane",
+      "explain": "The hydrophobic tails form a barrier that hydrophilic substances cannot easily cross. Glucose, urea and sodium ions are all hydrophilic and dissolve in water.",
+      "source": "IB Biology guide 2025, A1.1.5"
+    },
+    {
+      "id": "bio-solv-12",
+      "tile": "water-solvent",
+      "type": "flash",
+      "prompt": "Exam trap: which way round? Polar and ionic substances ... in water; non-polar substances ...",
+      "answer": "Polar and ionic substances dissolve in water (they are hydrophilic). Non-polar substances do not dissolve (they are hydrophobic).",
+      "explain": "Writing this the wrong way round scores zero for the whole explanation. Glucose and salt dissolve; fats and oils do not.",
+      "source": "Mock Exam Biology SL Paper 1 (A1.1, A1.2, A2.2)"
+    },
+    {
       "id": "bio-phys-01",
       "tile": "water-physical",
       "type": "flash",
@@ -385,7 +458,7 @@
       "id": "bio-phys-03",
       "tile": "water-physical",
       "type": "flash",
-      "prompt": "Compare the buoyancy of water and air, and give a consequence for animals.",
+      "prompt": "Contrast the buoyancy of water and air, and give a consequence for animals.",
       "answer": "Water is about 800 times denser than air, so it gives far more buoyancy (upthrust). Aquatic animals need less support for their weight. An object floats when its density is less than that of water.",
       "explain": "Ringed seals use fat (blubber), which is less dense than water, to help them float. Diving birds such as the black-throated loon have denser bones than most birds, which reduces buoyancy so they can dive.",
       "source": "Mock Exam Biology SL Paper 1 (A1.1, A1.2, A2.2)"
@@ -394,7 +467,7 @@
       "id": "bio-phys-04",
       "tile": "water-physical",
       "type": "flash",
-      "prompt": "Compare the viscosity of water and air, and give a consequence for animals.",
+      "prompt": "Contrast the viscosity of water and air, and give a consequence for animals.",
       "answer": "Water is much more viscous than air because of the hydrogen bonds between its molecules, so it resists movement more. Animals that swim fast, such as the black-throated loon and the ringed seal, have streamlined bodies to reduce drag.",
       "explain": "Viscosity is resistance to flow. High viscosity is a disadvantage for movement through water, not an advantage.",
       "source": "IB syllabus"
@@ -403,9 +476,9 @@
       "id": "bio-phys-05",
       "tile": "water-physical",
       "type": "flash",
-      "prompt": "Compare the thermal conductivity of water and air, and give a consequence for animals.",
+      "prompt": "Contrast the thermal conductivity of water and air, and give a consequence for animals.",
       "answer": "Water conducts heat about 25 times better than air, so animals in water lose body heat much faster. Ringed seals have a thick layer of blubber to insulate them in Arctic water.",
-      "explain": "Do not confuse thermal conductivity (how fast heat moves through water) with specific heat capacity (how much energy it takes to warm water).",
+      "explain": "Air conducts heat poorly, so the black-throated loon insulates itself with air trapped in its feathers. Do not confuse thermal conductivity (how fast heat moves through water) with specific heat capacity (how much energy it takes to warm it).",
       "source": "IB syllabus"
     },
     {
@@ -484,113 +557,171 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bio-phys-11",
+      "tile": "water-physical",
+      "type": "flash",
+      "prompt": "How is the black-throated loon (Gavia arctica) adapted to living in both air and water?",
+      "answer": "Its bones are solid rather than hollow, which makes it denser so it can dive despite water's buoyancy. Its feathers trap a layer of air that insulates it in water, which conducts heat well. A streamlined body and webbed feet help it swim through viscous water.",
+      "explain": "Examiners accept the common name or the scientific name. Contrast each property of water with the same property of air.",
+      "source": "IB Biology guide 2025, A1.1.6"
+    },
+    {
+      "id": "bio-phys-12",
+      "tile": "water-physical",
+      "type": "calc",
+      "prompt": "The specific heat capacity of water is 4.2 J g−1 °C−1 and that of air is 1.0 J g−1 °C−1. How many times more energy is needed to raise the temperature of 1 g of water by 1 °C than 1 g of air?",
+      "answer": "4.2",
+      "unit": "times",
+      "tolerance": 0.05,
+      "marks": 1,
+      "explain": "4.2 ÷ 1.0 = 4.2 times. Many hydrogen bonds must be broken before water molecules move faster, so water warms and cools slowly.",
+      "source": "IB Biology guide 2025, A1.1.6"
+    },
+    {
+      "id": "bio-phys-13",
+      "tile": "water-physical",
+      "type": "mcq",
+      "prompt": "Which pair correctly matches a property of water with an adaptation of the black-throated loon?",
+      "options": [
+        "High viscosity: streamlined body",
+        "High buoyancy: hollow bones",
+        "High thermal conductivity: webbed feet",
+        "High specific heat capacity: solid bones"
+      ],
+      "answer": "High viscosity: streamlined body",
+      "explain": "A streamlined body reduces drag in viscous water. The loon's bones are solid, not hollow, to reduce buoyancy, and its insulation against heat loss comes from air trapped in its feathers.",
+      "source": "IB Biology guide 2025, A1.1.6"
+    },
+    {
+      "id": "bio-phys-14",
+      "tile": "water-physical",
+      "type": "flash",
+      "prompt": "Exam trap: 'Water has a high specific heat capacity, so animals in water lose heat quickly.' What is wrong?",
+      "answer": "Losing heat quickly is caused by water's high thermal conductivity (about 25 times that of air). High specific heat capacity means water's temperature changes slowly, which gives aquatic animals a stable habitat.",
+      "explain": "Thermal conductivity: how fast heat moves through. Specific heat capacity: how much energy is needed to change the temperature.",
+      "source": "IB Biology guide 2025, A1.1.6"
+    },
+    {
       "id": "bio-orig-01",
       "tile": "water-origin",
       "type": "flash",
       "prompt": "Why is water described as the medium for life?",
-      "answer": "The first cells are thought to have originated in water, and all cells still depend on it: cytoplasm is mostly water, and metabolism takes place in aqueous solution.",
-      "explain": "Water is the solvent in which the chemistry of life happens.",
-      "source": "IB syllabus"
+      "answer": "The first cells originated in water, and water is still the medium in which most processes of life occur: the cytoplasm is mainly water and most metabolic reactions take place in aqueous solution.",
+      "explain": "This is all SL needs. The origin of Earth's water (asteroids), why Earth kept it and the Goldilocks zone are HL-only content (A1.1.7 and A1.1.8).",
+      "source": "IB Biology guide 2025, A1.1.1"
     },
     {
       "id": "bio-orig-02",
       "tile": "water-origin",
       "type": "flash",
-      "prompt": "Where did most of Earth's water probably come from?",
-      "answer": "From outside Earth: it was probably delivered by collisions of asteroids containing ice with the young Earth.",
-      "explain": "IB calls this the extraplanetary origin of water.",
-      "source": "IB syllabus"
+      "prompt": "Where did the first cells originate?",
+      "answer": "In water: the first cells are thought to have formed in the early oceans, where dissolved substances enclosed by a membrane could react together.",
+      "explain": "Life began in water and still depends on it. How the first cells formed (for example near hydrothermal vents) is HL detail in A2.1.",
+      "source": "IB Biology guide 2025, A1.1.1"
     },
     {
       "id": "bio-orig-03",
       "tile": "water-origin",
       "type": "flash",
-      "prompt": "Why has Earth kept its water?",
-      "answer": "Earth's gravity is strong enough to hold an atmosphere containing water vapour, and its distance from the Sun means temperatures are low enough for water vapour to condense into liquid water.",
-      "explain": "Two reasons: gravity holds the water, and the temperature keeps it liquid.",
-      "source": "IB syllabus"
+      "prompt": "Why is liquid water a good medium for the chemical reactions of life?",
+      "answer": "Many substances dissolve in it because it is polar, and once dissolved the molecules can move about freely and collide, so they can react. Most enzymes also need water to keep their shape and catalyse reactions in aqueous solution.",
+      "explain": "Good solvent plus free movement of dissolved molecules: that combination makes water the medium for metabolism.",
+      "source": "IB Biology guide 2025, A1.1.1 and A1.1.5"
     },
     {
       "id": "bio-orig-04",
       "tile": "water-origin",
       "type": "flash",
-      "prompt": "What is the Goldilocks zone?",
-      "answer": "The range of distances from a star at which a planet's temperature allows water to exist as a liquid on its surface: not too hot and not too cold.",
-      "explain": "Planets in this zone are the main candidates in the search for extraterrestrial life.",
-      "source": "IB syllabus"
+      "prompt": "Roughly how much of a cell is water, and where is it found?",
+      "answer": "Most of it: water typically accounts for roughly 70–95% of a cell's mass. It is the main component of the cytoplasm, so the cell's reactions happen in a watery solution.",
+      "explain": "A cytoplasm composed mainly of water is one of the structures common to all cells (A2.2.4).",
+      "source": "IB Biology guide 2025, A1.1.1 and A2.2.4"
     },
     {
       "id": "bio-orig-05",
       "tile": "water-origin",
       "type": "mcq",
-      "prompt": "What is the current main hypothesis for the origin of most of Earth's water?",
+      "prompt": "Which statement best explains why water is called the medium for life?",
       "options": [
-        "Ice delivered by asteroids colliding with the early Earth",
-        "Water produced by respiration in the first cells",
-        "Water made by the first photosynthetic organisms",
-        "Liquid water carried to Earth by sunlight"
+        "The first cells originated in water and most processes of life occur in aqueous solution",
+        "Living cells are made of pure water with no other substances dissolved in it",
+        "The first cells produced Earth's water as a waste product of their respiration",
+        "Only organisms that live in aquatic habitats need water for their metabolism"
       ],
-      "answer": "Ice delivered by asteroids colliding with the early Earth",
-      "explain": "Water had to be present before life began, so it cannot have been made by the first cells.",
-      "source": "IB syllabus"
+      "answer": "The first cells originated in water and most processes of life occur in aqueous solution",
+      "explain": "Water was present before life began, and all organisms, including those on land, carry out their metabolism in aqueous solution.",
+      "source": "IB Biology guide 2025, A1.1.1"
     },
     {
       "id": "bio-orig-06",
       "tile": "water-origin",
       "type": "mcq",
-      "prompt": "Why do scientists searching for extraterrestrial life look for planets in the Goldilocks zone?",
+      "prompt": "Why do most metabolic reactions need to take place in water?",
       "options": [
-        "Liquid water could exist on their surface",
-        "They have the strongest gravity",
-        "Only these planets contain carbon",
-        "They are the planets closest to Earth"
+        "Dissolved substrates and enzymes can move freely and collide",
+        "Water molecules supply the energy for every metabolic reaction",
+        "Water stops substrates from coming into contact with enzymes",
+        "Non-polar substrates dissolve more easily in water than polar ones"
       ],
-      "answer": "Liquid water could exist on their surface",
-      "explain": "All known life needs liquid water as the medium for its metabolism.",
-      "source": "IB syllabus"
+      "answer": "Dissolved substrates and enzymes can move freely and collide",
+      "explain": "Reactions need molecules to meet. Water is not an energy source, and non-polar substances do not dissolve in it.",
+      "source": "IB Biology guide 2025, A1.1.1 and A1.1.5"
     },
     {
       "id": "bio-orig-07",
       "tile": "water-origin",
       "type": "mcq",
-      "prompt": "Which factor helps to explain why Earth has kept its water?",
+      "prompt": "Which property helps water to act as the medium for life on Earth?",
       "options": [
-        "Earth's gravity holds an atmosphere containing water vapour",
-        "Earth has no water cycle, so water is never lost",
-        "Earth's core continuously produces new water",
-        "Earth is too far from the Sun for any water to evaporate"
+        "It is liquid over most of the range of temperatures found on Earth",
+        "It is non-polar, so it dissolves fats and oils easily",
+        "It has a low specific heat capacity, so it warms up quickly",
+        "Its molecules are joined to each other by covalent bonds"
       ],
-      "answer": "Earth's gravity holds an atmosphere containing water vapour",
-      "explain": "Water does evaporate on Earth, but gravity stops the vapour escaping into space and it condenses again.",
-      "source": "IB syllabus"
+      "answer": "It is liquid over most of the range of temperatures found on Earth",
+      "explain": "Hydrogen bonding keeps water liquid between 0 and 100 °C, so liquid water is widely available. Water is polar, has a high specific heat capacity, and neighbouring molecules are held by hydrogen bonds, not covalent bonds.",
+      "source": "IB Biology guide 2025, A1.1.1"
     },
     {
       "id": "bio-orig-08",
       "tile": "water-origin",
       "type": "short",
-      "prompt": "Outline why the presence of liquid water is important in the search for extraterrestrial life. [2]",
-      "answer": "All known life depends on liquid water as the medium for metabolism, because its reactions take place in solution. Planets in the Goldilocks zone, at the right distance from their star, may have liquid water, so they are the most likely places for life to exist.",
+      "prompt": "Outline why water is described as the medium for life. [2]",
+      "answer": "The first cells originated in water, and water is still where most processes of life take place. The cytoplasm is mainly water, and because many substances dissolve in it, enzyme-catalysed metabolic reactions happen in aqueous solution.",
       "points": [
-        "All known life needs liquid water / water is the medium for life / metabolism happens in aqueous solution.",
-        "Planets in the Goldilocks zone (the right distance from their star) can have liquid water, so they are more likely to support life."
+        "The first cells originated in water / life began in water.",
+        "Cytoplasm is mainly water / most processes of life still occur in water.",
+        "Many substances dissolve in water, so metabolism / enzyme-catalysed reactions happen in (aqueous) solution."
       ],
       "marks": 2,
-      "explain": "Link water to life first, then explain why the Goldilocks zone narrows the search.",
-      "source": "IB syllabus"
+      "explain": "One point about where life began and one about where life's processes still happen earns both marks.",
+      "source": "IB Biology guide 2025, A1.1.1"
     },
     {
       "id": "bio-orig-09",
       "tile": "water-origin",
       "type": "short",
-      "prompt": "Outline two reasons why Earth has retained water on its surface. [2]",
-      "answer": "Earth's gravity is strong enough to hold an atmosphere, so water vapour does not escape into space. Earth's distance from the Sun gives temperatures low enough for water vapour to condense and stay liquid, but not so low that it is all frozen.",
+      "prompt": "Explain how the properties of water allow it to act as a medium for metabolism. [3]",
+      "answer": "Water is polar, so many hydrophilic substances such as glucose, amino acids and ions dissolve in it. Once dissolved, substrates and enzymes can move freely and collide, so reactions happen in solution, and most enzymes need water to keep their shape. Hydrogen bonds keep water liquid at the temperatures found on Earth, and its high specific heat capacity keeps the temperature stable for enzymes.",
       "points": [
-        "Gravity is strong enough to hold an atmosphere / stop water vapour escaping into space.",
-        "Distance from the Sun gives temperatures that allow water vapour to condense into liquid (between 0 and 100 °C over most of the surface)."
+        "Water is polar, so it is a solvent for many hydrophilic substances, e.g. glucose, amino acids, ions.",
+        "Dissolved substrates and enzymes can move and collide, so reactions occur in solution.",
+        "Most enzymes catalyse reactions in aqueous solution / need water to keep their shape.",
+        "Hydrogen bonds keep water liquid over the range of temperatures found on Earth.",
+        "High specific heat capacity keeps the temperature stable (for enzymes)."
       ],
-      "marks": 2,
-      "explain": "Gravity keeps the water; temperature keeps it liquid.",
-      "source": "IB syllabus"
+      "marks": 3,
+      "explain": "Link each property to why it helps metabolism: a list of properties with no link to reactions does not earn the marks.",
+      "source": "IB Biology guide 2025, A1.1.1 and A1.1.5"
+    },
+    {
+      "id": "bio-orig-10",
+      "tile": "water-origin",
+      "type": "flash",
+      "prompt": "Which parts of A1.1 Water are HL only, so will not be on an SL paper?",
+      "answer": "Two statements are HL only: A1.1.7 (the extraplanetary origin of Earth's water and why Earth kept it) and A1.1.8 (water and the search for extraterrestrial life, including the Goldilocks zone). At SL, 'water and life' questions are about water as the medium for life.",
+      "explain": "Spend SL revision time on hydrogen bonding, cohesion, adhesion, solvent properties and the physical properties of water.",
+      "source": "IB Biology guide 2025, A1.1"
     },
     {
       "id": "bio-nuc-01",
@@ -606,8 +737,8 @@
       "tile": "nucleotides",
       "type": "flash",
       "prompt": "How are the three parts of a nucleotide arranged, and how are they drawn in simple diagrams?",
-      "answer": "The phosphate and the base are both attached to the pentose sugar (the phosphate to carbon 5, the base to carbon 1). In diagrams the phosphate is a circle, the sugar a pentagon and the base a rectangle.",
-      "explain": "The sugar is in the middle: the phosphate and the base never join each other directly.",
+      "answer": "The phosphate and the base are both joined to the pentose sugar by covalent bonds, on opposite sides of it. In simple diagrams the phosphate is a circle, the sugar a pentagon and the base a rectangle, with lines for the bonds.",
+      "explain": "The sugar is in the middle: the phosphate and the base never join each other directly. Carbon numbers (base on C1, phosphate on C5) are not needed at SL.",
       "source": "IB syllabus"
     },
     {
@@ -678,15 +809,15 @@
       "tile": "nucleotides",
       "type": "short",
       "prompt": "Describe the structure of a DNA nucleotide. [3]",
-      "answer": "A DNA nucleotide has a pentose sugar called deoxyribose. A phosphate group is attached to the sugar at carbon 5, and a nitrogenous base is attached to the sugar at carbon 1. The base is adenine, thymine, cytosine or guanine.",
+      "answer": "A DNA nucleotide has a pentose sugar, deoxyribose. A phosphate group is covalently bonded to one side of the sugar and a nitrogenous base to the other side. The base is adenine, thymine, cytosine or guanine.",
       "points": [
         "Pentose sugar is deoxyribose.",
-        "Phosphate group attached to the sugar (carbon 5).",
-        "Nitrogenous base attached to the sugar (carbon 1).",
-        "Base is one of adenine, thymine, cytosine or guanine."
+        "Phosphate group (covalently) bonded to the sugar.",
+        "Nitrogenous base (covalently) bonded to the sugar.",
+        "Base is adenine, thymine, cytosine or guanine (full names)."
       ],
       "marks": 3,
-      "explain": "Name the sugar for DNA (deoxyribose), and make clear that both the phosphate and the base are attached to the sugar.",
+      "explain": "Name the sugar for DNA and show both the phosphate and the base attached to the sugar. Write the bases in full: letters alone may not be credited.",
       "source": "IB syllabus"
     },
     {
@@ -702,6 +833,30 @@
       "marks": 2,
       "explain": "The code is in the order of the bases, not in the sugar or the phosphate.",
       "source": "IB syllabus"
+    },
+    {
+      "id": "bio-nuc-10",
+      "tile": "nucleotides",
+      "type": "flash",
+      "prompt": "Exam trap: how should you name the bases in a written answer?",
+      "answer": "Write the full names: adenine, thymine, cytosine, guanine and uracil. In a 2025 markscheme for DNA versus RNA, answers using only the letters (T, U) were not credited.",
+      "explain": "Letters are fine for writing base sequences such as ATGC, but use full names when you describe or compare structures.",
+      "source": "2025 IB SL markschemes (accepted/rejected answers, paraphrased)"
+    },
+    {
+      "id": "bio-nuc-11",
+      "tile": "nucleotides",
+      "type": "mcq",
+      "prompt": "In a simple diagram of one nucleotide (circle, pentagon, rectangle), which shapes are joined directly to the pentagon?",
+      "options": [
+        "Both the circle and the rectangle",
+        "Only the circle; the rectangle joins the circle",
+        "Only the rectangle; the circle joins the rectangle",
+        "Neither: the three shapes join in a ring"
+      ],
+      "answer": "Both the circle and the rectangle",
+      "explain": "The pentose sugar (pentagon) is in the middle: the phosphate (circle) is bonded on one side and the base (rectangle) on the other.",
+      "source": "IB Biology guide 2025, A1.2.2"
     },
     {
       "id": "bio-bb-01",
@@ -826,6 +981,27 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bio-bb-11",
+      "tile": "sugar-phosphate",
+      "type": "flash",
+      "prompt": "What must a drawing of an RNA polymer show?",
+      "answer": "Several nucleotides in one chain. Each pentagon (ribose) has a rectangle (base) on one side, and the circle (phosphate) of each nucleotide is joined to the sugar of the next nucleotide, forming a sugar–phosphate backbone. There is only one strand, and the bases can include U but never T.",
+      "explain": "Students must be able to draw and recognise RNA polymers. Bases are never joined to each other along a strand.",
+      "source": "IB Biology guide 2025, A1.2.5"
+    },
+    {
+      "id": "bio-bb-12",
+      "tile": "sugar-phosphate",
+      "type": "calc",
+      "prompt": "A double-stranded DNA molecule of 100 base pairs is built from free nucleotides. How many molecules of water are released by condensation reactions?",
+      "answer": "198",
+      "unit": "molecules",
+      "tolerance": 0,
+      "marks": 2,
+      "explain": "Each strand has 100 nucleotides, so 100 − 1 = 99 condensation reactions; two strands give 2 × 99 = 198. Hydrogen bonds between the strands form without releasing water.",
+      "source": "IB Biology guide 2025, A1.2.3 and A1.2.5"
+    },
+    {
       "id": "bio-helix-01",
       "tile": "double-helix",
       "type": "flash",
@@ -839,8 +1015,8 @@
       "tile": "double-helix",
       "type": "flash",
       "prompt": "What does antiparallel mean in DNA?",
-      "answer": "The two strands run in opposite directions: one runs 5′ to 3′ and the other runs 3′ to 5′.",
-      "explain": "Antiparallel is about direction. It does not mean the strands have different sugars or the same sequence.",
+      "answer": "The two strands run in opposite directions: the sugar–phosphate backbone of one strand is orientated the opposite way to the other, so in a drawing one strand is upside down relative to the other.",
+      "explain": "At SL, 'run in opposite directions' earns the mark. Labelling the ends 5′ and 3′ is HL detail (A1.2.11).",
       "source": "Mock Exam Biology SL Paper 1 (A1.1, A1.2, A2.2)"
     },
     {
@@ -848,8 +1024,8 @@
       "tile": "double-helix",
       "type": "flash",
       "prompt": "State the complementary base pairing rules in DNA.",
-      "answer": "Adenine pairs with thymine (two hydrogen bonds) and cytosine pairs with guanine (three hydrogen bonds).",
-      "explain": "In RNA, adenine pairs with uracil instead of thymine.",
+      "answer": "Adenine pairs with thymine, and cytosine pairs with guanine.",
+      "explain": "In RNA, adenine pairs with uracil instead. A–T pairs have two hydrogen bonds and C–G pairs three, but the IB guide says you do not need to memorise these numbers.",
       "source": "Mock Exam Biology SL Paper 1 (A1.1, A1.2, A2.2)"
     },
     {
@@ -962,6 +1138,27 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bio-helix-12",
+      "tile": "double-helix",
+      "type": "flash",
+      "prompt": "What must a diagram of a short section of DNA show?",
+      "answer": "Two strands drawn antiparallel (one upside down relative to the other), each with a sugar–phosphate backbone. Bases on the inside pair adenine with thymine and cytosine with guanine (show all four bases), with the pairs joined by hydrogen bonds drawn as dashed lines.",
+      "explain": "You do not have to draw the helix shape or the number of hydrogen bonds. Markschemes often want at least one whole nucleotide identified.",
+      "source": "IB Biology guide 2025, A1.2.6"
+    },
+    {
+      "id": "bio-helix-13",
+      "tile": "double-helix",
+      "type": "calc",
+      "prompt": "A genome contains 80 million base pairs, of which 50 million are adenine–thymine pairs. How many cytosine–guanine pairs does it contain? Give your answer in millions of base pairs.",
+      "answer": "30",
+      "unit": "million base pairs",
+      "tolerance": 0,
+      "marks": 1,
+      "explain": "Every base pair is either A–T or C–G, so C–G pairs = 80 − 50 = 30 million. A 2025 markscheme rejected the bare number without 'million', so always give the unit.",
+      "source": "IB Biology guide 2025, A1.2.6; 2025 IB SL markschemes (accepted/rejected answers, paraphrased)"
+    },
+    {
       "id": "bio-rna-01",
       "tile": "dna-vs-rna",
       "type": "flash",
@@ -1046,15 +1243,16 @@
       "id": "bio-rna-08",
       "tile": "dna-vs-rna",
       "type": "short",
-      "prompt": "Distinguish between the structure of DNA and RNA. [3]",
+      "prompt": "Distinguish between DNA and RNA molecules, giving three structural differences. [3]",
       "answer": "DNA contains the sugar deoxyribose, whereas RNA contains ribose. DNA contains the base thymine, whereas RNA contains uracil instead. DNA is double-stranded (a double helix), whereas RNA is usually single-stranded.",
       "points": [
         "DNA has deoxyribose; RNA has ribose.",
         "DNA has thymine; RNA has uracil (instead of thymine).",
-        "DNA is double-stranded / a double helix; RNA is usually single-stranded."
+        "DNA is double-stranded / a double helix; RNA is usually single-stranded.",
+        "DNA molecules are long; RNA molecules are much shorter."
       ],
       "marks": 3,
-      "explain": "Each mark needs both sides of the difference. Writing only DNA: deoxyribose, double-stranded leaves the RNA half out.",
+      "explain": "Each mark needs both sides of the difference ('DNA has deoxyribose; RNA has ribose'). Write thymine and uracil in full, not T and U.",
       "source": "Mock Exam Biology SL Paper 1 (A1.1, A1.2, A2.2)"
     },
     {
@@ -1073,6 +1271,39 @@
       "marks": 4,
       "explain": "Compare and contrast needs at least one similarity and at least one difference for full marks.",
       "source": "IB syllabus"
+    },
+    {
+      "id": "bio-rna-10",
+      "tile": "dna-vs-rna",
+      "type": "flash",
+      "prompt": "Give examples of nucleic acids found in cells.",
+      "answer": "DNA, the genetic material in chromosomes, and three kinds of RNA: messenger RNA (mRNA) carries a copy of a gene to the ribosomes; transfer RNA (tRNA) brings amino acids to the ribosomes; ribosomal RNA (rRNA) forms part of the ribosomes.",
+      "explain": "The guide expects you to be familiar with examples of nucleic acids. Each type of RNA is a single strand of ribonucleotides.",
+      "source": "IB Biology guide 2025, A1.2.7"
+    },
+    {
+      "id": "bio-rna-11",
+      "tile": "dna-vs-rna",
+      "type": "mcq",
+      "prompt": "How would you change a sketch of ribose to show deoxyribose?",
+      "options": [
+        "Replace the OH group on carbon 2 with H",
+        "Remove one carbon atom from the ring",
+        "Replace the oxygen atom in the ring with carbon",
+        "Add a phosphate group to carbon 2"
+      ],
+      "answer": "Replace the OH group on carbon 2 with H",
+      "explain": "Deoxyribose has one oxygen atom fewer than ribose: H instead of OH on carbon 2. Both sugars are pentoses with the same ring.",
+      "source": "IB Biology guide 2025, A1.2.7"
+    },
+    {
+      "id": "bio-rna-12",
+      "tile": "dna-vs-rna",
+      "type": "flash",
+      "prompt": "Exam trap: why might 'DNA has thymine' lose the mark in a 'distinguish between DNA and RNA' question?",
+      "answer": "A distinguish mark needs both sides of the difference: 'DNA contains thymine whereas RNA contains uracil'. One-sided statements, and letters instead of full base names, were not credited in 2025 markschemes.",
+      "explain": "Use a comparative sentence or a two-column table for every point.",
+      "source": "2025 IB SL markschemes (accepted/rejected answers, paraphrased)"
     },
     {
       "id": "bio-code-01",
@@ -1211,6 +1442,39 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bio-code-12",
+      "tile": "genetic-code",
+      "type": "flash",
+      "prompt": "What is complementary base pairing based on?",
+      "answer": "Hydrogen bonding: each base can only form hydrogen bonds with its partner (adenine with thymine or uracil, cytosine with guanine), so the base sequence of one strand fixes the sequence of the other.",
+      "explain": "This is why one strand can act as a template, both when DNA is replicated and when RNA is made from DNA.",
+      "source": "IB Biology guide 2025, A1.2.8"
+    },
+    {
+      "id": "bio-code-13",
+      "tile": "genetic-code",
+      "type": "flash",
+      "prompt": "What does it mean that DNA stores information 'with great economy'?",
+      "answer": "A huge amount of information fits into a tiny space: a human cell's DNA has over 6 billion base pairs, about 2 m of DNA, yet it fits inside a nucleus only a few micrometres across.",
+      "explain": "Any length of DNA with any base sequence is possible, so its capacity for storing information is effectively limitless.",
+      "source": "IB Biology guide 2025, A1.2.9"
+    },
+    {
+      "id": "bio-code-14",
+      "tile": "genetic-code",
+      "type": "mcq",
+      "prompt": "Why does the near-universal genetic code suggest a single common ancestor rather than separate origins?",
+      "options": [
+        "The code is arbitrary, so identical codes are unlikely to arise independently",
+        "All organisms live in similar environments, so they need the same code",
+        "All organisms contain exactly the same genes in the same order",
+        "Natural selection always produces the same code in every lineage"
+      ],
+      "answer": "The code is arbitrary, so identical codes are unlikely to arise independently",
+      "explain": "Many different codes would work equally well, so sharing one code is best explained by inheritance from a common ancestor. Organisms share the code, not the same genes.",
+      "source": "IB Biology guide 2025, A1.2.10"
+    },
+    {
       "id": "bio-theory-01",
       "tile": "cell-theory",
       "type": "flash",
@@ -1252,7 +1516,7 @@
       "type": "flash",
       "prompt": "What type of reasoning was used to develop the cell theory?",
       "answer": "Inductive reasoning: scientists observed cells in many different organisms with microscopes and generalised from these observations to a theory that applies to all organisms.",
-      "explain": "A theory built by induction can be challenged by new observations, such as atypical cells.",
+      "explain": "Deduction runs the other way: from the theory you predict that any newly discovered organism will consist of one or more cells. Theories built by induction can be challenged by new observations, such as atypical cells.",
       "source": "IB syllabus"
     },
     {
@@ -1292,9 +1556,9 @@
       "prompt": "What is the role of the contractile vacuole in Paramecium?",
       "options": [
         "Expelling excess water to maintain homeostasis",
-        "Digesting engulfed food particles",
-        "Storing starch for later use",
-        "Detecting light"
+        "Digesting engulfed food particles for nutrition",
+        "Storing starch as a reserve of energy",
+        "Detecting light so it can respond to stimuli"
       ],
       "answer": "Expelling excess water to maintain homeostasis",
       "explain": "Water keeps entering Paramecium by osmosis from fresh water; the contractile vacuole pumps it out. Food is digested in food vacuoles.",
@@ -1329,6 +1593,48 @@
       "marks": 3,
       "explain": "One mark for each structure with its function.",
       "source": "IB syllabus"
+    },
+    {
+      "id": "bio-theory-11",
+      "tile": "cell-theory",
+      "type": "flash",
+      "prompt": "How can deductive reasoning be used with the cell theory?",
+      "answer": "Start from the general theory that all living organisms are made of cells and deduce a specific prediction: any newly discovered organism will consist of one or more cells. Observing the organism then tests the prediction.",
+      "explain": "Deduction goes from theory to prediction; induction goes from many observations to a general theory.",
+      "source": "IB Biology guide 2025, A2.2.1 (NOS)"
+    },
+    {
+      "id": "bio-theory-12",
+      "tile": "cell-theory",
+      "type": "mcq",
+      "prompt": "Before examining a newly discovered organism, a biologist predicts that it will be made of cells. What kind of reasoning is this?",
+      "options": [
+        "Deductive reasoning from a theory",
+        "Inductive reasoning from observations",
+        "A conclusion based on a correlation",
+        "An untestable statement of belief"
+      ],
+      "answer": "Deductive reasoning from a theory",
+      "explain": "The prediction is deduced from the cell theory before any observation, and it can be tested by looking at the organism.",
+      "source": "IB Biology guide 2025, A2.2.1 (NOS)"
+    },
+    {
+      "id": "bio-theory-13",
+      "tile": "cell-theory",
+      "type": "flash",
+      "prompt": "Define metabolism, homeostasis and excretion as functions of life.",
+      "answer": "Metabolism: all the enzyme-catalysed reactions in a cell or organism. Homeostasis: keeping internal conditions within tolerable limits. Excretion: removing the waste products of metabolism, such as carbon dioxide.",
+      "explain": "Excretion is about metabolic waste. Getting rid of undigested food is egestion, not excretion.",
+      "source": "IB Biology guide 2025, A2.2.7"
+    },
+    {
+      "id": "bio-theory-14",
+      "tile": "cell-theory",
+      "type": "flash",
+      "prompt": "Why is the plasma membrane of every cell made of lipids?",
+      "answer": "Lipids are hydrophobic, so they do not dissolve in the water inside or outside the cell. A lipid bilayer therefore forms a stable barrier that ions and other hydrophilic substances cannot easily cross, so the cell can control what enters and leaves.",
+      "explain": "A2.2.4 asks for the reasons behind the common structures: DNA stores genetic information, the watery cytoplasm is the medium for metabolism and the lipid membrane is the boundary.",
+      "source": "IB Biology guide 2025, A2.2.4"
     },
     {
       "id": "bio-mag-01",
@@ -1478,6 +1784,57 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bio-mag-13",
+      "tile": "magnification",
+      "type": "calc",
+      "prompt": "You have drawn a cell at a magnification of ×1 500. How long, in mm, should a scale bar representing 20 µm be?",
+      "answer": "30",
+      "unit": "mm",
+      "tolerance": 0.05,
+      "marks": 2,
+      "explain": "Scale bar length = actual length × magnification = 20 µm × 1 500 = 30 000 µm = 30 mm. Add a scale bar to photographs taken down a microscope too, so that sizes can be worked out later.",
+      "source": "IB Biology guide 2025, A2.2.2"
+    },
+    {
+      "id": "bio-mag-14",
+      "tile": "magnification",
+      "type": "calc",
+      "prompt": "An eyepiece graticule is calibrated: 50 eyepiece units line up with 0.2 mm on a stage micrometer. A cell is 30 eyepiece units long. Calculate its length in µm.",
+      "answer": "120",
+      "unit": "µm",
+      "tolerance": 0.5,
+      "marks": 2,
+      "explain": "0.2 mm = 200 µm, so one eyepiece unit = 200 ÷ 50 = 4 µm. Cell length = 30 × 4 µm = 120 µm.",
+      "source": "IB Biology guide 2025, A2.2.2"
+    },
+    {
+      "id": "bio-mag-15",
+      "tile": "magnification",
+      "type": "flash",
+      "prompt": "How is the total magnification of a light microscope worked out?",
+      "answer": "Multiply the magnification of the eyepiece lens by that of the objective lens: for example a ×10 eyepiece with a ×40 objective gives ×400.",
+      "explain": "A 2025 markscheme wanted both lenses multiplied together. Magnification has no units.",
+      "source": "IB Biology guide 2025, A2.2.2; 2025 IB SL markschemes (accepted/rejected answers, paraphrased)"
+    },
+    {
+      "id": "bio-mag-16",
+      "tile": "magnification",
+      "type": "flash",
+      "prompt": "Why is measuring a cell with an eyepiece graticule a form of quantitative observation?",
+      "answer": "It uses an instrument to produce numerical data, such as a length in µm, rather than descriptions such as shape or colour, which are qualitative observations.",
+      "explain": "This is the nature of science point for microscopy skills: measurement with instruments is quantitative observation.",
+      "source": "IB Biology guide 2025, A2.2.2 (NOS)"
+    },
+    {
+      "id": "bio-mag-17",
+      "tile": "magnification",
+      "type": "flash",
+      "prompt": "Exam trap: how should a magnification answer be written?",
+      "answer": "As a number with a × sign and no units, for example ×5 000 (not 5 000 µm). Convert measurements to the same units before dividing. When you measure an image yourself, markschemes accept a small range around the expected value.",
+      "explain": "Most lost marks come from forgetting that 1 mm = 1 000 µm.",
+      "source": "2025 IB SL markschemes (accepted/rejected answers, paraphrased)"
+    },
+    {
       "id": "bio-em-01",
       "tile": "micrographs",
       "type": "flash",
@@ -1619,6 +1976,64 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bio-em-13",
+      "tile": "micrographs",
+      "type": "flash",
+      "prompt": "How do you decide whether a cell in a micrograph is a prokaryote, a plant cell or an animal cell?",
+      "answer": "No nucleus, DNA in a nucleoid region and small size: prokaryote. A nucleus plus a cell wall, a large sap vacuole and often chloroplasts: plant. A nucleus but no cell wall and no large vacuole: animal.",
+      "explain": "Not every plant cell has chloroplasts (root and onion bulb cells do not), so use the cell wall and vacuole as well.",
+      "source": "IB Biology guide 2025, A2.2.10"
+    },
+    {
+      "id": "bio-em-14",
+      "tile": "micrographs",
+      "type": "flash",
+      "prompt": "How do you recognise microvilli, a sap vacuole and a nucleoid region in electron micrographs?",
+      "answer": "Microvilli: many tiny finger-like projections of the plasma membrane on one surface of a cell. Sap vacuole: a large pale area bounded by a single membrane, filling much of a plant cell. Nucleoid region: a paler, irregular area of DNA in a prokaryote, with no membrane around it.",
+      "explain": "These are on the guide's list of structures to identify, along with chromosomes, ribosomes, ER, Golgi, mitochondria and chloroplasts.",
+      "source": "IB Biology guide 2025, A2.2.10"
+    },
+    {
+      "id": "bio-em-15",
+      "tile": "micrographs",
+      "type": "short",
+      "prompt": "State the labels and annotations you would add to a drawing of a nucleus based on an electron micrograph. [3]",
+      "answer": "Nuclear envelope: a double membrane, drawn as two lines, that separates the DNA from the cytoplasm. Nuclear pores passing through both membranes, which let mRNA out of the nucleus. Chromatin (DNA with histones), the genetic material. Nucleolus, where ribosomes are made.",
+      "points": [
+        "Double membrane / nuclear envelope (drawn as two lines).",
+        "Nuclear pores passing through both membranes, which let mRNA (and ribosome subunits) out.",
+        "Chromatin / DNA (with histones): the genetic material.",
+        "Nucleolus: where ribosomes are made."
+      ],
+      "marks": 3,
+      "explain": "Annotations must include functions, not just names. Pores must cross both membranes, and a single line for the envelope loses the mark.",
+      "source": "IB Biology guide 2025, A2.2.11; 2025 IB SL markschemes (accepted/rejected answers, paraphrased)"
+    },
+    {
+      "id": "bio-em-16",
+      "tile": "micrographs",
+      "type": "flash",
+      "prompt": "What are the rules for an annotated drawing made from an electron micrograph?",
+      "answer": "Use a sharp pencil and clear single lines with no shading; draw only what you can see, in proportion. Label lines are ruled, touch the structure and do not cross. Annotate each labelled structure with its function, and add a title and the magnification or a scale bar.",
+      "explain": "A2.2.11 requires functions in the annotations, e.g. 'mitochondrion: aerobic respiration, produces ATP'.",
+      "source": "IB Biology guide 2025, A2.2.11"
+    },
+    {
+      "id": "bio-em-17",
+      "tile": "micrographs",
+      "type": "mcq",
+      "prompt": "Which structure can be seen with an electron microscope but not with a light microscope?",
+      "options": [
+        "Ribosomes",
+        "Nucleus",
+        "Chloroplasts",
+        "Cell wall"
+      ],
+      "answer": "Ribosomes",
+      "explain": "Ribosomes are about 25 nm across, far below the light microscope's resolution of about 200 nm. Nuclei, chloroplasts and cell walls are large enough to see with light.",
+      "source": "IB Biology guide 2025, A2.2.3"
+    },
+    {
       "id": "bio-prok-01",
       "tile": "prokaryotes",
       "type": "flash",
@@ -1649,9 +2064,9 @@
       "id": "bio-prok-04",
       "tile": "prokaryotes",
       "type": "flash",
-      "prompt": "Compare the ribosomes of prokaryotes and eukaryotes.",
+      "prompt": "Contrast the ribosomes of prokaryotes and eukaryotes.",
       "answer": "Prokaryotes have smaller 70S ribosomes. Eukaryotes have larger 80S ribosomes in their cytoplasm and on the rough ER.",
-      "explain": "S is a measure of size (how fast a particle sinks in a centrifuge). Mitochondria and chloroplasts contain 70S ribosomes.",
+      "explain": "S (Svedberg unit) reflects how fast a particle sinks in a centrifuge, so it indicates size. Both types do the same job: they translate mRNA to make proteins.",
       "source": "IB syllabus"
     },
     {
@@ -1725,7 +2140,7 @@
         "Prokaryotes are smaller (about 1 to 5 µm) than eukaryotes (about 10 to 100 µm)."
       ],
       "marks": 4,
-      "explain": "Give a similarity as well as differences, and state both cell types in every difference.",
+      "explain": "Similarities must be features of all cells: plasma membrane, cytoplasm, ribosomes, DNA. A cell wall is rejected as a similarity, and every difference must state both cell types.",
       "source": "Mock Exam Biology SL Paper 1 (A1.1, A1.2, A2.2)"
     },
     {
@@ -1741,8 +2156,32 @@
         "No membrane-bound organelles, e.g. no mitochondria."
       ],
       "marks": 3,
-      "explain": "These are exactly the five structures the syllabus lists for prokaryotes, plus the absence of organelles.",
+      "explain": "These are the structures the syllabus lists for prokaryotes, plus the lack of membrane-bound organelles. Prokaryote structure varies, but only this Gram-positive type is required.",
       "source": "IB syllabus"
+    },
+    {
+      "id": "bio-prok-11",
+      "tile": "prokaryotes",
+      "type": "flash",
+      "prompt": "Exam trap: which features can you give as similarities between prokaryotic and eukaryotic cells?",
+      "answer": "Only features found in every cell: plasma membrane, cytoplasm, ribosomes and DNA. A 2025 markscheme rejected cell walls, pili and flagella, because not all cells of either type have them.",
+      "explain": "A comparison can carry a similarity: 'prokaryote ribosomes are smaller than eukaryote ribosomes' shows that both have ribosomes.",
+      "source": "2025 IB SL markschemes (accepted/rejected answers, paraphrased)"
+    },
+    {
+      "id": "bio-prok-12",
+      "tile": "prokaryotes",
+      "type": "mcq",
+      "prompt": "What is a function of the cell wall of a prokaryote?",
+      "options": [
+        "It protects the cell and stops it bursting when water enters",
+        "It controls which substances enter and leave the cell",
+        "It is the site where proteins are synthesised",
+        "It stores the genetic information of the cell"
+      ],
+      "answer": "It protects the cell and stops it bursting when water enters",
+      "explain": "The wall is strong and freely permeable. Controlling entry and exit is the plasma membrane's job, proteins are made by 70S ribosomes, and DNA is in the nucleoid.",
+      "source": "IB Biology guide 2025, A2.2.5"
     },
     {
       "id": "bio-euk-01",
@@ -1868,6 +2307,30 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bio-euk-11",
+      "tile": "eukaryotes",
+      "type": "mcq",
+      "prompt": "Which of these is NOT classed as an organelle?",
+      "options": [
+        "Cytoskeleton",
+        "Ribosome",
+        "Plasma membrane",
+        "Vesicle"
+      ],
+      "answer": "Cytoskeleton",
+      "explain": "The IB counts nuclei, vesicles, ribosomes and the plasma membrane as organelles, but not the cell wall, the cytoskeleton or the cytoplasm.",
+      "source": "IB Biology guide 2025, B2.2.1"
+    },
+    {
+      "id": "bio-euk-12",
+      "tile": "eukaryotes",
+      "type": "flash",
+      "prompt": "What are vesicles and vacuoles in eukaryotic cells?",
+      "answer": "Membrane-bound sacs. Vesicles are small and transport or store materials, for example secretory vesicles from the Golgi apparatus; lysosomes are vesicles of hydrolytic enzymes. Vacuoles are larger, such as food vacuoles or the sap vacuole of plant cells.",
+      "explain": "The guide lists 'a variety of vesicles or vacuoles including lysosomes' as a feature of eukaryotic cells.",
+      "source": "IB Biology guide 2025, A2.2.6"
+    },
+    {
       "id": "bio-paf-01",
       "tile": "cell-types",
       "type": "flash",
@@ -1881,7 +2344,7 @@
       "tile": "cell-types",
       "type": "flash",
       "prompt": "How do fungal cells differ from plant and animal cells?",
-      "answer": "Fungal cells have a cell wall made of chitin, not cellulose. Unlike plant cells, they have no chloroplasts or other plastids. Most fungi have no centrioles, cilia or flagella, unlike many animal cells.",
+      "answer": "Fungal cell walls are made mainly of chitin (with glucans), not cellulose. Unlike plant cells, fungal cells have no chloroplasts or other plastids. Most fungi have no centrioles, cilia or flagella, unlike many animal cells.",
       "explain": "Fungi are heterotrophs, so they have no chloroplasts.",
       "source": "IB syllabus"
     },
@@ -1889,7 +2352,7 @@
       "id": "bio-paf-03",
       "tile": "cell-types",
       "type": "flash",
-      "prompt": "Compare the vacuoles of plant and animal cells.",
+      "prompt": "Contrast the vacuoles of plant and animal cells.",
       "answer": "Plant cells usually have one large, permanent central vacuole containing cell sap, which keeps the cell turgid and stores substances. Animal cells have only small, temporary vacuoles, such as food vacuoles, if any.",
       "explain": "Some unicellular organisms, such as Paramecium, have contractile vacuoles that pump out water.",
       "source": "IB syllabus"
@@ -1952,7 +2415,7 @@
       "id": "bio-paf-08",
       "tile": "cell-types",
       "type": "short",
-      "prompt": "Compare the structure of plant and animal cells. [4]",
+      "prompt": "Compare and contrast the structure of plant and animal cells. [4]",
       "answer": "Both have a nucleus, plasma membrane, cytoplasm, mitochondria, ribosomes, ER and Golgi apparatus. However, plant cells have a cellulose cell wall, whereas animal cells have none. Plant cells have chloroplasts and other plastids, whereas animal cells have none. Plant cells have a large permanent vacuole, whereas animal cells have only small temporary vacuoles. Animal cells have centrioles (and may have cilia or flagella), whereas most plant cells do not.",
       "points": [
         "Similarity: both have a nucleus, plasma membrane, mitochondria, ribosomes, ER and Golgi apparatus.",
@@ -1962,7 +2425,7 @@
         "Animal cells have centrioles (and may have cilia or flagella); most plant cells do not."
       ],
       "marks": 4,
-      "explain": "Include a similarity, and state both cell types in each difference.",
+      "explain": "Compare and contrast needs a similarity as well as differences, with both cell types stated in each difference. In IB command terms, 'compare' alone asks only for similarities.",
       "source": "Mock Exam Biology SL Paper 1 (A1.1, A1.2, A2.2)"
     },
     {
@@ -1970,15 +2433,14 @@
       "tile": "cell-types",
       "type": "short",
       "prompt": "Distinguish between the cell walls of plants, fungi and prokaryotes. [3]",
-      "answer": "Plant cell walls are made mainly of cellulose. Fungal cell walls are made of chitin. Prokaryote (bacterial) cell walls are made of peptidoglycan. Animal cells have no cell wall at all.",
+      "answer": "Plant cell walls are made mainly of cellulose. Fungal cell walls are made mainly of chitin. Prokaryote (bacterial) cell walls are made of peptidoglycan.",
       "points": [
         "Plants: cellulose.",
-        "Fungi: chitin.",
-        "Prokaryotes: peptidoglycan.",
-        "Animal cells have no cell wall."
+        "Fungi: chitin (accept glucans or glycoproteins).",
+        "Prokaryotes: peptidoglycan."
       ],
       "marks": 3,
-      "explain": "Three groups, three different materials.",
+      "explain": "Three groups, three different materials. Cellulose for fungi is a common error and is rejected.",
       "source": "IB syllabus"
     },
     {
@@ -1989,6 +2451,30 @@
       "answer": "Organelles with a double membrane found in plant and algal cells. They include chloroplasts (photosynthesis), amyloplasts (starch storage) and chromoplasts (pigments in petals and fruits).",
       "explain": "Chloroplasts are only one kind of plastid. Root cells have amyloplasts but no chloroplasts.",
       "source": "IB syllabus"
+    },
+    {
+      "id": "bio-paf-11",
+      "tile": "cell-types",
+      "type": "mcq",
+      "prompt": "Which shows the main storage carbohydrate of plant, animal and fungal cells?",
+      "options": [
+        "Plants: starch; animals: glycogen; fungi: glycogen",
+        "Plants: glycogen; animals: starch; fungi: starch",
+        "Plants: starch; animals: glycogen; fungi: starch",
+        "Plants: cellulose; animals: glycogen; fungi: chitin"
+      ],
+      "answer": "Plants: starch; animals: glycogen; fungi: glycogen",
+      "explain": "Animals and fungi store glycogen; plants store starch. Cellulose and chitin are structural wall materials, not energy stores.",
+      "source": "IB Biology guide 2025, A2.2.8"
+    },
+    {
+      "id": "bio-paf-12",
+      "tile": "cell-types",
+      "type": "flash",
+      "prompt": "Exam trap: 'This cell has no chloroplasts, so it must be an animal cell.' Why is this wrong?",
+      "answer": "Many plant cells, such as root cells and onion bulb epidermis, have no chloroplasts. Look for a cellulose cell wall and a large permanent vacuole instead; fungal cells also lack chloroplasts but have chitin walls.",
+      "explain": "Use more than one feature to identify a cell type.",
+      "source": "IB Biology guide 2025, A2.2.8"
     },
     {
       "id": "bio-atyp-01",
@@ -2063,9 +2549,9 @@
       "prompt": "Why can skeletal muscle fibres be said to challenge the cell theory?",
       "options": [
         "They are very large and contain many nuclei within one membrane",
-        "They have no plasma membrane",
-        "They are not formed from pre-existing cells",
-        "They contain no DNA"
+        "They have no plasma membrane around their contents",
+        "They are not formed from any pre-existing cells",
+        "They contain no DNA, so they cannot make proteins"
       ],
       "answer": "They are very large and contain many nuclei within one membrane",
       "explain": "Muscle fibres are formed by fusion of pre-existing cells, so they do still fit that part of the theory.",
@@ -2112,6 +2598,30 @@
       "marks": 2,
       "explain": "Image size = 7.5 µm × 400 = 3 000 µm. 3 000 µm ÷ 1 000 = 3 mm.",
       "source": "IB syllabus"
+    },
+    {
+      "id": "bio-atyp-11",
+      "tile": "atypical-cells",
+      "type": "flash",
+      "prompt": "Summarise the number of nuclei in the four atypical examples in the syllabus.",
+      "answer": "Aseptate fungal hyphae: many nuclei in continuous cytoplasm. Skeletal muscle fibres: many nuclei, from fusion of cells. Mature red blood cells: no nucleus. Phloem sieve tube elements: no nucleus, supported by companion cells.",
+      "explain": "The guide uses numbers of nuclei to show atypical structure: two examples have many nuclei, two have none.",
+      "source": "IB Biology guide 2025, A2.2.9"
+    },
+    {
+      "id": "bio-atyp-12",
+      "tile": "atypical-cells",
+      "type": "mcq",
+      "prompt": "Which feature is shared by a mature red blood cell and a mature phloem sieve tube element?",
+      "options": [
+        "No nucleus, but still a plasma membrane",
+        "Many nuclei within one plasma membrane",
+        "A cell wall made of cellulose",
+        "No plasma membrane and no cytoplasm"
+      ],
+      "answer": "No nucleus, but still a plasma membrane",
+      "explain": "Both lose their nucleus as they mature but stay alive, bounded by a plasma membrane. Only the sieve tube element has a cellulose wall.",
+      "source": "IB Biology guide 2025, A2.2.9"
     },
     {
       "id": "bio-spec-01",
@@ -2198,7 +2708,7 @@
       "id": "bio-spec-08",
       "tile": "species-concepts",
       "type": "short",
-      "prompt": "Compare the morphological and biological species concepts. [3]",
+      "prompt": "Compare and contrast the morphological and biological species concepts. [3]",
       "answer": "Both are ways of deciding which organisms belong to the same species. The morphological concept, used by Linnaeus, groups organisms by shared physical traits, whereas the biological concept, set out by Mayr, groups them by whether they can interbreed and produce fertile offspring and are reproductively isolated from other groups. The morphological concept can be applied to fossils and preserved specimens, but the biological concept cannot.",
       "points": [
         "Similarity: both are used to decide which organisms belong to the same species.",
@@ -2223,6 +2733,134 @@
       "marks": 2,
       "explain": "Give the problem and its consequence.",
       "source": "IB syllabus"
+    },
+    {
+      "id": "bio-spec-10",
+      "tile": "species-concepts",
+      "type": "flash",
+      "prompt": "Why is variation described as a defining feature of life?",
+      "answer": "No two individuals are identical in all their traits, even within one species. The patterns of variation between organisms are the basis for naming and classifying them.",
+      "explain": "Variation has genetic causes (mutation, sexual reproduction) and environmental causes; even identical twins differ.",
+      "source": "IB Biology guide 2025, A3.1.1"
+    },
+    {
+      "id": "bio-spec-11",
+      "tile": "species-concepts",
+      "type": "mcq",
+      "prompt": "Which statement about variation between organisms is correct?",
+      "options": [
+        "No two individuals are identical in all of their traits",
+        "Members of one species are genetically identical",
+        "Identical twins never differ in any of their traits",
+        "Variation exists only between different species"
+      ],
+      "answer": "No two individuals are identical in all of their traits",
+      "explain": "Variation exists within species as well as between them, and environmental differences mean even identical twins are not identical in every trait.",
+      "source": "IB Biology guide 2025, A3.1.1"
+    },
+    {
+      "id": "bio-spec-12",
+      "tile": "species-concepts",
+      "type": "short",
+      "prompt": "Outline two challenges in applying the biological species concept. [2]",
+      "answer": "Organisms that reproduce asexually, such as bacteria, do not interbreed, so the concept cannot be applied to them. Extinct species known only from fossils cannot be tested for interbreeding with living species.",
+      "points": [
+        "Cannot be applied to organisms that reproduce asexually, e.g. bacteria.",
+        "Extinct species / fossils cannot be tested for interbreeding.",
+        "Some different species occasionally produce fertile hybrids.",
+        "Populations that never meet (geographically separated) cannot be tested / may interbreed in captivity but not in the wild."
+      ],
+      "marks": 2,
+      "explain": "For each challenge, say why interbreeding cannot be tested or gives a misleading answer.",
+      "source": "IB Biology guide 2025, A3.1.4"
+    },
+    {
+      "id": "bio-spec-13",
+      "tile": "species-concepts",
+      "type": "mcq",
+      "prompt": "Which statement about definitions of a species is correct?",
+      "options": [
+        "Several competing definitions of a species exist",
+        "The biological species concept works for all organisms",
+        "Only the morphological concept is still used today",
+        "Species are defined only by their chromosome number"
+      ],
+      "answer": "Several competing definitions of a species exist",
+      "explain": "Because the biological species concept is hard to apply in some cases, biologists also use morphology, DNA sequences and ecology to decide species.",
+      "source": "IB Biology guide 2025, A3.1.4"
+    },
+    {
+      "id": "bio-spec-14",
+      "tile": "genomes",
+      "type": "flash",
+      "prompt": "Define genome.",
+      "answer": "All the genetic information of an organism: all of its DNA, including genes and non-coding sequences (in eukaryotes, also the DNA in mitochondria and chloroplasts).",
+      "explain": "Genome is all the DNA; a gene is just one section of it.",
+      "source": "IB Biology guide 2025, A3.1.8"
+    },
+    {
+      "id": "bio-spec-15",
+      "tile": "genomes",
+      "type": "flash",
+      "prompt": "What is a single-nucleotide polymorphism (SNP)?",
+      "answer": "A position in the genome where individuals of the same species differ by a single base. Members of a species share most of their genome, and SNPs give some of the diversity.",
+      "explain": "Unity: most of the genome is shared within a species. Diversity: variations such as SNPs.",
+      "source": "IB Biology guide 2025, A3.1.8"
+    },
+    {
+      "id": "bio-spec-16",
+      "tile": "genomes",
+      "type": "mcq",
+      "prompt": "Which statement about eukaryote genomes is correct?",
+      "options": [
+        "Genomes differ far more between species than between members of one species",
+        "Individuals of the same species have identical genomes",
+        "All eukaryote genomes are the same size",
+        "Genomes of different species differ in size but not in base sequence"
+      ],
+      "answer": "Genomes differ far more between species than between members of one species",
+      "explain": "Genomes vary in overall size (the total amount of DNA) and in base sequence, and the differences between species are much greater than those within a species.",
+      "source": "IB Biology guide 2025, A3.1.9"
+    },
+    {
+      "id": "bio-spec-17",
+      "tile": "genomes",
+      "type": "flash",
+      "prompt": "Is genome size a good guide to how complex an organism is?",
+      "answer": "No. Humans have about 3 100 million base pairs, but onion has about 16 000 million and common wheat about 17 000 million. Genome size reflects the total amount of DNA, including non-coding DNA and extra sets of chromosomes, not complexity.",
+      "explain": "When comparing sizes from a genome database, remember that 'complexity' is hard to define, so make a balanced judgement.",
+      "source": "IB Biology guide 2025, A3.1.10"
+    },
+    {
+      "id": "bio-spec-18",
+      "tile": "genomes",
+      "type": "short",
+      "prompt": "Outline how whole genome sequencing is used now and how it could be used in the future. [3]",
+      "answer": "Sequencing has become much faster and cheaper, so whole genomes of many species can now be sequenced. A current use is research into evolutionary relationships, by comparing genomes to find common ancestry. A potential future use is personalised medicine, where a patient's own genome is used to choose the most effective treatment or to show their risk of a disease.",
+      "points": [
+        "Sequencing is becoming faster and cheaper, so many more genomes can be sequenced.",
+        "Current use: research into evolutionary relationships / common ancestry by comparing genomes.",
+        "Future use: personalised medicine, with treatment chosen for an individual patient's genome.",
+        "Identifying an individual's risk of / predisposition to a disease (so it can be prevented or detected early)."
+      ],
+      "marks": 3,
+      "explain": "A 2025 markscheme did not accept paternity testing, forensics or cloning, and 'personalised medicine' needed a reference to the individual patient.",
+      "source": "IB Biology guide 2025, A3.1.11; 2025 IB SL markschemes (accepted/rejected answers, paraphrased)"
+    },
+    {
+      "id": "bio-spec-19",
+      "tile": "genomes",
+      "type": "mcq",
+      "prompt": "Which is a current research use of whole genome sequencing?",
+      "options": [
+        "Comparing genomes to work out evolutionary relationships",
+        "Counting chromosomes to produce a karyogram",
+        "Measuring cell length with an eyepiece graticule",
+        "Staining chromosomes to reveal banding patterns"
+      ],
+      "answer": "Comparing genomes to work out evolutionary relationships",
+      "explain": "Comparing whole genomes shows how closely species are related. Karyograms and staining look at whole chromosomes, not base sequences.",
+      "source": "IB Biology guide 2025, A3.1.11"
     },
     {
       "id": "bio-binom-01",
@@ -2336,6 +2974,21 @@
       "source": "IB syllabus"
     },
     {
+      "id": "bio-binom-10",
+      "tile": "binomial-system",
+      "type": "mcq",
+      "prompt": "Beetroot is Beta vulgaris, the starling is Sturnus vulgaris and the common wasp is Vespula vulgaris. What does the shared word vulgaris show?",
+      "options": [
+        "Nothing about relatedness: only a shared genus shows close relationship",
+        "All three organisms belong to the same genus",
+        "All three organisms belong to the same species",
+        "They are more closely related to each other than to other species"
+      ],
+      "answer": "Nothing about relatedness: only a shared genus shows close relationship",
+      "explain": "The second part of a name only distinguishes a species within its genus. The same species name can be reused in unrelated genera.",
+      "source": "IB Biology guide 2025, A3.1.3"
+    },
+    {
       "id": "bio-pop-01",
       "tile": "speciation",
       "type": "flash",
@@ -2349,8 +3002,8 @@
       "tile": "speciation",
       "type": "flash",
       "prompt": "What is speciation?",
-      "answer": "The formation of a new species, usually when a population splits and the separated groups become reproductively isolated and gradually diverge.",
-      "explain": "Speciation by splitting increases the number of species.",
+      "answer": "The splitting of one species into two or more species. It usually happens gradually, as populations that no longer interbreed become more and more different in their traits.",
+      "explain": "Speciation increases the number of species. A single species changing over time is evolution, not speciation.",
       "source": "Elliot notes: bio (Mayr and Linnaeus)"
     },
     {
@@ -2445,6 +3098,124 @@
       "marks": 2,
       "explain": "The difficulty comes from speciation being a gradual process.",
       "source": "IB syllabus"
+    },
+    {
+      "id": "bio-pop-10",
+      "tile": "speciation",
+      "type": "mcq",
+      "prompt": "Populations of killer whales (Orcinus orca) differ in diet, calls and appearance and rarely interbreed, but biologists disagree about whether they are separate species. Why?",
+      "options": [
+        "Divergence is gradual, so there is no clear point when populations become species",
+        "Killer whales reproduce asexually, so interbreeding cannot be tested",
+        "Killer whales show no variation within their populations",
+        "Binomial names cannot be given to marine mammals"
+      ],
+      "answer": "Divergence is gradual, so there is no clear point when populations become species",
+      "explain": "Speciation usually happens gradually, so deciding whether diverging populations are one species or several can be an arbitrary decision.",
+      "source": "IB Biology guide 2025, A3.1.5"
+    },
+    {
+      "id": "bio-pop-11",
+      "tile": "chromosomes",
+      "type": "flash",
+      "prompt": "State the diploid chromosome numbers of humans and chimpanzees, and why diploid numbers are always even.",
+      "answer": "Humans 46 and chimpanzees 48. Diploid cells have two sets of chromosomes in homologous pairs, so the diploid number is always even.",
+      "explain": "These are the only two chromosome numbers you need to learn; any others will be given in the question.",
+      "source": "IB Biology guide 2025, A3.1.6"
+    },
+    {
+      "id": "bio-pop-12",
+      "tile": "chromosomes",
+      "type": "mcq",
+      "prompt": "A cell from an animal contains 23 chromosomes. What can be deduced?",
+      "options": [
+        "It cannot be a normal diploid cell, because diploid numbers are even",
+        "It must be a human body cell, because humans have 23 pairs",
+        "It must be a diploid cell taken from an adult body tissue",
+        "Each of its chromosomes has a homologous partner in the cell"
+      ],
+      "answer": "It cannot be a normal diploid cell, because diploid numbers are even",
+      "explain": "Diploid cells have chromosomes in pairs, so their number is even. Humans have 23 pairs (46 chromosomes); a cell with 23 is haploid, such as a human gamete, or abnormal.",
+      "source": "IB Biology guide 2025, A3.1.6"
+    },
+    {
+      "id": "bio-pop-13",
+      "tile": "chromosomes",
+      "type": "calc",
+      "prompt": "The diploid chromosome number of the domestic dog is 78. How many chromosomes are in a dog sperm cell?",
+      "answer": "39",
+      "unit": "chromosomes",
+      "tolerance": 0,
+      "marks": 1,
+      "explain": "Gametes are haploid, with one set of chromosomes: 78 ÷ 2 = 39.",
+      "source": "IB Biology guide 2025, A3.1.6"
+    },
+    {
+      "id": "bio-pop-14",
+      "tile": "chromosomes",
+      "type": "flash",
+      "prompt": "What is a karyogram, and how are the chromosomes arranged in it?",
+      "answer": "An image of all the chromosomes from one cell, arranged in homologous pairs and ordered by size (length), centromere position and banding pattern, usually with the sex chromosomes last.",
+      "explain": "The karyotype is the number and appearance of an organism's chromosomes; the karyogram is the image that shows it.",
+      "source": "IB Biology guide 2025, A3.1.7"
+    },
+    {
+      "id": "bio-pop-15",
+      "tile": "chromosomes",
+      "type": "short",
+      "prompt": "Outline the steps in producing a karyogram from a sample of dividing cells. [3]",
+      "answer": "Cells are stained so that chromosomes are visible and show bands, and a photograph is taken during metaphase of cell division, when the chromosomes are condensed. The chromosomes are arranged in homologous pairs and ordered by length and centromere position, matching partners by their banding pattern.",
+      "points": [
+        "Cells stained (and viewed with a microscope) so chromosomes are visible / show bands.",
+        "Photograph / image of the chromosomes taken during (metaphase of) cell division / mitosis.",
+        "Chromosomes arranged in homologous pairs.",
+        "Pairs ordered by length / size and centromere position.",
+        "Partners matched by banding pattern."
+      ],
+      "marks": 3,
+      "explain": "Classify by length (size), centromere position and banding pattern. 'Shape' on its own was rejected in a 2025 markscheme.",
+      "source": "IB Biology guide 2025, A3.1.7; 2025 IB SL markschemes (accepted/rejected answers, paraphrased)"
+    },
+    {
+      "id": "bio-pop-16",
+      "tile": "chromosomes",
+      "type": "flash",
+      "prompt": "Exam trap: which features are used to classify chromosomes in a karyogram?",
+      "answer": "Length (size), position of the centromere and banding pattern. A 2025 markscheme accepted size but did not accept 'shape'.",
+      "explain": "Centromere position is what makes a chromosome look metacentric or acrocentric, so name the centromere rather than writing shape.",
+      "source": "2025 IB SL markschemes (accepted/rejected answers, paraphrased)"
+    },
+    {
+      "id": "bio-pop-17",
+      "tile": "chromosomes",
+      "type": "short",
+      "prompt": "Evaluate the hypothesis that human chromosome 2 arose from the fusion of two chromosomes (12 and 13) of a shared primate ancestor. [3]",
+      "answer": "The hypothesis is well supported. Humans have one pair of chromosomes fewer than chimpanzees (46 compared with 48), and the banding pattern of human chromosome 2 matches chimpanzee chromosomes 12 and 13 placed end to end. Human chromosome 2 also contains remains of telomere sequences in its middle and of a second centromere. However, the match is not perfect, so the evidence supports the hypothesis without proving it.",
+      "points": [
+        "Humans have one pair fewer than chimpanzees (46 compared with 48).",
+        "Banding pattern of human chromosome 2 matches the two chimpanzee chromosomes placed end to end.",
+        "Combined length of the two chimpanzee chromosomes is similar to human chromosome 2.",
+        "Telomere-like sequences in the middle / remains of a second centromere on human chromosome 2.",
+        "Limitation: the match is not perfect / evidence supports but does not prove the hypothesis."
+      ],
+      "marks": 3,
+      "explain": "Evaluate means weigh strengths and limitations. Never write that humans evolved from chimpanzees: both descend from a common ancestor.",
+      "source": "IB Biology guide 2025, A3.1.7"
+    },
+    {
+      "id": "bio-pop-18",
+      "tile": "chromosomes",
+      "type": "mcq",
+      "prompt": "Which of these is a testable hypothesis?",
+      "options": [
+        "Human chromosome 2 formed by the fusion of two ancestral chromosomes",
+        "The first primates were happier than primates alive today",
+        "Chromosomes are the most beautiful structures in a cell",
+        "Life on Earth has a purpose that cannot be observed"
+      ],
+      "answer": "Human chromosome 2 formed by the fusion of two ancestral chromosomes",
+      "explain": "A testable hypothesis can be supported or refuted by evidence, here by comparing karyograms and DNA sequences. The other statements cannot be tested with evidence.",
+      "source": "IB Biology guide 2025, A3.1.7 (NOS)"
     }
   ]
 }

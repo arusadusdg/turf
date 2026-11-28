@@ -6,7 +6,7 @@
       "title": "Practice paper A",
       "minutes": 60,
       "total": 43,
-      "instructions": "Answer all questions. Section A has 20 multiple-choice questions worth 1 mark each: write only the letter of your answer (A, B, C or D). Section B has four data-based and structured questions worth 23 marks: use the information given, show your working for calculations and give units. Suggested timing: about 20 minutes for Section A and 40 minutes for Section B. Topics: A1.1 Water, A1.2 Nucleic acids, A2.2 Cell structure.",
+      "instructions": "Answer all questions. Section A has 20 multiple-choice questions worth 1 mark each: write only the letter of your answer (A, B, C or D). Section B has four data-based and structured questions worth 23 marks: use the information given, show your working for calculations and give units. Suggested timing: about 20 minutes for Section A and 40 minutes for Section B. Topics: A1.1 Water, A1.2 Nucleic acids, A2.2 Cell structure (A3.1 Diversity of organisms is in Practice paper B).",
       "sections": [
         {
           "title": "Section A: multiple choice",
@@ -16,84 +16,134 @@
               "text": "",
               "questions": [
                 {
-                  "id": "1", "tile": "water-polarity", "type": "short",
+                  "id": "1",
+                  "tile": "water-polarity",
+                  "type": "short",
                   "prompt": "What causes the partial charges on the atoms of a water molecule?\nA. Oxygen gains an electron from each hydrogen atom\nB. Hydrogen attracts the shared electrons more strongly than oxygen does\nC. Hydrogen bonds pull electrons towards the hydrogen atoms\nD. Oxygen attracts the shared electrons more strongly than hydrogen does",
                   "marks": 1,
-                  "markscheme": ["D [1]"],
+                  "markscheme": [
+                    "D"
+                  ],
                   "model": "D, because oxygen is more electronegative than hydrogen, so the electrons in each covalent O–H bond are shared unequally, giving oxygen a δ− charge and each hydrogen a δ+ charge. A describes ionic bonding, where electrons are transferred completely.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "2", "tile": "cohesion-adhesion", "type": "short",
+                  "id": "2",
+                  "tile": "cohesion-adhesion",
+                  "type": "short",
                   "prompt": "Water moves through the narrow spaces between soil particles and through the cellulose walls of leaf cells. Which property of water mainly causes this?\nA. Adhesion to polar and charged surfaces\nB. Cohesion between water and non-polar surfaces\nC. High specific heat capacity\nD. High thermal conductivity",
                   "marks": 1,
-                  "markscheme": ["A [1]"],
+                  "markscheme": [
+                    "A"
+                  ],
                   "model": "A, because water is attracted to polar and charged materials such as cellulose and soil particles (adhesion), which draws it along narrow spaces by capillary action. Cohesion is attraction between water molecules, not between water and other surfaces.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "3", "tile": "cohesion-adhesion", "type": "short",
+                  "id": "3",
+                  "tile": "cohesion-adhesion",
+                  "type": "short",
                   "prompt": "A pond skater can stand on the surface of a pond without sinking. Which explains this?\nA. The pond skater is denser than water\nB. Water adheres strongly to the pond skater's waxy legs\nC. Hydrogen bonds between water molecules at the surface create surface tension\nD. Covalent bonds between water molecules at the surface are especially strong",
                   "marks": 1,
-                  "markscheme": ["C [1]"],
+                  "markscheme": [
+                    "C"
+                  ],
                   "model": "C, because cohesion between surface water molecules, caused by hydrogen bonding, creates surface tension that supports the insect. Wax is non-polar, so water does not adhere to it, and neighbouring water molecules are not joined by covalent bonds.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "4", "tile": "water-solvent", "type": "short",
+                  "id": "4",
+                  "tile": "water-solvent",
+                  "type": "short",
                   "prompt": "Which substance is transported in blood plasma mainly inside lipoproteins, rather than dissolved in the plasma?\nA. Glucose\nB. Sodium chloride\nC. Amino acids\nD. Cholesterol",
                   "marks": 1,
-                  "markscheme": ["D [1]"],
+                  "markscheme": [
+                    "D"
+                  ],
                   "model": "D, because cholesterol is non-polar (hydrophobic), so it does not dissolve in plasma and is carried inside lipoproteins. Glucose, sodium chloride and amino acids are hydrophilic and dissolve in the plasma.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "5", "tile": "water-physical", "type": "short",
+                  "id": "5",
+                  "tile": "water-physical",
+                  "type": "short",
                   "prompt": "Which property of water means that a diving bird such as the black-throated loon needs a streamlined body to swim quickly underwater?\nA. High viscosity\nB. High specific heat capacity\nC. High buoyancy\nD. High thermal conductivity",
                   "marks": 1,
-                  "markscheme": ["A [1]"],
+                  "markscheme": [
+                    "A"
+                  ],
                   "model": "A, because water is much more viscous than air, so it resists movement through it; a streamlined body reduces this drag.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "6", "tile": "water-origin", "type": "short",
-                  "prompt": "Which statement about water and the search for extraterrestrial life is correct?\nA. Planets in the Goldilocks zone of a star could have liquid water on their surface\nB. Any planet with ice must already support life\nC. Earth's water was produced by the first living cells\nD. Liquid water can only exist on planets with no atmosphere",
+                  "id": "6",
+                  "tile": "water-origin",
+                  "type": "short",
+                  "prompt": "Which statements explain why water is described as the medium for life?\nI. The first cells originated in water\nII. Most metabolic reactions take place in aqueous solution\nIII. Earth's water was produced by the first living cells\nA. I and II only\nB. I and III only\nC. II and III only\nD. I, II and III",
                   "marks": 1,
-                  "markscheme": ["A [1]"],
-                  "model": "A, because the Goldilocks zone is the range of distances from a star where temperatures allow liquid water, which all known life needs. Earth's water is thought to have come from asteroids, before life existed.",
-                  "answer": "", "unit": ""
+                  "markscheme": [
+                    "A"
+                  ],
+                  "model": "A, because life began in water and most processes of life, such as enzyme-catalysed reactions in the cytoplasm, still happen in aqueous solution. Water was present on Earth before life existed, so III is false.",
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "7", "tile": "nucleotides", "type": "short",
+                  "id": "7",
+                  "tile": "nucleotides",
+                  "type": "short",
                   "prompt": "Which part of a nucleotide differs between the four nucleotides found in DNA?\nA. The phosphate group\nB. The pentose sugar\nC. The nitrogenous base\nD. The bond between the sugar and the phosphate",
                   "marks": 1,
-                  "markscheme": ["C [1]"],
+                  "markscheme": [
+                    "C"
+                  ],
                   "model": "C, because all DNA nucleotides have the same phosphate and the same sugar (deoxyribose); only the base differs (A, T, C or G).",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "8", "tile": "dna-vs-rna", "type": "short",
+                  "id": "8",
+                  "tile": "dna-vs-rna",
+                  "type": "short",
                   "prompt": "A sample of nucleic acid is found to contain ribose. Which other feature would it have?\nA. Thymine\nB. Two antiparallel strands\nC. Deoxyribose as well as ribose\nD. Uracil instead of thymine",
                   "marks": 1,
-                  "markscheme": ["D [1]"],
+                  "markscheme": [
+                    "D"
+                  ],
                   "model": "D, because ribose means the nucleic acid is RNA, and RNA contains uracil in place of thymine. RNA is usually single-stranded.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "9", "tile": "sugar-phosphate", "type": "short",
+                  "id": "9",
+                  "tile": "sugar-phosphate",
+                  "type": "short",
                   "prompt": "How many covalent bonds between sugar and phosphate are formed when 20 nucleotides are joined into a single strand?\nA. 10\nB. 19\nC. 20\nD. 40",
                   "marks": 1,
-                  "markscheme": ["B [1]"],
+                  "markscheme": [
+                    "B"
+                  ],
                   "model": "B, because joining 20 nucleotides in a chain needs one condensation reaction between each neighbouring pair: 20 − 1 = 19 bonds.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "10", "tile": "double-helix", "type": "short",
+                  "id": "10",
+                  "tile": "double-helix",
+                  "type": "short",
                   "prompt": "In a sample of double-stranded DNA, 18% of the bases are thymine. What percentage of the bases are cytosine?\nA. 18%\nB. 32%\nC. 36%\nD. 64%",
                   "marks": 1,
-                  "markscheme": ["B [1]"],
+                  "markscheme": [
+                    "B"
+                  ],
                   "model": "B, because thymine pairs with adenine, so A + T = 36%. That leaves 64% for C + G, and C = G, so cytosine = 32%.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 }
               ]
             },
@@ -102,84 +152,134 @@
               "text": "",
               "questions": [
                 {
-                  "id": "11", "tile": "double-helix", "type": "short",
+                  "id": "11",
+                  "tile": "double-helix",
+                  "type": "short",
                   "prompt": "Which describes the position of the bases in a DNA double helix?\nA. On the inside of the helix, attached to the sugars\nB. On the outside of the helix, attached to the phosphates\nC. On the inside of the helix, attached to the phosphates\nD. On the outside of the helix, attached to the sugars",
                   "marks": 1,
-                  "markscheme": ["A [1]"],
+                  "markscheme": [
+                    "A"
+                  ],
                   "model": "A, because each base is attached to the sugar of its nucleotide and points inwards, where it pairs with a complementary base on the other strand; the sugar–phosphate backbones are on the outside.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "12", "tile": "genetic-code", "type": "short",
+                  "id": "12",
+                  "tile": "genetic-code",
+                  "type": "short",
                   "prompt": "How many different base sequences are possible for a section of DNA that is 6 nucleotides long?\nA. 24\nB. 1 296\nC. 4 096\nD. 46 656",
                   "marks": 1,
-                  "markscheme": ["C [1]"],
+                  "markscheme": [
+                    "C"
+                  ],
                   "model": "C, because there are 4 possible bases at each of the 6 positions: 4⁶ = 4 096. 1 296 is 6⁴ and 24 is 4 × 6.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "13", "tile": "genetic-code", "type": "short",
+                  "id": "13",
+                  "tile": "genetic-code",
+                  "type": "short",
                   "prompt": "During transcription, which RNA base pairs with adenine on the DNA template strand?\nA. Thymine\nB. Cytosine\nC. Guanine\nD. Uracil",
                   "marks": 1,
-                  "markscheme": ["D [1]"],
+                  "markscheme": [
+                    "D"
+                  ],
                   "model": "D, because RNA contains uracil instead of thymine, so adenine on the DNA template is matched by uracil in the RNA.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "14", "tile": "magnification", "type": "short",
+                  "id": "14",
+                  "tile": "magnification",
+                  "type": "short",
                   "prompt": "A scale bar on a micrograph is 40 mm long and is labelled 2 µm. What is the magnification of the micrograph?\nA. ×80\nB. ×2 000\nC. ×20 000\nD. ×80 000",
                   "marks": 1,
-                  "markscheme": ["C [1]"],
+                  "markscheme": [
+                    "C"
+                  ],
                   "model": "C, because 40 mm = 40 000 µm, and 40 000 µm ÷ 2 µm = ×20 000. Option A forgets to convert mm to µm.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "15", "tile": "magnification", "type": "short",
+                  "id": "15",
+                  "tile": "magnification",
+                  "type": "short",
                   "prompt": "A nucleus is 8 µm in diameter. How wide will its image be in a drawing at a magnification of ×2 500?\nA. 0.32 mm\nB. 2 mm\nC. 20 mm\nD. 200 mm",
                   "marks": 1,
-                  "markscheme": ["C [1]"],
+                  "markscheme": [
+                    "C"
+                  ],
                   "model": "C, because image size = actual size × magnification = 8 µm × 2 500 = 20 000 µm, which is 20 mm.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "16", "tile": "cell-theory", "type": "short",
+                  "id": "16",
+                  "tile": "cell-theory",
+                  "type": "short",
                   "prompt": "Which structures are found in both prokaryotic and eukaryotic cells?\nA. Plasma membrane and ribosomes\nB. Nucleus and ribosomes\nC. Mitochondria and plasma membrane\nD. Nucleoid region and cell wall",
                   "marks": 1,
-                  "markscheme": ["A [1]"],
+                  "markscheme": [
+                    "A"
+                  ],
                   "model": "A, because all cells have a plasma membrane and ribosomes. Prokaryotes have no nucleus or mitochondria, and eukaryotes have no nucleoid (and animal cells have no cell wall).",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "17", "tile": "eukaryotes", "type": "short",
+                  "id": "17",
+                  "tile": "eukaryotes",
+                  "type": "short",
                   "prompt": "Which organelle contains hydrolytic enzymes that digest worn-out organelles?\nA. Golgi apparatus\nB. Lysosome\nC. Smooth endoplasmic reticulum\nD. Ribosome",
                   "marks": 1,
-                  "markscheme": ["B [1]"],
+                  "markscheme": [
+                    "B"
+                  ],
                   "model": "B, because lysosomes are membrane-bound sacs of hydrolytic (digestive) enzymes that break down worn-out organelles and engulfed material.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "18", "tile": "cell-types", "type": "short",
+                  "id": "18",
+                  "tile": "cell-types",
+                  "type": "short",
                   "prompt": "A cell has a cellulose cell wall, a large permanent vacuole and chloroplasts, but no centrioles. What type of cell is it?\nA. Prokaryote\nB. Fungal\nC. Animal\nD. Plant",
                   "marks": 1,
-                  "markscheme": ["D [1]"],
+                  "markscheme": [
+                    "D"
+                  ],
                   "model": "D, because a cellulose cell wall, chloroplasts and a large permanent vacuole are features of plant cells. Fungal walls are chitin, prokaryote walls are peptidoglycan, and animal cells have no wall.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "19", "tile": "atypical-cells", "type": "short",
+                  "id": "19",
+                  "tile": "atypical-cells",
+                  "type": "short",
                   "prompt": "Why are aseptate fungal hyphae described as atypical?\nA. They have no nucleus\nB. They have no cross-walls, so many nuclei share continuous cytoplasm\nC. They have no cell wall\nD. They contain chloroplasts",
                   "marks": 1,
-                  "markscheme": ["B [1]"],
+                  "markscheme": [
+                    "B"
+                  ],
                   "model": "B, because aseptate hyphae lack septa (cross-walls), so one long hypha contains many nuclei in continuous cytoplasm instead of being divided into separate cells.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "20", "tile": "micrographs", "type": "short",
+                  "id": "20",
+                  "tile": "micrographs",
+                  "type": "short",
                   "prompt": "Which technique allows the three-dimensional structure of proteins to be studied in an almost natural state?\nA. Staining with iodine\nB. Cryogenic electron microscopy\nC. Light microscopy with a fluorescent stain\nD. Measuring with an eyepiece graticule",
                   "marks": 1,
-                  "markscheme": ["B [1]"],
+                  "markscheme": [
+                    "B"
+                  ],
                   "model": "B, because cryo-EM freezes samples very rapidly, so proteins keep an almost natural structure, and many images are combined to work out their 3D shape.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 }
               ]
             }
@@ -193,28 +293,38 @@
               "text": "A student stood clean glass capillary tubes of different internal diameters upright in a dish of water at 20 °C and measured how high the water rose in each tube. Each value is the mean of three tubes.\n\nInternal diameter of tube / mm | Mean height of water rise / mm\n0.5 | 59\n1.0 | 30\n1.5 | 20\n2.0 | 15\n\nThe surface of glass has many polar groups. The student then repeated the experiment with 1.0 mm tubes whose inner surface had been coated with a thin layer of non-polar wax. The water did not rise in these tubes.",
               "questions": [
                 {
-                  "id": "21a", "tile": "cohesion-adhesion", "type": "short",
+                  "id": "21a",
+                  "tile": "cohesion-adhesion",
+                  "type": "short",
                   "prompt": "Describe the relationship between the internal diameter of the tube and the height of water rise.",
                   "marks": 2,
                   "markscheme": [
-                    "As the internal diameter increases, the height of water rise decreases (negative / inverse relationship) [1]",
-                    "Data used to support the trend, e.g. doubling the diameter from 0.5 mm to 1.0 mm (about) halves the height from 59 mm to 30 mm / diameter × height is about 30 for every tube [1]"
+                    "a. as the internal diameter increases, the height of water rise decreases / negative correlation / inverse relationship;",
+                    "b. data used to support the trend, e.g. doubling the diameter from 0.5 mm to 1.0 mm (about) halves the height (59 mm to 30 mm) / diameter × height is about 30 for every tube;",
+                    "Accept the converse: the narrower the tube, the higher the water rises.",
+                    "For b, the data must be used to support the trend, not just copied from the table."
                   ],
                   "model": "As the internal diameter of the tube increases, the height that the water rises decreases. The relationship is inverse: doubling the diameter from 0.5 mm to 1.0 mm halves the height from 59 mm to 30 mm, and doubling it again to 2.0 mm halves the height to 15 mm.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "21b", "tile": "cohesion-adhesion", "type": "short",
+                  "id": "21b",
+                  "tile": "cohesion-adhesion",
+                  "type": "short",
                   "prompt": "Explain why water rises in the glass tubes but not in the wax-coated tubes.",
                   "marks": 3,
                   "markscheme": [
-                    "Water molecules are polar / have δ+ hydrogen and δ− oxygen [1]",
-                    "Adhesion: water is attracted to / forms hydrogen bonds with the polar groups on the glass, so it is drawn up the wall of the tube [1]",
-                    "Cohesion: hydrogen bonds between water molecules pull more water up behind, so a column of water rises (capillary action) [1]",
-                    "Wax is non-polar / hydrophobic, so there is no adhesion and the water does not rise [1]"
+                    "a. water molecules are polar / have δ+ hydrogen and δ− oxygen;",
+                    "b. adhesion: water is attracted to / forms hydrogen bonds with the polar groups on the glass, so it is drawn up the wall of the tube;",
+                    "c. cohesion: hydrogen bonds between water molecules pull more water up behind, so a column of water rises (capillary action);",
+                    "d. wax is non-polar / hydrophobic, so there is no adhesion and the water does not rise;",
+                    "3 max.",
+                    "Accept capillarity for capillary action. Do not accept 'water sticks to the glass' unless attraction to polar groups / hydrogen bonding is stated. OWTTE."
                   ],
                   "model": "Water molecules are polar. In the glass tubes, water molecules are attracted to the polar groups on the glass and form hydrogen bonds with them (adhesion), so water is drawn up the walls. Hydrogen bonds between water molecules (cohesion) then pull more water up behind, so a column of water rises by capillary action. Wax is non-polar, so water does not adhere to it and there is nothing to draw the water up the wax-coated tubes.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 }
               ]
             },
@@ -223,26 +333,37 @@
               "text": "The table shows approximate values for some physical properties of water and air at 20 °C.\n\nProperty | Water | Air\nDensity / kg m−3 | 1 000 | 1.2\nSpecific heat capacity / J g−1 °C−1 | 4.2 | 1.0\nThermal conductivity / W m−1 °C−1 | 0.60 | 0.025\nViscosity / mPa s | 1.0 | 0.018\n\nThe ringed seal (Pusa hispida) lives and hunts in Arctic seas. It has a thick layer of blubber (fat) under its skin and a streamlined body.",
               "questions": [
                 {
-                  "id": "22a", "tile": "water-physical", "type": "calc",
+                  "id": "22a",
+                  "tile": "water-physical",
+                  "type": "calc",
                   "prompt": "Calculate how many times greater the thermal conductivity of water is than that of air.",
                   "marks": 1,
-                  "markscheme": ["0.60 ÷ 0.025 = 24 (times greater) [1]"],
+                  "markscheme": [
+                    "24 (times);",
+                    "Do not accept 0.042 (ratio inverted)."
+                  ],
                   "model": "Thermal conductivity of water ÷ thermal conductivity of air = 0.60 ÷ 0.025 = 24. Water conducts heat 24 times better than air.",
-                  "answer": "24", "unit": "times"
+                  "answer": "24",
+                  "unit": "times"
                 },
                 {
-                  "id": "22b", "tile": "water-physical", "type": "short",
+                  "id": "22b",
+                  "tile": "water-physical",
+                  "type": "short",
                   "prompt": "Using the data, explain how the blubber and streamlined body of the ringed seal are adaptations to the physical properties of water.",
                   "marks": 3,
                   "markscheme": [
-                    "Water's thermal conductivity is much higher than air's (about 24 times), so heat is lost quickly from the seal's body in water [1]",
-                    "Blubber is a good insulator, so it reduces heat loss / keeps the seal's body warm [1]",
-                    "Water is much more viscous than air (1.0 compared with 0.018 mPa s), so there is more resistance / drag when swimming [1]",
-                    "A streamlined body reduces drag, so the seal can swim fast / uses less energy when hunting [1]",
-                    "Blubber is less dense than water, so it increases the seal's buoyancy [1]"
+                    "a. the thermal conductivity of water is (about 24 times) higher than that of air, so heat is lost (much) faster from the seal's body in water;",
+                    "b. blubber is an insulator / reduces heat loss / keeps the body warm;",
+                    "c. water is (about 55 times) more viscous than air (1.0 compared with 0.018 mPa s), so there is more resistance / drag when swimming;",
+                    "d. a streamlined body reduces drag, so the seal can swim fast / uses less energy when hunting;",
+                    "e. blubber is less dense than water, so it increases buoyancy;",
+                    "3 max.",
+                    "Each adaptation must be linked to a property of water. For 3 marks, at least one property must be supported with data from the table."
                   ],
                   "model": "Water has a thermal conductivity about 24 times higher than air, so a seal in Arctic water loses body heat very quickly. Its thick blubber is a good insulator and reduces this heat loss. Water is also much more viscous than air (1.0 compared with 0.018 mPa s), so it resists movement; the seal's streamlined body reduces drag, so it can swim fast to catch prey while using less energy.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 }
               ]
             },
@@ -251,42 +372,62 @@
               "text": "The base sequence of part of one strand of a DNA molecule is shown below.\n\nTACGGATTC",
               "questions": [
                 {
-                  "id": "23a", "tile": "double-helix", "type": "short",
+                  "id": "23a",
+                  "tile": "double-helix",
+                  "type": "short",
                   "prompt": "State the base sequence of the complementary DNA strand.",
                   "marks": 1,
-                  "markscheme": ["ATGCCTAAG [1]"],
+                  "markscheme": [
+                    "ATGCCTAAG;",
+                    "Do not accept a sequence that contains U."
+                  ],
                   "model": "ATGCCTAAG, because adenine pairs with thymine and cytosine pairs with guanine.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "23b", "tile": "dna-vs-rna", "type": "short",
+                  "id": "23b",
+                  "tile": "dna-vs-rna",
+                  "type": "short",
                   "prompt": "State the base sequence of an RNA strand formed by complementary base pairing with this DNA strand.",
                   "marks": 1,
-                  "markscheme": ["AUGCCUAAG (uracil in place of thymine) [1]"],
+                  "markscheme": [
+                    "AUGCCUAAG;",
+                    "Do not accept a sequence that contains T."
+                  ],
                   "model": "AUGCCUAAG. RNA has uracil instead of thymine, so each A on the DNA is matched by U in the RNA.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "23c", "tile": "genetic-code", "type": "calc",
+                  "id": "23c",
+                  "tile": "genetic-code",
+                  "type": "calc",
                   "prompt": "Calculate how many different base sequences are possible for a section of DNA of this length. Show your working.",
                   "marks": 2,
                   "markscheme": [
-                    "The section has 9 bases, with 4 possible bases at each position, so the number of sequences is 4⁹ [1]",
-                    "262 144 [1]"
+                    "a. 9 bases with 4 possible bases at each position, so 4⁹;",
+                    "b. 262 144;",
+                    "Award 2 marks for the correct final answer."
                   ],
                   "model": "The section is 9 bases long and each position can be any of 4 bases, so the number of possible sequences is 4⁹ = 262 144.",
-                  "answer": "262144", "unit": "sequences"
+                  "answer": "262144",
+                  "unit": "sequences"
                 },
                 {
-                  "id": "23d", "tile": "genetic-code", "type": "short",
+                  "id": "23d",
+                  "tile": "genetic-code",
+                  "type": "short",
                   "prompt": "This base sequence would code for the same amino acids in a bacterium, a plant and a human. Explain why this is evidence for universal common ancestry.",
                   "marks": 2,
                   "markscheme": [
-                    "The genetic code is (almost) universal: the same codons code for the same amino acids in all organisms [1]",
-                    "The code is arbitrary, so it is unlikely to have evolved identically more than once; all organisms inherited it from a single common ancestor [1]"
+                    "a. the genetic code is (almost) universal / the same codons code for the same amino acids in (almost) all organisms;",
+                    "b. the code is arbitrary, so it is unlikely to have evolved identically more than once / it was inherited from a single common ancestor;",
+                    "Do not accept 'all organisms have the same DNA / genes'. OWTTE."
                   ],
                   "model": "The genetic code is almost universal, so the same codons code for the same amino acids in bacteria, plants and humans. Because the code is arbitrary, it is very unlikely that the same code evolved independently in each group; the best explanation is that they all inherited it from one common ancestor.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 }
               ]
             },
@@ -295,48 +436,602 @@
               "text": "An electron micrograph shows part of a cell from the pancreas that secretes digestive enzymes. The micrograph has a scale bar 25 mm long, labelled 5 µm.\n\nThe micrograph shows:\n- a nucleus surrounded by a double membrane with pores\n- many mitochondria; one mitochondrion is 6 mm long on the image\n- large amounts of rough endoplasmic reticulum\n- a Golgi apparatus\n- many small vesicles near the plasma membrane",
               "questions": [
                 {
-                  "id": "24a", "tile": "magnification", "type": "calc",
+                  "id": "24a",
+                  "tile": "magnification",
+                  "type": "calc",
                   "prompt": "Calculate the magnification of the micrograph. Show your working.",
                   "marks": 2,
                   "markscheme": [
-                    "Scale bar converted to the same units: 25 mm = 25 000 µm, divided by 5 µm [1]",
-                    "×5 000 [1]"
+                    "a. 25 mm converted to 25 000 µm and divided by 5 µm;",
+                    "b. ×5 000;",
+                    "Award 2 marks for the correct final answer. Magnification has no units: do not accept µm."
                   ],
                   "model": "Scale bar length = 25 mm = 25 000 µm. Magnification = 25 000 µm ÷ 5 µm = ×5 000.",
-                  "answer": "5000", "unit": "×"
+                  "answer": "5000",
+                  "unit": "×"
                 },
                 {
-                  "id": "24b", "tile": "magnification", "type": "calc",
+                  "id": "24b",
+                  "tile": "magnification",
+                  "type": "calc",
                   "prompt": "Calculate the actual length of the mitochondrion in µm. Show your working.",
                   "marks": 2,
                   "markscheme": [
-                    "6 mm = 6 000 µm and actual length = image length ÷ magnification = 6 000 ÷ 5 000 (or the correct use of the student's own magnification from 24a) [1]",
-                    "1.2 µm [1]"
+                    "a. 6 mm = 6 000 µm and actual length = image length ÷ magnification = 6 000 ÷ 5 000;",
+                    "b. 1.2 µm;",
+                    "Allow ECF from an incorrect magnification in 24a if the working is shown. Unit required for b."
                   ],
                   "model": "Image length = 6 mm = 6 000 µm. Actual length = image length ÷ magnification = 6 000 µm ÷ 5 000 = 1.2 µm.",
-                  "answer": "1.2", "unit": "µm"
+                  "answer": "1.2",
+                  "unit": "µm"
                 },
                 {
-                  "id": "24c", "tile": "prokaryotes", "type": "short",
+                  "id": "24c",
+                  "tile": "prokaryotes",
+                  "type": "short",
                   "prompt": "Using evidence from the micrograph, deduce whether this cell is prokaryotic or eukaryotic. Give two reasons.",
                   "marks": 2,
                   "markscheme": [
-                    "Eukaryotic, with one valid reason, e.g. it has a nucleus surrounded by a double membrane (nuclear envelope with pores); prokaryotes have a nucleoid with no membrane [1]",
-                    "A second valid reason, e.g. it has membrane-bound organelles such as mitochondria, rough ER or a Golgi apparatus, which prokaryotes do not have [1]"
+                    "a. eukaryotic AND a valid reason, e.g. nucleus surrounded by a double membrane / nuclear envelope with pores (prokaryotes have a nucleoid region with no membrane);",
+                    "b. a second valid reason, e.g. membrane-bound organelles such as mitochondria / rough ER / Golgi apparatus, which prokaryotes do not have;",
+                    "Do not accept ribosomes, plasma membrane or cell wall as evidence: prokaryotes have these too. 'Eukaryotic' with no reason scores 0."
                   ],
                   "model": "The cell is eukaryotic. It has a nucleus surrounded by a double membrane with pores, whereas a prokaryote's DNA lies in a nucleoid region with no membrane. It also has membrane-bound organelles, such as mitochondria, rough ER and a Golgi apparatus, which prokaryotes do not have.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
                 },
                 {
-                  "id": "24d", "tile": "eukaryotes", "type": "short",
+                  "id": "24d",
+                  "tile": "eukaryotes",
+                  "type": "short",
                   "prompt": "Outline the roles of the rough endoplasmic reticulum and the Golgi apparatus in producing and secreting the digestive enzymes.",
                   "marks": 2,
                   "markscheme": [
-                    "Rough ER: its ribosomes synthesise the enzymes (proteins), which are transported through the ER / in vesicles to the Golgi apparatus [1]",
-                    "Golgi apparatus: modifies / processes the enzymes and packages them into secretory vesicles, which fuse with the plasma membrane to release them (exocytosis) [1]"
+                    "a. rough ER: ribosomes (on its surface) synthesise the enzymes / proteins, which enter the ER and are transported (in vesicles) to the Golgi apparatus;",
+                    "b. Golgi apparatus: modifies / processes the proteins and packages them into (secretory) vesicles, which fuse with the plasma membrane to release them (exocytosis);",
+                    "Accept 'makes proteins' for the rough ER. OWTTE."
                   ],
                   "model": "Ribosomes on the rough ER synthesise the digestive enzymes, which pass into the ER and are carried in vesicles to the Golgi apparatus. The Golgi apparatus modifies the enzymes and packages them into secretory vesicles, which move to the plasma membrane and fuse with it, releasing the enzymes by exocytosis.",
-                  "answer": "", "unit": ""
+                  "answer": "",
+                  "unit": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-sl-mock-b",
+      "title": "Practice paper B",
+      "minutes": 60,
+      "total": 40,
+      "instructions": "Answer all questions. Section A is in the style of Paper 1A: 20 multiple-choice questions worth 1 mark each; write only the letter of your answer (A, B, C or D). Section B is in the style of Paper 1B: four data-based questions worth 20 marks; use the data given, show your working for calculations and give units. Suggested timing: about 20 minutes for Section A and 40 minutes for Section B. Topics: A1.1 Water, A1.2 Nucleic acids, A2.2 Cell structure, A3.1 Diversity of organisms.",
+      "sections": [
+        {
+          "title": "Section A: multiple choice (Paper 1A style)",
+          "cases": [
+            {
+              "title": "Questions 1 to 10",
+              "text": "",
+              "questions": [
+                {
+                  "id": "1",
+                  "tile": "water-polarity",
+                  "type": "short",
+                  "prompt": "What causes hydrogen bonds to form between water molecules?\nA. Attraction between the partial charges of neighbouring polar molecules\nB. Complete transfer of electrons from hydrogen atoms to oxygen atoms\nC. Sharing of electrons between the oxygen atoms of two molecules\nD. Equal sharing of electrons in the O–H bonds of each molecule",
+                  "marks": 1,
+                  "markscheme": [
+                    "A"
+                  ],
+                  "model": "A, because unequal sharing of electrons in the O–H covalent bonds makes each water molecule polar, and the δ+ hydrogen of one molecule is attracted to the δ− oxygen of another. B describes ionic bonding, and D would make water non-polar.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "2",
+                  "tile": "cohesion-adhesion",
+                  "type": "short",
+                  "prompt": "Which of these depend on cohesion between water molecules?\nI. A column of water being pulled up the xylem under tension\nII. Water being drawn through the cellulose walls of leaf cells\nIII. Mosquito larvae hanging from the surface film of a pond\nA. I and II only\nB. I and III only\nC. II and III only\nD. I, II and III",
+                  "marks": 1,
+                  "markscheme": [
+                    "B"
+                  ],
+                  "model": "B, because the unbroken xylem column and the surface film both depend on water molecules attracting each other by hydrogen bonds. Water moving through cellulose walls is adhesion, which causes capillary action.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "3",
+                  "tile": "water-solvent",
+                  "type": "short",
+                  "prompt": "Which row describes how oxygen and sodium chloride are transported in human blood?\n    Oxygen | Sodium chloride\nA. mostly dissolved in plasma | inside lipoproteins\nB. mostly bound to haemoglobin | dissolved as ions in plasma\nC. inside lipoproteins | bound to haemoglobin\nD. mostly bound to haemoglobin | inside lipoproteins",
+                  "marks": 1,
+                  "markscheme": [
+                    "B"
+                  ],
+                  "model": "B, because oxygen is only sparingly soluble in water, so most of it is carried by haemoglobin in red blood cells, while sodium chloride is ionic and dissolves readily in plasma as Na+ and Cl− ions.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "4",
+                  "tile": "water-physical",
+                  "type": "short",
+                  "prompt": "Equal masses of water and air are warmed by identical heaters. The air warms by 10 °C in 2 minutes, but the water takes about 8.4 minutes to warm by 10 °C. Which property of water does this show?\nA. High thermal conductivity\nB. High viscosity\nC. High specific heat capacity\nD. High buoyancy",
+                  "marks": 1,
+                  "markscheme": [
+                    "C"
+                  ],
+                  "model": "C, because water needs about 4.2 times as much energy as the same mass of air to warm by the same amount: hydrogen bonds must be broken before its molecules can move faster. Thermal conductivity is about how fast heat passes through a substance, not how much energy is needed to warm it.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "5",
+                  "tile": "sugar-phosphate",
+                  "type": "short",
+                  "prompt": "In a simple diagram of an RNA strand, phosphates are drawn as circles, pentose sugars as pentagons and bases as rectangles. Which shapes make up the backbone of the strand?\nA. Alternating circles and pentagons\nB. Alternating pentagons and rectangles\nC. A chain of rectangles joined to each other\nD. Alternating circles and rectangles",
+                  "marks": 1,
+                  "markscheme": [
+                    "A"
+                  ],
+                  "model": "A, because the backbone is made of sugars and phosphates joined by covalent bonds formed in condensation reactions. Each base sticks out from a sugar and is not part of the backbone.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "6",
+                  "tile": "double-helix",
+                  "type": "short",
+                  "prompt": "A section of double-stranded DNA contains 600 bases, of which 165 are guanine. How many adenine bases does it contain?\nA. 135\nB. 165\nC. 270\nD. 435",
+                  "marks": 1,
+                  "markscheme": [
+                    "A"
+                  ],
+                  "model": "A, because guanine pairs with cytosine, so C = 165 and C + G = 330. A + T = 600 − 330 = 270, and A = T, so A = 135. D (435) forgets to count the cytosine.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "7",
+                  "tile": "dna-vs-rna",
+                  "type": "short",
+                  "prompt": "Which row describes a typical RNA molecule?\n    Pentose sugar | Bases | Number of strands\nA. deoxyribose | A, C, G, U | one\nB. ribose | A, C, G, T | two\nC. ribose | A, C, G, U | usually one\nD. deoxyribose | A, C, G, T | two",
+                  "marks": 1,
+                  "markscheme": [
+                    "C"
+                  ],
+                  "model": "C, because RNA contains ribose, has uracil in place of thymine and is usually single-stranded. D describes DNA.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "8",
+                  "tile": "genetic-code",
+                  "type": "short",
+                  "prompt": "A gene from a bacterium is inserted into a plant, and the plant makes the same polypeptide as the bacterium. What is the best explanation?\nA. The plant and the bacterium belong to the same species\nB. The genetic code is almost universal\nC. Bacterial ribosomes are transferred along with the gene\nD. The plant changes its genetic code to match the gene",
+                  "marks": 1,
+                  "markscheme": [
+                    "B"
+                  ],
+                  "model": "B, because the same codons code for the same amino acids in almost all organisms, so the plant reads the bacterial gene in the same way. This conservation of the code is evidence of universal common ancestry.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "9",
+                  "tile": "cell-theory",
+                  "type": "short",
+                  "prompt": "Which are functions of life carried out by every unicellular organism?\nI. Photosynthesis\nII. Excretion\nIII. Response to stimuli\nA. I and II only\nB. I and III only\nC. II and III only\nD. I, II and III",
+                  "marks": 1,
+                  "markscheme": [
+                    "C"
+                  ],
+                  "model": "C, because excretion and response to stimuli are functions of life carried out by all organisms. Photosynthesis is only one way of obtaining nutrition: Chlamydomonas photosynthesises but Paramecium does not.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "10",
+                  "tile": "magnification",
+                  "type": "short",
+                  "prompt": "An eyepiece graticule has been calibrated, and one eyepiece unit represents 4 µm at the magnification used. A cell is 15 eyepiece units long. What is the actual length of the cell?\nA. 3.75 µm\nB. 19 µm\nC. 60 µm\nD. 600 µm",
+                  "marks": 1,
+                  "markscheme": [
+                    "C"
+                  ],
+                  "model": "C, because actual length = number of eyepiece units × value of one unit = 15 × 4 µm = 60 µm. A divides instead of multiplying, and B adds the two numbers.",
+                  "answer": "",
+                  "unit": ""
+                }
+              ]
+            },
+            {
+              "title": "Questions 11 to 20",
+              "text": "",
+              "questions": [
+                {
+                  "id": "11",
+                  "tile": "micrographs",
+                  "type": "short",
+                  "prompt": "Which technique would show where one specific protein is located in a cell viewed with a light microscope?\nA. Freeze fracture\nB. Cryogenic electron microscopy\nC. Scanning electron microscopy\nD. Immunofluorescence",
+                  "marks": 1,
+                  "markscheme": [
+                    "D"
+                  ],
+                  "model": "D, because immunofluorescence uses antibodies carrying fluorescent markers that bind only to the target protein, so the cell glows where the protein is. The other three are electron microscopy techniques.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "12",
+                  "tile": "prokaryotes",
+                  "type": "short",
+                  "prompt": "Which row describes a Gram-positive eubacterium such as Staphylococcus?\n    Ribosomes | DNA | Membrane-bound organelles\nA. 70S | naked loop in the nucleoid region | absent\nB. 80S | naked loop in the nucleoid region | absent\nC. 70S | linear, bound to histones | present\nD. 80S | linear, bound to histones | present",
+                  "marks": 1,
+                  "markscheme": [
+                    "A"
+                  ],
+                  "model": "A, because prokaryotes have 70S ribosomes, a naked loop of DNA in the nucleoid region and no membrane-bound organelles. D describes a eukaryotic cell.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "13",
+                  "tile": "eukaryotes",
+                  "type": "short",
+                  "prompt": "Which organelle is surrounded by a single membrane?\nA. Nucleus\nB. Mitochondrion\nC. Chloroplast\nD. Lysosome",
+                  "marks": 1,
+                  "markscheme": [
+                    "D"
+                  ],
+                  "model": "D, because a lysosome is a vesicle bounded by one membrane. The nucleus, mitochondria and chloroplasts all have a double membrane.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "14",
+                  "tile": "cell-types",
+                  "type": "short",
+                  "prompt": "A cell from the cap of a mushroom is examined with an electron microscope. Which combination of features would it have?\n    Cell wall | Chloroplasts | Centrioles\nA. cellulose | absent | absent\nB. chitin | absent | absent\nC. chitin | present | absent\nD. cellulose | present | present",
+                  "marks": 1,
+                  "markscheme": [
+                    "B"
+                  ],
+                  "model": "B, because fungal cell walls are made mainly of chitin, fungi have no chloroplasts or other plastids, and fungal cells have no centrioles.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "15",
+                  "tile": "atypical-cells",
+                  "type": "short",
+                  "prompt": "Which of these has many nuclei in a continuous cytoplasm that is not divided by cross-walls?\nA. Mature red blood cell\nB. Phloem sieve tube element\nC. Aseptate fungal hypha\nD. Phloem companion cell",
+                  "marks": 1,
+                  "markscheme": [
+                    "C"
+                  ],
+                  "model": "C, because aseptate hyphae have no septa, so many nuclei share continuous cytoplasm. Mature red blood cells and sieve tube elements have no nucleus, and a companion cell has one.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "16",
+                  "tile": "species-concepts",
+                  "type": "short",
+                  "prompt": "Lions and tigers rarely meet in the wild, but in zoos they can mate. Their male offspring (ligers) are infertile, while some female ligers are fertile. What does this show?\nA. Lions and tigers must be one species\nB. Ligers form a new, separate species\nC. The biological species concept applies only to plants\nD. The biological species concept can be difficult to apply",
+                  "marks": 1,
+                  "markscheme": [
+                    "D"
+                  ],
+                  "model": "D, because partly fertile hybrids, and species that would not normally meet in the wild, make it hard to decide using interbreeding and fertile offspring alone. This is one reason why competing species definitions exist.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "17",
+                  "tile": "binomial-system",
+                  "type": "short",
+                  "prompt": "The grey wolf is Canis lupus, the coyote is Canis latrans and the red fox is Vulpes vulpes. Which statement is correct?\nA. The coyote and the red fox belong to the same genus\nB. The grey wolf and the coyote belong to the same genus\nC. The genus name of the red fox should be written vulpes\nD. lupus and latrans are the names of genera",
+                  "marks": 1,
+                  "markscheme": [
+                    "B"
+                  ],
+                  "model": "B, because the first part of a binomial name is the genus, and the wolf and the coyote are both in Canis. Genus names start with a capital letter; lupus and latrans are species names.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "18",
+                  "tile": "chromosomes",
+                  "type": "short",
+                  "prompt": "Humans have 46 chromosomes and chimpanzees have 48. Which hypothesis is supported by evidence from karyograms of the two species?\nA. Two chromosomes of a shared ancestor fused to form human chromosome 2\nB. Humans evolved from chimpanzees by losing one pair of chromosomes\nC. Humans and chimpanzees do not share a common ancestor\nD. Banding patterns are identical in all primate chromosomes",
+                  "marks": 1,
+                  "markscheme": [
+                    "A"
+                  ],
+                  "model": "A, because the banding pattern of human chromosome 2 matches two chimpanzee chromosomes placed end to end, which supports the fusion of two ancestral chromosomes. Humans did not evolve from chimpanzees: both descend from a common ancestor.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "19",
+                  "tile": "chromosomes",
+                  "type": "short",
+                  "prompt": "Which features are used to arrange chromosomes into pairs in a karyogram?\nI. Length\nII. Position of the centromere\nIII. Banding pattern\nA. I and II only\nB. I and III only\nC. II and III only\nD. I, II and III",
+                  "marks": 1,
+                  "markscheme": [
+                    "D"
+                  ],
+                  "model": "D, because homologous chromosomes are matched and ordered by size (length), centromere position and banding pattern.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "20",
+                  "tile": "genomes",
+                  "type": "short",
+                  "prompt": "The table shows approximate genome sizes.\n    Organism | Genome size / million base pairs\n    Escherichia coli (bacterium) | 4.6\n    Drosophila melanogaster (fruit fly) | 140\n    Homo sapiens (human) | 3 100\n    Allium cepa (onion) | 16 000\nWhich conclusion is supported by the data?\nA. Onions are more complex organisms than humans\nB. Prokaryotes have larger genomes than eukaryotes\nC. Larger organisms always have larger genomes\nD. Genome size is not a reliable guide to complexity",
+                  "marks": 1,
+                  "markscheme": [
+                    "D"
+                  ],
+                  "model": "D, because the onion genome is about five times larger than the human genome, yet an onion is not usually thought of as more complex. Genome size reflects the total amount of DNA, including non-coding DNA, rather than complexity.",
+                  "answer": "",
+                  "unit": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Section B: data-based questions (Paper 1B style)",
+          "cases": [
+            {
+              "title": "Question 21: Temperatures in a garden pond",
+              "text": "A student recorded the air temperature next to a garden pond, and the water temperature 30 cm below the surface, every four hours for one day in May.\n\nTime | Air temperature / °C | Water temperature / °C\n00:00 | 8 | 14\n04:00 | 5 | 13\n08:00 | 11 | 13\n12:00 | 21 | 15\n16:00 | 23 | 16\n20:00 | 15 | 15\n\nThe pond contains fish and aquatic insects.",
+              "questions": [
+                {
+                  "id": "21a",
+                  "tile": "water-physical",
+                  "type": "short",
+                  "prompt": "Calculate the range of temperatures recorded for the air and for the water.",
+                  "marks": 1,
+                  "markscheme": [
+                    "air: 18 °C AND water: 3 °C;",
+                    "Both values are needed for the mark. Accept the ranges written as 5 to 23 °C and 13 to 16 °C."
+                  ],
+                  "model": "Air: 23 − 5 = 18 °C. Water: 16 − 13 = 3 °C.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "21b",
+                  "tile": "water-physical",
+                  "type": "short",
+                  "prompt": "Explain the difference between the two temperature ranges.",
+                  "marks": 2,
+                  "markscheme": [
+                    "a. water has a (much) higher specific heat capacity than air;",
+                    "b. (many) hydrogen bonds between water molecules must be broken / a lot of energy must be absorbed to raise the temperature of water;",
+                    "c. so the water temperature changes less / more slowly than the air temperature for the same energy input (from the Sun);",
+                    "2 max.",
+                    "Do not accept 'water conducts heat better' as the explanation. OWTTE."
+                  ],
+                  "model": "Water has a much higher specific heat capacity than air. Many hydrogen bonds between water molecules must be broken before the molecules move faster, so the pond must absorb a lot of energy for its temperature to rise, and it loses heat slowly at night. Its temperature therefore varied by only 3 °C while the air varied by 18 °C.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "21c",
+                  "tile": "water-physical",
+                  "type": "short",
+                  "prompt": "Suggest one advantage, to the fish, of the pattern shown by the water temperature.",
+                  "marks": 1,
+                  "markscheme": [
+                    "stable temperature, so enzymes / metabolism work at a steady rate / close to their optimum OR fish are not exposed to extremes of temperature (such as the 5 °C air minimum) / large daily changes;",
+                    "OWTTE."
+                  ],
+                  "model": "The water temperature stays almost constant, so the fish's enzymes keep working at a steady rate and the fish are never exposed to the extremes of temperature found in the air.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "21d",
+                  "tile": "water-solvent",
+                  "type": "short",
+                  "prompt": "Fish obtain oxygen that is dissolved in the pond water. Outline why oxygen is much less soluble in water than glucose is.",
+                  "marks": 1,
+                  "markscheme": [
+                    "oxygen (O₂) is non-polar so it cannot form hydrogen bonds with water, whereas glucose is polar / has –OH groups that form hydrogen bonds with water;",
+                    "Accept an answer that explains only the oxygen half (non-polar, so no hydrogen bonds / attractions with water)."
+                  ],
+                  "model": "An oxygen molecule is non-polar, so it cannot form hydrogen bonds with water molecules, whereas glucose has polar –OH groups that form hydrogen bonds with water and so dissolves readily.",
+                  "answer": "",
+                  "unit": ""
+                }
+              ]
+            },
+            {
+              "title": "Question 22: Comparing a gene in four species",
+              "text": "The table shows the base sequence of one strand of the same 15-base section of a gene in four mammal species, W, X, Y and Z. The sequences are hypothetical.\n\nSpecies | Base sequence\nW | ATGCGTTACGGACTT\nX | ATGCGTTACGGACTC\nY | ATGCGCTATGGACTG\nZ | ATACGCTATGGCCTG",
+              "questions": [
+                {
+                  "id": "22a",
+                  "tile": "double-helix",
+                  "type": "short",
+                  "prompt": "State the base sequence of the DNA strand that would pair with the first six bases of species W.",
+                  "marks": 1,
+                  "markscheme": [
+                    "TACGCA;",
+                    "Do not accept a sequence that contains U."
+                  ],
+                  "model": "The first six bases of W are ATGCGT. Adenine pairs with thymine and cytosine with guanine, so the complementary sequence is TACGCA.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "22b",
+                  "tile": "genetic-code",
+                  "type": "calc",
+                  "prompt": "Calculate the percentage of bases in this section that differ between species W and species Z.",
+                  "marks": 1,
+                  "markscheme": [
+                    "33(.3) %;",
+                    "5 of the 15 bases differ. Accept 33 % or 33.3 %."
+                  ],
+                  "model": "W and Z differ at 5 of the 15 positions (bases 3, 6, 9, 12 and 15). 5 ÷ 15 × 100 = 33.3 %.",
+                  "answer": "33.3",
+                  "unit": "%"
+                },
+                {
+                  "id": "22c",
+                  "tile": "species-concepts",
+                  "type": "short",
+                  "prompt": "Deduce, with a reason, which species is most closely related to species W.",
+                  "marks": 1,
+                  "markscheme": [
+                    "X, because its sequence differs from W at only one base / has the fewest differences;",
+                    "Both the species and the reason are needed for the mark."
+                  ],
+                  "model": "Species X, because its sequence differs from that of W at only one position (the last base), fewer than Y (3) or Z (5).",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "22d",
+                  "tile": "genetic-code",
+                  "type": "short",
+                  "prompt": "Explain how complementary base pairing allows the base sequence of this gene to be copied accurately when a cell divides.",
+                  "marks": 2,
+                  "markscheme": [
+                    "a. the two DNA strands separate / hydrogen bonds between the bases are broken;",
+                    "b. each strand acts as a template (for a new strand);",
+                    "c. free nucleotides pair with the exposed bases: adenine with thymine and cytosine with guanine;",
+                    "d. (hydrogen bonds form only between these pairs, so) each new DNA molecule has the same base sequence as the original;",
+                    "2 max.",
+                    "Do not accept answers that describe transcription / RNA nucleotides."
+                  ],
+                  "model": "The hydrogen bonds between the bases break and the two strands separate, so each strand acts as a template. Free nucleotides pair with the exposed bases by complementary base pairing, adenine with thymine and cytosine with guanine, because hydrogen bonds form only between these pairs. Each new DNA molecule therefore has the same base sequence as the original.",
+                  "answer": "",
+                  "unit": ""
+                }
+              ]
+            },
+            {
+              "title": "Question 23: Measuring onion epidermis cells",
+              "text": "A student made a temporary mount of onion bulb epidermis, stained it with iodine solution and viewed it with a light microscope fitted with a ×10 eyepiece lens and a ×10 objective lens.\n\nShe calibrated the eyepiece graticule using a stage micrometer: 40 eyepiece units lined up exactly with 0.40 mm on the stage micrometer. She then measured the length of five cells.\n\nCell | Length / eyepiece units\n1 | 21\n2 | 25\n3 | 19\n4 | 24\n5 | 26",
+              "questions": [
+                {
+                  "id": "23a",
+                  "tile": "magnification",
+                  "type": "short",
+                  "prompt": "State the total magnification used.",
+                  "marks": 1,
+                  "markscheme": [
+                    "×100;",
+                    "Accept 100 / 100×. (eyepiece ×10 multiplied by objective ×10)"
+                  ],
+                  "model": "×100: the magnification of the eyepiece lens multiplied by that of the objective lens (10 × 10).",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "23b",
+                  "tile": "magnification",
+                  "type": "calc",
+                  "prompt": "Calculate the mean length of the five cells in µm. Show your working.",
+                  "marks": 2,
+                  "markscheme": [
+                    "a. one eyepiece unit = 0.40 mm ÷ 40 = 0.01 mm = 10 µm;",
+                    "b. mean = 115 ÷ 5 = 23 eyepiece units, so mean length = 230 µm;",
+                    "Award 2 marks for the correct final answer. Allow ECF for b from an incorrect value in a. Accept 0.23 mm."
+                  ],
+                  "model": "One eyepiece unit = 0.40 mm ÷ 40 = 0.01 mm = 10 µm. Mean length = (21 + 25 + 19 + 24 + 26) ÷ 5 = 115 ÷ 5 = 23 eyepiece units = 23 × 10 µm = 230 µm.",
+                  "answer": "230",
+                  "unit": "µm"
+                },
+                {
+                  "id": "23c",
+                  "tile": "cell-types",
+                  "type": "short",
+                  "prompt": "Onion bulb epidermis cells have no chloroplasts. Outline two features, visible in this mount, that show that the cells are plant cells rather than animal cells.",
+                  "marks": 2,
+                  "markscheme": [
+                    "a. cell wall / cells have a regular, fixed shape with a clear outer boundary;",
+                    "b. large (permanent) vacuole filling most of the cell (with the cytoplasm pushed to the edge);",
+                    "Do not accept chloroplasts. Do not accept nucleus, cytoplasm or plasma membrane: animal cells have these too."
+                  ],
+                  "model": "Each cell has a cell wall, which gives it a regular, fixed shape with a clear boundary, and a large permanent vacuole that fills most of the cell, with the cytoplasm pushed to the edges. Animal cells have neither.",
+                  "answer": "",
+                  "unit": ""
+                }
+              ]
+            },
+            {
+              "title": "Question 24: Whole genome sequencing and species",
+              "text": "Table 1 shows the approximate cost of sequencing one human genome (values rounded).\n\nYear | Approximate cost / US$\n2001 | 100 000 000\n2007 | 10 000 000\n2011 | 8 000\n2015 | 1 300\n2021 | 600\n\nIn a separate study, scientists sequenced the genomes of frogs from two populations that look identical. Where the ranges of the two populations meet, the frogs do not interbreed. The genomes of frogs from different populations differ at about 2 % of base positions, while frogs from the same population differ at less than 0.2 %.",
+              "questions": [
+                {
+                  "id": "24a",
+                  "tile": "genomes",
+                  "type": "calc",
+                  "prompt": "Calculate the percentage decrease in cost between 2015 and 2021.",
+                  "marks": 1,
+                  "markscheme": [
+                    "54 %;",
+                    "Accept answers from 53 % to 54 %, e.g. 53.8 %."
+                  ],
+                  "model": "Decrease = 1 300 − 600 = 700. Percentage decrease = 700 ÷ 1 300 × 100 = 53.8 %, about 54 %.",
+                  "answer": "53.8",
+                  "unit": "%"
+                },
+                {
+                  "id": "24b",
+                  "tile": "genomes",
+                  "type": "short",
+                  "prompt": "Suggest how the fall in cost has made whole genome sequencing more useful for research into evolutionary relationships.",
+                  "marks": 1,
+                  "markscheme": [
+                    "many more species / individuals / populations can be sequenced and compared, so relationships / common ancestry can be worked out from more data;",
+                    "OWTTE. Do not accept naming or identifying species on its own."
+                  ],
+                  "model": "Because sequencing is now cheap and fast, the genomes of many more species and individuals can be sequenced and compared, giving much more data for working out how closely species are related.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "24c",
+                  "tile": "genomes",
+                  "type": "short",
+                  "prompt": "Outline one potential future use of whole genome sequencing in medicine.",
+                  "marks": 1,
+                  "markscheme": [
+                    "personalised medicine: choosing treatments / drugs / doses to suit an individual patient's genome OR identifying an individual's risk of / predisposition to a disease so it can be prevented or detected early;",
+                    "Do not accept 'personalised medicine' without a reference to the individual patient. Do not accept paternity testing, forensic investigation or cloning."
+                  ],
+                  "model": "Personalised medicine: a patient's own genome could be sequenced so that doctors choose the drug and dose most likely to work for that individual, or identify their risk of a disease early.",
+                  "answer": "",
+                  "unit": ""
+                },
+                {
+                  "id": "24d",
+                  "tile": "species-concepts",
+                  "type": "short",
+                  "prompt": "Discuss whether the frogs from the two populations should be classified as separate species.",
+                  "marks": 2,
+                  "markscheme": [
+                    "a. they do not interbreed (where they meet), so by the biological species concept they could be separate species;",
+                    "b. the genetic difference between the populations (2 %) is about ten times greater than within a population (0.2 %), which supports separate species;",
+                    "c. they look identical, so by the morphological species concept they would be one species;",
+                    "d. speciation is gradual / they may still be diverging, so the decision is arbitrary OR it is not known whether hybrids would be fertile;",
+                    "2 max.",
+                    "For 2 marks the answer must include a point supporting separate species and a point against or a limitation."
+                  ],
+                  "model": "They could be separate species: they do not interbreed where they meet, and the genomes of the two populations differ about ten times more than frogs within one population do. However, they look identical, so the morphological concept would treat them as one species, and because speciation is gradual the decision is partly arbitrary; testing whether hybrids are fertile would help.",
+                  "answer": "",
+                  "unit": ""
                 }
               ]
             }

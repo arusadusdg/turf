@@ -54,8 +54,8 @@
     {
       "id": "water-origin",
       "region": "a11",
-      "name": "Origin of water and the search for life",
-      "short": "Water origin"
+      "name": "Water as the medium for life",
+      "short": "Medium of life"
     },
     {
       "id": "nucleotides",
@@ -146,6 +146,18 @@
       "region": "a31",
       "name": "Populations, species and speciation",
       "short": "Speciation"
+    },
+    {
+      "id": "chromosomes",
+      "region": "a31",
+      "name": "Chromosome numbers and karyograms",
+      "short": "Karyograms"
+    },
+    {
+      "id": "genomes",
+      "region": "a31",
+      "name": "Genomes, SNPs and genome sequencing",
+      "short": "Genomes"
     }
   ]
 }
