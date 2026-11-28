@@ -197,7 +197,8 @@ a { color: inherit; text-underline-offset: 3px; }
 .ruler { position: relative; height: 18px; border: 1px solid var(--ink); background: var(--paper);
   background-image: repeating-linear-gradient(90deg, transparent 0 calc(10% - 1px), var(--paper-3) calc(10% - 1px) 10%); }
 .ruler .fill { position: absolute; left: 0; top: 0; bottom: 0; background: var(--ink); }
-.ruler .fill.before { background: var(--ink-3); }
+.ruler .fill.gain { opacity: .9; }
+.ruler .fill.lost { background: repeating-linear-gradient(135deg, var(--signal) 0 2px, transparent 2px 5px); }
 .ruler .tick { position: absolute; top: -5px; bottom: -5px; width: 2px; background: var(--signal); }
 .ruler-row { display: flex; align-items: center; gap: var(--s3); }
 .ruler-row .ruler { flex: 1; }

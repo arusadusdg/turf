@@ -1,5 +1,5 @@
 import { get, put, post } from '../api.js';
-import { h, icon, countdown, ruler } from '../ui.js';
+import { h, icon, countdown, ruler, fill } from '../ui.js';
 import { state, go, onLive } from '../app.js';
 
 export default async function examScreen(main, { args }) {
@@ -8,7 +8,7 @@ export default async function examScreen(main, { args }) {
   main.append(wrap);
   wrap.append(h('p', { class: 'plotting' }, 'Unsealing the paper…'));
   let a;
-  try { a = await get(`/api/attempts/${id}`); } catch (e) { wrap.replaceChildren(h('p', { class: 'error-line' }, e.message), h('button', { class: 'btn', onclick: () => go('mocks') }, 'Back')); return; }
+  try { a = await get(`/api/attempts/${id}`); } catch (e) { fill(wrap, h('p', { class: 'error-line' }, e.message), h('button', { class: 'btn', onclick: () => go('mocks') }, 'Back')); return; }
   const skew = a.now - Date.now();
   const answers = { ...a.answers };
   let dirty = false, timer = null, saver = null, offLive = null;
@@ -41,7 +41,7 @@ export default async function examScreen(main, { args }) {
       }
     }
     sheet.append(h('button', { class: 'btn primary wide', onclick: () => submit(false) }, 'Hand in paper'));
-    wrap.replaceChildren(bar, sheet);
+    fill(wrap, bar, sheet);
     const tick = () => {
       const left = a.deadline - (Date.now() + skew);
       clock.textContent = left > 0 ? fmtClock(left) : '00:00';
@@ -60,15 +60,15 @@ export default async function examScreen(main, { args }) {
   async function submit(auto) {
     if (!auto && !confirm('Hand in the paper now?')) return;
     clearInterval(timer); clearInterval(saver);
-    wrap.replaceChildren(h('p', { class: 'plotting' }, auto ? 'Time. Collecting papers…' : 'Handing in…'));
-    try { await post(`/api/attempts/${id}/submit`, { answers }); } catch (e) { wrap.replaceChildren(h('p', { class: 'error-line' }, e.message)); return; }
+    fill(wrap, h('p', { class: 'plotting' }, auto ? 'Time. Collecting papers…' : 'Handing in…'));
+    try { await post(`/api/attempts/${id}/submit`, { answers }); } catch (e) { fill(wrap, h('p', { class: 'error-line' }, e.message)); return; }
     a = await get(`/api/attempts/${id}`);
     review();
   }
 
   function review() {
     if (a.status === 'marking') {
-      wrap.replaceChildren(h('div', { class: 'exam-sheet' }, h('h1', { class: 'page-title' }, a.paper.title),
+      fill(wrap, h('div', { class: 'exam-sheet' }, h('h1', { class: 'page-title' }, a.paper.title),
         h('p', { class: 'plotting' }, 'The examiner is marking your paper. This takes a minute or two; you can leave and come back.'),
         h('button', { class: 'btn', onclick: () => go('mocks') }, 'Back to mocks')));
       offLive = onLive(async (e) => { if (e.type === 'attempt' && String(e.id) === String(id)) { a = await get(`/api/attempts/${id}`); review(); } });
@@ -106,7 +106,7 @@ export default async function examScreen(main, { args }) {
         sheet.append(box);
       }
     }
-    wrap.replaceChildren(sheet);
+    fill(wrap, sheet);
   }
 
   function selfMark() {
@@ -130,7 +130,7 @@ export default async function examScreen(main, { args }) {
     sheet.append(h('button', { class: 'btn primary wide', onclick: async () => {
       try { await post(`/api/attempts/${id}/selfmark`, { scores }); a = await get(`/api/attempts/${id}`); review(); } catch (e) { alert(e.message); }
     } }, 'Save my marks'));
-    wrap.replaceChildren(sheet);
+    fill(wrap, sheet);
   }
 
   return () => { clearInterval(timer); clearInterval(saver); offLive?.(); if (dirty) put(`/api/attempts/${id}`, { answers }).catch(() => {}); };

@@ -1,5 +1,5 @@
 import { put, post } from '../api.js';
-import { h, swatch, COLOUR_NAMES, countdown } from '../ui.js';
+import { h, swatch, COLOUR_NAMES, countdown, fill } from '../ui.js';
 import { state, refreshMe, signedOut, go, render } from '../app.js';
 
 export default async function meScreen(main) {
@@ -18,7 +18,7 @@ export default async function meScreen(main) {
   const taken = new Set(me.taken);
   const colourChips = h('div', { class: 'chips' });
   const colourErr = h('p', { class: 'error-line' });
-  const drawColours = () => colourChips.replaceChildren(...me.colours.map((c) => h('button', {
+  const drawColours = () => fill(colourChips, ...me.colours.map((c) => h('button', {
     type: 'button', class: 'chip', 'aria-pressed': String(c === me.user.colour), disabled: taken.has(c), onclick: async () => {
       try { await put('/api/me/colour', { colour: c }); await refreshMe(); render(); } catch (e) { colourErr.textContent = e.message; }
     },

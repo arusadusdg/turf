@@ -1,5 +1,5 @@
 import { get } from '../api.js';
-import { h, countdown, fmtDay, fmtTime, ink, swatch, pct } from '../ui.js';
+import { h, countdown, fmtDay, fmtTime, ink, swatch, pct, fill } from '../ui.js';
 import { state, go } from '../app.js';
 
 const SUBJECT_TONE = ['#1F2A30', '#56636A', '#8E8A7C', '#3A4850', '#6E7B82', '#A39E8E'];
@@ -9,13 +9,13 @@ export default async function planScreen(main) {
   main.append(page);
   page.append(h('p', { class: 'plotting' }, 'Drawing up orders…'));
   let plan;
-  try { plan = await get('/api/plan'); } catch (e) { page.replaceChildren(h('p', { class: 'error-line' }, e.message)); return; }
+  try { plan = await get('/api/plan'); } catch (e) { fill(page, h('p', { class: 'error-line' }, e.message)); return; }
   const t = Date.now();
   const upcoming = plan.exams.filter((e) => e.examAt && e.examAt > t).sort((a, b) => a.examAt - b.examAt);
   const nextId = upcoming[0]?.id;
   const tone = new Map(plan.exams.map((e, i) => [e.id, SUBJECT_TONE[i % SUBJECT_TONE.length]]));
 
-  page.replaceChildren(
+  fill(page, 
     h('h1', { class: 'page-title' }, 'Campaign plan'),
     h('p', { class: 'page-sub' }, 'Countdown to each exam, and what to work on today. Weighted toward your weakest and decaying tiles and the nearest exam.'),
     h('div', { class: 'exams' }, ...plan.exams.slice().sort((a, b) => (a.examAt || 0) - (b.examAt || 0)).map((e) => h('div', { class: `exam${e.past ? ' past' : ''}${e.id === nextId ? ' next' : ''}` },

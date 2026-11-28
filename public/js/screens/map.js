@@ -1,5 +1,5 @@
 import { get, post } from '../api.js';
-import { h, icon, ink, swatch, ruler, pct, ago, clear } from '../ui.js';
+import { h, icon, ink, swatch, ruler, pct, ago, clear, fill } from '../ui.js';
 import { mountMap } from '../hexmap.js';
 import { state, currentSubject, onLive, go } from '../app.js';
 
@@ -30,7 +30,7 @@ export default async function mapScreen(main) {
   chart.append(legend, tools, deploy);
 
   function drawLegend() {
-    legend.replaceChildren(...data.players.map((p) => h('span', { class: 'who' }, swatch(p.colour), p.username, h('span', { class: 'data faint' }, String(p.tiles)))));
+    fill(legend, ...data.players.map((p) => h('span', { class: 'who' }, swatch(p.colour), p.username, h('span', { class: 'data faint' }, String(p.tiles)))));
     if (!data.players.length) legend.append(h('span', { class: 'muted' }, 'No players yet'));
   }
 
@@ -52,7 +52,7 @@ export default async function mapScreen(main) {
 
   function drawSheet() {
     const t = data.tiles.find((x) => x.id === selectedId);
-    if (!t) { sheet.classList.remove('open'); sheet.replaceChildren(); return; }
+    if (!t) { sheet.classList.remove('open'); clear(sheet); return; }
     const region = subj && data.subject.regions.find((r) => r.id === t.region);
     const owner = t.owner;
     let status;
@@ -65,7 +65,7 @@ export default async function mapScreen(main) {
     else status = `${owner.username} holds it at ${pct(owner.mastery)}. Beat that (and ${data.threshold}%) to steal it.`;
 
     const canTrain = t.cards > 0;
-    sheet.replaceChildren(
+    fill(sheet, 
       h('div', { class: 'grab' }),
       h('button', { class: 'close', 'aria-label': 'Close', onclick: () => { selectedId = null; ctl.select(null); drawSheet(); } }, icon('close', 18)),
       h('p', { class: 'label' }, region ? region.name : '', t.hl ? '  ·  HL' : ''),
@@ -91,7 +91,7 @@ export default async function mapScreen(main) {
     let plan, feed;
     try { [plan, feed] = await Promise.all([get('/api/plan'), get(`/api/feed?subject=${subj.id}&limit=12`)]); } catch { return; }
     const orders = plan.orders.filter((o) => o.subjectId === subj.id).slice(0, 5);
-    side.replaceChildren(h('div', { style: { padding: '16px' } },
+    fill(side, h('div', { style: { padding: '16px' } },
       h('p', { class: 'section-title', style: { marginTop: '4px' } }, 'Orders'),
       orders.length ? h('ol', { class: 'orders' }, ...orders.map((o) => h('li', null,
         h('div', null, h('div', { class: 'name' }, o.tileName), h('div', { class: 'why' }, o.reasons.join(' · ') || 'keep it topped up')),

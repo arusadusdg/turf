@@ -1,5 +1,5 @@
 import { get, post } from '../api.js';
-import { h, swatch, fmtDay, fmtTime } from '../ui.js';
+import { h, swatch, fmtDay, fmtTime, fill } from '../ui.js';
 import { state, currentSubject, go, onLive } from '../app.js';
 
 export default async function mocksScreen(main) {
@@ -10,7 +10,7 @@ export default async function mocksScreen(main) {
 
   async function draw() {
     let d;
-    try { d = await get(`/api/subjects/${subj.id}/mocks`); } catch (e) { page.replaceChildren(h('p', { class: 'error-line' }, e.message)); return; }
+    try { d = await get(`/api/subjects/${subj.id}/mocks`); } catch (e) { fill(page, h('p', { class: 'error-line' }, e.message)); return; }
     const myBest = new Map();
     for (const a of d.attempts) if (a.score != null) myBest.set(a.mockId, Math.max(myBest.get(a.mockId) ?? 0, a.score));
     const genBtn = h('button', { class: 'btn', disabled: !d.ai, onclick: async () => {
@@ -19,7 +19,7 @@ export default async function mocksScreen(main) {
       catch (e) { status.textContent = e.message; genBtn.disabled = false; }
     } }, 'Generate a new paper');
     const status = h('p', { class: 'hint' }, d.ai ? `${state.me.ai.quota.mockgen.left} new papers left today.` : 'New AI papers need the AI key on the server.');
-    page.replaceChildren(
+    fill(page, 
       h('h1', { class: 'page-title' }, `${subj.short} mocks`),
       h('p', { class: 'page-sub' }, `Timed, IB-style. ${d.ai ? 'Marked by AI against the markscheme and your class material, with a breakdown by topic.' : 'Without the AI key you mark it yourself against the markscheme.'}`),
       h('div', { class: 'paper-list' }, ...(d.papers.length ? d.papers.map((p) => {

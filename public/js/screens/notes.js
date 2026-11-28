@@ -1,5 +1,5 @@
 import { get, api, post, del } from '../api.js';
-import { h, icon, swatch, ago } from '../ui.js';
+import { h, icon, swatch, ago, fill } from '../ui.js';
 import { state, currentSubject, onLive, refreshMe } from '../app.js';
 
 const TYPE = { flash: 'recall', mcq: 'mcq', short: 'short', calc: 'calc' };
@@ -36,7 +36,7 @@ export default async function notesScreen(main, { q }) {
   const segBtns = [['paste', 'Paste notes'], ['file', 'Upload a file']].map(([m, label]) => h('button', { type: 'button', 'aria-pressed': String(mode === m), onclick: () => { mode = m; drawInput(); } }, label));
   function drawInput() {
     segBtns.forEach((b, i) => b.setAttribute('aria-pressed', String(['paste', 'file'][i] === mode)));
-    inputArea.replaceChildren(mode === 'paste' ? text : h('div', null, drop, fileInput));
+    fill(inputArea, mode === 'paste' ? text : h('div', null, drop, fileInput));
   }
   drawInput();
   const submit = h('button', { class: 'btn primary wide', type: 'submit', disabled: !ai.enabled }, 'Generate cards');
@@ -75,7 +75,7 @@ export default async function notesScreen(main, { q }) {
   async function drawMaterials() {
     let list;
     try { list = await get(`/api/materials?subject=${subj.id}`); } catch { return; }
-    materials.replaceChildren(...(list.length ? list.slice(0, 15).map((m) => h('div', { class: 'material' },
+    fill(materials, ...(list.length ? list.slice(0, 15).map((m) => h('div', { class: 'material' },
       h('div', null, h('div', { class: 't' }, m.title),
         h('div', { class: 'm' }, `${m.username || 'someone'} · ${ago(m.created_at)} ago${m.tile_name ? ` · ${m.tile_name}` : ''}${m.status === 'done' ? ` · ${m.cards_made} cards` : ''}`),
         m.status === 'error' ? h('div', { class: 'm', style: { color: 'var(--signal)' } }, m.error) : null),
@@ -87,11 +87,11 @@ export default async function notesScreen(main, { q }) {
   const filterSel = h('select', { class: 'input', onchange: () => { tileFilter = filterSel.value ? Number(filterSel.value) : null; drawBank(); } },
     h('option', { value: '' }, 'All tiles'), ...tiles.map((t) => h('option', { value: t.id, selected: t.id === tileFilter }, `${t.name} (${t.cards})`)));
   async function drawBank() {
-    if (!tileFilter) { bank.replaceChildren(h('p', { class: 'muted' }, `${tiles.reduce((a, t) => a + t.cards, 0)} cards in ${subj.short}. Pick a tile to browse them.`)); return; }
-    bank.replaceChildren(h('p', { class: 'plotting' }, 'Fetching cards…'));
+    if (!tileFilter) { fill(bank, h('p', { class: 'muted' }, `${tiles.reduce((a, t) => a + t.cards, 0)} cards in ${subj.short}. Pick a tile to browse them.`)); return; }
+    fill(bank, h('p', { class: 'plotting' }, 'Fetching cards…'));
     let cards;
-    try { cards = await get(`/api/subjects/${subj.id}/cards?tile=${tileFilter}`); } catch (e) { bank.replaceChildren(h('p', { class: 'error-line' }, e.message)); return; }
-    bank.replaceChildren(...cards.map((c) => {
+    try { cards = await get(`/api/subjects/${subj.id}/cards?tile=${tileFilter}`); } catch (e) { fill(bank, h('p', { class: 'error-line' }, e.message)); return; }
+    fill(bank, ...cards.map((c) => {
       const actions = h('span', { style: { display: 'inline-flex', gap: '12px' } });
       if (!c.reportedByMe) actions.append(h('button', { class: 'linkbtn', onclick: async () => {
         const reason = prompt('What is wrong with this card?');
@@ -115,7 +115,7 @@ export default async function notesScreen(main, { q }) {
     if (!cards.length) bank.append(h('p', { class: 'muted' }, 'No cards on this tile yet.'));
   }
 
-  page.replaceChildren(
+  fill(page, 
     h('h1', { class: 'page-title' }, `${subj.short} notes`),
     h('p', { class: 'page-sub' }, 'Turn notes into cards for the whole squad. Every card is credited to whoever added it, and anyone can report a wrong one.'),
     h('p', { class: 'section-title' }, 'Survey new notes'), form,

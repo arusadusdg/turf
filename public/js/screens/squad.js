@@ -1,5 +1,5 @@
 import { get } from '../api.js';
-import { h, ink, swatch, ago } from '../ui.js';
+import { h, ink, swatch, ago, fill } from '../ui.js';
 import { state, currentSubject, onLive } from '../app.js';
 
 export default async function squadScreen(main) {
@@ -12,10 +12,10 @@ export default async function squadScreen(main) {
     let lb, feed;
     try {
       [lb, feed] = await Promise.all([get(`/api/leaderboard${subj ? `?subject=${subj.id}` : ''}`), get('/api/feed?limit=60')]);
-    } catch (e) { page.replaceChildren(h('p', { class: 'error-line' }, e.message)); return; }
+    } catch (e) { fill(page, h('p', { class: 'error-line' }, e.message)); return; }
     const rows = scope === 'subject' && lb.subject ? lb.subject : lb.overall;
     const rules = state.me.rules;
-    page.replaceChildren(
+    fill(page, 
       h('h1', { class: 'page-title' }, 'Squad'),
       h('p', { class: 'page-sub' }, `Score = ${rules.pointsPerTile} per tile you hold + ${rules.pointsPerStreakDay} per streak day.`),
       subj ? h('div', { class: 'seg', role: 'group', style: { maxWidth: '360px', marginBottom: '16px' } },

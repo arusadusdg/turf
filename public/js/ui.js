@@ -32,6 +32,8 @@ function append(el, kids) {
   }
 }
 export const clear = (el) => { while (el.firstChild) el.firstChild.remove(); return el; };
+/** replaceChildren that skips null/false (the DOM version prints them as text). */
+export function fill(el, ...kids) { clear(el); append(el, kids); return el; }
 
 export const INK = {
   prussian: '#1D4F91', vermilion: '#D2452B', moss: '#3D7A2A', ochre: '#C8901A', plum: '#7A3A6D', cyan: '#13879C',
@@ -90,10 +92,14 @@ export const fmtDay = (ms) => dayFmt.format(new Date(ms));
 export const fmtTime = (ms) => timeFmt.format(new Date(ms));
 export const pct = (x) => `${Math.round(x)}%`;
 
-export function ruler(value, threshold, before = null) {
-  return h('div', { class: 'ruler', role: 'meter', 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': Math.round(value), 'aria-label': `Mastery ${Math.round(value)} percent` },
-    before != null && before < value ? h('div', { class: 'fill before', style: { width: `${Math.min(100, value)}%` } }) : null,
-    h('div', { class: 'fill', style: { width: `${Math.min(100, before != null && before < value ? before : value)}%` } }),
+export function ruler(value, threshold, before = null, gainColour = null) {
+  const v = Math.min(100, Math.max(0, value));
+  const b = before == null ? null : Math.min(100, Math.max(0, before));
+  const gained = b != null && b < v;
+  return h('div', { class: 'ruler', role: 'meter', 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': Math.round(v), 'aria-label': `Mastery ${Math.round(v)} percent` },
+    h('div', { class: 'fill', style: { width: `${gained ? b : v}%` } }),
+    gained ? h('div', { class: 'fill gain', style: { left: `${b}%`, width: `${v - b}%`, background: gainColour || 'var(--ink-2)' } }) : null,
+    b != null && b > v ? h('div', { class: 'fill lost', style: { left: `${v}%`, width: `${b - v}%` } }) : null,
     threshold != null ? h('div', { class: 'tick', style: { left: `calc(${threshold}% - 1px)` }, title: `Claim at ${threshold}%` }) : null);
 }
 

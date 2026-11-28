@@ -1,0 +1,38 @@
+{
+  "id": "bio-sl",
+  "name": "Biology SL",
+  "short": "Bio SL",
+  "exam": "2026-12-01T08:00:00+01:00",
+  "paper": { "minutes": 60, "marks": 43, "note": "Semester test_Biology_SL (provisional topics until the test instructions arrive)" },
+  "regions": [
+    { "id": "a11", "name": "A1.1 Water" },
+    { "id": "a12", "name": "A1.2 Nucleic acids" },
+    { "id": "a22", "name": "A2.2 Cell structure" },
+    { "id": "a31", "name": "A3.1 Diversity of organisms (provisional)" }
+  ],
+  "tiles": [
+    { "id": "water-polarity", "region": "a11", "name": "Polarity and hydrogen bonding", "short": "H-bonding" },
+    { "id": "cohesion-adhesion", "region": "a11", "name": "Cohesion, adhesion and capillary action", "short": "Cohesion" },
+    { "id": "water-solvent", "region": "a11", "name": "Water as a solvent: hydrophilic and hydrophobic", "short": "Solvent" },
+    { "id": "water-physical", "region": "a11", "name": "Physical properties of water and aquatic animals", "short": "Physical props" },
+    { "id": "water-origin", "region": "a11", "name": "Origin of water and the search for life", "short": "Water origin" },
+
+    { "id": "nucleotides", "region": "a12", "name": "Nucleotide structure and DNA as genetic material", "short": "Nucleotides" },
+    { "id": "sugar-phosphate", "region": "a12", "name": "Sugar-phosphate backbone and condensation", "short": "Backbone" },
+    { "id": "double-helix", "region": "a12", "name": "Double helix and complementary base pairing", "short": "Double helix" },
+    { "id": "dna-vs-rna", "region": "a12", "name": "Differences between DNA and RNA", "short": "DNA vs RNA" },
+    { "id": "genetic-code", "region": "a12", "name": "Information storage and the universal genetic code", "short": "Genetic code" },
+
+    { "id": "cell-theory", "region": "a22", "name": "Cell theory and functions of life", "short": "Cell theory" },
+    { "id": "magnification", "region": "a22", "name": "Microscopy skills, magnification and scale bars", "short": "Magnification" },
+    { "id": "micrographs", "region": "a22", "name": "Electron microscopy and micrographs", "short": "Micrographs" },
+    { "id": "prokaryotes", "region": "a22", "name": "Prokaryote cell structure", "short": "Prokaryotes" },
+    { "id": "eukaryotes", "region": "a22", "name": "Eukaryote cell structure and organelles", "short": "Eukaryotes" },
+    { "id": "cell-types", "region": "a22", "name": "Animal, plant and fungal cells", "short": "Plant/animal" },
+    { "id": "atypical-cells", "region": "a22", "name": "Atypical cell structure in eukaryotes", "short": "Atypical cells" },
+
+    { "id": "species-concepts", "region": "a31", "name": "Species concepts: Linnaeus and Mayr", "short": "Species" },
+    { "id": "binomial-system", "region": "a31", "name": "Binomial system of naming", "short": "Binomial" },
+    { "id": "speciation", "region": "a31", "name": "Populations, species and speciation", "short": "Speciation" }
+  ]
+}

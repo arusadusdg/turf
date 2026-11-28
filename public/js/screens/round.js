@@ -1,5 +1,5 @@
 import { post } from '../api.js';
-import { h, icon, ruler, pct, stampEl, bracket, ink, swatch } from '../ui.js';
+import { h, icon, ruler, pct, stampEl, bracket, ink, swatch, fill } from '../ui.js';
 import { state, go, refreshMe } from '../app.js';
 
 const TYPE_LABEL = { flash: 'Recall', mcq: 'Multiple choice', short: 'Short answer', calc: 'Calculation' };
@@ -16,7 +16,7 @@ export default async function roundScreen(main, { q }) {
   let round;
   try { round = await post('/api/rounds', { subjectId, tileId: tileId ? Number(tileId) : undefined, mode }); }
   catch (e) {
-    wrap.replaceChildren(h('div', { class: 'round-body' }, h('p', { class: 'error-line' }, e.message), h('button', { class: 'btn', onclick: () => go('map') }, 'Back to map')));
+    fill(wrap, h('div', { class: 'round-body' }, h('p', { class: 'error-line' }, e.message), h('button', { class: 'btn', onclick: () => go('map') }, 'Back to map')));
     return;
   }
 
@@ -25,10 +25,10 @@ export default async function roundScreen(main, { q }) {
   const marks = []; // per answered slot: 'done' | 'miss'
   const hud = h('div', { class: 'round-hud' });
   const body = h('div', { class: 'round-body' });
-  wrap.replaceChildren(hud, body);
+  fill(wrap, hud, body);
 
   function drawHud() {
-    hud.replaceChildren(
+    fill(hud, 
       h('button', { class: 'quit', 'aria-label': 'Leave round', onclick: () => finish(true) }, icon('close', 18)),
       h('div', null,
         h('div', { class: 'progress-ruler', 'aria-label': `Question ${Math.min(pos + 1, queue.length)} of ${queue.length}` },
@@ -46,7 +46,7 @@ export default async function roundScreen(main, { q }) {
     const slip = bracket('slip');
     slip.append(h('div', { class: 'meta' }, h('span', { class: 'label' }, TYPE_LABEL[card.type] + (card.marks ? `  ·  ${card.marks} marks` : '')), h('span', { class: 'label data' }, `${pos + 1}/${queue.length}`)),
       h('p', { class: 'prompt' }, card.prompt));
-    body.replaceChildren(slip);
+    fill(body, slip);
     const area = h('div', { class: 'round-area' });
     body.append(area);
     if (card.type === 'flash') flash(card, slip, area);
@@ -92,7 +92,7 @@ export default async function roundScreen(main, { q }) {
     if (res.event === 'steal') fb.prepend(h('p', { class: 'stamp-type', style: { fontSize: '28px', color: ink(state.me.user.colour) } }, 'TILE STOLEN'));
     if (res.requeued) fb.append(h('p', { class: 'src' }, 'This one comes back at the end of the round.'));
     const nextBtn = h('button', { class: 'btn primary wide', onclick: () => next() }, res.over || pos >= queue.length || lives <= 0 ? 'Debrief' : 'Next');
-    area.replaceChildren(fb, h('div', { class: 'next-bar' }, nextBtn, h('button', { class: 'linkbtn reportlink', onclick: () => report(card) }, 'Report a wrong card')));
+    fill(area, fb, h('div', { class: 'next-bar' }, nextBtn, h('button', { class: 'linkbtn reportlink', onclick: () => report(card) }, 'Report a wrong card')));
     nextBtn.focus({ preventScroll: true });
   }
 
@@ -100,7 +100,7 @@ export default async function roundScreen(main, { q }) {
     const reveal = h('button', { class: 'btn primary wide', onclick: () => {
       slip.append(h('div', { class: 'back' }, card.back));
       const grades = [[1, 'Missed', 'again'], [2, 'Shaky', 'hard'], [3, 'Got it', 'good'], [4, 'Easy', 'easy']];
-      area.replaceChildren(h('div', { class: 'next-bar' }, h('p', { class: 'label', style: { margin: '16px 0 0' } }, 'How did you do?'),
+      fill(area, h('div', { class: 'next-bar' }, h('p', { class: 'label', style: { margin: '16px 0 0' } }, 'How did you do?'),
         h('div', { class: 'grades', style: { marginTop: '8px' } }, ...grades.map(([g, label]) => h('button', {
           class: `btn${g === 1 ? ' danger' : g === 3 ? ' primary' : ''}`, onclick: async () => {
             if (busy) return;
@@ -178,7 +178,7 @@ export default async function roundScreen(main, { q }) {
 
   function selfMark(card, slip, area, res, given) {
     const marksAvail = res.marks || card.marks || 2;
-    area.replaceChildren(h('div', { class: 'feedback' },
+    fill(area, h('div', { class: 'feedback' },
       h('p', { class: 'muted' }, res.reason),
       h('p', { class: 'label', style: { marginTop: '10px' } }, 'Marking points'),
       h('ul', { class: 'points' }, ...(res.points || []).map((p) => h('li', null, p))),
@@ -202,13 +202,13 @@ export default async function roundScreen(main, { q }) {
   async function finish(early) {
     if (early && marks.length && !confirm('Leave this round? Your answers so far still count.')) return;
     if (early && !marks.length) return go('map');
-    body.replaceChildren(h('p', { class: 'plotting' }, 'Writing the debrief…'));
+    fill(body, h('p', { class: 'plotting' }, 'Writing the debrief…'));
     let d;
-    try { d = await post(`/api/rounds/${round.id}/finish`); } catch (e) { body.replaceChildren(h('p', { class: 'error-line' }, e.message)); return; }
+    try { d = await post(`/api/rounds/${round.id}/finish`); } catch (e) { fill(body, h('p', { class: 'error-line' }, e.message)); return; }
     refreshMe().catch(() => {});
     const colour = ink(state.me.user.colour);
     const title = d.failed ? 'OUT OF LIVES' : d.correct === d.answered ? 'CLEAN SWEEP' : 'DEBRIEF';
-    body.replaceChildren(h('section', { class: 'debrief' },
+    fill(body, h('section', { class: 'debrief' },
       h('h1', { style: { color: d.failed ? 'var(--signal)' : 'var(--ink)' } }, title),
       h('div', { class: 'score' },
         h('div', null, h('span', { class: 'label' }, 'Correct'), h('span', { class: 'data' }, `${d.correct}/${d.answered}`)),
@@ -218,7 +218,7 @@ export default async function roundScreen(main, { q }) {
       h('p', { class: 'section-title' }, 'Tiles'),
       ...d.tiles.map((t) => h('div', { class: 'tile-result' },
         h('div', { class: 'name' }, t.name),
-        h('div', { class: 'ruler-row' }, ruler(t.after, d.threshold, t.before), h('span', { class: 'data' }, pct(t.after))),
+        h('div', { class: 'ruler-row' }, ruler(t.after, d.threshold, t.before, colour), h('span', { class: 'data' }, pct(t.after))),
         h('p', { class: 'hint' }, t.after >= t.before ? `Up from ${pct(t.before)}.` : `Down from ${pct(t.before)}: missed cards count as unknown until you get them right.`,
           t.owner && !t.event ? `  Held by ${t.owner.username}.` : ''),
         t.event ? h('span', { class: 'event', style: { color: colour } }, t.event === 'steal' ? `STOLEN FROM ${String(t.prevOwner || '').toUpperCase()}` : 'CLAIMED') : null)),
@@ -226,7 +226,7 @@ export default async function roundScreen(main, { q }) {
         d.next ? h('button', { class: 'btn primary wide', onclick: () => go(`round?subject=${d.next.subjectId}&tile=${d.next.tileId}&r=${Date.now()}`) }, `Next: ${d.next.short || d.next.tileName}`) : null,
         h('button', { class: 'btn wide', onclick: () => go(`round?subject=${subjectId}${tileId ? `&tile=${tileId}` : ''}&mode=${mode}&r=${Date.now()}`) }, 'Go again'),
         h('button', { class: 'btn ghost wide', onclick: () => go('map') }, 'Back to map'))));
-    hud.replaceChildren(h('button', { class: 'quit', 'aria-label': 'Back to map', onclick: () => go('map') }, icon('back', 18)), h('span', { class: 'label' }, 'Round over'), h('span'));
+    fill(hud, h('button', { class: 'quit', 'aria-label': 'Back to map', onclick: () => go('map') }, icon('back', 18)), h('span', { class: 'label' }, 'Round over'), h('span'));
   }
 
   const cleanupKeys = [];

@@ -1,5 +1,5 @@
 import { get, post, put, del } from '../api.js';
-import { h, swatch, ago } from '../ui.js';
+import { h, swatch, ago, fill } from '../ui.js';
 import { state } from '../app.js';
 
 export default async function adminScreen(main) {
@@ -9,7 +9,7 @@ export default async function adminScreen(main) {
 
   async function draw() {
     let d;
-    try { d = await get('/api/admin/overview'); } catch (e) { page.replaceChildren(h('p', { class: 'error-line' }, e.message)); return; }
+    try { d = await get('/api/admin/overview'); } catch (e) { fill(page, h('p', { class: 'error-line' }, e.message)); return; }
     const newCode = h('p', { class: 'code' });
     const uses = h('input', { class: 'input', type: 'number', min: 1, max: 20, value: 1, style: { width: '90px' } });
     const note = h('input', { class: 'input', placeholder: 'who is it for?', style: { maxWidth: '240px' } });
@@ -21,7 +21,7 @@ export default async function adminScreen(main) {
     } }, h('div', { class: 'kv' }, ...Object.entries(d.settings).flatMap(([k, v]) => [h('label', { for: `set-${k}` }, k), h('input', { id: `set-${k}`, name: k, class: 'input data', type: 'number', step: 'any', value: v, style: { width: '110px' } })])),
     h('button', { class: 'btn', type: 'submit', style: { marginTop: '12px' } }, 'Save settings'));
 
-    page.replaceChildren(
+    fill(page, 
       h('h1', { class: 'page-title' }, 'Admin'),
       h('p', { class: 'page-sub' }, `AI: ${d.ai.enabled ? `${d.ai.provider} · ${d.ai.model}` : 'off (add the key to the server .env and restart)'}`),
 

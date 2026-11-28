@@ -312,13 +312,13 @@ export function mountMap(container, data, opts) {
   function fit() {
     const sh = sheetRect();
     const W = container.clientWidth || 360, H = container.clientHeight || 600;
-    const scale = Math.max(sh.w / W, sh.h / H) * 1.02;
+    const scale = opts.cover ? Math.min(sh.w / W, sh.h / H) * 0.98 : Math.max(sh.w / W, sh.h / H) * 1.02;
     vb = { w: W * scale, h: H * scale };
     vb.x = sh.x + sh.w / 2 - vb.w / 2;
     vb.y = sh.y + sh.h / 2 - vb.h / 2;
     // Keep tile labels readable on small screens: never start below 0.78 px per map unit.
     const minScale = 0.7;
-    if (W / vb.w < minScale) {
+    if (!opts.cover && W / vb.w < minScale) {
       const k = (W / minScale) / vb.w;
       vb.w *= k; vb.h *= k;
       vb.x = sh.x + sh.w / 2 - vb.w / 2;
@@ -438,6 +438,6 @@ export function mountMap(container, data, opts) {
 /** Static, non-interactive chart used behind the sign-in slip. */
 export function drawPreview(container, subject, tiles) {
   const fake = { subject, tiles: tiles.map((t) => ({ ...t, owner: null, mine: { mastery: 0, due: 0 }, cards: 1 })), players: [] };
-  const ctl = mountMap(container, fake, { me: { id: -1, colour: 'prussian' }, onSelect() {} });
+  const ctl = mountMap(container, fake, { me: { id: -1, colour: 'prussian' }, onSelect() {}, cover: true });
   return ctl;
 }

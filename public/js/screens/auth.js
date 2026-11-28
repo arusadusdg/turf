@@ -1,5 +1,5 @@
 import { get, post } from '../api.js';
-import { h, swatch, COLOUR_NAMES, countdown } from '../ui.js';
+import { h, swatch, COLOUR_NAMES, countdown, fill } from '../ui.js';
 import { drawPreview } from '../hexmap.js';
 import { render } from '../app.js';
 
@@ -16,7 +16,7 @@ export default function auth(root) {
   get('/api/public/info').then((i) => { info = i; }).catch(() => {});
 
   function loginForm() {
-    slip.replaceChildren(h('span', { class: 'pin' }),
+    fill(slip, h('span', { class: 'pin' }),
       h('h1', { class: 'wordmark' }, 'TURF'),
       h('p', { class: 'tag' }, 'Hold the map. Pass the exam.'));
     const err = h('p', { class: 'error-line', role: 'alert' });
@@ -45,7 +45,7 @@ export default function auth(root) {
     const colours = info?.colours || [];
     let colour = colours.find((c) => !taken.has(c)) || colours[0];
     const chosen = new Set();
-    slip.replaceChildren(h('span', { class: 'pin' }),
+    fill(slip, h('span', { class: 'pin' }),
       h('h1', { class: 'wordmark', style: { fontSize: '40px' } }, 'ENLIST'),
       h('p', { class: 'tag' }, 'Invite only. Ask Elliot for a code.'));
     const err = h('p', { class: 'error-line', role: 'alert' });
@@ -53,7 +53,7 @@ export default function auth(root) {
     const user = h('input', { class: 'input', name: 'username', autocomplete: 'username', autocapitalize: 'off', spellcheck: 'false', required: true, minlength: 3, maxlength: 20 });
     const pass = h('input', { class: 'input', name: 'password', type: 'password', autocomplete: 'new-password', required: true, minlength: 8 });
     const colourChips = h('div', { class: 'chips', role: 'group', 'aria-label': 'Your colour' });
-    const drawColours = () => colourChips.replaceChildren(...colours.map((c) => h('button', {
+    const drawColours = () => fill(colourChips, ...colours.map((c) => h('button', {
       type: 'button', class: 'chip', 'aria-pressed': String(c === colour), disabled: taken.has(c),
       title: taken.has(c) ? 'Taken' : COLOUR_NAMES[c], onclick: () => { colour = c; drawColours(); },
     }, swatch(c), COLOUR_NAMES[c])));
