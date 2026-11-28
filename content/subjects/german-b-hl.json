@@ -10,23 +10,61 @@
   },
   "regions": [
     {
+      "id": "blogeintrag",
+      "name": "Blogeintrag"
+    },
+    {
       "id": "grammatik",
       "name": "Grammatik"
     },
     {
-      "id": "textsorten",
-      "name": "Textsorten"
-    },
-    {
       "id": "wortschatz",
       "name": "Wortschatz"
-    },
-    {
-      "id": "leseverstehen",
-      "name": "Leseverstehen"
     }
   ],
   "tiles": [
+    {
+      "id": "blog-konventionen",
+      "region": "blogeintrag",
+      "name": "Blog-Konventionen: Titel, Datum, Leseranrede, Kommentaraufruf, Signatur",
+      "short": "Konventionen"
+    },
+    {
+      "id": "blog-aufbau",
+      "region": "blogeintrag",
+      "name": "Aufbau und Planung: Einleitung, Absätze, Schluss, 5-Minuten-Gliederung, 450–600 Wörter",
+      "short": "Aufbau/Planung"
+    },
+    {
+      "id": "blog-register",
+      "region": "blogeintrag",
+      "name": "Register und Ton",
+      "short": "Register/Ton"
+    },
+    {
+      "id": "blog-redemittel-meinung",
+      "region": "blogeintrag",
+      "name": "Redemittel: Erfahrungen und Meinung",
+      "short": "Meinung"
+    },
+    {
+      "id": "blog-redemittel-tipps",
+      "region": "blogeintrag",
+      "name": "Redemittel: Tipps und Appelle",
+      "short": "Tipps/Appelle"
+    },
+    {
+      "id": "blog-kriterien",
+      "region": "blogeintrag",
+      "name": "Kriterien A–C: Was jedes Band verlangt",
+      "short": "Kriterien A–C"
+    },
+    {
+      "id": "blog-fehler",
+      "region": "blogeintrag",
+      "name": "Häufige Fehler, die in Kriterium A Punkte kosten",
+      "short": "Häufige Fehler"
+    },
     {
       "id": "faelle-praepositionen",
       "region": "grammatik",
@@ -73,7 +111,7 @@
       "id": "konnektoren-wortstellung",
       "region": "grammatik",
       "name": "Konnektoren und Wortstellung",
-      "short": "Wortstellung"
+      "short": "Konnektoren"
     },
     {
       "id": "nominalisierung",
@@ -82,28 +120,10 @@
       "short": "Nominalstil"
     },
     {
-      "id": "email-brief",
-      "region": "textsorten",
-      "name": "E-Mail und Brief, formell und informell: Anrede, Register, Schlussformel",
-      "short": "E-Mail/Brief"
-    },
-    {
-      "id": "blog-artikel",
-      "region": "textsorten",
-      "name": "Blogeintrag und Artikel: Struktur und Leseransprache",
-      "short": "Blog/Artikel"
-    },
-    {
-      "id": "rede-interview-bericht",
-      "region": "textsorten",
-      "name": "Rede, Interview und Bericht",
-      "short": "Rede/Interview"
-    },
-    {
-      "id": "broschuere-rezension",
-      "region": "textsorten",
-      "name": "Broschüre/Flyer, Empfehlung und Rezension",
-      "short": "Broschüre/Rez."
+      "id": "wortschatz-gesundheit",
+      "region": "wortschatz",
+      "name": "Wortschatz: Gesundheit und Ernährung",
+      "short": "Gesundheit"
     },
     {
       "id": "wortschatz-identitaeten",
@@ -134,42 +154,6 @@
       "region": "wortschatz",
       "name": "Wortschatz: Ein Planet für alle",
       "short": "Ein Planet"
-    },
-    {
-      "id": "lesen-richtig-falsch",
-      "region": "leseverstehen",
-      "name": "Richtig/falsch mit Begründung",
-      "short": "Richtig/Falsch"
-    },
-    {
-      "id": "lesen-synonyme",
-      "region": "leseverstehen",
-      "name": "Wortschatz im Kontext und Synonyme",
-      "short": "Synonyme"
-    },
-    {
-      "id": "lesen-bezuege",
-      "region": "leseverstehen",
-      "name": "Bezüge: Worauf bezieht sich …?",
-      "short": "Bezüge"
-    },
-    {
-      "id": "lesen-lueckentext",
-      "region": "leseverstehen",
-      "name": "Lückentext mit Konnektoren",
-      "short": "Lückentext"
-    },
-    {
-      "id": "lesen-zuordnen",
-      "region": "leseverstehen",
-      "name": "Überschriften und Satzenden zuordnen",
-      "short": "Zuordnen"
-    },
-    {
-      "id": "lesen-kurzantworten",
-      "region": "leseverstehen",
-      "name": "Kurze Antworten",
-      "short": "Kurzantworten"
     }
   ]
 }

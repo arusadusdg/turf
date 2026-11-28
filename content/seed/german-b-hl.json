@@ -2,6 +2,1089 @@
   "subject": "german-b-hl",
   "cards": [
     {
+      "id": "de-blog-01",
+      "tile": "blog-konventionen",
+      "type": "flash",
+      "prompt": "Typische Merkmale eines Blogeintrags",
+      "answer": "Titel und Datum (evtl. Uhrzeit), eine Begrüßung der Leser, die Ich-Perspektive mit einem persönlichen Anlass am Anfang (Erlebnis, Anekdote), direkte Ansprache und Fragen an die Leser und am Ende eine abschließende Bemerkung mit Einladung zum Kommentieren und eine Signatur. Register meist semiformell oder informell.",
+      "explain": "Prüfer erwarten im Kriterium C vor allem Titel, Datum, Anlass und Leseransprache.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-blog-05",
+      "tile": "blog-konventionen",
+      "type": "mcq",
+      "prompt": "Welcher Schluss passt am besten zu einem Blogeintrag?",
+      "options": [
+        "Und ihr? Wie seht ihr das? Schreibt es mir in die Kommentare!",
+        "Mit freundlichen Grüßen, Ihre Redaktion",
+        "Vielen Dank für Ihre Aufmerksamkeit.",
+        "Die Ergebnisse der Studie stehen im Anhang."
+      ],
+      "answer": "Und ihr? Wie seht ihr das? Schreibt es mir in die Kommentare!",
+      "explain": "Die Einladung zum Kommentieren ist eine typische Blog-Konvention; die anderen gehören zu Brief, Rede und Bericht.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-blog-10",
+      "tile": "blog-konventionen",
+      "type": "short",
+      "prompt": "Schreiben Sie die Überschrift und den ersten Satz eines Blogeintrags über Ihren ersten Tag als Austauschschüler in Graz. [2]",
+      "answer": "Neue Stadt, neue Schule, neues Ich? Mein erster Tag in Graz (12. September)\nHallo, ihr Lieben! Ich sitze gerade in meinem neuen Zimmer und kann kaum glauben, was ich heute alles erlebt habe!",
+      "points": [
+        "Passende, ansprechende Überschrift (evtl. mit Datum)",
+        "Erster Satz in der Ich-Form mit persönlichem Anlass und direkter Ansprache der Leser (z. B. Hallo, ihr Lieben! / Stellt euch vor …)"
+      ],
+      "marks": 2,
+      "explain": "Ein Blog lebt vom persönlichen Einstieg; eine sachliche Einleitung wie im Aufsatz verschenkt Punkte in Kriterium C.",
+      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+    },
+    {
+      "id": "de-bkon-01",
+      "tile": "blog-konventionen",
+      "type": "flash",
+      "prompt": "Der Kopf eines Blogeintrags: Was gehört hinein?",
+      "answer": "Ein Titel, der neugierig macht und das Thema klar nennt (z. B. als Frage, Wortspiel oder mit einer Zahl), darunter das Datum und evtl. die Uhrzeit: „Zwei Wochen ohne Zucker – mein Selbstversuch“, Sonntag, 22. November 2026, 18:30 Uhr.",
+      "explain": "Titel und Datum sind die ersten Konventionen, die Prüfer in Kriterium C abhaken. Ohne sie wirkt der Text wie ein Aufsatz.",
+      "source": "M25/N25 German B HL Paper 1 markschemes (blog conventions, criterion C)"
+    },
+    {
+      "id": "de-bkon-02",
+      "tile": "blog-konventionen",
+      "type": "mcq",
+      "prompt": "Welche Begrüßung passt am besten an den Anfang eines Blogeintrags für junge Leser?",
+      "options": [
+        "Hallo, ihr Lieben! Schön, dass ihr wieder vorbeischaut.",
+        "Sehr geehrte Damen und Herren,",
+        "Betreff: Anfrage zu Ihrem Angebot",
+        "Liebes Tagebuch, heute war ein seltsamer Tag."
+      ],
+      "answer": "Hallo, ihr Lieben! Schön, dass ihr wieder vorbeischaut.",
+      "explain": "Ein Blog spricht seine Leser direkt an, meist mit ihr. Die Sie-Form im Briefstil, eine Betreffzeile oder ein Tagebuch (ohne Leser) passen nicht.",
+      "source": "M25/N25 German B HL Paper 1 markschemes (blog conventions, criterion C)"
+    },
+    {
+      "id": "de-bkon-03",
+      "tile": "blog-konventionen",
+      "type": "mcq",
+      "prompt": "Welcher Einstieg passt am besten zu einem Blogeintrag über gesunde Ernährung?",
+      "options": [
+        "Gestern Abend stand ich vor dem Kühlschrank und fand nur Energydrinks und Schokolade – da wusste ich: So geht es nicht weiter!",
+        "In diesem Aufsatz werden die Vor- und Nachteile gesunder Ernährung erörtert.",
+        "Laut Schulordnung ist das Essen im Klassenzimmer nicht gestattet.",
+        "Hiermit bewerbe ich mich um eine Stelle in Ihrer Schulkantine."
+      ],
+      "answer": "Gestern Abend stand ich vor dem Kühlschrank und fand nur Energydrinks und Schokolade – da wusste ich: So geht es nicht weiter!",
+      "explain": "Die Markschemes erwarten am Anfang einen klaren Anlass: ein Erlebnis, eine Anekdote oder einen konkreten Vorfall in der Ich-Form.",
+      "source": "M25/N25 German B HL Paper 1 markschemes (blog conventions, criterion C)"
+    },
+    {
+      "id": "de-bkon-04",
+      "tile": "blog-konventionen",
+      "type": "mcq",
+      "prompt": "Welche Signatur passt zu einem persönlichen Blogeintrag?",
+      "options": [
+        "Bis zum nächsten Mal! Euer Max",
+        "Hochachtungsvoll, Max Mustermann",
+        "Mit freundlichen Grüßen, i. A. Max Mustermann",
+        "Vielen Dank für Ihre Aufmerksamkeit."
+      ],
+      "answer": "Bis zum nächsten Mal! Euer Max",
+      "explain": "Eine lockere Grußformel mit Vorname passt zum persönlichen Ton. Hochachtungsvoll und i. A. gehören in formelle Briefe, der Dank für die Aufmerksamkeit in eine Rede.",
+      "source": "M25/N25 German B HL Paper 1 markschemes (blog conventions, criterion C)"
+    },
+    {
+      "id": "de-bkon-05",
+      "tile": "blog-konventionen",
+      "type": "mcq",
+      "prompt": "Welches Element gehört NICHT zu den typischen Konventionen eines Blogeintrags?",
+      "options": [
+        "Betreffzeile und Anschrift des Empfängers",
+        "Titel und Datum",
+        "direkte Fragen an die Leser",
+        "Aufforderung, einen Kommentar zu schreiben"
+      ],
+      "answer": "Betreffzeile und Anschrift des Empfängers",
+      "explain": "Betreff und Anschrift sind Merkmale von E-Mail und Brief. Ein Blog hat einen Titel und richtet sich an ein offenes Publikum.",
+      "source": "M25/N25 German B HL Paper 1 markschemes (blog conventions, criterion C)"
+    },
+    {
+      "id": "de-bkon-06",
+      "tile": "blog-konventionen",
+      "type": "flash",
+      "prompt": "Fragen an die Leser: Wozu dienen sie, und wo stehen sie?",
+      "answer": "Sie machen den Blog zum Gespräch: am Anfang als Einstieg (Kennt ihr das auch?), im Hauptteil als Überleitung (Und was heißt das für uns?) und am Schluss als Einladung (Was ist euer Lieblingssnack für die Pause?).",
+      "explain": "Zwei oder drei echte Fragen reichen. Zu viele rhetorische Fragen klingen eher nach Rede als nach Blog.",
+      "source": "M25/N25 German B HL Paper 1 markschemes (blog conventions, criterion C)"
+    },
+    {
+      "id": "de-bkon-07",
+      "tile": "blog-konventionen",
+      "type": "flash",
+      "prompt": "Aufruf zum Kommentieren: drei Formulierungen (mit Übersetzung)",
+      "answer": "Schreibt mir eure Meinung in die Kommentare! (Write your opinion in the comments!) · Ich bin gespannt auf eure Erfahrungen. (I'm curious to hear about your experiences.) · Habt ihr noch bessere Tipps? Dann hinterlasst mir einen Kommentar! (Got even better tips? Then leave me a comment!)",
+      "explain": "gespannt sein auf + Akkusativ = to be curious about, to look forward to. Der Aufruf gehört ans Ende, direkt vor die Signatur.",
+      "source": "M25/N25 German B HL Paper 1 markschemes (blog conventions, criterion C)"
+    },
+    {
+      "id": "de-bkon-08",
+      "tile": "blog-konventionen",
+      "type": "flash",
+      "prompt": "Emojis, Hashtags und Links im handgeschriebenen Blog?",
+      "answer": "Sparsam erlaubt: ein oder zwei Emojis, ein Hashtag wie #gesundindiepause oder ein Hinweis wie (Link zum Rezept: siehe unten) zeigen, dass es ein Online-Text ist. Sie ersetzen aber keine Sätze und bringen in Kriterium A keine Punkte.",
+      "explain": "Die Markschemes nennen Emojis und Hyperlinks als mögliche Blog-Merkmale, nicht als Pflicht.",
+      "source": "M25/N25 German B HL Paper 1 markschemes (blog conventions, criterion C)"
+    },
+    {
+      "id": "de-bkon-09",
+      "tile": "blog-konventionen",
+      "type": "short",
+      "prompt": "Formulieren Sie einen Blogtitel und eine Leseranrede zum Thema „Versteckter Zucker im Alltag“. [2]",
+      "answer": "Versteckter Zucker: Wie viel steckt wirklich in meinem Frühstück?\nHallo, ihr Lieben! Habt ihr schon einmal nachgezählt, wie viel Zucker ihr jeden Morgen esst?",
+      "points": [
+        "Passender, ansprechender Titel mit klarem Bezug zum Thema Zucker (z. B. Frage, Wortspiel, Zahl)",
+        "Begrüßung bzw. Leseranrede, die die Leser direkt anspricht (z. B. Hallo, ihr Lieben! / Liebe Leserinnen und Leser), im Ton eines Blogs"
+      ],
+      "marks": 2,
+      "explain": "Titel und Anrede sind schnelle Punkte in Kriterium C. Eine Frage direkt nach der Anrede bindet die Leser sofort ein.",
+      "source": "M25/N25 German B HL Paper 1 markschemes (blog conventions, criterion C)"
+    },
+    {
+      "id": "de-bkon-10",
+      "tile": "blog-konventionen",
+      "type": "short",
+      "prompt": "Schreiben Sie einen Schlusssatz, der die Leser zum Kommentieren auffordert. Thema des Eintrags: Ihre Woche ohne Fast Food. [1]",
+      "answer": "Habt ihr auch schon einmal auf Fast Food verzichtet? Schreibt mir in die Kommentare, wie es euch dabei ging – ich freue mich auf eure Geschichten!",
+      "points": [
+        "Direkte Aufforderung an die Leser, einen Kommentar zu schreiben, mit Bezug zum Thema (z. B. Schreibt mir in die Kommentare, wie …)"
+      ],
+      "marks": 1,
+      "explain": "Ein allgemeines „Danke fürs Lesen“ reicht nicht: Der Aufruf soll zum Thema passen und die Leser wirklich zum Antworten bringen.",
+      "source": "M25/N25 German B HL Paper 1 markschemes (blog conventions, criterion C)"
+    },
+    {
+      "id": "de-bkon-11",
+      "tile": "blog-konventionen",
+      "type": "short",
+      "prompt": "Nennen Sie vier Konventionen eines Blogeintrags, die Prüfer im Kriterium C erwarten. [4]",
+      "answer": "Ein Blogeintrag hat einen Titel und ein Datum. Er beginnt mit einem persönlichen Anlass in der Ich-Form und spricht die Leser direkt an, zum Beispiel mit Fragen. Am Ende fordert er die Leser auf, Kommentare zu schreiben.",
+      "points": [
+        "Titel/Überschrift",
+        "Datum (evtl. Uhrzeit)",
+        "Ich-Form mit persönlichem Anlass am Anfang (Erlebnis, Anekdote)",
+        "Direkte Leseransprache (du/ihr, Fragen an die Leser)",
+        "Aufruf bzw. Einladung zum Kommentieren am Schluss",
+        "Signatur bzw. Name am Ende; auch: Emojis, Hashtags oder Links (sparsam)"
+      ],
+      "marks": 4,
+      "explain": "Jede richtige Konvention gibt einen Punkt, höchstens vier. Die Merkmale stammen aus der Konventionen-Liste der IB-Markschemes für den Blog.",
+      "source": "M25/N25 German B HL Paper 1 markschemes (blog conventions, criterion C)"
+    },
+    {
+      "id": "de-bauf-01",
+      "tile": "blog-aufbau",
+      "type": "flash",
+      "prompt": "Bewährter Aufbau eines Blogeintrags mit 450–600 Wörtern",
+      "answer": "Kopf: Titel und Datum. Einleitung: Begrüßung und Anlass (ca. 70 Wörter). Hauptteil: drei bis vier Absätze mit je einem Gedanken und Beispiel (je ca. 100–120 Wörter). Schluss: Fazit, Frage oder Appell und Aufruf zum Kommentieren (ca. 60 Wörter). Dann die Signatur.",
+      "explain": "Mit drei Hauptteil-Absätzen kommt man auf etwa 475 Wörter, mit vier auf knapp 600. So deckt man alle Teile der Aufgabe ab (Kriterium B).",
+      "source": "Semester test instructions (Toddle, 28 Nov 2026): Blogeintrag, HL 450–600 Wörter, 60 Minuten"
+    },
+    {
+      "id": "de-bauf-02",
+      "tile": "blog-aufbau",
+      "type": "flash",
+      "prompt": "Die 5-Minuten-Gliederung: So planen Sie in der Prüfung",
+      "answer": "1 Minute: Aufgabe markieren (Situation, Zweck, Leser, jede Teilaufgabe). 2 Minuten: pro Absatz ein Stichwort und ein Beispiel notieren. 1 Minute: Einstieg (Anekdote) und Schlussaufruf festlegen. 1 Minute: fünf Strukturen auswählen, die Sie einbauen (z. B. Konjunktiv II, Passiv, Relativsatz, je … desto, eine Redewendung).",
+      "explain": "Wer vorher plant, schreibt ohne Umwege und braucht weniger Tipp-Ex. Jede Teilaufgabe bekommt einen eigenen Absatz.",
+      "source": "Semester test instructions (Toddle, 28 Nov 2026): Blogeintrag, HL 450–600 Wörter, 60 Minuten"
+    },
+    {
+      "id": "de-bauf-03",
+      "tile": "blog-aufbau",
+      "type": "flash",
+      "prompt": "Zeitplan für 60 Minuten (Semestertest am 4. Dezember)",
+      "answer": "5 Minuten planen, 45 Minuten schreiben (etwa 12 Wörter pro Minute ergeben gut 500 Wörter), 10 Minuten Korrektur lesen: Verbposition, Endungen, Groß- und Kleinschreibung, Wortzahl.",
+      "explain": "Mit Füller oder Kugelschreiber: Fehler sauber mit Tipp-Ex korrigieren oder einmal durchstreichen. Lieber einen Satz streichen, als Wörter zwischen die Zeilen zu quetschen.",
+      "source": "Semester test instructions (Toddle, 28 Nov 2026): Blogeintrag, HL 450–600 Wörter, 60 Minuten"
+    },
+    {
+      "id": "de-bauf-04",
+      "tile": "blog-aufbau",
+      "type": "flash",
+      "prompt": "Wortzahl 450–600 schnell schätzen",
+      "answer": "Die Wörter in drei normalen Zeilen zählen, den Durchschnitt bilden und mit der Zahl der Zeilen multiplizieren. Bei etwa 10 Wörtern pro Zeile braucht man 45 bis 60 Zeilen.",
+      "explain": "Deutlich unter 450 Wörtern sind die Ideen meist nicht genug entwickelt (Kriterium B); weit über 600 Wörter bringen keine Zusatzpunkte, aber mehr Fehlerrisiko.",
+      "source": "Semester test instructions (Toddle, 28 Nov 2026): Blogeintrag, HL 450–600 Wörter, 60 Minuten"
+    },
+    {
+      "id": "de-bauf-05",
+      "tile": "blog-aufbau",
+      "type": "flash",
+      "prompt": "Was gehört in die Einleitung eines Blogeintrags?",
+      "answer": "Die Begrüßung der Leser, ein konkreter Anlass (Erlebnis, Beobachtung, überraschende Zahl oder Frage) und ein Satz, der sagt, worum es geht: „Heute erzähle ich euch, was zwei Wochen ohne Süßigkeiten mit mir gemacht haben.“",
+      "explain": "Eine Einleitung wie im Aufsatz („In diesem Text geht es um …“) verschenkt Punkte in Kriterium C.",
+      "source": "M25/N25 German B HL Paper 1 markschemes (blog conventions, criterion C)"
+    },
+    {
+      "id": "de-bauf-06",
+      "tile": "blog-aufbau",
+      "type": "flash",
+      "prompt": "Wie baut man einen guten Absatz im Hauptteil?",
+      "answer": "Ein Absatz, ein Gedanke: Kernaussage → Begründung → Beispiel oder eigene Erfahrung → kurzer Rückbezug oder Überleitung zum nächsten Absatz.",
+      "explain": "Genau diese Entwicklung (Idee plus Details und Beispiele) hebt einen Text in Kriterium B von 4–6 auf 7–9 oder höher.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-bauf-07",
+      "tile": "blog-aufbau",
+      "type": "flash",
+      "prompt": "Was gehört in den Schluss eines Blogeintrags?",
+      "answer": "Ein kurzes Fazit oder die persönliche Bilanz, eine Frage oder ein Appell an die Leser, der Aufruf zum Kommentieren und die Signatur.",
+      "explain": "Im Schluss keine neuen Argumente beginnen: Er rundet den Text ab und lädt zum Gespräch ein.",
+      "source": "M25/N25 German B HL Paper 1 markschemes (blog conventions, criterion C)"
+    },
+    {
+      "id": "de-bauf-08",
+      "tile": "blog-aufbau",
+      "type": "flash",
+      "prompt": "Absätze im handgeschriebenen Text sichtbar machen",
+      "answer": "Nach jedem Absatz eine Zeile frei lassen oder die erste Zeile einrücken. Zwischenüberschriften wie „Tipp 1: Frühstück nicht auslassen“ sind im Blog erlaubt und machen die Gliederung sofort sichtbar.",
+      "explain": "Eine klare Gliederung gehört zu Kriterium B (Organisation der Ideen); ein einziger Textblock wirkt unstrukturiert.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-bauf-09",
+      "tile": "blog-aufbau",
+      "type": "mcq",
+      "prompt": "Die Aufgabe verlangt: ein Erlebnis beschreiben, Vor- und Nachteile abwägen, Tipps geben. Welche Gliederung passt am besten?",
+      "options": [
+        "Einleitung mit Erlebnis – Vorteile – Nachteile – Tipps – Schluss mit Frage an die Leser",
+        "Einleitung – Tipps – Schluss",
+        "nur das Erlebnis, ausführlich und chronologisch erzählt",
+        "Vor- und Nachteile als Tabelle, ohne Einleitung und Schluss"
+      ],
+      "answer": "Einleitung mit Erlebnis – Vorteile – Nachteile – Tipps – Schluss mit Frage an die Leser",
+      "explain": "Jede Teilaufgabe bekommt einen eigenen Teil. Fehlt eine Teilaufgabe, sind in Kriterium B höchstens 4–6 Punkte realistisch.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-bauf-10",
+      "tile": "blog-aufbau",
+      "type": "mcq",
+      "prompt": "Nach 40 Minuten hat Paul 380 Wörter geschrieben, und eine Teilaufgabe fehlt noch. Was sollte er tun?",
+      "options": [
+        "die fehlende Teilaufgabe in einem eigenen Absatz ergänzen und dann einen kurzen Schluss schreiben",
+        "sofort aufhören, weil die Wortzahl egal ist",
+        "die Einleitung verlängern, bis 450 Wörter erreicht sind",
+        "den ganzen Text neu schreiben"
+      ],
+      "answer": "die fehlende Teilaufgabe in einem eigenen Absatz ergänzen und dann einen kurzen Schluss schreiben",
+      "explain": "Für 7–9 in Kriterium B müssen alle Teile der Aufgabe behandelt werden. Der fehlende Teil bringt mehr als eine längere Einleitung.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-bauf-11",
+      "tile": "blog-aufbau",
+      "type": "mcq",
+      "prompt": "Welcher Absatzbeginn leitet am besten vom Erlebnis zu den Tipps über?",
+      "options": [
+        "Was ich aus diesen zwei Wochen gelernt habe, möchte ich euch nicht vorenthalten – hier sind meine drei besten Tipps:",
+        "Tipps.",
+        "Und dann noch was anderes:",
+        "Abschließend möchte ich mich bei allen bedanken."
+      ],
+      "answer": "Was ich aus diesen zwei Wochen gelernt habe, möchte ich euch nicht vorenthalten – hier sind meine drei besten Tipps:",
+      "explain": "Eine gute Überleitung verbindet den vorigen Absatz mit dem nächsten (Kohäsion, Kriterium B). jemandem etwas vorenthalten = to keep something from someone.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-bauf-12",
+      "tile": "blog-aufbau",
+      "type": "short",
+      "prompt": "Notieren Sie eine Stichwort-Gliederung (Einleitung, drei Absätze, Schluss) für einen Blogeintrag zum Thema „Gesund essen trotz Schulstress“. [3]",
+      "answer": "Einleitung: Anekdote – Mittagspause nur mit Chips und Cola; Frage an die Leser.\nAbsatz 1: Warum wir im Stress schlechter essen (Zeitmangel, Heißhunger).\nAbsatz 2: Folgen (Müdigkeit, schlechte Konzentration) mit eigener Erfahrung.\nAbsatz 3: drei einfache Tipps (Pausenbrot am Vorabend, Obst in der Tasche, Wasser statt Energydrinks).\nSchluss: Fazit, Aufruf zum Kommentieren, Signatur.",
+      "points": [
+        "Einleitung mit konkretem Anlass/Erlebnis und Leseransprache",
+        "Hauptteil: drei klar unterschiedene Absatzthemen mit Bezug zum Thema",
+        "Schluss mit Fazit und Aufruf an die Leser (Kommentar oder Frage)"
+      ],
+      "marks": 3,
+      "explain": "Stichwörter reichen: Die Gliederung soll in fünf Minuten fertig sein und jede Teilaufgabe einem Absatz zuordnen.",
+      "source": "Semester test instructions (Toddle, 28 Nov 2026): Blogeintrag, HL 450–600 Wörter, 60 Minuten"
+    },
+    {
+      "id": "de-bauf-13",
+      "tile": "blog-aufbau",
+      "type": "short",
+      "prompt": "Schreiben Sie einen Einleitungssatz für einen Blogeintrag über Schlafmangel, der mit einem persönlichen Erlebnis beginnt. [1]",
+      "answer": "Letzte Woche bin ich in der Mathestunde fast eingeschlafen, weil ich bis zwei Uhr nachts am Handy war – da habe ich beschlossen, meinen Schlaf endlich ernst zu nehmen.",
+      "points": [
+        "Ich-Form mit einem konkreten Erlebnis, das zum Thema Schlafmangel hinführt"
+      ],
+      "marks": 1,
+      "explain": "Ein konkreter Moment (Ort, Zeit, Gefühl) wirkt stärker als ein allgemeiner Satz wie „Schlaf ist wichtig“.",
+      "source": "M25/N25 German B HL Paper 1 markschemes (blog conventions, criterion C)"
+    },
+    {
+      "id": "de-breg-01",
+      "tile": "blog-register",
+      "type": "flash",
+      "prompt": "Welches Register erwarten die Markschemes für einen Blog?",
+      "answer": "Semiformell bis informell, je nach Lesern: Für Jugendliche passt die ihr-Form mit lockerem, persönlichem Ton. Für einen Schulblog, den auch Eltern und Lehrkräfte lesen, passt ein gemäßigt informeller Ton ohne Chat-Sprache.",
+      "explain": "Kriterium C fragt, ob Register und Ton zu Kontext, Zweck und Lesern passen. Die Aufgabe sagt immer, wer liest: genau hinschauen!",
+      "source": "M25/N25 Paper 1 HL markschemes (criterion C: register and tone)"
+    },
+    {
+      "id": "de-breg-02",
+      "tile": "blog-register",
+      "type": "flash",
+      "prompt": "du, ihr oder Sie im Blog?",
+      "answer": "Gleichaltrige Leser: ihr (Habt ihr …? Schreibt mir!) oder du für den einzelnen Leser (Kennst du das?). Erwachsene oder gemischte Leser, z. B. ein Elternblog: Sie oder neutrale Formulierungen (Liebe Leserinnen und Leser). Eine Form wählen und durchhalten.",
+      "explain": "Ein Wechsel zwischen Sie und ihr ist der typische Grund für „Register schwankt“ (Kriterium C, Band 3–4).",
+      "source": "M25/N25 Paper 1 HL markschemes (criterion C: register and tone)"
+    },
+    {
+      "id": "de-breg-03",
+      "tile": "blog-register",
+      "type": "flash",
+      "prompt": "Was bedeutet „Ton“ im Kriterium C?",
+      "answer": "Die Haltung, mit der man schreibt, z. B. begeistert, nachdenklich, humorvoll, kritisch oder motivierend. Der Ton muss zum Zweck passen: Wer Tipps gibt, klingt ermutigend; wer vor Energydrinks warnt, klingt ernst, aber nicht belehrend.",
+      "explain": "Register = wie formell (du/ihr/Sie, Wortwahl); Ton = welche Stimmung und Haltung. Beides wird in Kriterium C zusammen bewertet.",
+      "source": "M25/N25 Paper 1 HL markschemes (criterion C: register and tone)"
+    },
+    {
+      "id": "de-breg-04",
+      "tile": "blog-register",
+      "type": "flash",
+      "prompt": "Umgangssprache im Blog: Was geht, was nicht?",
+      "answer": "Gut dosiert passt: echt, total, mega, Ich war fix und fertig, Das hat sich gelohnt. Nicht passend: Chat-Abkürzungen (lol, omg, vllt), kleingeschriebene Nomen und halbe Sätze. Im Prüfungsblog lieber idiomatisch als slanghaft.",
+      "explain": "Kriterium A belohnt idiomatische Ausdrücke (fix und fertig sein, den inneren Schweinehund überwinden), nicht Chat-Sprache.",
+      "source": "M25/N25 Paper 1 HL markschemes (criterion C: register and tone)"
+    },
+    {
+      "id": "de-breg-05",
+      "tile": "blog-register",
+      "type": "mcq",
+      "prompt": "Welcher Satz passt im Register am besten zu einem Blog für Jugendliche?",
+      "options": [
+        "Ehrlich gesagt war ich am Anfang total skeptisch – aber das Ergebnis hat mich echt überrascht.",
+        "Es ist darauf hinzuweisen, dass die Ergebnisse statistisch signifikant waren.",
+        "omg das war sooo krass lol",
+        "Hiermit teile ich Ihnen mit, dass das Ergebnis überraschend ausfiel."
+      ],
+      "answer": "Ehrlich gesagt war ich am Anfang total skeptisch – aber das Ergebnis hat mich echt überrascht.",
+      "explain": "Persönlich und locker, aber korrekt geschrieben: Das ist das Register, das die Markschemes für einen Blog an junge Leser erwarten.",
+      "source": "M25/N25 Paper 1 HL markschemes (criterion C: register and tone)"
+    },
+    {
+      "id": "de-breg-06",
+      "tile": "blog-register",
+      "type": "mcq",
+      "prompt": "Ein Blogeintrag beginnt mit „Hallo, ihr Lieben!“. Welcher Satz bricht später das Register?",
+      "options": [
+        "Ich bitte Sie, mir Ihre Meinung mitzuteilen.",
+        "Schreibt mir eure Meinung in die Kommentare!",
+        "Was meint ihr dazu?",
+        "Ich bin gespannt auf eure Erfahrungen."
+      ],
+      "answer": "Ich bitte Sie, mir Ihre Meinung mitzuteilen.",
+      "explain": "Nach „ihr“ in der Anrede wirkt die Sie-Form wie ein Sprung in einen anderen Text. Konsequent bleiben!",
+      "source": "M25/N25 Paper 1 HL markschemes (criterion C: register and tone)"
+    },
+    {
+      "id": "de-breg-07",
+      "tile": "blog-register",
+      "type": "mcq",
+      "prompt": "Für welchen Blog passt die Sie-Form am besten?",
+      "options": [
+        "für den Blog einer Elterninitiative, der sich an Mütter und Väter richtet",
+        "für einen Fitnessblog, den vor allem Jugendliche lesen",
+        "für den Blog einer Schülergruppe an ihre Mitschüler",
+        "für den Reiseblog einer Austauschschülerin an ihre Freunde"
+      ],
+      "answer": "für den Blog einer Elterninitiative, der sich an Mütter und Väter richtet",
+      "explain": "Erwachsene Leser, zu denen man keine persönliche Beziehung hat, spricht man mit Sie an. Gleichaltrige duzt man im Blog.",
+      "source": "M25/N25 Paper 1 HL markschemes (criterion C: register and tone)"
+    },
+    {
+      "id": "de-breg-08",
+      "tile": "blog-register",
+      "type": "mcq",
+      "prompt": "Welche Formulierung wirkt in einem Gesundheitsblog motivierend statt belehrend?",
+      "options": [
+        "Probiert es doch einfach mal eine Woche aus – ihr werdet den Unterschied merken!",
+        "Ihr müsst sofort aufhören, Zucker zu essen, sonst werdet ihr krank.",
+        "Wer Fast Food isst, ist selbst schuld.",
+        "Handys nach 22 Uhr sind ab sofort verboten."
+      ],
+      "answer": "Probiert es doch einfach mal eine Woche aus – ihr werdet den Unterschied merken!",
+      "explain": "Die Partikeln doch und einfach mal machen den Imperativ freundlich. Drohungen und Verbote klingen von oben herab und passen nicht zum Ton eines Blogs.",
+      "source": "M25/N25 Paper 1 HL markschemes (criterion C: register and tone)"
+    },
+    {
+      "id": "de-breg-09",
+      "tile": "blog-register",
+      "type": "mcq",
+      "prompt": "In der Aufgabe steht: „Schreiben Sie einen Beitrag für den Blog Ihrer Schule, den Schüler, Eltern und Lehrkräfte lesen.“ Welche Anrede passt am besten?",
+      "options": [
+        "Liebe Leserinnen und Leser unseres Schulblogs,",
+        "Hey Leute, was geht?",
+        "Sehr geehrter Herr Schulleiter,",
+        "Liebes Tagebuch,"
+      ],
+      "answer": "Liebe Leserinnen und Leser unseres Schulblogs,",
+      "explain": "Bei gemischten Lesern passt eine neutrale, freundliche Anrede. „Hey Leute“ ist zu salopp, „Sehr geehrter Herr …“ spricht nur eine Person an.",
+      "source": "M25/N25 Paper 1 HL markschemes (criterion C: register and tone)"
+    },
+    {
+      "id": "de-breg-10",
+      "tile": "blog-register",
+      "type": "flash",
+      "prompt": "Register-Check in drei Fragen",
+      "answer": "1) Wer liest meinen Blog (Alter, Beziehung zu mir)? 2) Was will ich erreichen (informieren, unterhalten, überzeugen, motivieren)? 3) Passen Anrede (du/ihr/Sie), Wortwahl und Ton überall dazu?",
+      "explain": "Diese drei Fragen vor dem Schreiben und noch einmal beim Korrekturlesen stellen: Das sichert Kriterium C.",
+      "source": "M25/N25 Paper 1 HL markschemes (criterion C: register and tone)"
+    },
+    {
+      "id": "de-breg-11",
+      "tile": "blog-register",
+      "type": "short",
+      "prompt": "Formulieren Sie den Satz für einen Blog an Jugendliche um (ihr-Form, persönlicher Ton): „Es wird empfohlen, täglich mindestens 1,5 Liter Wasser zu trinken.“ [1]",
+      "answer": "Trinkt am besten jeden Tag mindestens anderthalb Liter Wasser – euer Kopf wird es euch danken!",
+      "points": [
+        "ihr-Form (Imperativ oder direkte Anrede) mit persönlichem Ton; der Inhalt (mindestens 1,5 Liter Wasser täglich) bleibt erhalten"
+      ],
+      "marks": 1,
+      "explain": "Das unpersönliche Passiv passt in einen Bericht. Im Blog spricht man die Leser direkt an.",
+      "source": "M25/N25 Paper 1 HL markschemes (criterion C: register and tone)"
+    },
+    {
+      "id": "de-breg-12",
+      "tile": "blog-register",
+      "type": "short",
+      "prompt": "Formulieren Sie den Chat-Satz in angemessenes Blog-Deutsch um: „omg hab gestern 3 energydrinks getrunken u konnte nich pennen“ [2]",
+      "answer": "Stellt euch vor: Ich habe gestern drei Energydrinks getrunken und konnte danach die ganze Nacht nicht schlafen!",
+      "points": [
+        "Vollständiger Satz mit korrekter Grammatik und Rechtschreibung (Ich habe … getrunken, Energydrinks groß, und, nicht)",
+        "Lockerer, aber nicht chat-sprachlicher Ton: keine Abkürzungen wie omg oder u, z. B. mit Leseransprache (Stellt euch vor …)"
+      ],
+      "marks": 2,
+      "explain": "Der persönliche Ton darf bleiben, nur die Form muss stimmen. pennen ist sehr umgangssprachlich; schlafen ist sicherer.",
+      "source": "M25/N25 Paper 1 HL markschemes (criterion C: register and tone)"
+    },
+    {
+      "id": "de-rmei-01",
+      "tile": "blog-redemittel-meinung",
+      "type": "flash",
+      "prompt": "Ein Erlebnis einleiten: drei Redemittel",
+      "answer": "Neulich ist mir etwas passiert, das … (Recently something happened to me that …) · Ich muss euch unbedingt erzählen, wie … (I simply have to tell you how …) · Alles fing damit an, dass … (It all started when …)",
+      "explain": "Nach das, wie und dass steht das Verb am Ende: Alles fing damit an, dass ich die Pause verpasst habe.",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rmei-02",
+      "tile": "blog-redemittel-meinung",
+      "type": "flash",
+      "prompt": "Gefühle und Reaktionen beschreiben",
+      "answer": "Ich war total überrascht, als … (I was really surprised when …) · Das hat mich ziemlich nachdenklich gemacht. (That really made me think.) · Ich konnte kaum glauben, dass … (I could hardly believe that …)",
+      "explain": "als für ein einmaliges Ereignis in der Vergangenheit, wenn für Wiederholungen: Als ich das sah, … / Immer wenn ich müde war, …",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rmei-03",
+      "tile": "blog-redemittel-meinung",
+      "type": "flash",
+      "prompt": "Eine Meinung äußern: von neutral bis stark",
+      "answer": "Meiner Meinung nach … (In my opinion …) · Ich bin der Ansicht, dass … (I am of the view that …) · Ich bin fest davon überzeugt, dass … (I am firmly convinced that …)",
+      "explain": "Meiner Meinung nach besetzt Position 1, also folgt direkt das Verb: Meiner Meinung nach ist das Schulessen zu süß.",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rmei-04",
+      "tile": "blog-redemittel-meinung",
+      "type": "flash",
+      "prompt": "Abwägen und einschränken",
+      "answer": "Einerseits …, andererseits … (on the one hand …, on the other hand …) · Das mag stimmen, aber … (That may be true, but …) · Es kommt darauf an, ob … (It depends on whether …)",
+      "explain": "Abwägen zeigt, dass man Ideen entwickelt (Kriterium B). Nach einerseits und andererseits folgt die Inversion: Andererseits kostet frisches Essen mehr Zeit.",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rmei-05",
+      "tile": "blog-redemittel-meinung",
+      "type": "flash",
+      "prompt": "Bilanz ziehen: Was habe ich gelernt?",
+      "answer": "Mir ist klar geworden, dass … (I have realised that …) · Seitdem achte ich mehr darauf, … zu … (Since then I have paid more attention to …ing) · Im Nachhinein bin ich froh, dass … (In hindsight I'm glad that …)",
+      "explain": "klar werden bildet das Perfekt mit sein: Mir ist klar geworden. Mit zu + Infinitiv: Seitdem achte ich mehr darauf, genug zu schlafen.",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rmei-06",
+      "tile": "blog-redemittel-meinung",
+      "type": "flash",
+      "prompt": "Etwas bewerten",
+      "answer": "Das hat sich wirklich gelohnt. (That was really worth it.) · Das war ein Schritt in die richtige Richtung. (That was a step in the right direction.) · Am meisten hat mich beeindruckt, dass … (What impressed me most was that …)",
+      "explain": "Bewertungen verbinden Erfahrung und Meinung: genau das, was eine Blogaufgabe meist verlangt.",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rmei-07",
+      "tile": "blog-redemittel-meinung",
+      "type": "flash",
+      "prompt": "Erlebnisse mit Details konkret machen",
+      "answer": "Statt „Ich habe weniger Zucker gegessen“ lieber: „Zwei Wochen lang habe ich auf Limo, Süßigkeiten und gesüßten Joghurt verzichtet.“ (For two weeks I gave up fizzy drinks, sweets and sweetened yoghurt.) Zeitraum, Menge und Situation machen ein Erlebnis glaubwürdig.",
+      "explain": "Details und Beispiele entwickeln die Ideen: Das trennt in Kriterium B die Bänder 4–6 und 7–9.",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rmei-08",
+      "tile": "blog-redemittel-meinung",
+      "type": "flash",
+      "prompt": "Die Meinung anderer einbeziehen",
+      "answer": "Viele behaupten, dass … (Many people claim that …) · Meine Mutter sieht das ganz anders: … (My mother sees it quite differently: …) · Laut einer Umfrage an unserer Schule … (According to a survey at our school …)",
+      "explain": "Im Paper 1 wird die sachliche Richtigkeit nicht bewertet: Eine erfundene Umfrage ist erlaubt, wenn sie zum Gedanken passt.",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rmei-09",
+      "tile": "blog-redemittel-meinung",
+      "type": "mcq",
+      "prompt": "Welcher Satz ist korrekt?",
+      "options": [
+        "Meiner Meinung nach ist das Schulessen zu süß.",
+        "Meiner Meinung nach das Schulessen ist zu süß.",
+        "Meiner Meinung nach, das Schulessen ist zu süß.",
+        "Meine Meinung nach ist das Schulessen zu süß."
+      ],
+      "answer": "Meiner Meinung nach ist das Schulessen zu süß.",
+      "explain": "Nach „Meiner Meinung nach“ (Dativ: meiner) steht das Verb auf Position 2, und es folgt kein Komma.",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rmei-10",
+      "tile": "blog-redemittel-meinung",
+      "type": "mcq",
+      "prompt": "Was bedeutet „Ich bin hin- und hergerissen“?",
+      "options": [
+        "I'm torn and can't decide.",
+        "I'm completely exhausted.",
+        "I'm totally convinced.",
+        "I'm running late."
+      ],
+      "answer": "I'm torn and can't decide.",
+      "explain": "hin- und hergerissen sein = to be torn. Gut für einen abwägenden Absatz: Bei Energydrinks bin ich hin- und hergerissen.",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rmei-11",
+      "tile": "blog-redemittel-meinung",
+      "type": "mcq",
+      "prompt": "Welches Redemittel drückt aus, dass etwas anders kam als erwartet?",
+      "options": [
+        "Entgegen meinen Erwartungen …",
+        "Wie erwartet …",
+        "Aus diesem Grund …",
+        "Zusammenfassend lässt sich sagen …"
+      ],
+      "answer": "Entgegen meinen Erwartungen …",
+      "explain": "entgegen + Dativ: entgegen meinen Erwartungen. Danach folgt das Verb: Entgegen meinen Erwartungen fiel mir der Verzicht leicht.",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rmei-12",
+      "tile": "blog-redemittel-meinung",
+      "type": "short",
+      "prompt": "Schreiben Sie zwei Sätze über eine Erfahrung mit gesunder Ernährung. Verwenden Sie „Alles fing damit an, dass …“ und „Mir ist klar geworden, dass …“. [2]",
+      "answer": "Alles fing damit an, dass ich beim Lernen jeden Nachmittag eine Tüte Gummibärchen gegessen habe. Nach zwei Wochen ohne Süßigkeiten ist mir klar geworden, dass ich ohne den ständigen Zucker viel konzentrierter bin.",
+      "points": [
+        "Alles fing damit an, dass … mit Verb am Ende, inhaltlich passend",
+        "Mir ist klar geworden, dass … (Perfekt mit sein), Verb am Ende, inhaltlich passend"
+      ],
+      "marks": 2,
+      "explain": "Beide Redemittel leiten einen dass-Satz ein: Das konjugierte Verb steht ganz am Ende.",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rmei-13",
+      "tile": "blog-redemittel-meinung",
+      "type": "short",
+      "prompt": "Äußern Sie eine begründete Meinung zum Thema „Fast Food in der Schulmensa“. Beginnen Sie mit „Ich bin fest davon überzeugt, dass …“. [1]",
+      "answer": "Ich bin fest davon überzeugt, dass Burger und Pommes in der Mensa die Ausnahme bleiben sollten, weil man nach so einem Essen im Nachmittagsunterricht kaum noch aufpassen kann.",
+      "points": [
+        "Redemittel korrekt (dass-Satz mit Verb am Ende) und eine passende Begründung (weil/denn …)"
+      ],
+      "marks": 1,
+      "explain": "Eine Meinung ohne Begründung bleibt eine Behauptung. weil schickt das Verb ans Ende, denn nicht.",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rtip-01",
+      "tile": "blog-redemittel-tipps",
+      "type": "flash",
+      "prompt": "Tipps geben: fünf Strukturen",
+      "answer": "Imperativ: Trinkt mehr Wasser! · sollte(n): Ihr solltet das Frühstück nicht auslassen. · Es lohnt sich, … zu … (It's worth …ing) · Wie wäre es mit …? (How about …?) · Mein Tipp: Probiert doch mal …!",
+      "explain": "Abwechslung zeigt Spektrum in Kriterium A. Wie wäre es mit + Dativ: Wie wäre es mit einem Spaziergang?",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rtip-02",
+      "tile": "blog-redemittel-tipps",
+      "type": "flash",
+      "prompt": "Imperativ für ihr, du und Sie",
+      "answer": "ihr: Esst mehr Gemüse! Schlaft genug! · du: Iss mehr Gemüse! Schlaf genug! · Sie: Essen Sie mehr Gemüse! · Verben mit e → i behalten das i im du-Imperativ: essen → iss, nehmen → nimm, vergessen → vergiss.",
+      "explain": "Kein Umlaut im du-Imperativ: schlafen → schlaf, fahren → fahr (nicht: schläf, fähr).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-rtip-03",
+      "tile": "blog-redemittel-tipps",
+      "type": "flash",
+      "prompt": "Höflicher raten mit dem Konjunktiv II",
+      "answer": "Vielleicht könntet ihr … (Perhaps you could …) · Ich würde euch empfehlen, … zu … (I would recommend that you …) · Es wäre eine gute Idee, … zu … (It would be a good idea to …)",
+      "explain": "Konjunktiv II macht Tipps freundlicher und zeigt zugleich komplexe Strukturen (Kriterium A).",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rtip-04",
+      "tile": "blog-redemittel-tipps",
+      "type": "flash",
+      "prompt": "Warnen, ohne zu belehren",
+      "answer": "Unterschätzt nicht, wie viel Zucker in Limo steckt. (Don't underestimate how much sugar there is in fizzy drinks.) · Passt auf, dass ihr nicht … (Be careful not to …) · Ich spreche aus Erfahrung: … (I'm speaking from experience: …)",
+      "explain": "Eigene Erfahrung macht eine Warnung glaubwürdig und hält den persönlichen Ton des Blogs.",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rtip-05",
+      "tile": "blog-redemittel-tipps",
+      "type": "flash",
+      "prompt": "Appelle am Schluss eines Blogs",
+      "answer": "Also: Traut euch! (So: go for it!) · Fangt am besten noch heute an! (Ideally, start today!) · Macht bei meiner Challenge mit und erzählt mir davon! (Join in my challenge and tell me about it!) · Lasst uns gemeinsam … (Let's … together.)",
+      "explain": "mitmachen ist trennbar: Macht … mit. Nach „Lasst uns“ steht der Infinitiv am Ende: Lasst uns die Mensa gemeinsam gesünder machen!",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rtip-06",
+      "tile": "blog-redemittel-tipps",
+      "type": "flash",
+      "prompt": "Tipps übersichtlich präsentieren",
+      "answer": "Mit Ordnungswörtern oder Nummern: Erstens … Zweitens … Und mein wichtigster Tipp: … Jeder Tipp braucht eine kurze Begründung (denn …, weil …) und am besten ein eigenes Beispiel.",
+      "explain": "Eine reine Liste ohne Begründung bleibt in Kriterium B bei „Ideen werden genannt, aber nicht entwickelt“.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-rtip-07",
+      "tile": "blog-redemittel-tipps",
+      "type": "mcq",
+      "prompt": "Ratschlag im Konjunktiv II: Ihr ___ mindestens acht Stunden pro Nacht schlafen.",
+      "options": [
+        "solltet",
+        "solltest",
+        "sollten",
+        "sollet"
+      ],
+      "answer": "solltet",
+      "explain": "ihr-Form im Konjunktiv II: ihr solltet (wie das Präteritum, ohne Umlaut). solltest gehört zu du, sollten zu wir, sie und Sie.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-rtip-08",
+      "tile": "blog-redemittel-tipps",
+      "type": "mcq",
+      "prompt": "Ergänzen Sie den Imperativ (du-Form): ___ lieber einen Apfel, wenn du Hunger hast!",
+      "options": [
+        "Iss",
+        "Esse",
+        "Isst",
+        "Esst"
+      ],
+      "answer": "Iss",
+      "explain": "essen hat den Vokalwechsel e → i, deshalb: Iss! Isst ist die Präsensform (du isst), Esst die ihr-Form.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-rtip-09",
+      "tile": "blog-redemittel-tipps",
+      "type": "mcq",
+      "prompt": "Es lohnt sich, ___",
+      "options": [
+        "das Handy eine Stunde vor dem Schlafengehen wegzulegen.",
+        "das Handy eine Stunde vor dem Schlafengehen weglegen.",
+        "dass man das Handy eine Stunde vor dem Schlafengehen weglegen.",
+        "das Handy weg zu legen eine Stunde vor dem Schlafengehen."
+      ],
+      "answer": "das Handy eine Stunde vor dem Schlafengehen wegzulegen.",
+      "explain": "Es lohnt sich, … zu + Infinitiv am Ende. Bei trennbaren Verben steht zu in der Mitte: wegzulegen, abzuschalten.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-rtip-10",
+      "tile": "blog-redemittel-tipps",
+      "type": "mcq",
+      "prompt": "Welcher Schlusssatz ist ein Appell an die Leser?",
+      "options": [
+        "Also, worauf wartet ihr noch? Startet morgen mit einem richtigen Frühstück!",
+        "Das war mein Text über das Frühstück.",
+        "Das Frühstück ist die erste Mahlzeit des Tages.",
+        "Gestern habe ich Müsli gegessen."
+      ],
+      "answer": "Also, worauf wartet ihr noch? Startet morgen mit einem richtigen Frühstück!",
+      "explain": "Ein Appell spricht die Leser direkt an und fordert sie zum Handeln auf (Imperativ, Frage). Die anderen Sätze informieren nur.",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rtip-11",
+      "tile": "blog-redemittel-tipps",
+      "type": "short",
+      "prompt": "Geben Sie Ihren Lesern zwei Tipps gegen Stress in der Prüfungszeit: einen mit Imperativ (ihr-Form), einen mit „Es lohnt sich, … zu …“. [2]",
+      "answer": "Plant jeden Tag feste Pausen ein und geht dabei an die frische Luft! Außerdem lohnt es sich, abends eine Stunde ohne Bildschirm zu verbringen.",
+      "points": [
+        "Korrekter ihr-Imperativ ohne Pronomen (z. B. Plant …, Geht …, Macht …) mit sinnvollem Tipp gegen Stress",
+        "Es lohnt sich, … zu + Infinitiv am Ende (bei trennbaren Verben zu in der Mitte, z. B. abzuschalten) mit sinnvollem Tipp"
+      ],
+      "marks": 2,
+      "explain": "einplanen ist trennbar: Plant … ein. Nach „Außerdem“ steht das Verb auf Position 2: Außerdem lohnt es sich, …",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rtip-12",
+      "tile": "blog-redemittel-tipps",
+      "type": "short",
+      "prompt": "Formulieren Sie einen Appell, mit dem Sie Ihre Leser zu einer „Woche ohne Zucker“ einladen. [1]",
+      "answer": "Macht doch nächste Woche bei meiner Challenge „Sieben Tage ohne Zucker“ mit und erzählt mir in den Kommentaren, wie es euch dabei geht!",
+      "points": [
+        "Direkter Appell an die Leser (Imperativ oder Lasst uns …) mit klarem Bezug zur Woche ohne Zucker"
+      ],
+      "marks": 1,
+      "explain": "Die Partikel doch macht den Appell freundlich. Trennbares Verb: Macht … mit.",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-rtip-13",
+      "tile": "blog-redemittel-tipps",
+      "type": "short",
+      "prompt": "Formulieren Sie die Aufforderung höflicher mit dem Konjunktiv II: „Kauft keine Energydrinks mehr!“ [1]",
+      "answer": "Vielleicht könntet ihr in Zukunft auf Energydrinks verzichten und stattdessen zu Wasser oder Tee greifen.",
+      "points": [
+        "Konjunktiv II korrekt (z. B. könntet, solltet, Ich würde euch empfehlen, …), der Inhalt (keine Energydrinks) bleibt erhalten"
+      ],
+      "marks": 1,
+      "explain": "ihr könnt (Indikativ) → ihr könntet (Konjunktiv II). zu etwas greifen = to reach for something.",
+      "source": "Redemittel for the blog text type, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-blog-04",
+      "tile": "blog-kriterien",
+      "type": "flash",
+      "prompt": "Wann ist ein Blog die passende Textsorte?",
+      "answer": "Wenn man persönliche Erlebnisse, Meinungen und Tipps mit einer breiten, interessierten Online-Leserschaft teilen und sie zum Mitdiskutieren einladen will. Ist die Zielgruppe dagegen eine kleine, feste Gruppe (z. B. nur das Organisationsteam), passen E-Mail, Vorschlag oder Präsentation oft besser.",
+      "explain": "Die Markschemes bewerten in Kriterium C, ob die Textsorte die Leser der Aufgabe wirklich erreicht. Im Semestertest ist der Blog vorgegeben; trotzdem muss klar sein, wer ihn liest.",
+      "source": "M25/N25 Paper 1 markschemes (Textsortenwahl, criterion C)"
+    },
+    {
+      "id": "de-krit-01",
+      "tile": "blog-kriterien",
+      "type": "flash",
+      "prompt": "Kriterium A (Sprache, 12 Punkte): Was wird bewertet?",
+      "answer": "Wie gut man die geschriebene Sprache beherrscht: ob der Wortschatz passt und abwechslungsreich ist, ob die grammatischen Strukturen vielfältig sind (einfache und komplexe) und ob die Sprache so genau ist, dass Fehler die Verständigung nicht stören.",
+      "explain": "Nicht jeder Fehler zählt gleich: Ein gelegentlicher Flüchtigkeitsfehler wiegt weniger als ein Fehler, der zeigt, dass eine Struktur nicht beherrscht wird.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-krit-02",
+      "tile": "blog-kriterien",
+      "type": "flash",
+      "prompt": "Kriterium A: Was unterscheidet 4–6 von 7–9?",
+      "answer": "4–6: Wortschatz allgemein passend; einfache Strukturen meist richtig, bei komplexen Strukturen Fehler, die manchmal das Verständnis stören. 7–9: abwechslungsreicher Wortschatz mit idiomatischen Ausdrücken; einfache und komplexe Strukturen wirksam eingesetzt; gelegentliche Fehler stören die Verständigung nicht.",
+      "explain": "Der Sprung nach 7–9 gelingt vor allem durch richtig gebaute komplexe Sätze (Nebensätze, Konjunktiv II, Passiv) und ein paar Redewendungen.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-krit-03",
+      "tile": "blog-kriterien",
+      "type": "flash",
+      "prompt": "Kriterium A: Was braucht man für 10–12?",
+      "answer": "Nuancierten, präzisen Wortschatz und Redewendungen, die bewusst eingesetzt werden, um die Botschaft zu verstärken; komplexe Strukturen, die gezielt gewählt und nicht nur vorgeführt werden; höchstens kleine Fehler in komplexen Strukturen, die das Verständnis nicht stören.",
+      "explain": "„Gezielt“ heißt: Der Konjunktiv II steht da, wo man einen Rat gibt, nicht in jedem Satz, nur um ihn zu zeigen.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-krit-04",
+      "tile": "blog-kriterien",
+      "type": "flash",
+      "prompt": "Kriterium B (Botschaft, 12 Punkte): drei Leitfragen",
+      "answer": "Wie relevant sind die Ideen für die Aufgabe? Wie gut sind sie entwickelt (Details, Beispiele, Begründungen)? Wie klar und logisch sind sie geordnet (Absätze, Überleitungen, Konnektoren)?",
+      "explain": "Kriterium B misst, ob man die Aufgabe erfüllt. Ein sprachlich starker Text, der am Thema vorbeigeht, bekommt hier wenig.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-krit-05",
+      "tile": "blog-kriterien",
+      "type": "flash",
+      "prompt": "Kriterium B: Warum landet ein Text bei 4–6?",
+      "answer": "Er behandelt nur einige Teile der Aufgabe oder alle nur oberflächlich; Ideen werden genannt, aber kaum ausgeführt; es gibt einige Beispiele; die Ordnung ist im Großen und Ganzen logisch, aber stellenweise unklar.",
+      "explain": "Typisch: drei Tipps als Liste ohne Begründung, oder die geforderte Erfahrung fehlt ganz.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-krit-06",
+      "tile": "blog-kriterien",
+      "type": "flash",
+      "prompt": "Kriterium B: Was braucht man für 10–12?",
+      "answer": "Alle Teile der Aufgabe werden vollständig behandelt, und der Fokus bleibt durchgehend auf der Aufgabe; jede Idee ist mit gut gewählten Details und Beispielen ausgebaut und überzeugend erklärt; der Aufbau ist logisch und zusammenhängend, Konnektoren führen die Leser mühelos durch den Text.",
+      "explain": "7–9 erlaubt noch, dass der Fokus manchmal verrutscht; für 10–12 muss jeder Absatz klar zur Aufgabe beitragen.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-krit-07",
+      "tile": "blog-kriterien",
+      "type": "flash",
+      "prompt": "Kriterium C (Konzeptuelles Verständnis, 6 Punkte): Was wird bewertet?",
+      "answer": "Ob die Textsorte zu Kontext, Zweck und Lesern passt, ob Register und Ton angemessen sind und ob die Konventionen der Textsorte eingesetzt werden. Beim Blog: Titel, Datum, Anlass, Ich-Form, Leseransprache, Aufruf zum Kommentieren.",
+      "explain": "Die Prüfer wägen alle drei Elemente gegeneinander ab. Im Semestertest ist der Blog vorgegeben, also entscheiden vor allem Register, Ton und Konventionen.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-krit-08",
+      "tile": "blog-kriterien",
+      "type": "flash",
+      "prompt": "Kriterium C: Was unterscheidet 3–4 von 5–6?",
+      "answer": "3–4: Register und Ton passen stellenweise, schwanken aber (z. B. Wechsel zwischen Sie und ihr); einige Blog-Konventionen sind vorhanden. 5–6: Register und Ton passen durchgehend zu Lesern und Zweck; die Konventionen sind vollständig umgesetzt.",
+      "explain": "Die Punkte in C sind oft die leichtesten: Konventionen kann man lernen und beim Korrekturlesen abhaken.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-krit-09",
+      "tile": "blog-kriterien",
+      "type": "mcq",
+      "prompt": "Ein Blog hat kaum Fehler, behandelt aber nur eine von drei Teilaufgaben. Was ist am wahrscheinlichsten?",
+      "options": [
+        "hohe Punktzahl in A, aber höchstens eine mittlere in B",
+        "hohe Punktzahl in allen drei Kriterien",
+        "null Punkte in A, weil die Aufgabe nicht erfüllt ist",
+        "volle Punktzahl in C, weil die Sprache gut ist"
+      ],
+      "answer": "hohe Punktzahl in A, aber höchstens eine mittlere in B",
+      "explain": "Die Kriterien werden getrennt bewertet: A misst die Sprache, B die Erfüllung der Aufgabe, C Textsorte, Register und Konventionen.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-krit-10",
+      "tile": "blog-kriterien",
+      "type": "mcq",
+      "prompt": "Welche Aussage über die Bewertung stimmt?",
+      "options": [
+        "Die sachliche Richtigkeit von Fakten und die eigene Meinung werden nicht bewertet.",
+        "Erfundene Zahlen führen in Kriterium B zu Punktabzug.",
+        "Nur Meinungen, die der Prüfer teilt, erreichen die oberen Bänder.",
+        "Je mehr Fakten, desto mehr Punkte, auch ohne Bezug zur Aufgabe."
+      ],
+      "answer": "Die sachliche Richtigkeit von Fakten und die eigene Meinung werden nicht bewertet.",
+      "explain": "Die Markschemes sagen ausdrücklich: Weder die Richtigkeit der Informationen noch die persönliche Meinung wird bewertet, solange die Ideen zusammenhängen und entwickelt sind.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-krit-11",
+      "tile": "blog-kriterien",
+      "type": "mcq",
+      "prompt": "Welche Schwäche kostet vor allem Punkte in Kriterium C?",
+      "options": [
+        "Der Text hat keinen Titel und kein Datum und spricht die Leser nie an.",
+        "Einige Adjektivendungen sind falsch.",
+        "Ein Beispiel ist etwas kurz geraten.",
+        "Der Text hat 470 statt 550 Wörter."
+      ],
+      "answer": "Der Text hat keinen Titel und kein Datum und spricht die Leser nie an.",
+      "explain": "Fehlende Konventionen und eine fehlende Leseransprache betreffen Kriterium C. Endungen gehören zu A, kurze Beispiele zu B.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-krit-12",
+      "tile": "blog-kriterien",
+      "type": "short",
+      "prompt": "Erklären Sie, was in Kriterium A den Unterschied zwischen 7–9 und 10–12 ausmacht. [2]",
+      "answer": "Bei 10–12 sind Wortschatz und Strukturen nicht nur vielfältig und richtig, sondern werden gezielt eingesetzt, um die Botschaft zu verstärken, z. B. eine passende Redewendung oder ein Konjunktiv-II-Satz für eine Empfehlung. Außerdem gibt es nur noch kleine Fehler in komplexen Strukturen, während bei 7–9 gelegentliche Fehler auch in einfachen Strukturen vorkommen.",
+      "points": [
+        "10–12: Wortschatz nuanciert und Strukturen bewusst/gezielt eingesetzt, um die Botschaft zu verstärken (nicht nur vorgeführt)",
+        "10–12: nur kleine Fehler, vor allem in komplexen Strukturen; bei 7–9 gelegentliche Fehler auch in einfachen Strukturen"
+      ],
+      "marks": 2,
+      "explain": "Merksatz: 7–9 = wirksam, 10–12 = gezielt und nuanciert.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-krit-13",
+      "tile": "blog-kriterien",
+      "type": "short",
+      "prompt": "Nennen Sie drei Dinge, die ein Blogeintrag für 10–12 Punkte in Kriterium B braucht. [3]",
+      "answer": "Er muss alle Teile der Aufgabe vollständig behandeln und beim Thema bleiben. Jede Idee muss mit Details und passenden Beispielen ausgebaut sein. Und der Text muss klar gegliedert sein, mit Absätzen und Konnektoren, die die Gedanken verbinden.",
+      "points": [
+        "Alle Teile der Aufgabe vollständig behandelt, Fokus bleibt durchgehend erhalten",
+        "Ideen voll entwickelt mit gut gewählten Details und Beispielen",
+        "Logischer, kohärenter Aufbau mit klaren Absätzen und einer Reihe von Konnektoren"
+      ],
+      "marks": 3,
+      "explain": "Alle drei Leitfragen von Kriterium B (Relevanz, Entwicklung, Organisation) müssen auf höchstem Niveau erfüllt sein.",
+      "source": "IB Language B guide 2020 and M25/N25 Paper 1 HL markschemes (criteria A–C)"
+    },
+    {
+      "id": "de-fehl-01",
+      "tile": "blog-fehler",
+      "type": "flash",
+      "prompt": "Fehler 1: Das Verb steht nicht auf Position 2",
+      "answer": "Falsch: „Heute ich esse gesund.“ / „Deshalb ich trinke mehr Wasser.“ Richtig: Heute esse ich gesund. Deshalb trinke ich mehr Wasser. Steht etwas anderes als das Subjekt am Satzanfang, folgt sofort das Verb.",
+      "explain": "Einer der häufigsten Fehler englischsprachiger Lernender, und er fällt sofort auf. Beim Korrekturlesen jeden Satzanfang prüfen.",
+      "source": "Typical B2/C1 learner errors (Language B criterion A)"
+    },
+    {
+      "id": "de-fehl-02",
+      "tile": "blog-fehler",
+      "type": "flash",
+      "prompt": "Fehler 2: Das Verb steht im Nebensatz nicht am Ende",
+      "answer": "Falsch: „…, weil ich habe keine Zeit.“ Richtig: …, weil ich keine Zeit habe. Mit Modalverb steht das Modalverb ganz am Ende: …, weil ich früher aufstehen muss.",
+      "explain": "Das gilt nach weil, dass, obwohl, wenn, als, ob, damit, bis und nach Relativpronomen.",
+      "source": "Typical B2/C1 learner errors (Language B criterion A)"
+    },
+    {
+      "id": "de-fehl-03",
+      "tile": "blog-fehler",
+      "type": "flash",
+      "prompt": "Fehler 3: Groß- und Kleinschreibung",
+      "answer": "Alle Nomen groß, auch Nominalisierungen: beim Essen, das Schlafengehen, etwas Gesundes, nichts Süßes. Im Blog schreibt man du, ihr und euch klein; Sie und Ihnen als Höflichkeitsform immer groß.",
+      "explain": "In Briefen darf man du und ihr auch großschreiben; im Blog ist die Kleinschreibung üblich. Wichtig ist, einheitlich zu bleiben.",
+      "source": "Typical B2/C1 learner errors (Language B criterion A)"
+    },
+    {
+      "id": "de-fehl-04",
+      "tile": "blog-fehler",
+      "type": "flash",
+      "prompt": "Fehler 4: das oder dass?",
+      "answer": "das ist Artikel oder Relativpronomen und lässt sich durch dieses oder welches ersetzen: das Essen, das mir schmeckt. dass ist eine Konjunktion nach Verben wie sagen, glauben oder finden: Ich glaube, dass Sport hilft.",
+      "explain": "Probe: Passt welches oder dieses? Dann das. Sonst dass.",
+      "source": "Typical B2/C1 learner errors (Language B criterion A)"
+    },
+    {
+      "id": "de-fehl-05",
+      "tile": "blog-fehler",
+      "type": "flash",
+      "prompt": "Fehler 5: Anglizismen und falsche Freunde",
+      "answer": "eine Erfahrung haben → eine Erfahrung machen · bekommen = to get, nicht to become (werden) · ich will = I want to, nicht I will (ich werde) · sensibel = sensitive, vernünftig = sensible.",
+      "explain": "Falsche Freunde verändern die Bedeutung und können deshalb die Verständigung stören, nicht nur die Genauigkeit.",
+      "source": "Typical B2/C1 learner errors (Language B criterion A)"
+    },
+    {
+      "id": "de-fehl-06",
+      "tile": "blog-fehler",
+      "type": "flash",
+      "prompt": "Fehler 6: Perfekt mit haben statt sein",
+      "answer": "Falsch: „Ich habe ins Fitnessstudio gegangen.“ Richtig: Ich bin ins Fitnessstudio gegangen. sein bei Ortsveränderung und Zustandsänderung: gehen, fahren, laufen, einschlafen, aufwachen, werden; außerdem bei sein, bleiben und passieren.",
+      "explain": "Faustregel: Bewegung von A nach B oder Veränderung eines Zustands → sein.",
+      "source": "Typical B2/C1 learner errors (Language B criterion A)"
+    },
+    {
+      "id": "de-fehl-07",
+      "tile": "blog-fehler",
+      "type": "flash",
+      "prompt": "Fehler 7: Kasus nach Präpositionen",
+      "answer": "mit + Dativ: mit meinen Freunden (Dativ Plural mit -n). für + Akkusativ: für meinen Körper. Wechselpräpositionen: ins Bett gehen (Wohin? Akkusativ), im Bett liegen (Wo? Dativ).",
+      "explain": "Endungsfehler sind einzeln klein, aber in einem Text mit 500 Wörtern summieren sie sich schnell.",
+      "source": "Typical B2/C1 learner errors (Language B criterion A)"
+    },
+    {
+      "id": "de-fehl-08",
+      "tile": "blog-fehler",
+      "type": "flash",
+      "prompt": "Die 10-Minuten-Fehlerjagd am Ende",
+      "answer": "Den Text dreimal mit je einem Fokus lesen: 1) Verben: Position 2, Ende im Nebensatz, Perfekt mit haben oder sein. 2) Endungen: Artikel und Adjektive nach Präpositionen. 3) Schreibung: Groß- und Kleinschreibung, das/dass, Komma vor Nebensätzen.",
+      "explain": "Mit einem Fokus pro Durchgang findet man mehr Fehler als beim einmaligen Durchlesen.",
+      "source": "Typical B2/C1 learner errors (Language B criterion A)"
+    },
+    {
+      "id": "de-fehl-09",
+      "tile": "blog-fehler",
+      "type": "mcq",
+      "prompt": "Welcher Satz ist fehlerfrei?",
+      "options": [
+        "Seit ich weniger Zucker esse, schlafe ich viel besser.",
+        "Seit ich esse weniger Zucker, ich schlafe viel besser.",
+        "Seit ich weniger Zucker esse, ich schlafe viel besser.",
+        "Seit ich weniger Zucker esse schlafe ich, viel besser."
+      ],
+      "answer": "Seit ich weniger Zucker esse, schlafe ich viel besser.",
+      "explain": "Nebensatz mit Verb am Ende, Komma, dann sofort das Verb des Hauptsatzes: …, schlafe ich …",
+      "source": "Typical B2/C1 learner errors (Language B criterion A)"
+    },
+    {
+      "id": "de-fehl-10",
+      "tile": "blog-fehler",
+      "type": "mcq",
+      "prompt": "Ich glaube, ___ gesundes Essen nicht teuer sein muss.",
+      "options": [
+        "dass",
+        "das",
+        "was",
+        "ob"
+      ],
+      "answer": "dass",
+      "explain": "Nach glauben folgt der dass-Satz. das wäre Artikel oder Relativpronomen; ob leitet eine indirekte Frage ein.",
+      "source": "Typical B2/C1 learner errors (Language B criterion A)"
+    },
+    {
+      "id": "de-fehl-11",
+      "tile": "blog-fehler",
+      "type": "mcq",
+      "prompt": "Welche Schreibung ist richtig?",
+      "options": [
+        "Beim Lernen esse ich gern etwas Süßes.",
+        "Beim lernen esse ich gern etwas süßes.",
+        "beim Lernen esse ich gern etwas Süßes.",
+        "Beim Lernen esse ich gern Etwas süßes."
+      ],
+      "answer": "Beim Lernen esse ich gern etwas Süßes.",
+      "explain": "Nominalisierungen werden großgeschrieben: das Lernen (beim = bei dem), etwas Süßes. etwas selbst bleibt klein.",
+      "source": "Typical B2/C1 learner errors (Language B criterion A)"
+    },
+    {
+      "id": "de-fehl-12",
+      "tile": "blog-fehler",
+      "type": "short",
+      "prompt": "Korrigieren Sie die zwei Fehler: „Gestern ich habe mit meine Freundin Salat gegessen.“ [2]",
+      "answer": "Gestern habe ich mit meiner Freundin Salat gegessen.",
+      "points": [
+        "Inversion: Gestern habe ich …",
+        "mit + Dativ: mit meiner Freundin"
+      ],
+      "marks": 2,
+      "explain": "Zwei Klassiker in einem Satz: Verb auf Position 2 und Dativ nach mit.",
+      "source": "Typical B2/C1 learner errors (Language B criterion A)"
+    },
+    {
+      "id": "de-fehl-13",
+      "tile": "blog-fehler",
+      "type": "short",
+      "prompt": "Korrigieren Sie die zwei Fehler: „Ich bin sicher, das wir mehr Sport machen sollten, weil Sport ist gut für die Gesundheit.“ [2]",
+      "answer": "Ich bin sicher, dass wir mehr Sport machen sollten, weil Sport gut für die Gesundheit ist.",
+      "points": [
+        "dass (Konjunktion) statt das",
+        "Verb am Ende im weil-Satz: …, weil Sport gut für die Gesundheit ist"
+      ],
+      "marks": 2,
+      "explain": "Alternative ohne Verb am Ende: …, denn Sport ist gut für die Gesundheit.",
+      "source": "Typical B2/C1 learner errors (Language B criterion A)"
+    },
+    {
+      "id": "de-fehl-14",
+      "tile": "blog-fehler",
+      "type": "short",
+      "prompt": "Korrigieren Sie die zwei Fehler: „Letzte Woche habe ich schon um 22 Uhr eingeschlafen und habe eine sehr gute Erfahrung gehabt.“ [2]",
+      "answer": "Letzte Woche bin ich schon um 22 Uhr eingeschlafen und habe eine sehr gute Erfahrung gemacht.",
+      "points": [
+        "Perfekt mit sein: bin … eingeschlafen",
+        "eine Erfahrung machen (nicht haben)"
+      ],
+      "marks": 2,
+      "explain": "einschlafen ist eine Zustandsänderung (sein); „eine Erfahrung haben“ ist ein Anglizismus.",
+      "source": "Typical B2/C1 learner errors (Language B criterion A)"
+    },
+    {
       "id": "de-fall-01",
       "tile": "faelle-praepositionen",
       "type": "flash",
@@ -137,6 +1220,34 @@
       ],
       "marks": 2,
       "explain": "Ferien gibt es nur im Plural; Genitiv Plural: der Ferien. bei verlangt immer den Dativ.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-fall-12",
+      "tile": "faelle-praepositionen",
+      "type": "mcq",
+      "prompt": "Seit einem Monat verzichte ich ___ Fast Food.",
+      "options": [
+        "auf",
+        "von",
+        "für",
+        "an"
+      ],
+      "answer": "auf",
+      "explain": "verzichten auf + Akkusativ = to do without. Ebenso: achten auf, sich freuen auf, sich konzentrieren auf.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-fall-13",
+      "tile": "faelle-praepositionen",
+      "type": "short",
+      "prompt": "Ergänzen Sie Präposition und Artikelwort: Viele Jugendliche achten zu wenig ___ ___ Schlaf. [1]",
+      "answer": "Viele Jugendliche achten zu wenig auf ihren Schlaf.",
+      "points": [
+        "auf ihren / auf den (Schlaf): achten auf + Akkusativ, Schlaf ist maskulin"
+      ],
+      "marks": 1,
+      "explain": "Typisch für Gesundheitsblogs: auf die Ernährung achten, auf genug Schlaf achten, darauf achten, dass …",
       "source": "German grammar, B2/C1 (Language B criterion A)"
     },
     {
@@ -286,6 +1397,20 @@
       "source": "German grammar, B2/C1 (Language B criterion A)"
     },
     {
+      "id": "de-adj-12",
+      "tile": "adjektivendungen",
+      "type": "short",
+      "prompt": "Ergänzen Sie die Endungen: Ein gesund__ Frühstück mit frisch__ Obst gibt mir viel Energie. [2]",
+      "answer": "Ein gesundes Frühstück mit frischem Obst gibt mir viel Energie.",
+      "points": [
+        "gesundes (Nominativ neutral nach ein: -es)",
+        "frischem (mit + Dativ neutral ohne Artikel: starke Endung -em)"
+      ],
+      "marks": 2,
+      "explain": "Ohne Artikel trägt das Adjektiv die Endung des Artikels: mit dem Obst → mit frischem Obst.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
       "id": "de-zeit-01",
       "tile": "zeiten",
       "type": "flash",
@@ -428,6 +1553,21 @@
       "source": "German grammar, B2/C1 (Language B criterion A)"
     },
     {
+      "id": "de-zeit-12",
+      "tile": "zeiten",
+      "type": "mcq",
+      "prompt": "Letzten Sommer ___ ich jeden Morgen fünf Kilometer gelaufen.",
+      "options": [
+        "bin",
+        "habe",
+        "war",
+        "hatte"
+      ],
+      "answer": "bin",
+      "explain": "laufen ist eine Ortsveränderung, also Perfekt mit sein. „War … gelaufen“ wäre Plusquamperfekt und braucht eine zweite, spätere Handlung.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
       "id": "de-k2-01",
       "tile": "konjunktiv-2",
       "type": "flash",
@@ -451,7 +1591,7 @@
       "type": "flash",
       "prompt": "Vier typische Funktionen des Konjunktivs II",
       "answer": "Irreale Bedingung (Wenn ich Zeit hätte, …), irrealer Wunsch (Wenn ich doch mehr Zeit hätte!), höfliche Bitte (Könnten Sie mir helfen?) und Ratschlag (An deiner Stelle würde ich …). Außerdem nach als ob: Er tut so, als ob er nichts wüsste.",
-      "explain": "Für Kriterium A sind Hypothesen im Konjunktiv II ein gutes Zeichen für komplexe Strukturen, z. B. in Empfehlungen und Reden.",
+      "explain": "Für Kriterium A sind Hypothesen im Konjunktiv II ein gutes Zeichen für komplexe Strukturen, z. B. in Tipps und Empfehlungen im Blog.",
       "source": "German grammar, B2/C1 (Language B criterion A)"
     },
     {
@@ -569,12 +1709,25 @@
       "source": "German grammar, B2/C1 (Language B criterion A)"
     },
     {
+      "id": "de-k2-12",
+      "tile": "konjunktiv-2",
+      "type": "short",
+      "prompt": "Geben Sie Ihren Bloglesern einen Rat zur Bildschirmzeit. Beginnen Sie mit „An eurer Stelle …“. [1]",
+      "answer": "An eurer Stelle würde ich das Handy abends in einem anderen Zimmer laden.",
+      "points": [
+        "An eurer Stelle würde ich … + Infinitiv am Ende (Verb direkt nach „An eurer Stelle“), sinnvoller Rat zur Bildschirmzeit"
+      ],
+      "marks": 1,
+      "explain": "eurer ist der Possessivartikel zu ihr (Dativ feminin: an eurer Stelle). Für einen einzelnen Leser: An deiner Stelle …",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
       "id": "de-k1-01",
       "tile": "konjunktiv-1",
       "type": "flash",
       "prompt": "Wofür verwendet man den Konjunktiv I?",
       "answer": "Für die indirekte Rede, vor allem in Zeitungsartikeln, Berichten und Nachrichten. Er zeigt, dass man eine Aussage nur wiedergibt und nicht selbst behauptet: Der Minister sagte, die Lage sei unter Kontrolle.",
-      "explain": "Im Leseverstehen signalisiert der Konjunktiv I: Das ist die Meinung einer zitierten Person, nicht unbedingt die des Autors.",
+      "explain": "Im Blog ist er nützlich, wenn man wiedergibt, was eine Expertin, eine Studie oder ein Freund gesagt hat, ohne es selbst zu behaupten: Die Ärztin meinte, Schlaf sei wichtiger als jede Diät.",
       "source": "German grammar, B2/C1 (Language B criterion A)"
     },
     {
@@ -708,6 +1861,19 @@
       "source": "German grammar, B2/C1 (Language B criterion A)"
     },
     {
+      "id": "de-k1-12",
+      "tile": "konjunktiv-1",
+      "type": "short",
+      "prompt": "Geben Sie in indirekter Rede (Konjunktiv I) wieder, was eine Ernährungsberaterin gesagt hat: „Zucker macht nicht glücklich, sondern nur kurz wach.“ [1]",
+      "answer": "Die Ernährungsberaterin sagte, Zucker mache nicht glücklich, sondern nur kurz wach.",
+      "points": [
+        "Konjunktiv I: (Zucker) mache …; korrekte Wortstellung (ohne dass: Verb auf Position 2; mit dass: Verb am Ende)"
+      ],
+      "marks": 1,
+      "explain": "Im Blog zeigt der Konjunktiv I: Das ist die Aussage der Expertin, nicht meine eigene Behauptung.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
       "id": "de-pass-01",
       "tile": "passiv",
       "type": "flash",
@@ -830,7 +1996,7 @@
         "Der Plastikmüll muss reduziert werden (Modalverb im Singular + Partizip II + werden; „von uns“ optional)"
       ],
       "marks": 1,
-      "explain": "Passiv mit Modalverb: Modalverb konjugiert, am Ende Partizip II + werden. Typisch für Empfehlungen in Reden und Berichten.",
+      "explain": "Passiv mit Modalverb: Modalverb konjugiert, am Ende Partizip II + werden. Typisch für Forderungen und Empfehlungen, auch im Blog: In der Mensa sollte mehr Gemüse angeboten werden.",
       "source": "German grammar, B2/C1 (Language B criterion A)"
     },
     {
@@ -844,6 +2010,21 @@
       ],
       "marks": 1,
       "explain": "man + Aktiv ist die häufigste Ersatzform des Passivs. essen ist stark: du isst, er/man isst.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-pass-12",
+      "tile": "passiv",
+      "type": "mcq",
+      "prompt": "In unserer Mensa ___ seit diesem Schuljahr mehr vegetarische Gerichte angeboten.",
+      "options": [
+        "werden",
+        "wird",
+        "worden",
+        "haben"
+      ],
+      "answer": "werden",
+      "explain": "Das Subjekt steht im Plural (mehr vegetarische Gerichte), also werden + Partizip II. Mit seit steht im Deutschen das Präsens.",
       "source": "German grammar, B2/C1 (Language B criterion A)"
     },
     {
@@ -988,12 +2169,25 @@
       "source": "German grammar, B2/C1 (Language B criterion A)"
     },
     {
+      "id": "de-rel-12",
+      "tile": "relativsaetze",
+      "type": "short",
+      "prompt": "Verbinden Sie die Sätze mit einem Relativsatz: Ich habe eine App entdeckt. Mit der App kann man die Bildschirmzeit begrenzen. [1]",
+      "answer": "Ich habe eine App entdeckt, mit der man die Bildschirmzeit begrenzen kann.",
+      "points": [
+        "…, mit der man die Bildschirmzeit begrenzen kann (Präposition vor dem Relativpronomen, Dativ feminin der, Modalverb am Ende)"
+      ],
+      "marks": 1,
+      "explain": "Die Präposition steht vor dem Relativpronomen; das konjugierte Modalverb steht ganz am Ende: … begrenzen kann.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
       "id": "de-wst-01",
       "tile": "konnektoren-wortstellung",
       "type": "flash",
       "prompt": "Drei Gruppen von Konnektoren und ihre Wortstellung",
       "answer": "1) und, aber, oder, denn, sondern: keine Änderung (…, denn ich habe Zeit). 2) weil, dass, obwohl, wenn, damit, sodass …: Verb am Ende (…, weil ich Zeit habe). 3) deshalb, trotzdem, außerdem, dann …: Inversion, das Verb folgt direkt (Deshalb habe ich Zeit).",
-      "explain": "Die Wortstellung ist oft der schnellste Hinweis, welcher Konnektor in eine Lücke passt.",
+      "explain": "Beim Korrekturlesen ist die Wortstellung der schnellste Check: Steht das Verb dort, wo der Konnektor es verlangt?",
       "source": "German grammar, B2/C1 (Language B criterion A)"
     },
     {
@@ -1112,7 +2306,7 @@
         "Das Handy ist zwar teuer, aber (es ist) sehr praktisch / Zwar ist das Handy teuer, aber es ist sehr praktisch"
       ],
       "marks": 1,
-      "explain": "zwar räumt etwas ein, aber bringt das stärkere Gegenargument: ideal zum Abwägen in Artikel und Rede.",
+      "explain": "zwar räumt etwas ein, aber bringt das stärkere Gegenargument: ideal zum Abwägen von Vor- und Nachteilen im Blog.",
       "source": "German grammar, B2/C1 (Language B criterion A)"
     },
     {
@@ -1129,11 +2323,48 @@
       "source": "German grammar, B2/C1 (Language B criterion A)"
     },
     {
+      "id": "de-wst-12",
+      "tile": "konnektoren-wortstellung",
+      "type": "flash",
+      "prompt": "Konnektoren für den roten Faden im Blog",
+      "answer": "Reihenfolge: Zunächst … Danach … Schließlich … · Ergänzung: Außerdem … / Hinzu kommt, dass … · Gegensatz: Allerdings … / Trotzdem … · Folge: Deshalb … / Das führt dazu, dass … · Fazit: Alles in allem …",
+      "explain": "Nach Adverbien wie zunächst, außerdem, allerdings, trotzdem und deshalb folgt die Inversion: Außerdem schlafe ich besser. Kohäsion gehört zu Kriterium B.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-wst-13",
+      "tile": "konnektoren-wortstellung",
+      "type": "mcq",
+      "prompt": "Seit ich selbst koche, hat sich viel verbessert: ___ habe ich Geld gespart, ___ fühle ich mich fitter.",
+      "options": [
+        "Zum einen … zum anderen",
+        "Weder … noch",
+        "Entweder … oder",
+        "Je … desto"
+      ],
+      "answer": "Zum einen … zum anderen",
+      "explain": "zum einen … zum anderen zählt zwei Vorteile auf, beide Teile mit Inversion. Weder … noch widerspricht „verbessert“, nach oder gibt es keine Inversion, und je … desto braucht einen Komparativ.",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
+      "id": "de-wst-14",
+      "tile": "konnektoren-wortstellung",
+      "type": "short",
+      "prompt": "Verbinden Sie die Sätze mit „Das führt dazu, dass …“: Viele Jugendliche sitzen abends lange am Handy. Sie schlafen zu wenig. [1]",
+      "answer": "Viele Jugendliche sitzen abends lange am Handy. Das führt dazu, dass sie zu wenig schlafen.",
+      "points": [
+        "Das führt dazu, dass sie zu wenig schlafen (dass-Satz mit Verb am Ende)"
+      ],
+      "marks": 1,
+      "explain": "Folge-Konnektoren wie „das führt dazu, dass …“ oder „deshalb“ verbinden Ursache und Wirkung und entwickeln so einen Gedanken (Kriterium B).",
+      "source": "German grammar, B2/C1 (Language B criterion A)"
+    },
+    {
       "id": "de-nom-01",
       "tile": "nominalisierung",
       "type": "flash",
       "prompt": "Was ist Nominalstil, und wann passt er?",
-      "answer": "Statt Verben und Nebensätzen verwendet man Nomen: „Nach der Ankunft des Zuges …“ statt „Nachdem der Zug angekommen war, …“. Er passt zu formellen Texten wie Bericht, Artikel oder Vorschlag und wirkt sachlich und knapp. In persönlichen Texten klingt zu viel Nominalstil steif.",
+      "answer": "Statt Verben und Nebensätzen verwendet man Nomen: „Nach der Ankunft des Zuges …“ statt „Nachdem der Zug angekommen war, …“. Er passt zu formellen Texten wie Bericht, Artikel oder Vorschlag und wirkt sachlich und knapp. In persönlichen Texten wie einem Blog klingt zu viel Nominalstil steif; dort setzt man ihn nur sparsam ein.",
       "explain": "Gezielt eingesetzt zeigt Nominalstil Registerbewusstsein (Kriterium C) und komplexe Sprache (Kriterium A).",
       "source": "German grammar, B2/C1 (Language B criterion A)"
     },
@@ -1264,565 +2495,160 @@
         "Weil/Da das Jugendzentrum geschlossen wurde / geschlossen worden ist / weil man das Jugendzentrum geschlossen hat (Verb am Ende), treffen sich die Jugendlichen auf der Straße"
       ],
       "marks": 1,
-      "explain": "Der umgekehrte Weg (Nominalstil → Verbalstil) hilft beim Leseverstehen, dichte Zeitungssätze zu verstehen.",
+      "explain": "Der umgekehrte Weg (Nominalstil → Verbalstil) macht einen Blog lebendiger und persönlicher: Verben klingen natürlicher als Nomenketten.",
       "source": "German grammar, B2/C1 (Language B criterion A)"
     },
     {
-      "id": "de-brief-01",
-      "tile": "email-brief",
+      "id": "de-nom-12",
+      "tile": "nominalisierung",
+      "type": "mcq",
+      "prompt": "Welcher Satz passt am besten in einen persönlichen Blogeintrag?",
+      "options": [
+        "Weil ich so gestresst war, habe ich kaum geschlafen.",
+        "Aufgrund meines erhöhten Stressniveaus kam es zu einer Reduktion meiner Schlafdauer.",
+        "Infolge der Stresszunahme erfolgte eine Verkürzung meines Schlafs.",
+        "Die Reduktion meiner Schlafdauer ist auf die Stressbelastung zurückzuführen."
+      ],
+      "answer": "Weil ich so gestresst war, habe ich kaum geschlafen.",
+      "explain": "Im Blog klingt der Verbalstil persönlich und natürlich; Nominalstil passt eher zu Bericht oder Artikel. Ein einzelner Satz im Nominalstil, etwa mit Zahlen, kann trotzdem Abwechslung bringen.",
+      "source": "German grammar, B2/C1 (Language B criteria A and C)"
+    },
+    {
+      "id": "de-wges-01",
+      "tile": "wortschatz-gesundheit",
       "type": "flash",
-      "prompt": "Formelle Anrede: Wie schreibt man sie, wenn man den Namen nicht kennt und wenn man ihn kennt?",
-      "answer": "Ohne Namen: Sehr geehrte Damen und Herren, … Mit Namen: Sehr geehrte Frau Schmidt, … bzw. Sehr geehrter Herr Schmidt, … Nach dem Komma geht es klein weiter: „ich schreibe Ihnen, weil …“.",
-      "explain": "geehrte (Frau) und geehrter (Herr) folgen den Adjektivendungen. Nach der Anrede steht ein Komma, kein Ausrufezeichen.",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+      "prompt": "die Ernährung (DE → EN)",
+      "answer": "diet, nutrition (what you eat in general). Beispiel: Eine ausgewogene Ernährung mit viel Obst und Gemüse stärkt das Immunsystem.",
+      "explain": "Nicht verwechseln: die Diät = a (weight-loss) diet. Verb: sich gesund ernähren = to eat healthily.",
+      "source": "Class theme Gesundheit / gesunde Ernährung (lessons 25–26 Nov 2026); IB Language B guide 2020: Identitäten (Gesundheit und Wohlbefinden)"
     },
     {
-      "id": "de-brief-02",
-      "tile": "email-brief",
+      "id": "de-wges-02",
+      "tile": "wortschatz-gesundheit",
       "type": "flash",
-      "prompt": "Formelle Schlussformel: Was gehört dazu?",
-      "answer": "Ein höflicher Schlusssatz (z. B. „Ich freue mich auf Ihre Antwort.“), dann „Mit freundlichen Grüßen“ ohne Komma und ohne Punkt, darunter Vor- und Nachname.",
-      "explain": "Im Englischen steht nach „Yours sincerely“ ein Komma, im Deutschen nach „Mit freundlichen Grüßen“ nicht.",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+      "prompt": "a balanced diet (EN → DE)",
+      "answer": "eine ausgewogene Ernährung. Beispiel: Wer sich ausgewogen ernährt, braucht meistens keine Vitamintabletten.",
+      "explain": "Weitere Adjektive: abwechslungsreich (varied), vollwertig (wholesome), einseitig (one-sided, unbalanced).",
+      "source": "Class theme Gesundheit / gesunde Ernährung (lessons 25–26 Nov 2026); IB Language B guide 2020: Identitäten (Gesundheit und Wohlbefinden)"
     },
     {
-      "id": "de-brief-03",
-      "tile": "email-brief",
+      "id": "de-wges-03",
+      "tile": "wortschatz-gesundheit",
       "type": "flash",
-      "prompt": "Informelle E-Mail: typische Anrede, Ton und Schluss",
-      "answer": "Anrede: Liebe Anna, / Lieber Tom, / Hallo zusammen, … Ton: du/ihr, persönlicher Einstieg (Wie geht's dir?), Fragen an den Leser, Ausrufe. Schluss: Liebe Grüße, Viele Grüße oder Bis bald, dein Max / deine Lea.",
-      "explain": "Emojis und Umgangssprache sind erlaubt, sollten aber sparsam bleiben, damit Kriterium A (Sprache) nicht leidet.",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+      "prompt": "die Lebensmittel / die Nährstoffe (DE → EN)",
+      "answer": "food, groceries / nutrients. Beispiel: Frische Lebensmittel enthalten meist mehr Nährstoffe als Fertiggerichte.",
+      "explain": "das Fertiggericht = ready meal; die Ballaststoffe = fibre; das Eiweiß = protein; die Vitamine (Plural).",
+      "source": "Class theme Gesundheit / gesunde Ernährung (lessons 25–26 Nov 2026); IB Language B guide 2020: Identitäten (Gesundheit und Wohlbefinden)"
     },
     {
-      "id": "de-brief-04",
-      "tile": "email-brief",
+      "id": "de-wges-04",
+      "tile": "wortschatz-gesundheit",
       "type": "flash",
-      "prompt": "Formell oder informell? Wie entscheidet man das Register einer E-Mail im Paper 1?",
-      "answer": "Nach dem Adressaten: an Fremde, Institutionen, Lehrkräfte, Vorgesetzte oder den Bürgermeister formell (Sie); an Freunde, Familie und Mitschüler informell (du/ihr). Das gewählte Register muss vom Anfang bis zum Schluss gleich bleiben.",
-      "explain": "Ein Wechsel zwischen Sie und du im selben Text ist ein typischer Grund für nur 3–4 Punkte in Kriterium C.",
-      "source": "IB Language B guide 2020 (criterion C: register and tone)"
+      "prompt": "health-conscious (EN → DE)",
+      "answer": "gesundheitsbewusst. Beispiel: Viele Jugendliche sind gesundheitsbewusster, als Erwachsene oft denken.",
+      "explain": "Verwandt: die Gesundheit (health), gesundheitsschädlich (harmful to health), der Gesundheitszustand (state of health).",
+      "source": "Class theme Gesundheit / gesunde Ernährung (lessons 25–26 Nov 2026); IB Language B guide 2020: Identitäten (Gesundheit und Wohlbefinden)"
     },
     {
-      "id": "de-brief-05",
-      "tile": "email-brief",
+      "id": "de-wges-05",
+      "tile": "wortschatz-gesundheit",
+      "type": "flash",
+      "prompt": "junk food / fast food (EN → DE)",
+      "answer": "das Junkfood / das Fast Food (ungesundes, schnelles Essen). Beispiel: Wer sich hauptsächlich von Fast Food ernährt, fühlt sich oft schlapp und müde.",
+      "explain": "Verwandt: zunehmen (to put on weight), abnehmen (to lose weight); beide trennbar: Ich habe zwei Kilo zugenommen.",
+      "source": "Class theme Gesundheit / gesunde Ernährung (lessons 25–26 Nov 2026); IB Language B guide 2020: Identitäten (Gesundheit und Wohlbefinden)"
+    },
+    {
+      "id": "de-wges-06",
+      "tile": "wortschatz-gesundheit",
+      "type": "flash",
+      "prompt": "versteckter Zucker (DE → EN)",
+      "answer": "hidden sugar. Beispiel: Viele Fertigprodukte enthalten versteckten Zucker, sogar Ketchup und Toastbrot.",
+      "explain": "der Zuckergehalt = sugar content; zuckerfrei = sugar-free; gesüßt = sweetened. stecken in + Dativ: In einer Dose Cola stecken mehr als zehn Stück Würfelzucker.",
+      "source": "Class theme Gesundheit / gesunde Ernährung (lessons 25–26 Nov 2026); IB Language B guide 2020: Identitäten (Gesundheit und Wohlbefinden)"
+    },
+    {
+      "id": "de-wges-07",
+      "tile": "wortschatz-gesundheit",
+      "type": "flash",
+      "prompt": "der Heißhunger (auf + Akkusativ) (DE → EN)",
+      "answer": "craving (for). Beispiel: Wenn ich zu wenig geschlafen habe, bekomme ich nachmittags oft Heißhunger auf Süßes.",
+      "explain": "Verwandt: naschen (to nibble sweets), Lust auf etwas haben (to fancy something), schwach werden (to give in).",
+      "source": "Class theme Gesundheit / gesunde Ernährung (lessons 25–26 Nov 2026); IB Language B guide 2020: Identitäten (Gesundheit und Wohlbefinden)"
+    },
+    {
+      "id": "de-wges-08",
+      "tile": "wortschatz-gesundheit",
+      "type": "flash",
+      "prompt": "Sport treiben / sich bewegen (DE → EN)",
+      "answer": "to do sport / to be physically active. Beispiel: Fachleute empfehlen Jugendlichen, sich jeden Tag mindestens eine Stunde zu bewegen.",
+      "explain": "Man sagt Sport treiben oder Sport machen, nicht Sport spielen. die Bewegung = exercise, physical activity.",
+      "source": "Class theme Gesundheit / gesunde Ernährung (lessons 25–26 Nov 2026); IB Language B guide 2020: Identitäten (Gesundheit und Wohlbefinden)"
+    },
+    {
+      "id": "de-wges-09",
+      "tile": "wortschatz-gesundheit",
+      "type": "flash",
+      "prompt": "to keep fit (EN → DE)",
+      "answer": "sich fit halten / fit bleiben. Beispiel: Um mich fit zu halten, fahre ich jeden Tag mit dem Rad zur Schule.",
+      "explain": "Verwandt: die Ausdauer (stamina), der Muskelkater (aching muscles after exercise), das Training.",
+      "source": "Class theme Gesundheit / gesunde Ernährung (lessons 25–26 Nov 2026); IB Language B guide 2020: Identitäten (Gesundheit und Wohlbefinden)"
+    },
+    {
+      "id": "de-wges-10",
+      "tile": "wortschatz-gesundheit",
+      "type": "flash",
+      "prompt": "unter Druck stehen / Stress abbauen (DE → EN)",
+      "answer": "to be under pressure / to reduce stress. Beispiel: Vor den Prüfungen stehen viele Schüler so unter Druck, dass sie kaum noch abschalten können. Sport hilft mir, Stress abzubauen.",
+      "explain": "abschalten = to switch off, to unwind; der Ausgleich = balance (Sport als Ausgleich zum Lernen); gestresst sein = to be stressed.",
+      "source": "Class theme Gesundheit / gesunde Ernährung (lessons 25–26 Nov 2026); IB Language B guide 2020: Identitäten (Gesundheit und Wohlbefinden)"
+    },
+    {
+      "id": "de-wges-11",
+      "tile": "wortschatz-gesundheit",
+      "type": "flash",
+      "prompt": "der Schlafmangel / ausgeschlafen sein (DE → EN)",
+      "answer": "lack of sleep / to be well rested. Beispiel: Wer ausgeschlafen ist, kann sich im Unterricht viel besser konzentrieren als jemand mit Schlafmangel.",
+      "explain": "Gegenteil von ausgeschlafen: übermüdet. einschlafen (to fall asleep) bildet das Perfekt mit sein: Ich bin sofort eingeschlafen.",
+      "source": "Class theme Gesundheit / gesunde Ernährung (lessons 25–26 Nov 2026); IB Language B guide 2020: Identitäten (Gesundheit und Wohlbefinden)"
+    },
+    {
+      "id": "de-wges-12",
+      "tile": "wortschatz-gesundheit",
+      "type": "flash",
+      "prompt": "screen time (EN → DE)",
+      "answer": "die Bildschirmzeit. Beispiel: Meine Bildschirmzeit lag letzte Woche bei fast sechs Stunden pro Tag – ein echter Schock!",
+      "explain": "Verwandt: das blaue Licht (blue light), eine Handypause einlegen (to take a break from your phone), die Bildschirmzeit begrenzen (to limit screen time), offline sein.",
+      "source": "Class theme Gesundheit / gesunde Ernährung (lessons 25–26 Nov 2026); IB Language B guide 2020: Identitäten (Gesundheit und Wohlbefinden)"
+    },
+    {
+      "id": "de-wges-13",
+      "tile": "wortschatz-gesundheit",
       "type": "mcq",
-      "prompt": "Welche Anrede passt in einer Beschwerde-E-Mail an die Kundenabteilung einer Firma?",
+      "prompt": "Wer sich zu wenig bewegt, leidet unter ___.",
       "options": [
-        "Sehr geehrte Damen und Herren,",
-        "Liebe Kundenabteilung,",
-        "Hallo Leute,",
-        "Sehr geehrte Kundenabteilung!"
+        "Bewegungsmangel",
+        "Bewegungsfreiheit",
+        "Bewegungsmeldern",
+        "Beweggründen"
       ],
-      "answer": "Sehr geehrte Damen und Herren,",
-      "explain": "Ohne bekannten Namen ist „Sehr geehrte Damen und Herren,“ der Standard; danach Komma und Kleinschreibung.",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
+      "answer": "Bewegungsmangel",
+      "explain": "der Bewegungsmangel = lack of exercise. die Bewegungsfreiheit = freedom of movement, der Bewegungsmelder = motion sensor, der Beweggrund = motive.",
+      "source": "Class theme Gesundheit / gesunde Ernährung (lessons 25–26 Nov 2026); IB Language B guide 2020: Identitäten (Gesundheit und Wohlbefinden)"
     },
     {
-      "id": "de-brief-06",
-      "tile": "email-brief",
-      "type": "mcq",
-      "prompt": "Welcher Satz ist in einem formellen Brief korrekt geschrieben?",
-      "options": [
-        "Ich möchte Ihnen für Ihre schnelle Antwort danken.",
-        "Ich möchte ihnen für ihre schnelle Antwort danken.",
-        "Ich möchte dir für deine schnelle Antwort danken.",
-        "Ich will Ihnen für Ihre schnelle Antwort Danke sagen!"
-      ],
-      "answer": "Ich möchte Ihnen für Ihre schnelle Antwort danken.",
-      "explain": "Die Höflichkeitsform Sie, Ihnen, Ihr wird immer großgeschrieben; „ihnen“ klein bedeutet „them“.",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
-    },
-    {
-      "id": "de-brief-07",
-      "tile": "email-brief",
-      "type": "mcq",
-      "prompt": "Was gehört in die Betreffzeile einer formellen E-Mail?",
-      "options": [
-        "das Anliegen in Stichworten, z. B. „Anfrage Praktikum“",
-        "die Anrede, z. B. „Sehr geehrte Frau Kern“",
-        "der Gruß, z. B. „Mit freundlichen Grüßen“",
-        "das Datum, z. B. „4. Dezember 2026“"
-      ],
-      "answer": "das Anliegen in Stichworten, z. B. „Anfrage Praktikum“",
-      "explain": "Der Betreff (Betr.) nennt kurz den Anlass; Anrede und Gruß stehen im Text selbst.",
-      "source": "N25 Paper 1 markscheme style (E-Mail conventions)"
-    },
-    {
-      "id": "de-brief-08",
-      "tile": "email-brief",
-      "type": "mcq",
-      "prompt": "Was unterscheidet einen Leserbrief von einem persönlichen Brief?",
-      "options": [
-        "Er ist öffentlich und bezieht sich auf einen erschienenen Artikel.",
-        "Er richtet sich immer an einen guten Freund.",
-        "Er enthält keine eigene Meinung, nur Fakten.",
-        "Er braucht weder Anrede noch Schluss."
-      ],
-      "answer": "Er ist öffentlich und bezieht sich auf einen erschienenen Artikel.",
-      "explain": "Ein Leserbrief nennt den Bezug („Zu Ihrem Artikel … vom …“), vertritt in der Ich-Form eine Meinung und endet oft mit einem Appell.",
-      "source": "M25 Paper 1 markscheme style (Leserbrief conventions)"
-    },
-    {
-      "id": "de-brief-09",
-      "tile": "email-brief",
-      "type": "mcq",
-      "prompt": "Welche Formulierung passt am besten für eine Bitte in einer formellen E-Mail?",
-      "options": [
-        "Könnten Sie mir bitte weitere Informationen zusenden?",
-        "Schick mir mal mehr Infos!",
-        "Ich will mehr Informationen haben.",
-        "Mehr Infos wären echt cool!"
-      ],
-      "answer": "Könnten Sie mir bitte weitere Informationen zusenden?",
-      "explain": "Konjunktiv II + bitte + Sie-Form ist höflich und formell; die anderen sind umgangssprachlich oder zu direkt.",
-      "source": "IB Language B guide 2020 (criterion C: register and tone)"
-    },
-    {
-      "id": "de-brief-10",
-      "tile": "email-brief",
+      "id": "de-wges-14",
+      "tile": "wortschatz-gesundheit",
       "type": "short",
-      "prompt": "Formulieren Sie eine formelle Anrede und den ersten Satz einer Beschwerde-E-Mail an ein Hotel, in dem Ihr Zimmer schmutzig war. [2]",
-      "answer": "Sehr geehrte Damen und Herren,\nich wende mich an Sie, weil ich mit meinem Aufenthalt in Ihrem Hotel vom 12. bis 14. Oktober leider sehr unzufrieden war.",
+      "prompt": "Übersetzen Sie ins Deutsche: Since I've been drinking water instead of energy drinks, I've been sleeping much better. [2]",
+      "answer": "Seit ich Wasser statt Energydrinks trinke, schlafe ich viel besser.",
       "points": [
-        "Formelle Anrede mit Komma: Sehr geehrte Damen und Herren, / Sehr geehrte Frau …, / Sehr geehrter Herr …,",
-        "Erster Satz klein nach dem Komma, Sie-Form großgeschrieben, nennt den Anlass der Beschwerde (z. B. ich wende mich an Sie, weil … / hiermit möchte ich mich über … beschweren)"
+        "Seit/Seitdem ich Wasser statt/anstatt Energydrinks trinke (Präsens nach seit für etwas, das noch andauert; Verb am Ende)",
+        "schlafe ich viel besser (Inversion nach dem Nebensatz, Präsens)"
       ],
       "marks": 2,
-      "explain": "Der erste Satz sollte sofort sagen, worum es geht; Smalltalk passt nicht in eine formelle Beschwerde.",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
-    },
-    {
-      "id": "de-brief-11",
-      "tile": "email-brief",
-      "type": "short",
-      "prompt": "Schreiben Sie den Anfang einer informellen E-Mail an eine Freundin, die Sie lange nicht gesehen haben (Anrede und zwei Sätze). [2]",
-      "answer": "Liebe Mia,\nwie geht es dir? Es ist ja ewig her, dass wir uns zuletzt gesehen haben – ich hoffe, du hast dich in Hamburg gut eingelebt!",
-      "points": [
-        "Informelle Anrede mit Komma: Liebe …, / Lieber …, / Hallo …,",
-        "Persönlicher Einstieg in der du-Form (Frage nach dem Befinden, Bezug auf die lange Pause)"
-      ],
-      "marks": 2,
-      "explain": "Auch in informellen E-Mails geht es nach dem Komma klein weiter (wie geht es dir?).",
-      "source": "M25 Paper 1 markscheme style (E-Mail conventions)"
-    },
-    {
-      "id": "de-blog-01",
-      "tile": "blog-artikel",
-      "type": "flash",
-      "prompt": "Typische Merkmale eines Blogeintrags",
-      "answer": "Überschrift, Datum (evtl. Uhrzeit), Ich-Perspektive, ein persönlicher Anlass am Anfang (Erlebnis, Anekdote), direkte Ansprache der Leser und am Ende die Einladung, Kommentare zu schreiben. Register meist semiformell oder informell; Hashtags oder Links sind möglich.",
-      "explain": "Prüfer erwarten im Kriterium C vor allem Überschrift, Datum, Anlass und Leseransprache.",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
-    },
-    {
-      "id": "de-blog-02",
-      "tile": "blog-artikel",
-      "type": "flash",
-      "prompt": "Typische Merkmale eines Artikels",
-      "answer": "Überschrift (oft mit Unterzeile), Name des Verfassers und Datum, eine Einleitung mit Thema und Absicht, ein klar gegliederter Hauptteil mit Fakten, Beispielen und Zitaten und ein Schluss oder Ausblick. Register sachlich und formell.",
-      "explain": "Zitate und Zahlen dürfen erfunden sein; im Paper 1 wird die Richtigkeit von Fakten nicht bewertet.",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
-    },
-    {
-      "id": "de-blog-03",
-      "tile": "blog-artikel",
-      "type": "flash",
-      "prompt": "Was ist der Vorspann (Lead) eines Artikels?",
-      "answer": "Der kurze, oft fett gedruckte Absatz direkt unter der Überschrift. Er beantwortet in zwei bis drei Sätzen die wichtigsten W-Fragen (Wer? Was? Wann? Wo? Warum?) und macht neugierig auf den Text.",
-      "explain": "Ein Vorspann ist eine schnelle, gut sichtbare Konvention, die einen Artikel klar von einem Aufsatz unterscheidet.",
-      "source": "IB Language B guide 2020 (mass media texts)"
-    },
-    {
-      "id": "de-blog-04",
-      "tile": "blog-artikel",
-      "type": "flash",
-      "prompt": "Blog oder Artikel: Wann passt welche Textsorte?",
-      "answer": "Ein Blog passt, wenn man persönliche Erlebnisse und Meinungen mit einer interessierten Online-Community teilt. Ein Artikel passt, wenn ein breiteres Publikum, etwa die Leser einer Schüler- oder Lokalzeitung, sachlich und ausgewogen informiert oder überzeugt werden soll.",
-      "explain": "Die Markschemes bewerten die Textsortenwahl: Erreicht die Textsorte die Zielgruppe der Aufgabe? Das ist der erste Schritt in Kriterium C.",
-      "source": "M25 Paper 1 markscheme style (Textsortenwahl)"
-    },
-    {
-      "id": "de-blog-05",
-      "tile": "blog-artikel",
-      "type": "mcq",
-      "prompt": "Welcher Schluss passt am besten zu einem Blogeintrag?",
-      "options": [
-        "Und ihr? Wie seht ihr das? Schreibt es mir in die Kommentare!",
-        "Mit freundlichen Grüßen, Ihre Redaktion",
-        "Vielen Dank für Ihre Aufmerksamkeit.",
-        "Die Ergebnisse der Studie stehen im Anhang."
-      ],
-      "answer": "Und ihr? Wie seht ihr das? Schreibt es mir in die Kommentare!",
-      "explain": "Die Einladung zum Kommentieren ist eine typische Blog-Konvention; die anderen gehören zu Brief, Rede und Bericht.",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
-    },
-    {
-      "id": "de-blog-06",
-      "tile": "blog-artikel",
-      "type": "mcq",
-      "prompt": "Welche Überschrift passt am besten zu einem Zeitungsartikel über ein neues Radwegenetz?",
-      "options": [
-        "Freie Fahrt für Radler: Stadt baut 40 Kilometer neue Radwege",
-        "Liebe Radfahrer, hallo und willkommen!",
-        "Mein Fahrrad und ich – Teil 3",
-        "Sehr geehrte Damen und Herren der Stadtverwaltung"
-      ],
-      "answer": "Freie Fahrt für Radler: Stadt baut 40 Kilometer neue Radwege",
-      "explain": "Gute Artikelüberschriften sind knapp, informativ und wecken Interesse (hier: Wortspiel plus Fakt).",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
-    },
-    {
-      "id": "de-blog-07",
-      "tile": "blog-artikel",
-      "type": "mcq",
-      "prompt": "Ein Zitat im Artikel („Wir brauchen mehr Grünflächen“, sagt Bürgermeisterin Kaya) dient vor allem dazu, …",
-      "options": [
-        "den Text glaubwürdiger und lebendiger zu machen.",
-        "den Leser direkt zu duzen.",
-        "den Artikel kürzer zu machen.",
-        "die eigene Meinung zu verstecken."
-      ],
-      "answer": "den Text glaubwürdiger und lebendiger zu machen.",
-      "explain": "Zitate sind ein journalistisches Element, das die Markschemes ausdrücklich als Artikel-Konvention nennen.",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
-    },
-    {
-      "id": "de-blog-08",
-      "tile": "blog-artikel",
-      "type": "mcq",
-      "prompt": "Welches Register passt zu einem Artikel für die Schülerzeitung über Prüfungsstress?",
-      "options": [
-        "sachlich, aber leserfreundlich und anschaulich",
-        "sehr umgangssprachlich mit vielen Emojis",
-        "streng juristisch und unpersönlich",
-        "wie eine private Nachricht an einen Freund"
-      ],
-      "answer": "sachlich, aber leserfreundlich und anschaulich",
-      "explain": "Zielgruppe sind Mitschüler: informativ und klar, gern mit Beispielen und rhetorischen Fragen, aber ohne Chat-Sprache.",
-      "source": "IB Language B guide 2020 (criterion C: register and tone)"
-    },
-    {
-      "id": "de-blog-09",
-      "tile": "blog-artikel",
-      "type": "mcq",
-      "prompt": "Wodurch unterscheidet sich eine Kolumne von einem Bericht?",
-      "options": [
-        "Sie ist stark subjektiv und vertritt offen die Meinung des Autors.",
-        "Sie gibt nur Fakten ohne jede Wertung wieder.",
-        "Sie wird immer an einen Auftraggeber geschickt.",
-        "Sie hat immer ein Frage-Antwort-Format."
-      ],
-      "answer": "Sie ist stark subjektiv und vertritt offen die Meinung des Autors.",
-      "explain": "Kolumne: Ich-Form, emotionale, überzeugende Sprache, oft Aufruf zum Handeln. Bericht: sachlich, für einen Auftraggeber.",
-      "source": "N25 Paper 1 markscheme style (Kolumne conventions)"
-    },
-    {
-      "id": "de-blog-10",
-      "tile": "blog-artikel",
-      "type": "short",
-      "prompt": "Schreiben Sie die Überschrift und den ersten Satz eines Blogeintrags über Ihren ersten Tag als Austauschschüler in Graz. [2]",
-      "answer": "Neue Stadt, neue Schule, neues Ich? Mein erster Tag in Graz (12. September)\nHallo ihr Lieben, ich sitze gerade in meinem neuen Zimmer und kann kaum glauben, was ich heute alles erlebt habe!",
-      "points": [
-        "Passende, ansprechende Überschrift (evtl. mit Datum)",
-        "Erster Satz in der Ich-Form mit persönlichem Anlass und direkter Ansprache der Leser (z. B. Hallo ihr Lieben / Stellt euch vor …)"
-      ],
-      "marks": 2,
-      "explain": "Ein Blog lebt vom persönlichen Einstieg; eine sachliche Einleitung wie im Aufsatz verschenkt Punkte in Kriterium C.",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
-    },
-    {
-      "id": "de-blog-11",
-      "tile": "blog-artikel",
-      "type": "short",
-      "prompt": "Nennen Sie drei Konventionen eines Artikels, die Prüfer im Kriterium C erwarten. [3]",
-      "answer": "Ein Artikel hat eine Überschrift (evtl. mit Unterzeile) sowie Verfassername und Datum. Er ist klar gegliedert in Einleitung mit Thema und Absicht, Hauptteil und Schluss. Außerdem enthält er journalistische Elemente wie Zitate, Fakten oder Zahlen in sachlichem Register.",
-      "points": [
-        "Überschrift (evtl. Unterzeile) und Name des Verfassers / Datum",
-        "Klare Gliederung: Einleitung mit Thema/Absicht, Hauptteil, Schluss",
-        "Journalistische Elemente wie Zitate, Fakten oder Zahlen; sachliches Register"
-      ],
-      "marks": 3,
-      "explain": "Diese drei Punkte entsprechen genau den Konventionen, die die Markschemes für den Artikel auflisten.",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
-    },
-    {
-      "id": "de-rede-01",
-      "tile": "rede-interview-bericht",
-      "type": "flash",
-      "prompt": "Wie beginnt eine Rede typischerweise?",
-      "answer": "Mit Anrede und Begrüßung (Sehr geehrte Damen und Herren, liebe Mitschülerinnen und Mitschüler), kurzer Vorstellung und Absichtserklärung (Ich möchte heute darüber sprechen, warum …) und oft einem Einstieg, der Aufmerksamkeit weckt (Frage, Zahl, Anekdote).",
-      "explain": "Eine Rede ohne Anrede ist für Prüfer ein Aufsatz: Das kostet direkt Punkte in Kriterium C.",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
-    },
-    {
-      "id": "de-rede-02",
-      "tile": "rede-interview-bericht",
-      "type": "flash",
-      "prompt": "Drei rhetorische Mittel für eine überzeugende Rede",
-      "answer": "Rhetorische Frage (Wollen wir wirklich so weitermachen?), Dreierfigur oder Wiederholung (Wir brauchen Mut, wir brauchen Ideen, wir brauchen euch!) und direkter Appell an das Publikum (Machen Sie mit!). Auch das verbindende „wir“ wirkt stark.",
-      "explain": "Rhetorische Mittel zeigen, dass der Text für Zuhörer geschrieben ist, nicht für Leser.",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
-    },
-    {
-      "id": "de-rede-03",
-      "tile": "rede-interview-bericht",
-      "type": "flash",
-      "prompt": "Typische Merkmale eines Interviews",
-      "answer": "Überschrift und Verfassername, eine kurze Einleitung mit Rahmen und Vorstellung der befragten Person, Frage-Antwort-Format mit Namen oder Kürzeln, ausführliche Antworten und Nachfragen, Dank am Schluss. Ton freundlich-sachlich, gemäßigt formell.",
-      "explain": "Die Antworten tragen die Inhalte für Kriterium B; zu kurze Antworten machen das Interview inhaltlich dünn.",
-      "source": "M25 Paper 1 markscheme style (Interview conventions)"
-    },
-    {
-      "id": "de-rede-04",
-      "tile": "rede-interview-bericht",
-      "type": "flash",
-      "prompt": "Typische Merkmale eines Berichts",
-      "answer": "Er hat einen Auftraggeber (z. B. die Schulleitung) und einen sachlichen Titel, informiert objektiv und meist im Präteritum, ist mit Zwischenüberschriften gegliedert und endet oft mit Ergebnissen oder Empfehlungen.",
-      "explain": "Keine Gefühle, kein Smalltalk, keine direkte Leseransprache wie im Blog; Nominalstil und Passiv passen gut.",
-      "source": "M25 Paper 1 markscheme style (Bericht conventions)"
-    },
-    {
-      "id": "de-rede-05",
-      "tile": "rede-interview-bericht",
-      "type": "mcq",
-      "prompt": "Welcher Satz passt als Schluss einer Rede?",
-      "options": [
-        "Vielen Dank für Ihre Aufmerksamkeit – ich freue mich auf Ihre Fragen.",
-        "Mit freundlichen Grüßen, Ihre Schülervertretung",
-        "Schreibt mir eure Meinung in die Kommentare!",
-        "Quelle: Statistisches Bundesamt, 2025"
-      ],
-      "answer": "Vielen Dank für Ihre Aufmerksamkeit – ich freue mich auf Ihre Fragen.",
-      "explain": "Dank und die Gelegenheit für Fragen sind typische Schlusskonventionen einer Rede oder Präsentation.",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
-    },
-    {
-      "id": "de-rede-06",
-      "tile": "rede-interview-bericht",
-      "type": "mcq",
-      "prompt": "Sie sollen auf einer Elternversammlung live für ein Schulprojekt werben. Welche Textsorte passt am besten?",
-      "options": [
-        "Rede",
-        "Bericht",
-        "Tagebucheintrag",
-        "Rezension"
-      ],
-      "answer": "Rede",
-      "explain": "Anwesendes Publikum + Ziel überzeugen = Rede. Ein Bericht informiert sachlich einen Auftraggeber, überzeugt aber kaum.",
-      "source": "M25 Paper 1 markscheme style (Textsortenwahl)"
-    },
-    {
-      "id": "de-rede-07",
-      "tile": "rede-interview-bericht",
-      "type": "mcq",
-      "prompt": "Was gehört NICHT in einen sachlichen Bericht an die Schulleitung?",
-      "options": [
-        "Hey, das war echt der Hammer!!!",
-        "Zwischenüberschriften wie „Ablauf“ und „Ergebnisse“",
-        "Empfehlungen für das nächste Schuljahr",
-        "Zahlen, z. B. die Zahl der Teilnehmenden"
-      ],
-      "answer": "Hey, das war echt der Hammer!!!",
-      "explain": "Umgangssprache und Ausrufe passen nicht zum sachlichen Register eines Berichts.",
-      "source": "M25 Paper 1 markscheme style (Bericht conventions)"
-    },
-    {
-      "id": "de-rede-08",
-      "tile": "rede-interview-bericht",
-      "type": "mcq",
-      "prompt": "Wie stellt man ein Interview schriftlich am besten dar?",
-      "options": [
-        "Frage und Antwort abwechselnd, jeweils mit Namen oder Kürzel",
-        "als durchgehenden Fließtext ohne Fragen",
-        "als Tabelle mit Vor- und Nachteilen",
-        "als Liste von Stichpunkten ohne Antworten"
-      ],
-      "answer": "Frage und Antwort abwechselnd, jeweils mit Namen oder Kürzel",
-      "explain": "Das Frage-Antwort-Format ist die wichtigste erkennbare Konvention eines Interviews.",
-      "source": "M25 Paper 1 markscheme style (Interview conventions)"
-    },
-    {
-      "id": "de-rede-09",
-      "tile": "rede-interview-bericht",
-      "type": "mcq",
-      "prompt": "Welche Formulierung passt in einen Bericht?",
-      "options": [
-        "Insgesamt nahmen 85 Schülerinnen und Schüler an der Projektwoche teil.",
-        "Ihr könnt euch nicht vorstellen, wie toll es war!",
-        "Ich hoffe, du hast Lust, nächstes Mal mitzukommen.",
-        "Liebe Leserinnen und Leser, wie findet ihr das?"
-      ],
-      "answer": "Insgesamt nahmen 85 Schülerinnen und Schüler an der Projektwoche teil.",
-      "explain": "Sachlich, Präteritum, mit Zahlen: So klingt ein Bericht. Die anderen Sätze sind persönlich oder sprechen Leser direkt an.",
-      "source": "M25 Paper 1 markscheme style (Bericht conventions)"
-    },
-    {
-      "id": "de-rede-10",
-      "tile": "rede-interview-bericht",
-      "type": "short",
-      "prompt": "Formulieren Sie die Begrüßung und die Absichtserklärung für eine Rede vor dem Gemeinderat über einen neuen Jugendtreff. [2]",
-      "answer": "Sehr geehrte Frau Bürgermeisterin, sehr geehrte Mitglieder des Gemeinderats,\nvielen Dank, dass ich heute hier sprechen darf. Ich möchte Ihnen erklären, warum unsere Stadt dringend einen Treffpunkt für Jugendliche braucht.",
-      "points": [
-        "Formelle Anrede/Begrüßung des Publikums (z. B. Sehr geehrte Frau Bürgermeisterin, sehr geehrte Mitglieder des Gemeinderats)",
-        "Klare Absichtserklärung zum Thema (z. B. Ich möchte Ihnen heute zeigen/erklären, warum …)"
-      ],
-      "marks": 2,
-      "explain": "Bei mehreren Gruppen nennt man die wichtigste zuerst; danach kommt sofort, worüber man sprechen will.",
-      "source": "M25/N25 Paper 1 markschemes (text type conventions, criterion C)"
-    },
-    {
-      "id": "de-rede-11",
-      "tile": "rede-interview-bericht",
-      "type": "short",
-      "prompt": "Schreiben Sie die Einleitung eines Interviews mit einer Austauschlehrerin aus Kanada für die Schülerzeitung (2–3 Sätze). [2]",
-      "answer": "Seit September unterrichtet Laura Martin aus Montréal Englisch und Französisch an unserer Schule. Wir haben mit ihr darüber gesprochen, was sie in Deutschland überrascht hat und was sie an ihrer Heimat vermisst.",
-      "points": [
-        "Rahmen und Vorstellung der Person (wer, woher, seit wann an der Schule)",
-        "Hinweis auf das Thema des Gesprächs (worüber gesprochen wurde)"
-      ],
-      "marks": 2,
-      "explain": "Die Einleitung kontextualisiert das Gespräch; erst danach beginnt das Frage-Antwort-Format.",
-      "source": "M25 Paper 1 markscheme style (Interview conventions)"
-    },
-    {
-      "id": "de-bros-01",
-      "tile": "broschuere-rezension",
-      "type": "flash",
-      "prompt": "Typische Merkmale einer Broschüre oder eines Flyers",
-      "answer": "Auffallende Überschrift, klare Zielgruppe, Zwischenüberschriften und Spiegelstriche, kurze informative Abschnitte, ein Appell (Machen Sie mit!) und Kontaktangaben wie Website, E-Mail oder Telefonnummer.",
-      "explain": "Layout und Bilder werden im Examen nicht bewertet; es zählen Gliederung, Informationen, Appell und Kontakt.",
-      "source": "N25 Paper 1 markscheme style (Broschüre conventions)"
-    },
-    {
-      "id": "de-bros-02",
-      "tile": "broschuere-rezension",
-      "type": "flash",
-      "prompt": "Typische Merkmale einer Rezension",
-      "answer": "Überschrift und Verfassername, Angaben zum Werk (Titel, Autor oder Regie, Genre), eine kurze Inhaltsangabe, die das Ende nicht verrät, eine begründete Bewertung mit Stärken und Schwächen und eine Empfehlung für eine Zielgruppe.",
-      "explain": "Eine Rezension ist öffentlich und mischt sachliche Information mit eigener, begründeter Wertung.",
-      "source": "N25 Paper 1 markscheme style (Rezension conventions)"
-    },
-    {
-      "id": "de-bros-03",
-      "tile": "broschuere-rezension",
-      "type": "flash",
-      "prompt": "Typische Merkmale eines Vorschlags oder einer Empfehlung",
-      "answer": "Ein klarer Bezug (Überschrift oder Betreff), eine Einleitung mit Anlass und Absicht, eine übersichtliche Gliederung (Zwischentitel, kurze Absätze, Spiegelstriche) und am Ende eine begründete Empfehlung oder ein Fazit für die Entscheidungsträger.",
-      "explain": "Ein Vorschlag darf auch als Brief oder E-Mail formatiert sein, solange diese Elemente erkennbar sind.",
-      "source": "M25 Paper 1 markscheme style (Vorschlag conventions)"
-    },
-    {
-      "id": "de-bros-04",
-      "tile": "broschuere-rezension",
-      "type": "flash",
-      "prompt": "Welches Register passt zu einer Broschüre?",
-      "answer": "Adressatenbezogen: für Erwachsene meist Sie, für Jugendliche oft du; sachlich-informativ mit Fakten, aber zugleich werbend und überzeugend (Imperative, Fragen, positive Adjektive).",
-      "explain": "Wichtig ist, die gewählte Anredeform im ganzen Text beizubehalten.",
-      "source": "IB Language B guide 2020 (criterion C: register and tone)"
-    },
-    {
-      "id": "de-bros-05",
-      "tile": "broschuere-rezension",
-      "type": "mcq",
-      "prompt": "Was darf in einer Broschüre auf keinen Fall fehlen?",
-      "options": [
-        "Kontaktangaben, z. B. Website oder Telefonnummer",
-        "eine formelle Schlussformel wie „Mit freundlichen Grüßen“",
-        "die genaue Uhrzeit, wann der Text geschrieben wurde",
-        "ein langes Interview mit Fragen und Antworten"
-      ],
-      "answer": "Kontaktangaben, z. B. Website oder Telefonnummer",
-      "explain": "Eine Broschüre will, dass der Leser handelt; dafür braucht er Kontaktangaben.",
-      "source": "N25 Paper 1 markscheme style (Broschüre conventions)"
-    },
-    {
-      "id": "de-bros-06",
-      "tile": "broschuere-rezension",
-      "type": "mcq",
-      "prompt": "Welcher Satz ist typisch für eine Rezension?",
-      "options": [
-        "Die Handlung ist spannend, doch das Ende wirkt leider etwas konstruiert.",
-        "Melden Sie sich jetzt unter www.beispiel.de an!",
-        "Sehr geehrte Damen und Herren, hiermit bewerbe ich mich …",
-        "Tagesordnungspunkt 3: Verschiedenes"
-      ],
-      "answer": "Die Handlung ist spannend, doch das Ende wirkt leider etwas konstruiert.",
-      "explain": "Abwägende Bewertung (Stärke + Schwäche) ist der Kern einer Rezension.",
-      "source": "N25 Paper 1 markscheme style (Rezension conventions)"
-    },
-    {
-      "id": "de-bros-07",
-      "tile": "broschuere-rezension",
-      "type": "mcq",
-      "prompt": "Welcher Appell passt zu einer Broschüre für ein Naturschutzprojekt?",
-      "options": [
-        "Werden Sie Teil unseres Teams – jede helfende Hand zählt!",
-        "Ich habe gestern im Wald einen Fuchs gesehen.",
-        "Der Roman wurde von der Kritik hoch gelobt.",
-        "Hiermit kündige ich meine Mitgliedschaft."
-      ],
-      "answer": "Werden Sie Teil unseres Teams – jede helfende Hand zählt!",
-      "explain": "Imperativ + direkte Ansprache + motivierende Formulierung: ein klarer Appell.",
-      "source": "N25 Paper 1 markscheme style (Broschüre conventions)"
-    },
-    {
-      "id": "de-bros-08",
-      "tile": "broschuere-rezension",
-      "type": "mcq",
-      "prompt": "Für welchen Zweck ist eine Broschüre die passendste Textsorte?",
-      "options": [
-        "Touristen über die Angebote eines Nationalparks informieren",
-        "einem Freund von einer Party erzählen",
-        "sich bei einer Firma um ein Praktikum bewerben",
-        "der Schulleitung das Ergebnis einer Umfrage melden"
-      ],
-      "answer": "Touristen über die Angebote eines Nationalparks informieren",
-      "explain": "Breite, unbekannte Zielgruppe + Information + Werbung = Broschüre. Für die anderen passen E-Mail, Bewerbung und Bericht.",
-      "source": "N25 Paper 1 markscheme style (Textsortenwahl)"
-    },
-    {
-      "id": "de-bros-09",
-      "tile": "broschuere-rezension",
-      "type": "short",
-      "prompt": "Schreiben Sie eine auffallende Überschrift und eine Zwischenüberschrift für einen Flyer, der neue Mitglieder für den Schulgarten werben soll. [2]",
-      "answer": "Grüne Daumen gesucht! Mach mit im Schulgarten\nZwischenüberschrift: Was erwartet dich?",
-      "points": [
-        "Auffallende, adressatenbezogene Überschrift (z. B. Ausruf, Frage, Wortspiel)",
-        "Passende Zwischenüberschrift, die einen Abschnitt gliedert (z. B. Was erwartet dich? / So kannst du mitmachen / Kontakt)"
-      ],
-      "marks": 2,
-      "explain": "Zwischenüberschriften zeigen die Gliederung, eine der Konventionen, die die Markschemes für die Broschüre nennen.",
-      "source": "N25 Paper 1 markscheme style (Broschüre conventions)"
-    },
-    {
-      "id": "de-bros-10",
-      "tile": "broschuere-rezension",
-      "type": "short",
-      "prompt": "Formulieren Sie zwei Schlusssätze einer Filmrezension: eine Gesamtbewertung und eine Empfehlung für eine Zielgruppe. [2]",
-      "answer": "Insgesamt ist der Film trotz einiger Längen ein berührendes Porträt einer Jugend auf dem Land. Wer ruhige, nachdenkliche Filme mag, sollte ihn sich auf keinen Fall entgehen lassen.",
-      "points": [
-        "Begründete Gesamtbewertung (z. B. Insgesamt … trotz … / Alles in allem …)",
-        "Empfehlung mit Zielgruppe (z. B. Wer …, sollte … / Besonders empfehlenswert für …)"
-      ],
-      "marks": 2,
-      "explain": "„Sich etwas nicht entgehen lassen“ (not to miss something) ist eine idiomatische Wendung, die Kriterium A hilft.",
-      "source": "N25 Paper 1 markscheme style (Rezension conventions)"
-    },
-    {
-      "id": "de-bros-11",
-      "tile": "broschuere-rezension",
-      "type": "mcq",
-      "prompt": "Was sollte eine Filmrezension mit dem Ende des Films tun?",
-      "options": [
-        "es nicht verraten, damit die Spannung erhalten bleibt",
-        "es immer ausführlich nacherzählen",
-        "es nur in Stichpunkten zusammenfassen",
-        "es mit einer langen Zitatenliste belegen"
-      ],
-      "answer": "es nicht verraten, damit die Spannung erhalten bleibt",
-      "explain": "Die Inhaltsangabe bleibt kurz; der Schwerpunkt liegt auf der Bewertung.",
-      "source": "N25 Paper 1 markscheme style (Rezension conventions)"
+      "explain": "Das englische present perfect continuous wird mit seit + Präsens übersetzt, nicht mit dem Perfekt.",
+      "source": "Class theme Gesundheit / gesunde Ernährung (lessons 25–26 Nov 2026); IB Language B guide 2020: Identitäten (Gesundheit und Wohlbefinden)"
     },
     {
       "id": "de-wid-01",
@@ -1958,6 +2784,24 @@
       "source": "IB Language B guide 2020: theme Identitäten (Subkulturen)"
     },
     {
+      "id": "de-wid-12",
+      "tile": "wortschatz-identitaeten",
+      "type": "flash",
+      "prompt": "der Lebensstil (DE → EN)",
+      "answer": "lifestyle (also: die Lebensweise, way of life). Beispiel: Ein gesunder Lebensstil bedeutet für mich nicht Verzicht, sondern Balance.",
+      "explain": "Verwandt: der Alltag (everyday life), die Gewohnheit (habit), seine Gewohnheiten ändern (to change one's habits).",
+      "source": "IB Language B guide 2020: theme Identitäten (Lebensstile)"
+    },
+    {
+      "id": "de-wid-13",
+      "tile": "wortschatz-identitaeten",
+      "type": "flash",
+      "prompt": "die Selbstoptimierung (DE → EN)",
+      "answer": "self-optimisation: the urge to keep improving your body, performance and productivity. Beispiel: Schrittzähler und Fitness-Apps haben die Selbstoptimierung zum Massentrend gemacht.",
+      "explain": "Passend zu Texten über soziale Medien und Wohlbefinden: sich vergleichen mit (+ Dativ), das Selbstwertgefühl (self-esteem), unter Druck setzen (to put under pressure).",
+      "source": "IB Language B guide 2020: theme Identitäten (Gesundheit und Wohlbefinden)"
+    },
+    {
       "id": "de-wer-01",
       "tile": "wortschatz-erfahrungen",
       "type": "flash",
@@ -2091,6 +2935,24 @@
       "source": "IB Language B guide 2020: theme Erfahrungen"
     },
     {
+      "id": "de-wer-12",
+      "tile": "wortschatz-erfahrungen",
+      "type": "flash",
+      "prompt": "sich einleben (DE → EN)",
+      "answer": "to settle in. Beispiel: Nach drei Wochen hatte ich mich in meiner Gastfamilie gut eingelebt.",
+      "explain": "Reflexiv und trennbar: Ich lebe mich ein, ich habe mich eingelebt. Ähnlich: sich eingewöhnen, sich an etwas gewöhnen.",
+      "source": "IB Language B guide 2020: theme Erfahrungen (Urlaub und Reisen)"
+    },
+    {
+      "id": "de-wer-13",
+      "tile": "wortschatz-erfahrungen",
+      "type": "flash",
+      "prompt": "host family / exchange student (EN → DE)",
+      "answer": "die Gastfamilie / der Austauschschüler, die Austauschschülerin. Beispiel: Als Austauschschülerin habe ich drei Monate bei einer Gastfamilie in Freiburg gewohnt.",
+      "explain": "Verwandt: der Schüleraustausch, das Gastland (host country), die Gasteltern (host parents), das Heimweh (homesickness).",
+      "source": "IB Language B guide 2020: theme Erfahrungen (Urlaub und Reisen)"
+    },
+    {
       "id": "de-wef-01",
       "tile": "wortschatz-erfindungsgabe",
       "type": "flash",
@@ -2220,7 +3082,7 @@
         "Ein klar formulierter Nachteil (z. B. Sucht, Cybermobbing, Vergleichsdruck, Falschmeldungen)"
       ],
       "marks": 2,
-      "explain": "Pro-und-Contra-Sätze wie diese sind die Bausteine für Artikel, Blog und Rede im Paper 1.",
+      "explain": "Pro-und-Contra-Sätze wie diese sind die Bausteine für einen abwägenden Blogeintrag.",
       "source": "IB Language B guide 2020: theme Menschliche Erfindungsgabe (Kommunikation und Medien)"
     },
     {
@@ -2339,7 +3201,7 @@
         "bei Entscheidungen, die sie betreffen (Relativsatz, Verb am Ende)"
       ],
       "marks": 2,
-      "explain": "sollten (Konjunktiv II) macht die Aussage zu einer höflichen Forderung, typisch für Reden und Vorschläge.",
+      "explain": "sollten (Konjunktiv II) macht die Aussage zu einer höflichen Forderung, typisch für Forderungen in Blog und Rede.",
       "source": "IB Language B guide 2020: theme Soziale Organisation (Gemeinschaft)"
     },
     {
@@ -2490,814 +3352,22 @@
       "source": "IB Language B guide 2020: theme Ein Planet für alle (Umwelt)"
     },
     {
-      "id": "de-rf-01",
-      "tile": "lesen-richtig-falsch",
+      "id": "de-wpl-12",
+      "tile": "wortschatz-planet",
       "type": "flash",
-      "prompt": "Richtig/falsch mit Begründung: Wann bekommt man den Punkt?",
-      "answer": "Nur wenn beide Teile stimmen: die richtige Entscheidung UND eine Begründung mit Wörtern aus dem Text. Die Begründung zitiert kurz genau die Stelle, die die Aussage bestätigt oder widerlegt.",
-      "explain": "Eine richtige Entscheidung mit falscher oder fehlender Begründung bringt 0 Punkte; zusätzliche, irrelevante Sätze können den Punkt ebenfalls kosten.",
-      "source": "M25 Paper 2 markscheme conventions"
+      "prompt": "der Konsum / das Konsumverhalten (DE → EN)",
+      "answer": "consumption / consumer behaviour. Beispiel: Unser Konsumverhalten hat Folgen für die Umwelt und für die Menschen in den Produktionsländern.",
+      "explain": "konsumieren = to consume; die Konsumgesellschaft = consumer society; bewusst einkaufen = to shop mindfully.",
+      "source": "IB Language B guide 2020: theme Ein Planet für alle (Umwelt)"
     },
     {
-      "id": "de-rf-02",
-      "tile": "lesen-richtig-falsch",
+      "id": "de-wpl-13",
+      "tile": "wortschatz-planet",
       "type": "flash",
-      "prompt": "Typische Falle bei richtig/falsch-Aufgaben",
-      "answer": "Die Aussage verwendet ähnliche Wörter wie der Text, ändert aber ein Detail: eine Zahl, eine Zeitangabe (immer/manchmal, schon/noch nicht), eine Verneinung oder die Person, die etwas tut. Deshalb jedes Detail der Aussage mit dem Text vergleichen.",
-      "explain": "Achten Sie besonders auf Signalwörter wie anfangs, inzwischen, nur, kaum, bisher.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-rf-03",
-      "tile": "lesen-richtig-falsch",
-      "type": "short",
-      "prompt": "Text: „Seit dem letzten Schuljahr dürfen die Schülerinnen und Schüler der Oberstufe ihre Handys in der Mittagspause benutzen. Für die jüngeren Klassen bleibt das Verbot bestehen.“\n\nRichtig oder falsch? Belegen Sie Ihre Entscheidung mit Wörtern aus dem Text: Das Handyverbot wurde für alle Klassen aufgehoben. [1]",
-      "answer": "Falsch: Für die jüngeren Klassen bleibt das Verbot bestehen.",
-      "points": [
-        "Falsch + Begründung: (für die jüngeren Klassen) bleibt das Verbot bestehen (beide Teile nötig)"
-      ],
-      "marks": 1,
-      "explain": "„alle Klassen“ ist das geänderte Detail; der erste Satz allein widerlegt die Aussage nicht.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-rf-04",
-      "tile": "lesen-richtig-falsch",
-      "type": "short",
-      "prompt": "Text: „Anfangs belächelten die Nachbarn das Gartenprojekt auf dem alten Parkplatz. Inzwischen kommen sie selbst jeden Samstag zum Gießen und Ernten.“\n\nRichtig oder falsch? Belegen Sie Ihre Entscheidung mit Wörtern aus dem Text: Die Nachbarn waren von Anfang an begeistert. [1]",
-      "answer": "Falsch: Anfangs belächelten die Nachbarn das Gartenprojekt.",
-      "points": [
-        "Falsch + Begründung: anfangs belächelten die Nachbarn das (Garten)projekt (beide Teile nötig; „anfangs“ muss dabei sein)"
-      ],
-      "marks": 1,
-      "explain": "belächeln = sich über etwas lustig machen. „Inzwischen kommen sie …“ beschreibt die Gegenwart und widerlegt „von Anfang an“ nicht.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-rf-05",
-      "tile": "lesen-richtig-falsch",
-      "type": "short",
-      "prompt": "Text: „Obwohl Jana erst vor einem Jahr aus der Ukraine nach Dresden gekommen ist, dolmetscht sie inzwischen bei Elterngesprächen für andere Familien.“\n\nRichtig oder falsch? Belegen Sie Ihre Entscheidung mit Wörtern aus dem Text: Jana spricht schon gut Deutsch. [1]",
-      "answer": "Richtig: Sie dolmetscht inzwischen bei Elterngesprächen für andere Familien.",
-      "points": [
-        "Richtig + Begründung: (sie) dolmetscht (inzwischen) bei Elterngesprächen (für andere Familien) (beide Teile nötig)"
-      ],
-      "marks": 1,
-      "explain": "Die Aussage steht nicht wörtlich im Text, sondern muss erschlossen werden: Wer dolmetscht, spricht die Sprache gut.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-rf-06",
-      "tile": "lesen-richtig-falsch",
-      "type": "short",
-      "prompt": "Text: „Die Ausstellung, die ursprünglich nur bis Ende März laufen sollte, wurde wegen des großen Andrangs um zwei Monate verlängert.“\n\nRichtig oder falsch? Belegen Sie Ihre Entscheidung mit Wörtern aus dem Text: Die Ausstellung endet früher als geplant. [1]",
-      "answer": "Falsch: Sie wurde wegen des großen Andrangs um zwei Monate verlängert.",
-      "points": [
-        "Falsch + Begründung: (wurde wegen des großen Andrangs) um zwei Monate verlängert (beide Teile nötig)"
-      ],
-      "marks": 1,
-      "explain": "„ursprünglich … bis Ende März“ allein reicht nicht, weil es nur den alten Plan beschreibt.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-rf-07",
-      "tile": "lesen-richtig-falsch",
-      "type": "short",
-      "prompt": "Text: „Herr Okafor arbeitet tagsüber als Busfahrer. Abends trainiert er ehrenamtlich die C-Jugend des örtlichen Fußballvereins.“\n\nRichtig oder falsch? Belegen Sie Ihre Entscheidung mit Wörtern aus dem Text: Herr Okafor bekommt für das Training kein Geld. [1]",
-      "answer": "Richtig: Abends trainiert er ehrenamtlich die C-Jugend.",
-      "points": [
-        "Richtig + Begründung: (er trainiert) ehrenamtlich (die C-Jugend) (beide Teile nötig)"
-      ],
-      "marks": 1,
-      "explain": "Ein Schlüsselwort kann als Begründung reichen, wenn es die Aussage eindeutig beweist: ehrenamtlich = ohne Bezahlung.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-rf-08",
-      "tile": "lesen-richtig-falsch",
-      "type": "mcq",
-      "prompt": "Text: „Nur ein Drittel der Befragten gab an, regelmäßig Zeitung zu lesen; die Mehrheit informiert sich über soziale Medien.“\nAussage: Die meisten Befragten lesen regelmäßig Zeitung.\n\nWelche Antwort bekommt den Punkt?",
-      "options": [
-        "Falsch – die Mehrheit informiert sich über soziale Medien",
-        "Richtig – gab an, regelmäßig Zeitung zu lesen",
-        "Falsch – regelmäßig Zeitung zu lesen",
-        "Richtig – die Mehrheit informiert sich"
-      ],
-      "answer": "Falsch – die Mehrheit informiert sich über soziale Medien",
-      "explain": "Auch „nur ein Drittel der Befragten“ wäre eine gute Begründung. „Regelmäßig Zeitung zu lesen“ allein beweist nichts.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-rf-09",
-      "tile": "lesen-richtig-falsch",
-      "type": "mcq",
-      "prompt": "Text: „Das Festival findet seit 1998 jedes Jahr statt – mit einer Ausnahme: 2020 musste es ausfallen.“\nAussage: Das Festival hat seit 1998 ohne Unterbrechung stattgefunden.\n\nWelche Antwort bekommt den Punkt?",
-      "options": [
-        "Falsch – 2020 musste es ausfallen",
-        "Richtig – findet seit 1998 jedes Jahr statt",
-        "Falsch – seit 1998",
-        "Richtig – mit einer Ausnahme"
-      ],
-      "answer": "Falsch – 2020 musste es ausfallen",
-      "explain": "Der erste Teil des Satzes scheint die Aussage zu bestätigen; erst nach dem Gedankenstrich kommt die entscheidende Einschränkung.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-rf-10",
-      "tile": "lesen-richtig-falsch",
-      "type": "short",
-      "prompt": "Text: „Die Firma verspricht, bis 2030 klimaneutral zu sein. Kritiker bemängeln jedoch, dass sie bisher kaum konkrete Schritte unternommen hat.“\n\nRichtig oder falsch? Belegen Sie Ihre Entscheidung mit Wörtern aus dem Text: Die Firma hat schon viele Maßnahmen für den Klimaschutz umgesetzt. [1]",
-      "answer": "Falsch: Sie hat bisher kaum konkrete Schritte unternommen.",
-      "points": [
-        "Falsch + Begründung: (dass sie) bisher kaum konkrete Schritte unternommen hat (beide Teile nötig; nicht akzeptieren: verspricht, bis 2030 klimaneutral zu sein)"
-      ],
-      "marks": 1,
-      "explain": "Ein Versprechen ist keine Maßnahme. Das Wort „kaum“ (hardly) widerlegt „viele Maßnahmen“.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-syn-01",
-      "tile": "lesen-synonyme",
-      "type": "flash",
-      "prompt": "Strategie: „Finden Sie im Text das Wort mit der folgenden Bedeutung …“",
-      "answer": "Wortart und Form der Erklärung passen meist zum gesuchten Wort (Nomen → Nomen, Partizip → Partizip). Suchen Sie nur im angegebenen Absatz und schreiben Sie das Wort genau so ab, wie es im Text steht.",
-      "explain": "Bei Aufgaben „mit Wörtern aus dem Text“ werden Umschreibungen nicht akzeptiert, kleine Rechtschreibfehler aber schon.",
-      "source": "M25 Paper 2 markscheme conventions"
-    },
-    {
-      "id": "de-syn-02",
-      "tile": "lesen-synonyme",
-      "type": "flash",
-      "prompt": "Strategie: „Welches Wort könnte … im Text ersetzen?“",
-      "answer": "Lesen Sie den ganzen Satz und setzen Sie jede Option ein. Viele Wörter haben mehrere Bedeutungen (erfassen = verstehen oder registrieren); entscheidend ist die Bedeutung in genau diesem Kontext.",
-      "explain": "Die falschen Optionen sind oft Synonyme des Wortes in einer anderen Bedeutung.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-syn-03",
-      "tile": "lesen-synonyme",
-      "type": "mcq",
-      "prompt": "Text: „Die Ärztin konnte die Ursache der Krankheit schnell feststellen.“\nWelches Wort kann „feststellen“ im Text ersetzen?",
-      "options": [
-        "ermitteln",
-        "behaupten",
-        "befestigen",
-        "aufstellen"
-      ],
-      "answer": "ermitteln",
-      "explain": "Hier heißt feststellen „herausfinden“. In anderen Kontexten kann es auch „bemerken“ oder „sagen“ bedeuten.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-syn-04",
-      "tile": "lesen-synonyme",
-      "type": "mcq",
-      "prompt": "Text: „Viele Bürger zweifeln daran, dass das neue Gesetz etwas bewirkt.“\nWelches Wort kann „bewirkt“ im Text ersetzen?",
-      "options": [
-        "erreicht",
-        "bewertet",
-        "bewirbt",
-        "verhindert"
-      ],
-      "answer": "erreicht",
-      "explain": "etwas bewirken = eine Wirkung haben, etwas erreichen. „Bewirbt“ sieht ähnlich aus, gehört aber zu sich bewerben.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-syn-05",
-      "tile": "lesen-synonyme",
-      "type": "mcq",
-      "prompt": "Text: „Der Andrang beim Tag der offenen Tür war so groß, dass die Schule zusätzliche Führungen anbieten musste.“\nWelches Wort kann „Andrang“ ersetzen?",
-      "options": [
-        "Ansturm",
-        "Anfang",
-        "Anspruch",
-        "Anstand"
-      ],
-      "answer": "Ansturm",
-      "explain": "Andrang/Ansturm = viele Menschen wollen gleichzeitig hinein. Anspruch = claim, Anstand = decency.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-syn-06",
-      "tile": "lesen-synonyme",
-      "type": "mcq",
-      "prompt": "Text: „Die Schülerin wirkte bei der Präsentation gelassen, obwohl sie vorher sehr nervös gewesen war.“\nWelches Wort kann „gelassen“ ersetzen?",
-      "options": [
-        "ruhig",
-        "verlassen",
-        "aufgeregt",
-        "erlaubt"
-      ],
-      "answer": "ruhig",
-      "explain": "Falle: gelassen ist hier ein Adjektiv (calm), nicht das Partizip von lassen. „Obwohl … nervös“ zeigt den Gegensatz.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-syn-07",
-      "tile": "lesen-synonyme",
-      "type": "short",
-      "prompt": "Text: „Nach monatelangen Verhandlungen haben sich die Gewerkschaft und die Arbeitgeber endlich geeinigt. Die Löhne steigen ab Januar um fünf Prozent.“\n\nFinden Sie im Text das Wort mit der Bedeutung „Gespräche, in denen man eine Lösung sucht“. [1]",
-      "answer": "Verhandlungen",
-      "points": [
-        "Verhandlungen (akzeptieren: monatelangen Verhandlungen)"
-      ],
-      "marks": 1,
-      "explain": "Die Definition ist ein Plural-Nomen (Gespräche), also suchen Sie ein Plural-Nomen.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-syn-08",
-      "tile": "lesen-synonyme",
-      "type": "short",
-      "prompt": "Text: „Der Bürgermeister räumte ein, dass die Stadt beim Bau des Radwegs Fehler gemacht habe.“\n\nFinden Sie im Text den Ausdruck mit der Bedeutung „gab zu“. [1]",
-      "answer": "räumte … ein",
-      "points": [
-        "räumte (…) ein (akzeptieren: einräumen / räumte ein)"
-      ],
-      "marks": 1,
-      "explain": "Trennbare Verben stehen im Text oft getrennt (räumte … ein = gab … zu); die Definition steht im Präteritum, also auch die Antwort.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-syn-09",
-      "tile": "lesen-synonyme",
-      "type": "short",
-      "prompt": "Text: „Die Initiative stößt bei Jugendlichen auf große Resonanz: Schon in der ersten Woche meldeten sich über 200 Freiwillige.“\n\nFinden Sie im Text das Wort mit der Bedeutung „positive Reaktion, Interesse“. [1]",
-      "answer": "Resonanz",
-      "points": [
-        "Resonanz (akzeptieren: große Resonanz; nicht akzeptieren: Freiwillige)"
-      ],
-      "marks": 1,
-      "explain": "auf Resonanz stoßen = gut ankommen. Der Satz nach dem Doppelpunkt ist der Beweis dafür.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-syn-10",
-      "tile": "lesen-synonyme",
-      "type": "short",
-      "prompt": "Text: „Wegen der anhaltenden Trockenheit sind die Ernten in diesem Jahr deutlich geringer ausgefallen.“\n\nFinden Sie im Text das Wort mit der Bedeutung „lange dauernd“. [1]",
-      "answer": "anhaltenden",
-      "points": [
-        "anhaltenden (akzeptieren: anhaltend)"
-      ],
-      "marks": 1,
-      "explain": "Die Definition ist ein Adjektiv, also ist auch die Antwort ein Adjektiv; die Endung darf wie im Text bleiben.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-syn-11",
-      "tile": "lesen-synonyme",
-      "type": "mcq",
-      "prompt": "Welches Wort ist KEIN Synonym für „wichtig“?",
-      "options": [
-        "nebensächlich",
-        "bedeutend",
-        "wesentlich",
-        "entscheidend"
-      ],
-      "answer": "nebensächlich",
-      "explain": "nebensächlich = unimportant, secondary. Die anderen drei sind gute Alternativen zu „wichtig“ im Paper 1.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-bez-01",
-      "tile": "lesen-bezuege",
-      "type": "flash",
-      "prompt": "„Worauf bezieht sich das Wort …?“: Wie geht man vor?",
-      "answer": "Pronomen (er, sie, es, ihn, dies, deren, der …) beziehen sich meist auf ein Nomen davor. Prüfen Sie Genus, Numerus und die Verbform, setzen Sie das gefundene Nomen statt des Pronomens ein und lesen Sie den Satz noch einmal. Antworten Sie mit den Wörtern aus dem Text.",
-      "explain": "Die Form im Text (z. B. Dativ: Geräten) darf bleiben; entscheidend ist, dass das richtige Nomen genannt wird.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-bez-02",
-      "tile": "lesen-bezuege",
-      "type": "flash",
-      "prompt": "Worauf beziehen sich „dies“ oder „das“ am Satzanfang oft?",
-      "answer": "Oft nicht auf ein einzelnes Nomen, sondern auf die ganze Aussage davor. Beispiel: Viele Läden schließen schon um 18 Uhr. Dies ärgert vor allem Berufstätige. → dies = dass viele Läden schon um 18 Uhr schließen.",
-      "explain": "Bei solchen Aufgaben ist die Antwort ein Satzteil, nicht nur ein Wort; ein einzelnes Nomen (Läden) wäre unvollständig.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-bez-03",
-      "tile": "lesen-bezuege",
-      "type": "short",
-      "prompt": "Text: „Die Stadtbibliothek ist jetzt bis 22 Uhr geöffnet. Seitdem nutzen sie vor allem Studierende zum Lernen.“\n\nWorauf bezieht sich „sie“? Verwenden Sie Wörter aus dem Text. [1]",
-      "answer": "die Stadtbibliothek",
-      "points": [
-        "(die) Stadtbibliothek (nicht akzeptieren: Studierende)"
-      ],
-      "marks": 1,
-      "explain": "Studierende ist das Subjekt (nutzen, Plural); sie ist hier das Akkusativobjekt und meint die Bibliothek.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-bez-04",
-      "tile": "lesen-bezuege",
-      "type": "short",
-      "prompt": "Text: „Die Lehrer erklärten den Eltern das neue Konzept. Diese hatten jedoch viele Fragen.“\n\nWorauf bezieht sich „Diese“? [1]",
-      "answer": "den Eltern",
-      "points": [
-        "(den) Eltern (nicht akzeptieren: Lehrer)"
-      ],
-      "marks": 1,
-      "explain": "dieser/diese verweist meist auf das zuletzt genannte passende Nomen; Konzept ist Singular, also bleiben nur die Eltern.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-bez-05",
-      "tile": "lesen-bezuege",
-      "type": "short",
-      "prompt": "Text: „Tom hat seinem Bruder ein Fahrrad geschenkt, dessen Rahmen er selbst lackiert hatte.“\n\nWorauf bezieht sich „dessen“? [1]",
-      "answer": "(ein) Fahrrad",
-      "points": [
-        "(ein) Fahrrad (nicht akzeptieren: Bruder)"
-      ],
-      "marks": 1,
-      "explain": "Das Relativpronomen bezieht sich auf das direkt davorstehende Nomen; außerdem hat ein Fahrrad (nicht ein Bruder) einen Rahmen.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-bez-06",
-      "tile": "lesen-bezuege",
-      "type": "short",
-      "prompt": "Text: „Viele Jugendliche verbringen täglich mehr als vier Stunden am Handy. Fachleute warnen, dass dies den Schlaf beeinträchtigen kann.“\n\nWorauf bezieht sich „dies“? [1]",
-      "answer": "(dass viele Jugendliche) täglich mehr als vier Stunden am Handy verbringen",
-      "points": [
-        "(viele Jugendliche verbringen) täglich mehr als vier Stunden am Handy (nicht akzeptieren: Handy / Jugendliche allein)"
-      ],
-      "marks": 1,
-      "explain": "dies fasst den ganzen vorigen Satz zusammen. Eine Antwort mit nur einem Nomen ist unvollständig.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-bez-07",
-      "tile": "lesen-bezuege",
-      "type": "mcq",
-      "prompt": "Text: „Die Stadt hat den Bürgern versprochen, den Park zu erhalten. Daran wird sie jetzt gemessen.“\nWorauf bezieht sich „sie“?",
-      "options": [
-        "die Stadt",
-        "die Bürger",
-        "der Park",
-        "das Versprechen"
-      ],
-      "answer": "die Stadt",
-      "explain": "Das Verb wird (Singular) schließt die Bürger (Plural) aus; Park und Versprechen wären „er“ bzw. „es“.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-bez-08",
-      "tile": "lesen-bezuege",
-      "type": "mcq",
-      "prompt": "Text: „Lisa besuchte ihre Großmutter, die ihr von ihrer Kindheit auf dem Bauernhof erzählte.“\nWorauf bezieht sich „ihr“ in „die ihr … erzählte“?",
-      "options": [
-        "Lisa",
-        "die Großmutter",
-        "die Kindheit",
-        "der Bauernhof"
-      ],
-      "answer": "Lisa",
-      "explain": "ihr ist hier Dativ (jemandem erzählen) = Lisa. Das Possessivpronomen „ihrer Kindheit“ meint dagegen die Großmutter.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-bez-09",
-      "tile": "lesen-bezuege",
-      "type": "mcq",
-      "prompt": "Text: „Das Museum zeigt Werke junger Künstler, deren Arbeiten sonst kaum öffentlich zu sehen sind.“\nWorauf bezieht sich „deren“?",
-      "options": [
-        "junger Künstler",
-        "das Museum",
-        "Werke",
-        "Arbeiten"
-      ],
-      "answer": "junger Künstler",
-      "explain": "deren zeigt Besitz: die Arbeiten der jungen Künstler. „Werke, deren Arbeiten“ ergäbe keinen Sinn.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-bez-10",
-      "tile": "lesen-bezuege",
-      "type": "short",
-      "prompt": "Text: „Als die Fabrik schloss, verloren 300 Menschen ihre Arbeit. Viele von ihnen haben bis heute keine neue Stelle gefunden.“\n\nWorauf bezieht sich „ihnen“? [1]",
-      "answer": "(300) Menschen",
-      "points": [
-        "(300) Menschen (nicht akzeptieren: die Fabrik)"
-      ],
-      "marks": 1,
-      "explain": "ihnen ist Dativ Plural (von + Dativ); das einzige passende Plural-Nomen sind die 300 Menschen.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-lue-01",
-      "tile": "lesen-lueckentext",
-      "type": "flash",
-      "prompt": "Lückentext mit Konnektoren: die zwei Prüfschritte",
-      "answer": "1) Bedeutung: Welche logische Beziehung besteht? (Grund: weil, denn, deshalb; Gegensatz: obwohl, trotzdem, aber; Ziel: damit, um … zu; Folge: sodass, deshalb.) 2) Wortstellung: Steht das Verb danach am Ende, direkt nach dem Konnektor oder unverändert?",
-      "explain": "Wenn zwei Konnektoren inhaltlich passen, entscheidet fast immer die Wortstellung.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-lue-02",
-      "tile": "lesen-lueckentext",
-      "type": "flash",
-      "prompt": "Konnektoren für Gegensatz und Einschränkung, mit Wortstellung",
-      "answer": "obwohl (Verb am Ende), trotzdem/dennoch (Inversion), aber/doch (keine Änderung), jedoch (flexibel), zwar … aber, während (Gegensatz: Während Tom liest, schläft Lisa), im Gegensatz dazu (Inversion).",
-      "explain": "Diese Konnektoren braucht man auch im Paper 1, um Pro und Contra abzuwägen (Kriterium B: Struktur).",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-lue-03",
-      "tile": "lesen-lueckentext",
-      "type": "mcq",
-      "prompt": "Ich wollte ins Kino gehen, ___ ich musste für die Prüfung lernen.",
-      "options": [
-        "aber",
-        "obwohl",
-        "trotzdem",
-        "weil"
-      ],
-      "answer": "aber",
-      "explain": "Nach der Lücke folgt normale Wortstellung (ich musste), also ein Konnektor ohne Einfluss auf die Stellung: aber.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-lue-04",
-      "tile": "lesen-lueckentext",
-      "type": "mcq",
-      "prompt": "Sie spart jeden Monat Geld, ___ sie im Sommer nach Kanada reisen kann.",
-      "options": [
-        "damit",
-        "um",
-        "deshalb",
-        "denn"
-      ],
-      "answer": "damit",
-      "explain": "Ziel + Verb am Ende = damit. Mit um bräuchte man einen Infinitiv mit zu (um … zu reisen).",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-lue-05",
-      "tile": "lesen-lueckentext",
-      "type": "mcq",
-      "prompt": "Der Zug hatte Verspätung, ___ kamen wir zu spät zum Konzert.",
-      "options": [
-        "deshalb",
-        "weil",
-        "sodass",
-        "obwohl"
-      ],
-      "answer": "deshalb",
-      "explain": "Folge + Inversion (kamen wir) = deshalb. Mit sodass hieße es: sodass wir zu spät kamen.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-lue-06",
-      "tile": "lesen-lueckentext",
-      "type": "mcq",
-      "prompt": "___ das Wetter schlecht war, fand das Konzert im Freien statt.",
-      "options": [
-        "Obwohl",
-        "Trotzdem",
-        "Weil",
-        "Damit"
-      ],
-      "answer": "Obwohl",
-      "explain": "Gegensatz + Verb am Ende (war) = obwohl. Trotzdem bräuchte Inversion (Trotzdem fand …).",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-lue-07",
-      "tile": "lesen-lueckentext",
-      "type": "mcq",
-      "prompt": "Der Lärm war so laut, ___ niemand schlafen konnte.",
-      "options": [
-        "dass",
-        "damit",
-        "weil",
-        "deshalb"
-      ],
-      "answer": "dass",
-      "explain": "Feste Verbindung so … dass für eine Folge. damit drückt ein Ziel aus, das hier nicht gemeint ist.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-lue-08",
-      "tile": "lesen-lueckentext",
-      "type": "mcq",
-      "prompt": "Je früher man mit einer Fremdsprache anfängt, ___ leichter fällt sie einem.",
-      "options": [
-        "desto",
-        "als",
-        "wie",
-        "dann"
-      ],
-      "answer": "desto",
-      "explain": "Feste Verbindung je + Komparativ …, desto (oder umso) + Komparativ.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-lue-09",
-      "tile": "lesen-lueckentext",
-      "type": "short",
-      "prompt": "Ergänzen Sie die Lücken mit Konnektoren aus der Liste: deshalb – obwohl – denn – damit\n\n„Viele Städte bauen neue Radwege, (a) ___ mehr Menschen das Auto stehen lassen. (b) ___ das Radfahren gesünder ist, fahren viele weiterhin mit dem Auto.“ [2]",
-      "answer": "(a) damit (b) Obwohl",
-      "points": [
-        "(a) damit",
-        "(b) Obwohl (auch kleingeschrieben akzeptieren)"
-      ],
-      "marks": 2,
-      "explain": "(a) Ziel + Verb am Ende (lassen) = damit; denn und deshalb bräuchten das Verb auf Position 2. (b) Gegensatz + Verb am Ende = obwohl.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-lue-10",
-      "tile": "lesen-lueckentext",
-      "type": "short",
-      "prompt": "Ergänzen Sie die Lücken mit Konnektoren aus der Liste: trotzdem – weil – sondern – sodass\n\n„Das Projekt war nicht teuer, (a) ___ sogar günstiger als geplant. Es gab viele Probleme; (b) ___ wurde es pünktlich fertig.“ [2]",
-      "answer": "(a) sondern (b) trotzdem",
-      "points": [
-        "(a) sondern",
-        "(b) trotzdem"
-      ],
-      "marks": 2,
-      "explain": "(a) nicht … sondern korrigiert eine Verneinung. (b) Gegensatz + Inversion (wurde es) = trotzdem.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-lue-11",
-      "tile": "lesen-lueckentext",
-      "type": "mcq",
-      "prompt": "___ man im Ausland studiert, wird man schnell selbstständig.",
-      "options": [
-        "Wenn",
-        "Wann",
-        "Ob",
-        "Als ob"
-      ],
-      "answer": "Wenn",
-      "explain": "Bedingung oder Wiederholung in der Gegenwart = wenn. wann ist ein Fragewort, ob leitet indirekte Fragen ein.",
-      "source": "N25 Paper 2 style"
-    },
-    {
-      "id": "de-zuo-01",
-      "tile": "lesen-zuordnen",
-      "type": "flash",
-      "prompt": "Überschriften oder Fragen Absätzen zuordnen: Strategie",
-      "answer": "Lesen Sie zuerst jeden Absatz und fassen Sie seine Hauptidee in wenigen Wörtern zusammen. Vergleichen Sie dann mit den Optionen. Es gibt mehr Optionen als Absätze; Optionen, die nur ein Detail oder ein einzelnes Wort aus dem Absatz aufgreifen, sind oft Fallen.",
-      "explain": "Gesucht ist die Option, die den ganzen Absatz abdeckt, nicht die, die ein Wort wiederholt.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-zuo-02",
-      "tile": "lesen-zuordnen",
-      "type": "flash",
-      "prompt": "Passende Satzenden finden: Worauf achtet man?",
-      "answer": "Das Ende muss inhaltlich zum Text und grammatisch zum Anfang passen. Ein Anfang mit „…, weil“ verlangt einen Nebensatz mit Verb am Ende, „…, um“ verlangt zu + Infinitiv, nach einem Relativpronomen braucht man das passende Verb.",
-      "explain": "Wenn Sie das Satzende mit Wörtern aus dem Text schreiben, muss meist das Verb dabei sein; ein Nomen allein ist unvollständig.",
-      "source": "M25 Paper 2 markscheme conventions"
-    },
-    {
-      "id": "de-zuo-03",
-      "tile": "lesen-zuordnen",
-      "type": "mcq",
-      "prompt": "Absatz: „Schon um sechs Uhr klingelt bei Familie Berger der Wecker. Während die Eltern Frühstück machen, packen die Kinder ihre Schultaschen. Um sieben verlassen alle das Haus.“\nWelche Überschrift passt am besten?",
-      "options": [
-        "Ein ganz normaler Morgen",
-        "Ärger in der Schule",
-        "Ein entspannter Sonntag",
-        "Die neue Wohnung"
-      ],
-      "answer": "Ein ganz normaler Morgen",
-      "explain": "Der Absatz beschreibt eine typische Morgenroutine; Schule wird nur indirekt erwähnt (Schultaschen).",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-zuo-04",
-      "tile": "lesen-zuordnen",
-      "type": "mcq",
-      "prompt": "Absatz aus einem Interview: „Wer bei uns mitmachen möchte, braucht keine Vorkenntnisse. Es reicht, wenn man einmal pro Woche zwei Stunden Zeit hat und gern mit Kindern arbeitet.“\nWelche Frage passt zu diesem Absatz?",
-      "options": [
-        "Welche Voraussetzungen braucht man?",
-        "Wie wurde der Verein gegründet?",
-        "Was kostet die Mitgliedschaft?",
-        "Welche Erfolge hatte der Verein?"
-      ],
-      "answer": "Welche Voraussetzungen braucht man?",
-      "explain": "Vorkenntnisse, Zeit und Freude an der Arbeit mit Kindern sind Voraussetzungen.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-zuo-05",
-      "tile": "lesen-zuordnen",
-      "type": "mcq",
-      "prompt": "Text: „Die Schule hat ein Repair-Café gegründet, in dem Schüler kaputte Geräte reparieren. Ziel ist es, weniger Elektroschrott zu produzieren.“\nSatzanfang: Die Schüler reparieren Geräte, um …",
-      "options": [
-        "weniger Elektroschrott zu produzieren.",
-        "weniger Elektroschrott produzieren.",
-        "dass weniger Elektroschrott entsteht.",
-        "weil sie weniger Elektroschrott wollen."
-      ],
-      "answer": "weniger Elektroschrott zu produzieren.",
-      "explain": "Inhaltlich passen mehrere Enden, aber nach um braucht man zu + Infinitiv.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-zuo-06",
-      "tile": "lesen-zuordnen",
-      "type": "mcq",
-      "prompt": "Text: „Nach dem Umzug nach Zürich vermisste Aylin zunächst ihre Freunde. Erst im Schwimmverein fand sie Anschluss.“\nSatzanfang: Aylin fand neue Freunde, nachdem …",
-      "options": [
-        "sie in den Schwimmverein eingetreten war.",
-        "sie vermisste ihre Freunde.",
-        "nach Zürich umgezogen.",
-        "ihre Freunde zu vermissen."
-      ],
-      "answer": "sie in den Schwimmverein eingetreten war.",
-      "explain": "Anschluss finden = Kontakt und Freunde finden. Nur die erste Option passt inhaltlich und grammatisch (Verb am Ende).",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-zuo-07",
-      "tile": "lesen-zuordnen",
-      "type": "mcq",
-      "prompt": "Absatz: „Kritiker sehen das Projekt skeptisch. Sie befürchten, dass die Mieten im Viertel steigen, sobald es schicke Cafés und Galerien gibt.“\nWelche Überschrift passt am besten?",
-      "options": [
-        "Sorgen vor steigenden Mieten",
-        "Neue Cafés eröffnen bald",
-        "Galerien suchen Künstler",
-        "Das Viertel wird billiger"
-      ],
-      "answer": "Sorgen vor steigenden Mieten",
-      "explain": "Cafés und Galerien sind nur Details; die Hauptidee ist die Befürchtung der Kritiker.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-zuo-08",
-      "tile": "lesen-zuordnen",
-      "type": "mcq",
-      "prompt": "Bei einer Zuordnungsaufgabe gibt es acht Überschriften für vier Absätze. Was folgt daraus?",
-      "options": [
-        "Vier Überschriften bleiben übrig und passen zu keinem Absatz.",
-        "Jede Überschrift passt zu zwei Absätzen.",
-        "Man darf jede Überschrift mehrmals verwenden.",
-        "Man muss für jeden Absatz zwei Überschriften wählen."
-      ],
-      "answer": "Vier Überschriften bleiben übrig und passen zu keinem Absatz.",
-      "explain": "Die übrigen Optionen sind Ablenker. Jede Option wird höchstens einmal verwendet.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-zuo-09",
-      "tile": "lesen-zuordnen",
-      "type": "short",
-      "prompt": "Text: „Die Gemeinde hat die alte Bahnhofshalle gekauft und will sie in ein Kulturzentrum umbauen, in dem Konzerte, Lesungen und Ausstellungen stattfinden sollen.“\n\nErgänzen Sie den Satz mit Wörtern aus dem Text: Die Gemeinde möchte die Bahnhofshalle … [1]",
-      "answer": "in ein Kulturzentrum umbauen.",
-      "points": [
-        "in ein Kulturzentrum umbauen (Verb muss dabei sein; nicht akzeptieren: ein Kulturzentrum / kaufen)"
-      ],
-      "marks": 1,
-      "explain": "„möchte“ verlangt einen Infinitiv am Ende; ohne umbauen ist der Satz unvollständig.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-zuo-10",
-      "tile": "lesen-zuordnen",
-      "type": "short",
-      "prompt": "Text: „Weil immer mehr Menschen online einkaufen, müssen viele kleine Buchhandlungen schließen. Einige überleben, indem sie Lesungen veranstalten und Kaffee anbieten.“\n\nErgänzen Sie den Satz mit Wörtern aus dem Text: Einige Buchhandlungen überleben, weil sie … [1]",
-      "answer": "Lesungen veranstalten und Kaffee anbieten.",
-      "points": [
-        "Lesungen veranstalten (und Kaffee anbieten) / Kaffee anbieten (Verb muss dabei sein; eine der beiden Aktivitäten genügt)"
-      ],
-      "marks": 1,
-      "explain": "Der Satzanfang mit weil verlangt das Verb am Ende, genau wie im Text nach indem.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-kurz-01",
-      "tile": "lesen-kurzantworten",
-      "type": "flash",
-      "prompt": "Kurze Antworten im Leseverstehen: drei Regeln",
-      "answer": "1) Kurz antworten, meist mit Wörtern aus dem Text. 2) Vollständig antworten: Wenn die Antwort ein Verb braucht, muss es dabei sein. 3) Nichts Überflüssiges oder Falsches hinzufügen; Zusatzinformationen, die den Fokus verschieben, kosten den Punkt.",
-      "explain": "Abschreiben ganzer Absätze ist riskant: Steht darin etwas Falsches oder Irrelevantes, gibt es 0 Punkte.",
-      "source": "M25 Paper 2 markscheme conventions"
-    },
-    {
-      "id": "de-kurz-02",
-      "tile": "lesen-kurzantworten",
-      "type": "flash",
-      "prompt": "Was bedeuten Klammern und Schrägstriche in einem Paper-2-Markscheme?",
-      "answer": "Wörter in Klammern sind optional: Man darf sie schreiben, sie sind aber nicht nötig. Ein Schrägstrich (/) trennt mehrere richtige Antworten. Rechtschreib- und Grammatikfehler werden akzeptiert, solange sich die Bedeutung nicht ändert.",
-      "explain": "Die Spalten heißen „Richtige Antwort“, „Kann akzeptiert werden“ und „Nicht akzeptieren“: so sind auch die Markschemes in dieser App aufgebaut.",
-      "source": "M25 Paper 2 markscheme conventions"
-    },
-    {
-      "id": "de-kurz-03",
-      "tile": "lesen-kurzantworten",
-      "type": "short",
-      "prompt": "Text: „Die Tafel in Kassel verteilt jede Woche Lebensmittel an rund 800 Haushalte. Die Waren stammen von Supermärkten, die sie sonst wegwerfen müssten.“\n\nWoher kommen die Lebensmittel? [1]",
-      "answer": "von Supermärkten",
-      "points": [
-        "(von) Supermärkten (die sie sonst wegwerfen müssten) (nicht akzeptieren: von der Tafel)"
-      ],
-      "marks": 1,
-      "explain": "Die Tafel verteilt die Lebensmittel, sie produziert sie nicht; die Frage zielt auf die Herkunft.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-kurz-04",
-      "tile": "lesen-kurzantworten",
-      "type": "short",
-      "prompt": "Text: „Seit sie eine Brille trägt, hat Emma keine Kopfschmerzen mehr. Vorher konnte sie die Tafel kaum lesen.“\n\nNennen Sie ein Problem, das Emma hatte, bevor sie eine Brille trug. [1]",
-      "answer": "Sie konnte die Tafel kaum lesen.",
-      "points": [
-        "(sie konnte) die Tafel kaum lesen / (sie hatte) Kopfschmerzen (eines genügt)"
-      ],
-      "marks": 1,
-      "explain": "„Keine Kopfschmerzen mehr“ heißt, dass sie vorher Kopfschmerzen hatte: Beide Antworten stehen im Text.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-kurz-05",
-      "tile": "lesen-kurzantworten",
-      "type": "short",
-      "prompt": "Text: „Der Verein bietet Schwimmkurse für Erwachsene an, die als Kind nie schwimmen gelernt haben. Viele Teilnehmende kommen aus Ländern, in denen es kaum Schwimmbäder gibt.“\n\nFür wen sind die Kurse gedacht? [1]",
-      "answer": "für Erwachsene, die als Kind nie schwimmen gelernt haben",
-      "points": [
-        "(für) Erwachsene, die als Kind nie schwimmen gelernt haben (nicht akzeptieren: Erwachsene allein / Menschen aus anderen Ländern)"
-      ],
-      "marks": 1,
-      "explain": "„Erwachsene“ allein ist unvollständig; der Relativsatz bestimmt die Zielgruppe genau.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-kurz-06",
-      "tile": "lesen-kurzantworten",
-      "type": "short",
-      "prompt": "Text: „Um Wasser zu sparen, hat die Schule in allen Toiletten Spartasten eingebaut. Außerdem wird der Schulgarten nur noch mit Regenwasser gegossen.“\n\nNennen Sie eine Maßnahme der Schule zum Wassersparen. [1]",
-      "answer": "Sie hat in allen Toiletten Spartasten eingebaut.",
-      "points": [
-        "(hat in allen Toiletten) Spartasten eingebaut / (der Schulgarten wird) nur noch mit Regenwasser gegossen (eine Maßnahme genügt; Verb muss dabei sein)"
-      ],
-      "marks": 1,
-      "explain": "Bei „Nennen Sie eine …“ genügt eine Antwort. Zwei Antworten, von denen eine falsch ist, kosten den Punkt.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-kurz-07",
-      "tile": "lesen-kurzantworten",
-      "type": "mcq",
-      "prompt": "Text: „Kevin hat den Ferienjob im Hotel angenommen, obwohl er schlecht bezahlt ist, denn er möchte Erfahrungen in der Gastronomie sammeln.“\nFrage: Warum hat Kevin den Job angenommen? Welche Antwort bekommt den Punkt?",
-      "options": [
-        "weil er Erfahrungen in der Gastronomie sammeln möchte",
-        "weil der Job gut bezahlt ist",
-        "weil er schlecht bezahlt ist und Erfahrungen sammeln möchte",
-        "weil er im Hotel wohnen möchte"
-      ],
-      "answer": "weil er Erfahrungen in der Gastronomie sammeln möchte",
-      "explain": "Die dritte Antwort enthält den richtigen Grund, fügt aber eine Information hinzu, die kein Grund ist (schlecht bezahlt): Der Punkt geht verloren.",
-      "source": "M25 Paper 2 markscheme conventions"
-    },
-    {
-      "id": "de-kurz-08",
-      "tile": "lesen-kurzantworten",
-      "type": "mcq",
-      "prompt": "Text: „Die Autorin schrieb ihren ersten Roman nachts, weil sie tagsüber als Krankenpflegerin arbeitete.“\nFrage: Wann schrieb die Autorin ihren ersten Roman?",
-      "options": [
-        "nachts",
-        "tagsüber",
-        "als Krankenpflegerin",
-        "nach ihrem Studium"
-      ],
-      "answer": "nachts",
-      "explain": "Die Frage „Wann?“ verlangt eine Zeitangabe; „tagsüber“ gehört zur Arbeit, nicht zum Schreiben.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-kurz-09",
-      "tile": "lesen-kurzantworten",
-      "type": "short",
-      "prompt": "Text: „Nach dem Hochwasser halfen Hunderte Freiwillige, die Keller leer zu pumpen und den Schlamm von den Straßen zu räumen.“\n\nWobei halfen die Freiwilligen? Nennen Sie eine Tätigkeit. [1]",
-      "answer": "die Keller leer zu pumpen",
-      "points": [
-        "die Keller leer (zu) pumpen / den Schlamm von den Straßen (zu) räumen (Verb muss dabei sein; nicht akzeptieren: Keller / Schlamm allein)"
-      ],
-      "marks": 1,
-      "explain": "Eine Tätigkeit ist eine Handlung: Ohne Verb ist die Antwort unvollständig.",
-      "source": "M25 Paper 2 style"
-    },
-    {
-      "id": "de-kurz-10",
-      "tile": "lesen-kurzantworten",
-      "type": "short",
-      "prompt": "Text: „Die Ärztin rät Jugendlichen, das Handy eine Stunde vor dem Schlafengehen auszuschalten, da das blaue Licht den Schlaf stört.“\n\nWarum soll man das Handy vor dem Schlafen ausschalten? [1]",
-      "answer": "Weil das blaue Licht den Schlaf stört.",
-      "points": [
-        "(da/weil) das blaue Licht den Schlaf stört (nicht akzeptieren: blaues Licht allein / weil die Ärztin es rät)"
-      ],
-      "marks": 1,
-      "explain": "Der Grund steht nach da; „das blaue Licht“ allein nennt die Ursache, aber nicht die Wirkung.",
-      "source": "M25 Paper 2 style"
+      "prompt": "shopping spree / impulse buy (EN → DE)",
+      "answer": "der Kaufrausch / der Spontankauf (auch: der Impulskauf). Beispiel: Am Black Friday geraten viele in einen Kaufrausch und kaufen Dinge, die sie gar nicht brauchen.",
+      "explain": "Verwandt: der Rabatt (discount), der Warenkorb (online basket), die Wegwerfmode (fast fashion).",
+      "source": "IB Language B guide 2020: theme Ein Planet für alle (Umwelt)"
     }
   ]
 }

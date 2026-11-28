@@ -3,478 +3,242 @@
   "papers": [
     {
       "id": "german-b-hl-mock-a",
-      "title": "Practice paper A",
-      "minutes": 90,
-      "total": 60,
-      "instructions": "Beantworten Sie alle Fragen auf Deutsch. Teil A (15 Punkte): Lesen Sie den Text; wenn die Aufgabe es verlangt, antworten Sie mit Wörtern aus dem Text. Rechtschreibfehler werden akzeptiert, wenn die Bedeutung klar bleibt. Teil B (15 Punkte): Grammatik und Wortschatz. Teil C (30 Punkte): eine Schreibaufgabe mit 450–600 Wörtern. Empfohlene Zeit: Teil A 25 Minuten, Teil B 15 Minuten, Teil C 50 Minuten. In den Markschemes sind Wörter in Klammern optional, und / trennt mehrere richtige Antworten.",
+      "title": "Practice paper A: Blog – gesunde Ernährung",
+      "minutes": 60,
+      "total": 30,
+      "instructions": "Semestertest-Format: ein Blogeintrag auf Deutsch, HL 450–600 Wörter, 60 Minuten. Empfohlen: 5 Minuten planen, 45 Minuten schreiben, 10 Minuten Korrektur lesen. Im echten IB-Paper 1 HL wählt man eine von drei Aufgaben und eine von drei Textsorten; hier ist die Textsorte Blog vorgegeben. Turf bewertet mit den IB-Kriterien für Paper 1 HL: A Sprache (12), B Botschaft (12), C Konzeptuelles Verständnis (6) = 30. Im Test vergibt die Lehrkraft bis zu 50 Punkte.",
       "sections": [
         {
-          "title": "Teil A: Leseverstehen (15 Punkte)",
+          "title": "Schreiben: Blogeintrag (30 Punkte)",
           "cases": [
             {
-              "title": "Text A – Reparieren statt wegwerfen",
-              "text": "Im Repair-Café „Zweite Chance“ bekommen kaputte Geräte ein zweites Leben – und ihre Besitzer neues Selbstvertrauen.\n\n[1] Jeden zweiten Samstag riecht es im Gemeindesaal der Lutherkirche nach Lötzinn und frischem Kaffee. Auf langen Tischen liegen Toaster, Fahrräder, Kopfhörer und Wollpullover mit Löchern. Dahinter sitzen Menschen mit Lupen und Schraubenziehern, davor warten Besucherinnen und Besucher geduldig mit einer Nummer in der Hand. Manche sind zum ersten Mal hier, andere kommen seit Jahren regelmäßig. Willkommen im Repair-Café „Zweite Chance“, einem von vielen Hundert solcher Treffpunkte in Deutschland.\n\n[2] Die Idee ist einfach: Wer ein kaputtes Gerät hat, bringt es vorbei und repariert es gemeinsam mit ehrenamtlichen Helfern. Eine Gebühr wird nicht verlangt, eine Spende für Ersatzteile ist aber willkommen. „Wir sind kein kostenloser Reparaturservice“, betont die Gründerin Martina Albrecht, eine pensionierte Elektroingenieurin. „Die Leute sollen danebensitzen, zuschauen und selbst Hand anlegen. Nur so verlieren sie die Angst vor dem Innenleben ihrer Geräte.“\n\n[3] Als Albrecht das Café vor sechs Jahren gründete, hatte sie mit ein paar Neugierigen gerechnet. Doch schon zum ersten Termin kamen über vierzig Menschen, viele von ihnen mit Geräten, die sie jahrelang im Keller aufbewahrt hatten, weil sie sich nicht davon trennen konnten. Inzwischen helfen zwanzig Freiwillige mit, darunter zwei Schneiderinnen, ein Fahrradmechaniker und ein Informatikstudent, der sich um Laptops und Smartphones kümmert. Rund zwei Drittel der mitgebrachten Gegenstände können repariert werden. Die meisten Gäste sind Rentner und junge Familien, doch immer häufiger kommen auch Schülerinnen und Schüler.\n\n[4] Für viele Besucher geht es zunächst ums Geld. Eine neue Kaffeemaschine kostet schnell achtzig Euro, die Reparatur im Café oft nur ein Ersatzteil für wenige Euro. Albrecht sieht jedoch einen größeren Zusammenhang. Jedes Jahr landen in Deutschland Hunderttausende Tonnen Elektroschrott im Müll, und für die Herstellung neuer Geräte werden wertvolle Rohstoffe verbraucht. „Das nachhaltigste Produkt ist eines, das man schon besitzt“, sagt sie.\n\n[5] Ganz ohne Hindernisse läuft die Arbeit allerdings nicht. Viele Hersteller verkleben Akkus oder verwenden Spezialschrauben, sodass sich die Geräte kaum öffnen lassen. Ersatzteile sind häufig teuer oder überhaupt nicht erhältlich. Deshalb unterstützt das Café die Forderung nach einem „Recht auf Reparatur“: Hersteller sollen verpflichtet werden, Ersatzteile und Reparaturanleitungen über viele Jahre bereitzustellen. Auch die Europäische Union hat inzwischen Regeln in diese Richtung beschlossen.\n\n[6] Für den 17-jährigen Jonas, der heute mit seiner defekten Spielkonsole gekommen ist, zählt vor allem das Erfolgserlebnis. Zwei Stunden lang hat er unter Anleitung des Informatikstudenten gelötet, dann leuchtet das Display wieder. „Ich hätte nie gedacht, dass ich so etwas selbst schaffe“, sagt er und grinst. Nächsten Monat will er wiederkommen – diesmal nicht als Besucher, sondern als Helfer. Für Martina Albrecht ist genau das der schönste Lohn: „Wir reparieren hier nicht nur Dinge, sondern auch das Vertrauen der Menschen in ihre eigenen Fähigkeiten.“",
+              "title": "Aufgabe – Thema: Gesundheit und gesunde Ernährung",
+              "text": "Bewertet wird nach drei Kriterien: A Sprache (12 Punkte), B Botschaft (12 Punkte), C Konzeptuelles Verständnis (6 Punkte). Achten Sie auf Situation, Zweck und Leser, behandeln Sie alle Teile der Aufgabe und verwenden Sie die Konventionen eines Blogs.",
               "questions": [
                 {
                   "id": "1",
-                  "tile": "lesen-zuordnen",
-                  "type": "short",
-                  "prompt": "Wählen Sie die passende Antwort (A, B, C oder D). Der Text will vor allem …\nA. vor den Gefahren von Elektroschrott warnen.\nB. eine Initiative und ihre Ziele vorstellen.\nC. für neue, langlebige Elektrogeräte werben.\nD. Anleitungen für Reparaturen zu Hause geben.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Richtige Antwort: B [1]"
-                  ],
-                  "model": "B. Der Text stellt das Repair-Café „Zweite Chance“, seine Arbeitsweise und seine Ziele vor. Elektroschrott (A) ist nur ein Aspekt in Absatz 4, und Anleitungen (D) gibt der Text nicht.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "2",
-                  "tile": "lesen-richtig-falsch",
-                  "type": "short",
-                  "prompt": "Richtig oder falsch? Belegen Sie Ihre Entscheidung mit einem kurzen Zitat aus dem Text. Den Punkt gibt es nur für Entscheidung und Zitat zusammen. (Absatz 2)\nDie Besucher müssen für eine Reparatur bezahlen.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Richtige Antwort: Falsch – Eine Gebühr wird nicht verlangt [1]",
-                    "Beide Teile (Falsch + Begründung) sind für den Punkt nötig.",
-                    "Nicht akzeptieren: eine Spende für Ersatzteile ist (aber) willkommen (widerlegt die Aussage nicht)"
-                  ],
-                  "model": "Falsch – „Eine Gebühr wird nicht verlangt.“",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "3",
-                  "tile": "lesen-richtig-falsch",
-                  "type": "short",
-                  "prompt": "Richtig oder falsch? Belegen Sie Ihre Entscheidung mit einem kurzen Zitat aus dem Text. Den Punkt gibt es nur für Entscheidung und Zitat zusammen. (Absatz 2)\nMartina Albrecht hat beruflich Erfahrung mit Technik.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Richtige Antwort: Richtig – (eine) pensionierte Elektroingenieurin [1]",
-                    "Beide Teile (Richtig + Begründung) sind für den Punkt nötig.",
-                    "Nicht akzeptieren: die Gründerin Martina Albrecht / Wir sind kein kostenloser Reparaturservice"
-                  ],
-                  "model": "Richtig – Sie ist „eine pensionierte Elektroingenieurin“.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "4",
-                  "tile": "lesen-richtig-falsch",
-                  "type": "short",
-                  "prompt": "Richtig oder falsch? Belegen Sie Ihre Entscheidung mit einem kurzen Zitat aus dem Text. Den Punkt gibt es nur für Entscheidung und Zitat zusammen. (Absatz 3)\nZum ersten Termin kamen weniger Menschen, als Albrecht erwartet hatte.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Richtige Antwort: Falsch – (Doch schon zum ersten Termin) kamen über vierzig Menschen [1]",
-                    "Beide Teile (Falsch + Begründung) sind für den Punkt nötig.",
-                    "Nicht akzeptieren: hatte sie mit ein paar Neugierigen gerechnet (zeigt nur die Erwartung, nicht das Ergebnis)"
-                  ],
-                  "model": "Falsch – „Doch schon zum ersten Termin kamen über vierzig Menschen.“",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "5",
-                  "tile": "lesen-bezuege",
-                  "type": "short",
-                  "prompt": "Worauf bezieht sich das Wort „die“ in „…, die sie jahrelang im Keller aufbewahrt hatten“ (Absatz 3)? Antworten Sie mit dem Wortlaut des Textes.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Richtige Antwort: (mit) Geräten [1]",
-                    "Kann akzeptiert werden: Geräte",
-                    "Nicht akzeptieren: Menschen / viele von ihnen"
-                  ],
-                  "model": "Geräten",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "6",
-                  "tile": "lesen-bezuege",
-                  "type": "short",
-                  "prompt": "Worauf bezieht sich das Wort „der“ in „…, der sich um Laptops und Smartphones kümmert“ (Absatz 3)? Antworten Sie mit dem Wortlaut des Textes.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Richtige Antwort: (ein) Informatikstudent [1]",
-                    "Nicht akzeptieren: Fahrradmechaniker / Freiwillige"
-                  ],
-                  "model": "ein Informatikstudent",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "7",
-                  "tile": "lesen-synonyme",
-                  "type": "short",
-                  "prompt": "Finden Sie in den Absätzen 4 und 5 das Wort mit der folgenden Bedeutung: Materialien aus der Natur, die man für die Produktion braucht.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Richtige Antwort: Rohstoffe [1]",
-                    "Kann akzeptiert werden: wertvolle Rohstoffe",
-                    "Nicht akzeptieren: Ersatzteile / Elektroschrott"
-                  ],
-                  "model": "Rohstoffe",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "8",
-                  "tile": "lesen-synonyme",
-                  "type": "short",
-                  "prompt": "Finden Sie in den Absätzen 4 und 5 das Wort mit der folgenden Bedeutung: Schwierigkeiten.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Richtige Antwort: Hindernisse [1]",
-                    "Nicht akzeptieren: Spezialschrauben / Forderung"
-                  ],
-                  "model": "Hindernisse",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "9",
-                  "tile": "lesen-lueckentext",
-                  "type": "short",
-                  "prompt": "Wählen Sie für jede Lücke in der Zusammenfassung den passenden Konnektor aus der Liste. Achten Sie auf Bedeutung und Wortstellung.\n\nViele Besucher kommen zunächst ins Repair-Café, [ a ] eine Reparatur dort viel billiger ist als ein neues Gerät. Für Martina Albrecht geht es aber nicht nur ums Geld, [ b ] auch um die Umwelt.\n\nA. obwohl   B. deshalb   C. weil   D. trotzdem   E. sondern   F. damit",
-                  "marks": 2,
-                  "markscheme": [
-                    "a: C (weil) [1]",
-                    "b: E (sondern) [1]",
-                    "Akzeptieren: das Wort statt des Buchstabens (weil / sondern)."
-                  ],
-                  "model": "a: C (weil) – Grund und Verb am Ende (ist). b: E (sondern) – feste Verbindung nicht nur … sondern auch.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "10",
-                  "tile": "lesen-zuordnen",
-                  "type": "short",
-                  "prompt": "Ergänzen Sie den Satz mit Wörtern aus Absatz 5.\nViele Geräte sind schwer zu öffnen, weil die Hersteller …",
-                  "marks": 1,
-                  "markscheme": [
-                    "Richtige Antwort: Akkus verkleben oder Spezialschrauben verwenden [1]",
-                    "Kann akzeptiert werden: Akkus verkleben / Spezialschrauben verwenden (eins genügt); die Wortstellung des Textes (verkleben Akkus) wird toleriert.",
-                    "Nicht akzeptieren: ohne Verb (Akkus / Spezialschrauben) / Ersatzteile sind teuer"
-                  ],
-                  "model": "… Akkus verkleben oder Spezialschrauben verwenden.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "11",
-                  "tile": "lesen-zuordnen",
-                  "type": "short",
-                  "prompt": "Ergänzen Sie den Satz mit Wörtern aus Absatz 5.\nDas „Recht auf Reparatur“ würde Hersteller dazu verpflichten, …",
-                  "marks": 1,
-                  "markscheme": [
-                    "Richtige Antwort: Ersatzteile und Reparaturanleitungen (über viele Jahre) bereitzustellen [1]",
-                    "Kann akzeptiert werden: Ersatzteile (über viele Jahre) bereitzustellen / Reparaturanleitungen (über viele Jahre) bereitzustellen",
-                    "Nicht akzeptieren: ohne Verb (Ersatzteile und Reparaturanleitungen)"
-                  ],
-                  "model": "… Ersatzteile und Reparaturanleitungen über viele Jahre bereitzustellen.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "12",
-                  "tile": "lesen-kurzantworten",
-                  "type": "short",
-                  "prompt": "Beantworten Sie die Frage (Absatz 6): Was ist Jonas bei seinem Besuch im Repair-Café am wichtigsten?",
-                  "marks": 1,
-                  "markscheme": [
-                    "Richtige Antwort: (das) Erfolgserlebnis [1]",
-                    "Nicht akzeptieren: seine (defekte) Spielkonsole / das Display leuchtet wieder"
-                  ],
-                  "model": "das Erfolgserlebnis",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "13",
-                  "tile": "lesen-bezuege",
-                  "type": "short",
-                  "prompt": "Worauf bezieht sich das Wort „das“ in „Für Martina Albrecht ist genau das der schönste Lohn“ (Absatz 6)? Antworten Sie mit Wörtern des Textes.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Richtige Antwort: (dass Jonas / er nächsten Monat) als Helfer wiederkommen will [1]",
-                    "Kann akzeptiert werden: (diesmal) nicht als Besucher, sondern als Helfer (wiederkommen)",
-                    "Nicht akzeptieren: wiederkommen (allein) / das Erfolgserlebnis / das Display leuchtet wieder"
-                  ],
-                  "model": "Dass Jonas nächsten Monat wiederkommen will, „diesmal nicht als Besucher, sondern als Helfer“.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "14",
-                  "tile": "lesen-kurzantworten",
-                  "type": "short",
-                  "prompt": "Wählen Sie die passende Antwort (A, B, C oder D). Mit dem letzten Satz des Textes meint Martina Albrecht, dass die Besucher …\nA. den Helfern mehr vertrauen als den Herstellern.\nB. sich nach einer gelungenen Reparatur selbst mehr zutrauen.\nC. ihre Geräte in Zukunft vorsichtiger behandeln.\nD. den Wert ihrer alten Geräte besser einschätzen.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Richtige Antwort: B [1]"
-                  ],
-                  "model": "B. „Das Vertrauen der Menschen in ihre eigenen Fähigkeiten“ heißt Selbstvertrauen; Jonas’ Satz „Ich hätte nie gedacht, dass ich so etwas selbst schaffe“ ist das Beispiel dafür.",
-                  "answer": "",
-                  "unit": ""
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Teil B: Grammatik und Wortschatz (15 Punkte)",
-          "cases": [
-            {
-              "title": "Grammatik",
-              "text": "Bearbeiten Sie jeden Satz nach der Anweisung. Jede Aufgabe bringt 1 Punkt, wenn nicht anders angegeben. Kleine Rechtschreibfehler werden toleriert, Fehler in der geprüften Form nicht.",
-              "questions": [
-                {
-                  "id": "15",
-                  "tile": "passiv",
-                  "type": "short",
-                  "prompt": "Setzen Sie den Satz ins Passiv (Präsens): Die Freiwilligen reparieren jeden Samstag etwa fünfzig Geräte.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Jeden Samstag werden (von den Freiwilligen) etwa fünfzig Geräte repariert. [1]",
-                    "Kann akzeptiert werden: Etwa fünfzig Geräte werden jeden Samstag (von den Freiwilligen) repariert.",
-                    "Nicht akzeptieren: wird … repariert (Singular) / wurden … repariert (falsche Zeit)"
-                  ],
-                  "model": "Jeden Samstag werden von den Freiwilligen etwa fünfzig Geräte repariert.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "16",
-                  "tile": "passiv",
-                  "type": "short",
-                  "prompt": "Setzen Sie den Satz ins Passiv (Perfekt): Man hat die alte Fabrik in ein Jugendzentrum umgebaut.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Die alte Fabrik ist in ein Jugendzentrum umgebaut worden. [1]",
-                    "Nicht akzeptieren: … umgebaut geworden / hat … umgebaut worden / von man"
-                  ],
-                  "model": "Die alte Fabrik ist in ein Jugendzentrum umgebaut worden.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "17",
-                  "tile": "konjunktiv-1",
-                  "type": "short",
-                  "prompt": "Setzen Sie in die indirekte Rede: Die Gründerin sagt: „Wir haben schon über tausend Geräte gerettet.“",
-                  "marks": 1,
-                  "markscheme": [
-                    "Die Gründerin sagt, sie hätten schon über tausend Geräte gerettet. [1]",
-                    "Kann akzeptiert werden: …, dass sie schon über tausend Geräte gerettet hätten.",
-                    "Nicht akzeptieren: sie haben … gerettet (Konjunktiv I ist hier gleich dem Indikativ, deshalb Konjunktiv II) / sie habe (Singular) / wir hätten"
-                  ],
-                  "model": "Die Gründerin sagt, sie hätten schon über tausend Geräte gerettet.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "18",
-                  "tile": "konjunktiv-2",
-                  "type": "short",
-                  "prompt": "Formulieren Sie einen irrealen Bedingungssatz (Konjunktiv II): Es gibt in unserer Stadt kein Repair-Café. Ich kann meinen Laptop nicht reparieren lassen.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Wenn es in unserer Stadt ein Repair-Café gäbe, könnte ich meinen Laptop reparieren lassen. [1]",
-                    "Kann akzeptiert werden: Gäbe es in unserer Stadt ein Repair-Café, könnte ich … / Wenn es … ein Repair-Café geben würde, könnte ich … / … würde ich meinen Laptop reparieren lassen",
-                    "Nicht akzeptieren: Verneinung nicht umgekehrt (kein Repair-Café … nicht reparieren) / Indikativ (gibt, kann)"
-                  ],
-                  "model": "Wenn es in unserer Stadt ein Repair-Café gäbe, könnte ich meinen Laptop reparieren lassen.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "19",
-                  "tile": "relativsaetze",
-                  "type": "short",
-                  "prompt": "Verbinden Sie die Sätze mit einem Relativsatz: Der Student hilft bei Laptops. Seine Eltern haben ein Elektrogeschäft.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Der Student, dessen Eltern ein Elektrogeschäft haben, hilft bei Laptops. [1]",
-                    "Nicht akzeptieren: deren / dem / seine Eltern im Relativsatz / Relativsatz ohne Verb am Ende"
-                  ],
-                  "model": "Der Student, dessen Eltern ein Elektrogeschäft haben, hilft bei Laptops.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "20",
-                  "tile": "relativsaetze",
-                  "type": "short",
-                  "prompt": "Verbinden Sie die Sätze mit einem Relativsatz: Das ist die Konsole. Jonas hat zwei Stunden an der Konsole gearbeitet.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Das ist die Konsole, an der Jonas zwei Stunden gearbeitet hat. [1]",
-                    "Nicht akzeptieren: die Jonas … daran gearbeitet hat / an die / wo Jonas …"
-                  ],
-                  "model": "Das ist die Konsole, an der Jonas zwei Stunden gearbeitet hat.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "21",
-                  "tile": "adjektivendungen",
-                  "type": "short",
-                  "prompt": "Ergänzen Sie die Endungen: Mit ein__ alt__ Lötkolben und groß__ Geduld reparierte er das kaputt__ Radio.",
-                  "marks": 2,
-                  "markscheme": [
-                    "Mit einem alten Lötkolben und großer Geduld reparierte er das kaputte Radio.",
-                    "Alle vier Endungen richtig (einem, alten, großer, kaputte): 2 Punkte.",
-                    "Zwei oder drei Endungen richtig: 1 Punkt; weniger als zwei: 0 Punkte."
-                  ],
-                  "model": "Mit einem alten Lötkolben und großer Geduld reparierte er das kaputte Radio.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "22",
-                  "tile": "zeiten",
-                  "type": "short",
-                  "prompt": "Ergänzen Sie die Verben in der passenden Zeit: Nachdem Jonas die Konsole ______ (öffnen), ______ (sehen) er sofort das Problem.",
-                  "marks": 1,
-                  "markscheme": [
-                    "geöffnet hatte … sah [1]",
-                    "Beide Formen sind für den Punkt nötig.",
-                    "Nicht akzeptieren: geöffnet hat / öffnete … sah / hat gesehen"
-                  ],
-                  "model": "Nachdem Jonas die Konsole geöffnet hatte, sah er sofort das Problem.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "23",
-                  "tile": "konnektoren-wortstellung",
-                  "type": "short",
-                  "prompt": "Verbinden Sie die Sätze mit „obwohl“: Die Reparatur war schwierig. Jonas gab nicht auf.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Obwohl die Reparatur schwierig war, gab Jonas nicht auf. [1]",
-                    "Kann akzeptiert werden: Jonas gab nicht auf, obwohl die Reparatur schwierig war.",
-                    "Nicht akzeptieren: Obwohl die Reparatur war schwierig … / …, Jonas gab nicht auf (fehlende Inversion)"
-                  ],
-                  "model": "Obwohl die Reparatur schwierig war, gab Jonas nicht auf.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "24",
-                  "tile": "nominalisierung",
-                  "type": "short",
-                  "prompt": "Nominalisieren Sie den Nebensatz: Weil die Preise für Ersatzteile gestiegen sind, kommen mehr Menschen ins Repair-Café.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Wegen der gestiegenen Preise für Ersatzteile kommen mehr Menschen ins Repair-Café. [1]",
-                    "Kann akzeptiert werden: Aufgrund der gestiegenen Preise … / Wegen des Anstiegs der Ersatzteilpreise / der Preise für Ersatzteile …",
-                    "Nicht akzeptieren: Wegen die gestiegenen Preise (falscher Kasus) / weil-Satz bleibt stehen"
-                  ],
-                  "model": "Wegen der gestiegenen Preise für Ersatzteile kommen mehr Menschen ins Repair-Café.",
-                  "answer": "",
-                  "unit": ""
-                }
-              ]
-            },
-            {
-              "title": "Wortschatz",
-              "text": "Wortschatz zu den Themen „Ein Planet für alle“ und „Soziale Organisation“.",
-              "questions": [
-                {
-                  "id": "25",
-                  "tile": "wortschatz-planet",
-                  "type": "short",
-                  "prompt": "Ersetzen Sie das Wort in Klammern durch ein Synonym.\na) Die Stadt will den Plastikmüll (verringern).\nb) Diese Maßnahme ist (sehr wichtig).",
-                  "marks": 2,
-                  "markscheme": [
-                    "a) reduzieren / vermindern / senken / verkleinern [1]",
-                    "b) entscheidend / wesentlich / bedeutend / unverzichtbar [1]",
-                    "Akzeptieren: jedes andere passende Synonym in der richtigen Form. Nicht akzeptieren: äußerst wichtig / wichtig (wiederholt das Wort)."
-                  ],
-                  "model": "a) Die Stadt will den Plastikmüll reduzieren. b) Diese Maßnahme ist entscheidend.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "26",
-                  "tile": "wortschatz-planet",
-                  "type": "short",
-                  "prompt": "Bilden Sie das passende Nomen zu „nachhaltig“ und ergänzen Sie den Satz: Die ______ spielt für viele junge Konsumenten eine immer größere Rolle.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Nachhaltigkeit [1]",
-                    "Nicht akzeptieren: Nachhaltung / Nachhaltheit"
-                  ],
-                  "model": "Die Nachhaltigkeit spielt für viele junge Konsumenten eine immer größere Rolle.",
-                  "answer": "",
-                  "unit": ""
-                },
-                {
-                  "id": "27",
-                  "tile": "wortschatz-soziale-org",
-                  "type": "short",
-                  "prompt": "Wie heißt das Wort? Eine Tätigkeit, die man freiwillig und ohne Bezahlung für die Gemeinschaft ausübt, nennt man ein ______.",
-                  "marks": 1,
-                  "markscheme": [
-                    "Ehrenamt [1]",
-                    "Nicht akzeptieren: ehrenamtlich (Adjektiv) / Ehrenamtlicher (Person)"
-                  ],
-                  "model": "Eine Tätigkeit, die man freiwillig und ohne Bezahlung für die Gemeinschaft ausübt, nennt man ein Ehrenamt.",
-                  "answer": "",
-                  "unit": ""
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "title": "Teil C: Schreiben (30 Punkte)",
-          "cases": [
-            {
-              "title": "Schreibaufgabe (Thema: Soziale Organisation)",
-              "text": "Bewertet wird nach drei Kriterien: A Sprache (12 Punkte), B Botschaft (12 Punkte), C Textsorte und Konventionen (6 Punkte). Achten Sie auf Adressat, Kontext und Zweck.",
-              "questions": [
-                {
-                  "id": "28",
-                  "tile": "rede-interview-bericht",
+                  "tile": "blog-kriterien",
                   "type": "essay",
-                  "prompt": "Schreiben Sie 450–600 Wörter. Wählen Sie eine der drei Textsorten unten.\n\nIn Deutschland wird diskutiert, ob alle jungen Menschen nach der Schule ein verpflichtendes Gesellschaftsjahr leisten sollen, zum Beispiel in einem Pflegeheim, in einem Naturschutzprojekt oder bei der Feuerwehr. Der Jugendgemeinderat Ihrer Stadt veranstaltet zu diesem Thema eine öffentliche Diskussionsveranstaltung und hat Sie eingeladen, die Sicht der Jugendlichen zu vertreten. Wägen Sie in Ihrem Beitrag die Argumente für und gegen ein solches Pflichtjahr ab, bringen Sie eigene Erfahrungen mit ehrenamtlichem Engagement ein und machen Sie zum Schluss einen eigenen Vorschlag.\n\nTextsorten: Rede – Artikel – E-Mail",
+                  "prompt": "Schreiben Sie einen Blogeintrag. Schreiben Sie 450–600 Wörter.\n\nIhre Klasse hat zwei Wochen lang an der Aktion „Fit statt Fast Food“ teilgenommen: kein Fast Food, keine gesüßten Getränke und jeden Tag ein selbst gemachtes Pausenbrot. Sie schreiben regelmäßig einen Blog, den vor allem Jugendliche in Ihrem Alter lesen. Verfassen Sie einen Blogeintrag, in dem Sie von Ihren Erfahrungen während der Aktion berichten, erklären, warum es vielen Jugendlichen schwerfällt, sich gesund zu ernähren, und Ihren Lesern Tipps geben, wie sie im Schulalltag gesünder essen können.\n\nTextsorte: Blog",
                   "marks": 30,
                   "markscheme": [
-                    "Marking: three criteria, added together. A Sprache /12 + B Botschaft /12 + C Textsorte und Konventionen (conceptual understanding) /6 = /30. Use the band that fits best overall, then the higher or lower mark in the band. Word count is not penalised directly, but a response well under 450 words rarely develops its ideas enough for the upper B bands.",
+                    "Marking: three criteria, added together: A Sprache /12 + B Botschaft /12 + C Konzeptuelles Verständnis /6 = /30. Use a best-fit approach: find the band that describes the response best overall, then give the higher or lower mark in that band depending on how fully the descriptors are met.",
+                    "Text type: the semester test sets the blog, so there is no choice of text type (in the real HL Paper 1 the candidate chooses one of three tasks and one of three text types per task). Under C, judge whether the response really works as a blog for the stated readers, not whether a blog was a good choice.",
+                    "Length: HL 450–600 words. The word count is not penalised as such, but a response well below 450 words rarely develops its ideas enough for the top bands in B, and going far beyond 600 words earns nothing extra.",
                     "Kriterium A – Sprache, 0: The response does not reach the standard of the 1–3 band.",
-                    "Kriterium A – Sprache, 1–3: Limited control. Vocabulary only sometimes suits the task; mainly simple sentences with a few attempts at complex ones; frequent errors in basic and complex structures make the text hard to follow.",
-                    "Kriterium A – Sprache, 4–6: Partly effective. Vocabulary generally suits the task and shows some range; basic structures mostly correct; some complex structures attempted (e.g. Nebensätze, Perfekt/Präteritum), but errors in them sometimes blur the meaning.",
-                    "Kriterium A – Sprache, 7–9: Effective and mostly accurate. Varied, task-appropriate vocabulary including some idiomatic expressions; a range of basic and complex structures (e.g. Konjunktiv II, Passiv, Relativsätze, zweiteilige Konnektoren) used successfully; occasional errors do not get in the way of communication.",
-                    "Kriterium A – Sprache, 10–12: Very effective and mostly accurate. Precise, nuanced vocabulary and idioms chosen deliberately to strengthen the message; complex structures selected for effect rather than displayed; only minor slips, mainly in complex structures.",
+                    "Kriterium A – Sprache, 1–3: Limited command of the language. Vocabulary only sometimes suits the task; mostly basic structures with a few attempts at more complex ones; errors in both basic and complex structures get in the way of meaning.",
+                    "Kriterium A – Sprache, 4–6: Partly effective command. Vocabulary generally suits the task and shows some variety; a mix of basic and some more complex structures; basic structures are mostly accurate, but errors in the complex ones sometimes obscure meaning.",
+                    "Kriterium A – Sprache, 7–9: Effective and mostly accurate command. Varied, task-appropriate vocabulary including idiomatic expressions; a range of basic and complex structures is used effectively; occasional errors, basic or complex, do not get in the way of communication.",
+                    "Kriterium A – Sprache, 10–12: Very effective and mostly accurate command. Nuanced, varied vocabulary and idioms chosen on purpose to strengthen the message; complex structures are selected to sharpen communication rather than shown off; only minor slips, mainly in complex structures, and none of them hinder understanding.",
+                    "Kriterium A, note: errors do not all weigh the same. A one-off slip in an otherwise controlled structure (e.g. one wrong auxiliary among many correct Perfekt forms) counts less than a repeated error that shows a structure has not been mastered, and less than an error that obscures meaning. Unfinished sentence structures (omissions) count as errors.",
                     "Kriterium B – Botschaft, 0: The response does not reach the standard of the 1–3 band.",
-                    "Kriterium B – Botschaft, 1–3: Task only partly fulfilled. Only a few ideas relate to the Pflichtjahr debate; ideas are stated without development; weak structure and cohesion make the message hard to follow.",
-                    "Kriterium B – Botschaft, 4–6: Task generally fulfilled. Some relevant ideas, outlined but not fully developed, or all parts of the task touched only superficially; some supporting details; mostly logical order with some cohesive devices.",
-                    "Kriterium B – Botschaft, 7–9: Task fulfilled. Most ideas relevant and developed with details and examples; all parts of the task (Pro, Contra, eigene Erfahrung, Vorschlag) are covered, though focus may slip at times; clear structure with a range of cohesive devices.",
-                    "Kriterium B – Botschaft, 10–12: Task fulfilled effectively. All ideas relevant and fully developed with well-chosen, persuasive examples; every part of the task is covered in depth and the focus never slips; a coherent structure in which each point builds on the last.",
-                    "Kriterium C – Textsorte und Konventionen, 0: The response does not reach the standard of the 1–2 band.",
-                    "Kriterium C – Textsorte und Konventionen, 1–2: The chosen text type generally does not suit the context, purpose or audience; register and tone are inappropriate; few recognisable conventions.",
-                    "Kriterium C – Textsorte und Konventionen, 3–4: The text type generally suits the task; register and tone suit the audience in places but fluctuate (e.g. switching between Sie and du); some features typical of the selected text type.",
-                    "Kriterium C – Textsorte und Konventionen, 5–6: The text type suits the context, purpose and audience; register and tone are consistently appropriate; the features expected of the selected text type are used throughout.",
-                    "Note: a response that ignores audience, context and purpose (e.g. a general essay on volunteering with no link to the event) can score 0 for B and C even if the language is strong. Neither factual accuracy nor the opinion itself is assessed; any well-argued position, including support for a compulsory year, can reach the top bands.",
-                    "Kernaspekte: verpflichtendes Gesellschaftsjahr – Diskussionsveranstaltung des Jugendgemeinderats – Sicht der Jugendlichen – Argumente dafür und dagegen abwägen – eigene Erfahrungen mit Ehrenamt – eigener Vorschlag.",
-                    "Kriterium B, erwartete Inhalte: Bezug zum Anlass (Veranstaltung, Rolle als Vertreter/in der Jugendlichen) und kurze Erklärung der Idee eines Pflichtjahres.",
-                    "Kriterium B, mögliche Argumente dafür: Personalmangel in Pflege, Kitas und Katastrophenschutz; Zusammenhalt verschiedener sozialer Gruppen; Orientierung nach der Schule; Verantwortung, Geduld und soziale Kompetenzen lernen.",
-                    "Kriterium B, mögliche Argumente dagegen: Zwang widerspricht dem Sinn von Engagement, unmotivierte Helfer schaden der Qualität; Eingriff in die persönliche Freiheit; Verzögerung von Studium oder Ausbildung; finanzielle Probleme bei geringer Bezahlung; einseitige Belastung der jungen Generation; ersetzt kein bezahltes Fachpersonal.",
-                    "Kriterium B, eigene Erfahrungen: ein konkretes Beispiel (z. B. CAS-Projekt, Sportverein, Nachhilfe, Tafel, Feuerwehr), das mit der Argumentation verknüpft wird und nicht nur erzählt.",
-                    "Kriterium B, Vorschlag: konkret und begründet, z. B. Freiwilligendienste attraktiver machen (Bezahlung, Anrechnung für Studium oder Ausbildung, Information an Schulen), ein kürzerer Dienst mit freier Wahl des Bereichs oder ein Pflichtangebot statt einer Dienstpflicht.",
-                    "Kriterium C, Textsortenwahl – Rede: geeignet. Der Anlass ist eine öffentliche Veranstaltung; eine Rede spricht das anwesende Publikum direkt an, kann überzeugen und lädt zur Diskussion ein.",
-                    "Kriterium C, Textsortenwahl – Artikel: generell geeignet. Er erlaubt eine sachliche, ausgewogene Darstellung, erreicht das Publikum der Veranstaltung aber nur indirekt (z. B. als Beitrag in der Lokal- oder Schülerzeitung vor der Veranstaltung); der Bezug zum Anlass muss klar sein.",
-                    "Kriterium C, Textsortenwahl – E-Mail: generell ungeeignet. Sie erreicht nur einzelne Empfänger (z. B. die Vorsitzende des Jugendgemeinderats) statt des Publikums; denkbar nur, wenn klar wird, dass die E-Mail als schriftliche Stellungnahme weitergegeben oder vorgelesen wird. Wenn Kontext, Adressat und Zweck klar gestaltet sind, kann eine Textsorte eine Stufe höher eingeordnet werden.",
-                    "Kriterium C, Register und Ton: formell (Sie-Form gegenüber Gemeinderat und Publikum), sachlich-abwägend, aber engagiert und überzeugend.",
-                    "Kriterium C, Konventionen der Rede: Anrede und Begrüßung; Vorstellung und Absichtserklärung; direkte Ansprache des Publikums; rhetorische Mittel (rhetorische Fragen, Aufzählungen, Appell); erkennbare Gliederung mit Überleitungen; Schluss mit Zusammenfassung oder Appell und Dank, evtl. Einladung zu Fragen.",
-                    "Kriterium C, Konventionen des Artikels: Überschrift (evtl. Unterzeile), Name des Verfassers, Datum; Einleitung, Hauptteil, Schluss; journalistische Elemente wie Zitate oder Zahlen.",
-                    "Kriterium C, Konventionen der E-Mail: Betreff, passende formelle Anrede und Schlussformel, klar formulierter Anlass.",
-                    "Kriterium A, Sprache für die oberen Bänder (Beispiele): Konjunktiv II für Hypothesen (Wenn alle mithelfen würden, …), Passiv (Das Jahr sollte angerechnet werden), Relativsätze, Nominalstil, zweiteilige Konnektoren (zwar … aber, einerseits … andererseits, je … desto), Redewendungen (mit anpacken, über den Tellerrand schauen)."
+                    "Kriterium B – Botschaft, 1–3: Task only partly fulfilled. Few ideas relate to the task and the link to it is often unclear; ideas are stated without development and with hardly any supporting detail; weak organisation and poor or missing cohesive devices make the message hard to follow.",
+                    "Kriterium B – Botschaft, 4–6: Task generally fulfilled. Some ideas are relevant; some parts of the task are covered, or all parts only superficially; ideas are outlined with some details and examples but not fully developed; a mostly logical order with some cohesive devices, though there may be moments of confusion.",
+                    "Kriterium B – Botschaft, 7–9: Task fulfilled. Most ideas are relevant and the link to the task is clear; all parts of the task are covered, even if the focus slips now and then; ideas are developed with details and examples; clear paragraphing and a range of cohesive devices deliver the message with little or no ambiguity.",
+                    "Kriterium B – Botschaft, 10–12: Task fulfilled effectively. All ideas are relevant and the link to the task is precise throughout; every part of the task is covered fully and the focus never slips; ideas are fully developed with well-chosen details and examples that explain and persuade; a logical, coherent structure and a range of cohesive devices make the message easy to follow.",
+                    "Kriterium B, note: facts are not checked and the candidate's own opinion is not judged. Invented figures, surveys or anecdotes are fine as long as they hang together and support the ideas.",
+                    "Kriterium C – Konzeptuelles Verständnis, 0: The response does not reach the standard of the 1–2 band.",
+                    "Kriterium C – Konzeptuelles Verständnis, 1–2: Limited conceptual understanding. The response hardly reads as a blog for the stated readers (e.g. an essay or a letter with a title on top); register and tone do not suit the context, purpose and readers; few recognisable blog conventions.",
+                    "Kriterium C – Konzeptuelles Verständnis, 3–4: Conceptual understanding mostly shown. The response generally works as a blog for the readers; register and tone suit the task in places but fluctuate (e.g. switching between ihr and Sie, or from chatty to essay-like); some blog conventions are used.",
+                    "Kriterium C – Konzeptuelles Verständnis, 5–6: Conceptual understanding fully shown. The blog clearly fits the context, purpose and readers; register and tone are appropriate throughout; the blog conventions are fully incorporated.",
+                    "Kriterium C, note: balance all three elements (fit to context and readers, register and tone, conventions) to reach the mark. A complete checklist of conventions with the wrong register does not reach 5–6.",
+                    "Kernaspekte: Aktion „Fit statt Fast Food“ – eigene Erfahrungen – Gründe, warum gesunde Ernährung Jugendlichen schwerfällt – Tipps für gesünderes Essen im Schulalltag – Leser: Jugendliche (eigener Blog).",
+                    "Kriterium B, Bezug zum Anlass: Die Aktion (zwei Wochen, kein Fast Food, keine gesüßten Getränke, selbst gemachtes Pausenbrot) wird klar genannt; der Eintrag ist als Rückblick oder Bilanz erkennbar.",
+                    "Kriterium B, Erfahrungen: mehr als ein konkretes Erlebnis (z. B. Heißhunger, Verzicht in der Pause, Reaktionen von Freunden oder Familie, Veränderungen bei Konzentration, Schlaf oder Laune), persönlich und mit Details erzählt, nicht nur aufgezählt. Die Erfahrungen dürfen positiv, negativ oder gemischt sein.",
+                    "Kriterium B, Gründe: mindestens zwei nachvollziehbar erklärte Gründe, z. B. Zeitmangel und volle Stundenpläne, Preis und Taschengeld, Werbung und soziale Medien, Gruppendruck und Gewohnheiten, das Angebot in Mensa, Kiosk oder Automaten, Stress, fehlende Kochkenntnisse.",
+                    "Kriterium B, Tipps: konkrete, realistische und begründete Tipps für den Schulalltag (z. B. Pausenbrot am Vorabend vorbereiten, Wasserflasche statt Limo, Obst oder Nüsse als Snack, gemeinsam kochen, Wünsche an die Mensa richten). Eine reine Liste ohne Begründung bleibt eher im Band 4–6.",
+                    "Kriterium B, Hinweis: Auch eine kritische Bilanz der Aktion („hat mir nichts gebracht“) kann die oberen Bänder erreichen, wenn alle drei Teile der Aufgabe entwickelt sind.",
+                    "Kriterium C, Textsorte: Der Blog ist vorgegeben und passt, weil er persönliche Erfahrungen subjektiv und lebendig mit einer breiten jungen Leserschaft teilt und zum Austausch in den Kommentaren einlädt. Ein Text, der wie ein Aufsatz oder ein sachlicher Bericht klingt, erfüllt die Textsorte nur teilweise.",
+                    "Kriterium C, Register und Ton: informell bis semiformell (die Leser sind Gleichaltrige), ihr- oder du-Form durchgehend; persönlich, ehrlich, motivierend und gern humorvoll, aber nicht belehrend.",
+                    "Kriterium A, Sprache für die oberen Bänder (Beispiele): Themenwortschatz (sich ausgewogen ernähren, Heißhunger auf Süßes, auf etwas verzichten, versteckter Zucker, das Pausenbrot); Perfekt und Präteritum für die Erfahrungen; Konjunktiv II (Ich wäre fast schwach geworden; Wenn die Mensa … anbieten würde, …); Passiv (In der Mensa werden … angeboten); je … desto; zum einen … zum anderen; Redewendungen (schwach werden, in Versuchung kommen, den inneren Schweinehund überwinden).",
+                    "Kriterium C, Blog-Konventionen: Titel; Datum (evtl. Uhrzeit); Begrüßung bzw. Leseranrede; klarer Anlass am Anfang (Erlebnis, Anekdote, konkreter Vorfall); Ich-Form; direkte Ansprache und Fragen an die Leser; abschließende Bemerkung mit Aufruf zum Kommentieren; Signatur; ggf. sparsam Emojis, Hashtags oder Link-Hinweise.",
+                    "Musterlösung: eine mögliche Antwort auf dem Niveau der oberen Bänder in allen drei Kriterien. Andere Inhalte, Meinungen und Strukturen können genauso gut bewertet werden."
                   ],
-                  "model": "Sehr geehrte Mitglieder des Jugendgemeinderats, sehr geehrte Damen und Herren, liebe Mitschülerinnen und Mitschüler,\n\nvielen Dank für die Einladung. Ich besuche die elfte Klasse einer Schule hier in unserer Stadt, und ich möchte heute die Sicht derjenigen vertreten, um die es in dieser Debatte eigentlich geht: die Sicht der Jugendlichen. Soll jeder junge Mensch nach der Schule ein Jahr lang verpflichtend der Gesellschaft dienen? Auf den ersten Blick klingt diese Idee sympathisch. Auf den zweiten Blick ist sie jedoch komplizierter, als viele glauben.\n\nLassen Sie mich mit den Argumenten beginnen, die für ein Pflichtjahr sprechen. Erstens leidet unsere Gesellschaft unter einem enormen Personalmangel, vor allem in der Pflege. Wenn jedes Jahr Hunderttausende junge Menschen in Krankenhäusern, Pflegeheimen oder Kindergärten mithelfen würden, wäre das eine spürbare Entlastung. Zweitens würde ein solches Jahr Menschen zusammenbringen, die sich sonst nie begegnen: die Abiturientin aus dem Villenviertel und den Auszubildenden aus der Hochhaussiedlung. Gerade in einer Zeit, in der viele von einer Spaltung der Gesellschaft sprechen, ist das kein kleiner Vorteil. Drittens lernt man in einem solchen Jahr Dinge, die in keinem Lehrplan stehen: Verantwortung, Geduld und den Umgang mit Menschen, die Hilfe brauchen.\n\nIch weiß, wovon ich spreche. Im Rahmen meines CAS-Programms gebe ich seit einem Jahr jeden Dienstag Nachhilfe für Kinder aus geflüchteten Familien. Am Anfang war ich unsicher und hatte das Gefühl, eher zu stören als zu helfen. Inzwischen freue ich mich jede Woche auf diese Stunden, denn ich habe gemerkt, wie viel ich selbst dabei lerne – nicht nur über Mathematik, sondern auch über meine eigenen Vorurteile.\n\nUnd genau hier liegt mein wichtigster Einwand gegen ein Pflichtjahr. Ich habe mich freiwillig engagiert, und das ist der Grund, warum es funktioniert. Wer gezwungen wird, ist selten motiviert. Stellen Sie sich einen frustrierten Neunzehnjährigen vor, der lieber studieren würde und nun ein Jahr lang in einem Pflegeheim arbeiten muss. Wäre den alten Menschen damit wirklich geholfen? Außerdem darf man nicht vergessen, dass ein Pflichtjahr den Start ins Berufsleben verzögert und für Jugendliche aus ärmeren Familien ein echtes finanzielles Problem sein kann, wenn das Jahr kaum bezahlt wird. Und schließlich stellt sich eine grundsätzliche Frage: Ist es gerecht, ausgerechnet der jungen Generation, die ohnehin unter großem Leistungsdruck steht, eine zusätzliche Pflicht aufzuerlegen?\n\nWas schlage ich also vor? Statt eines Zwangs brauchen wir ein Angebot, das so attraktiv ist, dass möglichst viele es freiwillig annehmen. Konkret heißt das: Ein Freiwilliges Soziales Jahr sollte so bezahlt werden, dass man davon leben kann. Es sollte bei der Vergabe von Studien- und Ausbildungsplätzen angerechnet werden, und jede Schule sollte ihre Schülerinnen und Schüler schon in der Oberstufe über die Möglichkeiten informieren. Je besser die Bedingungen sind, desto mehr junge Menschen werden sich freiwillig melden – davon bin ich fest überzeugt.\n\nMeine Damen und Herren, wir Jugendlichen sind nicht gegen Engagement. Im Gegenteil: Viele von uns möchten mit anpacken. Aber wir möchten ernst genommen werden und selbst entscheiden, wo und wie wir helfen. Geben Sie uns gute Gründe statt neuer Pflichten, und Sie werden überrascht sein, wie viele von uns Ja sagen.\n\nVielen Dank für Ihre Aufmerksamkeit. Ich freue mich jetzt auf Ihre Fragen und auf die Diskussion.",
+                  "model": "Zwei Wochen ohne Pommes und Cola – mein ehrliches Fazit\nSonntag, 22. November 2026, 17:45 Uhr | #fitstattfastfood\n\nHallo, ihr Lieben!\n\nKennt ihr das? Es ist Viertel nach eins, die letzte Stunde hat sich endlos gezogen, und auf dem Weg zum Bus lockt der Dönerladen an der Ecke. Genau so sah mein Schulalltag bis vor Kurzem aus. Dann hat uns unsere Klassenlehrerin zur Aktion „Fit statt Fast Food“ überredet: zwei Wochen lang kein Fast Food, keine gesüßten Getränke und jeden Tag ein selbst gemachtes Pausenbrot. Heute ist der letzte Tag, und ich möchte euch erzählen, wie es mir ergangen ist.\n\nEhrlich gesagt war ich am Anfang ziemlich skeptisch. Schon am zweiten Tag hatte ich nachmittags einen solchen Heißhunger auf Süßes, dass ich fast schwach geworden wäre. Gerettet hat mich meine Freundin Lea, die ihre Apfelstücke mit mir geteilt hat. Nach ungefähr einer Woche ist dann etwas passiert, womit ich nicht gerechnet hatte: Ich war im Unterricht viel konzentrierter, und das typische Tief nach dem Mittagessen blieb einfach aus. Je weniger Zucker ich gegessen habe, desto weniger habe ich ihn vermisst – das hätte ich nie gedacht! Auch zu Hause hat die Aktion Spuren hinterlassen: Mein kleiner Bruder hat mich anfangs ausgelacht, als ich abends mein Pausenbrot geschmiert habe. Inzwischen fragt er jeden Abend, ob ich ihm auch eins mache.\n\nWarum fällt es uns Jugendlichen eigentlich so schwer, uns gesund zu ernähren? Ich glaube, dafür gibt es mehrere Gründe. Zum einen fehlt uns oft schlicht die Zeit. Wer bis zum Nachmittag Unterricht hat und danach noch zum Training muss, greift eben zu dem, was schnell geht. Zum anderen ist ungesundes Essen überall: an jeder Ecke, in jeder Werbung und in jedem zweiten Instagram-Post. Hinzu kommt, dass ein Burger oft billiger ist als ein frischer Salat, und unser Taschengeld ist nun mal knapp. Außerdem isst man im Stress oft nebenbei, ohne darauf zu achten, was eigentlich auf dem Teller liegt. Und seien wir ehrlich: Mit Freunden zum Imbiss zu gehen, gehört für viele einfach dazu.\n\nTrotzdem bin ich überzeugt, dass gesunde Ernährung kein Luxus sein muss. Deshalb hier meine drei besten Tipps, die sich bei mir bewährt haben:\n\n1. Bereitet euer Pausenbrot am Abend vorher vor. Ein belegtes Vollkornbrot und ein Stück Obst sind in fünf Minuten fertig, und morgens müsst ihr euch um nichts mehr kümmern. So spart ihr auch das Geld, das ihr sonst am Kiosk ausgeben würdet.\n2. Habt immer eine Wasserflasche dabei. Oft verwechseln wir Durst mit Hunger, und wer genug trinkt, holt sich seltener eine Cola am Automaten.\n3. Verbietet euch nichts komplett. Ein Stück Schokolade am Wochenende ist völlig in Ordnung – es kommt auf das Gleichgewicht an, nicht auf Perfektion.\n\nNatürlich werde ich nicht für immer auf Pommes verzichten. Aber mir ist klar geworden, dass kleine Veränderungen eine große Wirkung haben können. Wenn ihr mich fragt, sollte jede Schule so eine Aktion anbieten. Und wenn in unserer Mensa öfter frische Gerichte angeboten würden, kämen wir gar nicht erst in Versuchung.\n\nJetzt seid ihr dran: Habt ihr schon einmal etwas Ähnliches ausprobiert? Was ist euer Lieblingssnack für die große Pause? Schreibt es mir in die Kommentare – ich bin gespannt auf eure Ideen!\n\nBis bald und bleibt gesund!\nEure Mia",
+                  "answer": "",
+                  "unit": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "german-b-hl-mock-b",
+      "title": "Practice paper B: Blog – Lebensstil und Wohlbefinden",
+      "minutes": 60,
+      "total": 30,
+      "instructions": "Semestertest-Format: ein Blogeintrag auf Deutsch, HL 450–600 Wörter, 60 Minuten. Empfohlen: 5 Minuten planen, 45 Minuten schreiben, 10 Minuten Korrektur lesen. Im echten IB-Paper 1 HL wählt man eine von drei Aufgaben und eine von drei Textsorten; hier ist die Textsorte Blog vorgegeben. Turf bewertet mit den IB-Kriterien für Paper 1 HL: A Sprache (12), B Botschaft (12), C Konzeptuelles Verständnis (6) = 30. Im Test vergibt die Lehrkraft bis zu 50 Punkte.",
+      "sections": [
+        {
+          "title": "Schreiben: Blogeintrag (30 Punkte)",
+          "cases": [
+            {
+              "title": "Aufgabe – Thema: Identitäten (Lebensstil und Wohlbefinden)",
+              "text": "Bewertet wird nach drei Kriterien: A Sprache (12 Punkte), B Botschaft (12 Punkte), C Konzeptuelles Verständnis (6 Punkte). Achten Sie auf Situation, Zweck und Leser, behandeln Sie alle Teile der Aufgabe und verwenden Sie die Konventionen eines Blogs.",
+              "questions": [
+                {
+                  "id": "1",
+                  "tile": "blog-kriterien",
+                  "type": "essay",
+                  "prompt": "Schreiben Sie einen Blogeintrag. Schreiben Sie 450–600 Wörter.\n\nIn sozialen Medien zeigen viele Influencer einen scheinbar perfekten Lebensstil: Training am frühen Morgen, grüne Smoothies, makellose Haut. Viele Jugendliche fühlen sich dadurch unter Druck gesetzt. Der Blog „Jung & ehrlich“, ein Online-Magazin von Jugendlichen für Jugendliche, hat Sie gebeten, einen Gastbeitrag zu schreiben. Verfassen Sie einen Blogeintrag, in dem Sie beschreiben, wie solche Bilder auf Sie und Ihre Freunde wirken, die Vor- und Nachteile dieser Trends abwägen und erklären, was Wohlbefinden für Sie persönlich bedeutet.\n\nTextsorte: Blog",
+                  "marks": 30,
+                  "markscheme": [
+                    "Marking: three criteria, added together: A Sprache /12 + B Botschaft /12 + C Konzeptuelles Verständnis /6 = /30. Use a best-fit approach: find the band that describes the response best overall, then give the higher or lower mark in that band depending on how fully the descriptors are met.",
+                    "Text type: the semester test sets the blog, so there is no choice of text type (in the real HL Paper 1 the candidate chooses one of three tasks and one of three text types per task). Under C, judge whether the response really works as a blog for the stated readers, not whether a blog was a good choice.",
+                    "Length: HL 450–600 words. The word count is not penalised as such, but a response well below 450 words rarely develops its ideas enough for the top bands in B, and going far beyond 600 words earns nothing extra.",
+                    "Kriterium A – Sprache, 0: The response does not reach the standard of the 1–3 band.",
+                    "Kriterium A – Sprache, 1–3: Limited command of the language. Vocabulary only sometimes suits the task; mostly basic structures with a few attempts at more complex ones; errors in both basic and complex structures get in the way of meaning.",
+                    "Kriterium A – Sprache, 4–6: Partly effective command. Vocabulary generally suits the task and shows some variety; a mix of basic and some more complex structures; basic structures are mostly accurate, but errors in the complex ones sometimes obscure meaning.",
+                    "Kriterium A – Sprache, 7–9: Effective and mostly accurate command. Varied, task-appropriate vocabulary including idiomatic expressions; a range of basic and complex structures is used effectively; occasional errors, basic or complex, do not get in the way of communication.",
+                    "Kriterium A – Sprache, 10–12: Very effective and mostly accurate command. Nuanced, varied vocabulary and idioms chosen on purpose to strengthen the message; complex structures are selected to sharpen communication rather than shown off; only minor slips, mainly in complex structures, and none of them hinder understanding.",
+                    "Kriterium A, note: errors do not all weigh the same. A one-off slip in an otherwise controlled structure (e.g. one wrong auxiliary among many correct Perfekt forms) counts less than a repeated error that shows a structure has not been mastered, and less than an error that obscures meaning. Unfinished sentence structures (omissions) count as errors.",
+                    "Kriterium B – Botschaft, 0: The response does not reach the standard of the 1–3 band.",
+                    "Kriterium B – Botschaft, 1–3: Task only partly fulfilled. Few ideas relate to the task and the link to it is often unclear; ideas are stated without development and with hardly any supporting detail; weak organisation and poor or missing cohesive devices make the message hard to follow.",
+                    "Kriterium B – Botschaft, 4–6: Task generally fulfilled. Some ideas are relevant; some parts of the task are covered, or all parts only superficially; ideas are outlined with some details and examples but not fully developed; a mostly logical order with some cohesive devices, though there may be moments of confusion.",
+                    "Kriterium B – Botschaft, 7–9: Task fulfilled. Most ideas are relevant and the link to the task is clear; all parts of the task are covered, even if the focus slips now and then; ideas are developed with details and examples; clear paragraphing and a range of cohesive devices deliver the message with little or no ambiguity.",
+                    "Kriterium B – Botschaft, 10–12: Task fulfilled effectively. All ideas are relevant and the link to the task is precise throughout; every part of the task is covered fully and the focus never slips; ideas are fully developed with well-chosen details and examples that explain and persuade; a logical, coherent structure and a range of cohesive devices make the message easy to follow.",
+                    "Kriterium B, note: facts are not checked and the candidate's own opinion is not judged. Invented figures, surveys or anecdotes are fine as long as they hang together and support the ideas.",
+                    "Kriterium C – Konzeptuelles Verständnis, 0: The response does not reach the standard of the 1–2 band.",
+                    "Kriterium C – Konzeptuelles Verständnis, 1–2: Limited conceptual understanding. The response hardly reads as a blog for the stated readers (e.g. an essay or a letter with a title on top); register and tone do not suit the context, purpose and readers; few recognisable blog conventions.",
+                    "Kriterium C – Konzeptuelles Verständnis, 3–4: Conceptual understanding mostly shown. The response generally works as a blog for the readers; register and tone suit the task in places but fluctuate (e.g. switching between ihr and Sie, or from chatty to essay-like); some blog conventions are used.",
+                    "Kriterium C – Konzeptuelles Verständnis, 5–6: Conceptual understanding fully shown. The blog clearly fits the context, purpose and readers; register and tone are appropriate throughout; the blog conventions are fully incorporated.",
+                    "Kriterium C, note: balance all three elements (fit to context and readers, register and tone, conventions) to reach the mark. A complete checklist of conventions with the wrong register does not reach 5–6.",
+                    "Kernaspekte: Gastbeitrag für den Jugendblog „Jung & ehrlich“ – scheinbar perfekte Lebensstile in sozialen Medien – Wirkung auf Sie und Ihre Freunde – Vor- und Nachteile dieser Trends abwägen – was Wohlbefinden für Sie persönlich bedeutet.",
+                    "Kriterium B, Wirkung: persönliche Beobachtungen oder Erlebnisse (z. B. Vergleichsdruck, schlechtes Gewissen, Kalorienzählen, Unsicherheit vor Fotos, aber auch Motivation durch Vorbilder), bezogen auf sich selbst und auf Freunde.",
+                    "Kriterium B, Abwägen: mindestens ein entwickelter Vorteil (z. B. Motivation zu Sport, Tipps zu Schlaf und Ernährung, Gemeinschaft, Inspiration) und mindestens ein entwickelter Nachteil (z. B. bearbeitete Bilder, unrealistische Ideale, versteckte Werbung, Druck, gestörtes Essverhalten, Zeitverlust); eine erkennbare eigene Position.",
+                    "Kriterium B, Wohlbefinden: eine persönliche, konkrete Erklärung mit Beispielen (z. B. genug Schlaf, Freundschaften, Bewegung ohne Zwang, Pausen, Selbstakzeptanz). Allgemeine Sätze wie „Gesundheit ist wichtig“ reichen für die oberen Bänder nicht.",
+                    "Kriterium C, Textsorte: Der Blog ist vorgegeben und passt: ein Gastbeitrag für ein Online-Magazin von Jugendlichen für Jugendliche, der persönliche Erfahrungen und Meinungen mit einer breiten jungen Leserschaft teilt, die kommentieren kann. Der Text sollte als Gastbeitrag erkennbar sein (kurze Vorstellung oder Bezug auf den Blog).",
+                    "Kriterium C, Register und Ton: informell bis semiformell, du- oder ihr-Form durchgehend; ehrlich, nachdenklich, gern selbstkritisch oder humorvoll; ermutigend statt belehrend.",
+                    "Kriterium A, Sprache für die oberen Bänder (Beispiele): Themenwortschatz (sich vergleichen mit, unter Druck setzen, das Selbstwertgefühl, die Selbstoptimierung, inszeniert, bearbeitet, sich wohlfühlen); Passiv (Die Fotos werden bearbeitet); Konjunktiv II (Hätte mir jemand gesagt, …, hätte ich …); einerseits … andererseits; je … desto; Relativsätze; Redewendungen (jemandem etwas vormachen, etwas lässt einen kalt, ein Befreiungsschlag).",
+                    "Kriterium C, Blog-Konventionen: Titel; Datum (evtl. Uhrzeit); Begrüßung bzw. Leseranrede; klarer Anlass am Anfang (Erlebnis, Anekdote, konkreter Vorfall); Ich-Form; direkte Ansprache und Fragen an die Leser; abschließende Bemerkung mit Aufruf zum Kommentieren; Signatur; ggf. sparsam Emojis, Hashtags oder Link-Hinweise.",
+                    "Musterlösung: eine mögliche Antwort auf dem Niveau der oberen Bänder in allen drei Kriterien. Andere Inhalte, Meinungen und Strukturen können genauso gut bewertet werden."
+                  ],
+                  "model": "Perfekt ist langweilig – warum ich mein Wohlbefinden nicht mehr in Likes messe\nGastbeitrag von Jonas (17) | Donnerstag, 19. November 2026\n\nLiebe Leserinnen und Leser von „Jung & ehrlich“,\n\ngestern Abend habe ich etwas getan, das ich schon lange tun wollte: Ich bin drei Fitness-Influencern entfolgt. Klingt nach einer Kleinigkeit, oder? Für mich war es ein echter Befreiungsschlag. Warum, das erzähle ich euch in meinem ersten Gastbeitrag hier im Blog. Kurz zu mir: Ich bin 17, gehe in die elfte Klasse und spiele seit sechs Jahren Handball.\n\nJeden Morgen, noch bevor ich richtig wach war, habe ich durch meinen Feed gescrollt: um fünf Uhr joggen, danach ein grüner Smoothie, makellose Haut und ein Zimmer, in dem nichts herumliegt. Am Anfang fand ich das motivierend. Mit der Zeit hat es mich aber eher unter Druck gesetzt. Ich habe angefangen, Kalorien zu zählen, und hatte ein schlechtes Gewissen, wenn ich mal keine Lust auf Training hatte. Meinen Freunden geht es ähnlich: Meine beste Freundin hat mir neulich gestanden, dass sie sich vor jedem Foto fragt, ob sie „gut genug“ aussieht. Ein Freund aus meiner Klasse hat sogar angefangen, Mahlzeiten auszulassen, weil er unbedingt bis zum Sommer ein Sixpack haben wollte. Das hat mich ehrlich gesagt erschreckt.\n\nDabei will ich diese Trends gar nicht verteufeln. Einerseits können sie durchaus positiv wirken. Durch einen Fitness-Kanal habe ich zum Beispiel mit Krafttraining angefangen, und seitdem habe ich weniger Rückenschmerzen vom vielen Sitzen. Viele Influencer geben außerdem gute Tipps zu Schlaf und Ernährung, die man sonst nicht so leicht bekommt. Andererseits wird uns oft eine Welt gezeigt, die mit der Realität wenig zu tun hat. Die Fotos werden bearbeitet, die Videos sind sorgfältig inszeniert, und hinter vielen Produkten steckt bezahlte Werbung. Wer sich ständig mit solchen Bildern vergleicht, kann eigentlich nur verlieren. Je mehr ich mich verglichen habe, desto unzufriedener wurde ich mit mir selbst – obwohl objektiv alles in Ordnung war.\n\nWas bedeutet Wohlbefinden also für mich? Ganz sicher nicht, perfekt zu sein. Für mich heißt Wohlbefinden, dass ich mich in meinem Körper wohlfühle und nicht in jeder freien Minute etwas optimieren muss. Es bedeutet, mit Freunden zu lachen, auch wenn dabei eine Pizza auf dem Tisch steht. Es bedeutet, genug zu schlafen, statt nachts um eins noch durch Reels zu scrollen. Und es bedeutet, mir selbst einen faulen Sonntag zu gönnen, ohne mich dafür rechtfertigen zu müssen. Und manchmal bedeutet es auch, Nein zu sagen, wenn mir alles zu viel wird.\n\nSeit ich meinen Feed aufgeräumt habe, fühle ich mich deutlich entspannter. Ich treibe immer noch gern Sport, aber nicht mehr, um irgendwem etwas zu beweisen, sondern weil es mir Spaß macht. Hätte mir vor einem Jahr jemand gesagt, dass ein paar Klicks so viel verändern können, hätte ich nur gelacht.\n\nMein Tipp an euch: Schaut euch euren Feed einmal kritisch an. Welche Accounts geben euch Energie, und nach welchen fühlt ihr euch schlechter? Folgt lieber Menschen, die auch mal einen schlechten Tag zeigen – sie sind meistens viel ehrlicher. Ihr müsst nicht gleich ganz auf Social Media verzichten – aber ihr dürft selbst entscheiden, wer euren Alltag mitbestimmt.\n\nWie geht es euch damit? Setzen euch solche Bilder auch unter Druck, oder lassen sie euch kalt? Schreibt mir in die Kommentare, ich lese jeden einzelnen!\n\nEuer Jonas",
+                  "answer": "",
+                  "unit": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "german-b-hl-mock-c",
+      "title": "Practice paper C: Blog – Schüleraustausch",
+      "minutes": 60,
+      "total": 30,
+      "instructions": "Semestertest-Format: ein Blogeintrag auf Deutsch, HL 450–600 Wörter, 60 Minuten. Empfohlen: 5 Minuten planen, 45 Minuten schreiben, 10 Minuten Korrektur lesen. Im echten IB-Paper 1 HL wählt man eine von drei Aufgaben und eine von drei Textsorten; hier ist die Textsorte Blog vorgegeben. Turf bewertet mit den IB-Kriterien für Paper 1 HL: A Sprache (12), B Botschaft (12), C Konzeptuelles Verständnis (6) = 30. Im Test vergibt die Lehrkraft bis zu 50 Punkte.",
+      "sections": [
+        {
+          "title": "Schreiben: Blogeintrag (30 Punkte)",
+          "cases": [
+            {
+              "title": "Aufgabe – Thema: Erfahrungen (Austausch und Reisen)",
+              "text": "Bewertet wird nach drei Kriterien: A Sprache (12 Punkte), B Botschaft (12 Punkte), C Konzeptuelles Verständnis (6 Punkte). Achten Sie auf Situation, Zweck und Leser, behandeln Sie alle Teile der Aufgabe und verwenden Sie die Konventionen eines Blogs.",
+              "questions": [
+                {
+                  "id": "1",
+                  "tile": "blog-kriterien",
+                  "type": "essay",
+                  "prompt": "Schreiben Sie einen Blogeintrag. Schreiben Sie 450–600 Wörter.\n\nSie haben drei Monate als Austauschschüler oder Austauschschülerin bei einer Gastfamilie in einem deutschsprachigen Land verbracht. Ihre Austauschorganisation bittet ehemalige Teilnehmerinnen und Teilnehmer, für ihren Blog zu schreiben, damit sich Jugendliche, die einen Austausch planen, ein realistisches Bild machen können. Verfassen Sie einen Blogeintrag, in dem Sie Ihre wichtigsten Erlebnisse beschreiben, auf kulturelle Unterschiede und Schwierigkeiten eingehen und begründen, ob Sie einen solchen Austausch weiterempfehlen.\n\nTextsorte: Blog",
+                  "marks": 30,
+                  "markscheme": [
+                    "Marking: three criteria, added together: A Sprache /12 + B Botschaft /12 + C Konzeptuelles Verständnis /6 = /30. Use a best-fit approach: find the band that describes the response best overall, then give the higher or lower mark in that band depending on how fully the descriptors are met.",
+                    "Text type: the semester test sets the blog, so there is no choice of text type (in the real HL Paper 1 the candidate chooses one of three tasks and one of three text types per task). Under C, judge whether the response really works as a blog for the stated readers, not whether a blog was a good choice.",
+                    "Length: HL 450–600 words. The word count is not penalised as such, but a response well below 450 words rarely develops its ideas enough for the top bands in B, and going far beyond 600 words earns nothing extra.",
+                    "Kriterium A – Sprache, 0: The response does not reach the standard of the 1–3 band.",
+                    "Kriterium A – Sprache, 1–3: Limited command of the language. Vocabulary only sometimes suits the task; mostly basic structures with a few attempts at more complex ones; errors in both basic and complex structures get in the way of meaning.",
+                    "Kriterium A – Sprache, 4–6: Partly effective command. Vocabulary generally suits the task and shows some variety; a mix of basic and some more complex structures; basic structures are mostly accurate, but errors in the complex ones sometimes obscure meaning.",
+                    "Kriterium A – Sprache, 7–9: Effective and mostly accurate command. Varied, task-appropriate vocabulary including idiomatic expressions; a range of basic and complex structures is used effectively; occasional errors, basic or complex, do not get in the way of communication.",
+                    "Kriterium A – Sprache, 10–12: Very effective and mostly accurate command. Nuanced, varied vocabulary and idioms chosen on purpose to strengthen the message; complex structures are selected to sharpen communication rather than shown off; only minor slips, mainly in complex structures, and none of them hinder understanding.",
+                    "Kriterium A, note: errors do not all weigh the same. A one-off slip in an otherwise controlled structure (e.g. one wrong auxiliary among many correct Perfekt forms) counts less than a repeated error that shows a structure has not been mastered, and less than an error that obscures meaning. Unfinished sentence structures (omissions) count as errors.",
+                    "Kriterium B – Botschaft, 0: The response does not reach the standard of the 1–3 band.",
+                    "Kriterium B – Botschaft, 1–3: Task only partly fulfilled. Few ideas relate to the task and the link to it is often unclear; ideas are stated without development and with hardly any supporting detail; weak organisation and poor or missing cohesive devices make the message hard to follow.",
+                    "Kriterium B – Botschaft, 4–6: Task generally fulfilled. Some ideas are relevant; some parts of the task are covered, or all parts only superficially; ideas are outlined with some details and examples but not fully developed; a mostly logical order with some cohesive devices, though there may be moments of confusion.",
+                    "Kriterium B – Botschaft, 7–9: Task fulfilled. Most ideas are relevant and the link to the task is clear; all parts of the task are covered, even if the focus slips now and then; ideas are developed with details and examples; clear paragraphing and a range of cohesive devices deliver the message with little or no ambiguity.",
+                    "Kriterium B – Botschaft, 10–12: Task fulfilled effectively. All ideas are relevant and the link to the task is precise throughout; every part of the task is covered fully and the focus never slips; ideas are fully developed with well-chosen details and examples that explain and persuade; a logical, coherent structure and a range of cohesive devices make the message easy to follow.",
+                    "Kriterium B, note: facts are not checked and the candidate's own opinion is not judged. Invented figures, surveys or anecdotes are fine as long as they hang together and support the ideas.",
+                    "Kriterium C – Konzeptuelles Verständnis, 0: The response does not reach the standard of the 1–2 band.",
+                    "Kriterium C – Konzeptuelles Verständnis, 1–2: Limited conceptual understanding. The response hardly reads as a blog for the stated readers (e.g. an essay or a letter with a title on top); register and tone do not suit the context, purpose and readers; few recognisable blog conventions.",
+                    "Kriterium C – Konzeptuelles Verständnis, 3–4: Conceptual understanding mostly shown. The response generally works as a blog for the readers; register and tone suit the task in places but fluctuate (e.g. switching between ihr and Sie, or from chatty to essay-like); some blog conventions are used.",
+                    "Kriterium C – Konzeptuelles Verständnis, 5–6: Conceptual understanding fully shown. The blog clearly fits the context, purpose and readers; register and tone are appropriate throughout; the blog conventions are fully incorporated.",
+                    "Kriterium C, note: balance all three elements (fit to context and readers, register and tone, conventions) to reach the mark. A complete checklist of conventions with the wrong register does not reach 5–6.",
+                    "Kernaspekte: drei Monate Austausch bei einer Gastfamilie in einem deutschsprachigen Land – Blog der Austauschorganisation – Leser: Jugendliche, die einen Austausch planen – wichtigste Erlebnisse – kulturelle Unterschiede und Schwierigkeiten – begründete Empfehlung.",
+                    "Kriterium B, Bezug zum Anlass: Land oder Ort und Rahmen des Austauschs (Gastfamilie, Schule) werden klar genannt; der Eintrag ist als Rückblick nach dem Austausch erkennbar.",
+                    "Kriterium B, Erlebnisse: mehr als ein konkretes Erlebnis, lebendig und mit Details beschrieben (z. B. erster Schultag, Ausflug, Fest, Sprachfortschritt, neue Freundschaften).",
+                    "Kriterium B, kulturelle Unterschiede und Schwierigkeiten: mindestens zwei Unterschiede mit Beispielen (z. B. Pünktlichkeit, Essgewohnheiten, Mülltrennung, Ladenöffnungszeiten, Schulalltag, Umgangsformen) und mindestens eine Schwierigkeit (z. B. Heimweh, Sprache, Anschluss finden, Regeln in der Gastfamilie) mit einem Hinweis, wie man damit umgegangen ist. Die Richtigkeit der kulturellen Beobachtungen wird nicht bewertet.",
+                    "Kriterium B, Empfehlung: klar und begründet (ja, nein oder unter Bedingungen), idealerweise mit praktischen Tipps für zukünftige Austauschschülerinnen und Austauschschüler.",
+                    "Kriterium C, Textsorte: Der Blog ist vorgegeben und passt: Der Blog der Organisation erreicht genau die Zielgruppe (Jugendliche, die einen Austausch planen); ein persönlicher Erfahrungsbericht mit der Möglichkeit, in den Kommentaren Fragen zu stellen.",
+                    "Kriterium C, Register und Ton: semiformell bis informell; ihr-Form an die zukünftigen Austauschschüler oder eine neutrale Anrede, da die Organisation den Blog herausgibt; ehrlich, lebendig, hilfreich und ausgewogen (nicht nur Werbung für den Austausch).",
+                    "Kriterium A, Sprache für die oberen Bänder (Beispiele): Themenwortschatz (sich einleben, das Heimweh, die Gastfamilie, sich an etwas gewöhnen, den Horizont erweitern, Erfahrungen sammeln); Perfekt, Präteritum und Plusquamperfekt für die Erlebnisse; Konjunktiv I und II (Ich dachte, das sei …; Ich hätte am liebsten …); Passiv (In Deutschland wird viel Wert auf … gelegt); Relativsätze; zwar … aber; je … desto; Redewendungen (jemandem nichts vormachen, etwas in sich hineinfressen, mit anderen Augen sehen).",
+                    "Kriterium C, Blog-Konventionen: Titel; Datum (evtl. Uhrzeit); Begrüßung bzw. Leseranrede; klarer Anlass am Anfang (Erlebnis, Anekdote, konkreter Vorfall); Ich-Form; direkte Ansprache und Fragen an die Leser; abschließende Bemerkung mit Aufruf zum Kommentieren; Signatur; ggf. sparsam Emojis, Hashtags oder Link-Hinweise.",
+                    "Musterlösung: eine mögliche Antwort auf dem Niveau der oberen Bänder in allen drei Kriterien. Andere Inhalte, Meinungen und Strukturen können genauso gut bewertet werden."
+                  ],
+                  "model": "Drei Monate Freiburg: Pfandflaschen, Abendbrot und ein neues Ich\nErfahrungsbericht von Lena | Samstag, 14. November 2026\n\nLiebe zukünftige Austauschschülerinnen und Austauschschüler,\n\nvor genau einer Woche bin ich aus Freiburg zurückgekommen, und mein Koffer ist immer noch nicht ganz ausgepackt. Vielleicht liegt das daran, dass ich innerlich noch gar nicht richtig angekommen bin. Drei Monate habe ich bei meiner Gastfamilie in einem Dorf bei Freiburg gelebt, und heute möchte ich euch ehrlich erzählen, was euch bei einem Austausch erwartet – das Schöne und das Schwierige.\n\nMein schönstes Erlebnis? Ganz klar der Abend, an dem ich zum ersten Mal einen Witz auf Deutsch gemacht habe und alle am Tisch gelacht haben – und zwar nicht über mich, sondern über den Witz! In den ersten Wochen hatte ich mich oft wie eine Zuschauerin gefühlt, die nur die Hälfte versteht. Umso stolzer war ich, als ich plötzlich mitreden konnte. Unvergesslich war auch die Wanderung auf den Feldberg mit meinem Gastvater, der mir unterwegs jede Pflanze erklärt hat, ob ich wollte oder nicht. Und dann war da noch das Weinfest im Nachbardorf, bei dem ich zum ersten Mal Zwiebelkuchen gegessen habe – seitdem bin ich ein großer Fan!\n\nNatürlich gab es auch kulturelle Unterschiede, an die ich mich erst gewöhnen musste. In Deutschland wird zum Beispiel sehr genau auf Pünktlichkeit geachtet: Wer fünf Minuten zu spät zum Essen kommt, muss mit einem vorwurfsvollen Blick rechnen. Apropos Essen: Bei meiner Gastfamilie gab es abends meistens nur Brot, Käse und Wurst, das sogenannte Abendbrot. Am Anfang dachte ich, das sei nur eine Zwischenmahlzeit! Außerdem wird der Müll in mindestens vier Tonnen getrennt, und für fast jede Flasche bekommt man im Supermarkt Pfand zurück. Auch der Unterricht war anders, als ich ihn kannte: Es wurde viel diskutiert, und die mündliche Mitarbeit zählte fast so viel wie die Klassenarbeiten. Was mich am meisten überrascht hat: Sonntags haben die Geschäfte geschlossen. Mein erster Sonntag ohne Shopping war ziemlich langweilig, doch inzwischen finde ich die Ruhe eigentlich schön.\n\nIch will euch aber nichts vormachen: Es gab auch schwierige Momente. Ungefähr in der vierten Woche hatte ich so starkes Heimweh, dass ich am liebsten den nächsten Flug nach Hause gebucht hätte. Meine Gastmutter hat das gemerkt und mich zu einem langen Spaziergang mitgenommen, bei dem ich endlich alles erzählen konnte. In der Schule waren die Mitschüler zwar freundlich, aber es hat lange gedauert, bis ich echte Freunde gefunden habe. Geholfen hat mir, dass ich in einen Volleyballverein eingetreten bin. Beim Sport ist die Sprache plötzlich zweitrangig, und man kommt ganz natürlich ins Gespräch.\n\nWürde ich einen Austausch also weiterempfehlen? Auf jeden Fall! Ich bin selbstständiger geworden, mein Deutsch ist viel flüssiger, und ich sehe meine eigene Kultur heute mit anderen Augen. Damit euer Start leichter wird, habe ich drei Tipps für euch: Lernt vorher ein paar Alltagsausdrücke, sucht euch so schnell wie möglich ein Hobby vor Ort, und sprecht mit eurer Gastfamilie offen über Probleme, statt sie in euch hineinzufressen. Erwartet nur nicht, dass vom ersten Tag an alles perfekt läuft. Je früher ihr euch traut, Fehler zu machen, desto schneller lernt ihr.\n\nHabt ihr noch Fragen zum Austausch oder zu Freiburg? Dann schreibt sie mir in die Kommentare – ich antworte euch gern!\n\nLiebe Grüße\neure Lena",
+                  "answer": "",
+                  "unit": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "german-b-hl-mock-d",
+      "title": "Practice paper D: Blog – Konsum und Umwelt",
+      "minutes": 60,
+      "total": 30,
+      "instructions": "Semestertest-Format: ein Blogeintrag auf Deutsch, HL 450–600 Wörter, 60 Minuten. Empfohlen: 5 Minuten planen, 45 Minuten schreiben, 10 Minuten Korrektur lesen. Im echten IB-Paper 1 HL wählt man eine von drei Aufgaben und eine von drei Textsorten; hier ist die Textsorte Blog vorgegeben. Turf bewertet mit den IB-Kriterien für Paper 1 HL: A Sprache (12), B Botschaft (12), C Konzeptuelles Verständnis (6) = 30. Im Test vergibt die Lehrkraft bis zu 50 Punkte.",
+      "sections": [
+        {
+          "title": "Schreiben: Blogeintrag (30 Punkte)",
+          "cases": [
+            {
+              "title": "Aufgabe – Thema: Ein Planet für alle (Konsum und Umwelt)",
+              "text": "Bewertet wird nach drei Kriterien: A Sprache (12 Punkte), B Botschaft (12 Punkte), C Konzeptuelles Verständnis (6 Punkte). Achten Sie auf Situation, Zweck und Leser, behandeln Sie alle Teile der Aufgabe und verwenden Sie die Konventionen eines Blogs.",
+              "questions": [
+                {
+                  "id": "1",
+                  "tile": "blog-kriterien",
+                  "type": "essay",
+                  "prompt": "Schreiben Sie einen Blogeintrag. Schreiben Sie 450–600 Wörter.\n\nRund um den „Black Friday“ locken viele Geschäfte und Online-Shops mit riesigen Rabatten. Sie haben beschlossen, einen Monat lang nichts Neues zu kaufen, außer Lebensmitteln und Dingen, die Sie wirklich brauchen. Verfassen Sie für Ihren Blog, den vor allem junge Leute lesen, einen Eintrag, in dem Sie von Ihrem Experiment berichten, die Folgen unseres Konsumverhaltens für die Umwelt und für die Menschen in den Produktionsländern erläutern und Ihre Leser dazu motivieren, bewusster einzukaufen.\n\nTextsorte: Blog",
+                  "marks": 30,
+                  "markscheme": [
+                    "Marking: three criteria, added together: A Sprache /12 + B Botschaft /12 + C Konzeptuelles Verständnis /6 = /30. Use a best-fit approach: find the band that describes the response best overall, then give the higher or lower mark in that band depending on how fully the descriptors are met.",
+                    "Text type: the semester test sets the blog, so there is no choice of text type (in the real HL Paper 1 the candidate chooses one of three tasks and one of three text types per task). Under C, judge whether the response really works as a blog for the stated readers, not whether a blog was a good choice.",
+                    "Length: HL 450–600 words. The word count is not penalised as such, but a response well below 450 words rarely develops its ideas enough for the top bands in B, and going far beyond 600 words earns nothing extra.",
+                    "Kriterium A – Sprache, 0: The response does not reach the standard of the 1–3 band.",
+                    "Kriterium A – Sprache, 1–3: Limited command of the language. Vocabulary only sometimes suits the task; mostly basic structures with a few attempts at more complex ones; errors in both basic and complex structures get in the way of meaning.",
+                    "Kriterium A – Sprache, 4–6: Partly effective command. Vocabulary generally suits the task and shows some variety; a mix of basic and some more complex structures; basic structures are mostly accurate, but errors in the complex ones sometimes obscure meaning.",
+                    "Kriterium A – Sprache, 7–9: Effective and mostly accurate command. Varied, task-appropriate vocabulary including idiomatic expressions; a range of basic and complex structures is used effectively; occasional errors, basic or complex, do not get in the way of communication.",
+                    "Kriterium A – Sprache, 10–12: Very effective and mostly accurate command. Nuanced, varied vocabulary and idioms chosen on purpose to strengthen the message; complex structures are selected to sharpen communication rather than shown off; only minor slips, mainly in complex structures, and none of them hinder understanding.",
+                    "Kriterium A, note: errors do not all weigh the same. A one-off slip in an otherwise controlled structure (e.g. one wrong auxiliary among many correct Perfekt forms) counts less than a repeated error that shows a structure has not been mastered, and less than an error that obscures meaning. Unfinished sentence structures (omissions) count as errors.",
+                    "Kriterium B – Botschaft, 0: The response does not reach the standard of the 1–3 band.",
+                    "Kriterium B – Botschaft, 1–3: Task only partly fulfilled. Few ideas relate to the task and the link to it is often unclear; ideas are stated without development and with hardly any supporting detail; weak organisation and poor or missing cohesive devices make the message hard to follow.",
+                    "Kriterium B – Botschaft, 4–6: Task generally fulfilled. Some ideas are relevant; some parts of the task are covered, or all parts only superficially; ideas are outlined with some details and examples but not fully developed; a mostly logical order with some cohesive devices, though there may be moments of confusion.",
+                    "Kriterium B – Botschaft, 7–9: Task fulfilled. Most ideas are relevant and the link to the task is clear; all parts of the task are covered, even if the focus slips now and then; ideas are developed with details and examples; clear paragraphing and a range of cohesive devices deliver the message with little or no ambiguity.",
+                    "Kriterium B – Botschaft, 10–12: Task fulfilled effectively. All ideas are relevant and the link to the task is precise throughout; every part of the task is covered fully and the focus never slips; ideas are fully developed with well-chosen details and examples that explain and persuade; a logical, coherent structure and a range of cohesive devices make the message easy to follow.",
+                    "Kriterium B, note: facts are not checked and the candidate's own opinion is not judged. Invented figures, surveys or anecdotes are fine as long as they hang together and support the ideas.",
+                    "Kriterium C – Konzeptuelles Verständnis, 0: The response does not reach the standard of the 1–2 band.",
+                    "Kriterium C – Konzeptuelles Verständnis, 1–2: Limited conceptual understanding. The response hardly reads as a blog for the stated readers (e.g. an essay or a letter with a title on top); register and tone do not suit the context, purpose and readers; few recognisable blog conventions.",
+                    "Kriterium C – Konzeptuelles Verständnis, 3–4: Conceptual understanding mostly shown. The response generally works as a blog for the readers; register and tone suit the task in places but fluctuate (e.g. switching between ihr and Sie, or from chatty to essay-like); some blog conventions are used.",
+                    "Kriterium C – Konzeptuelles Verständnis, 5–6: Conceptual understanding fully shown. The blog clearly fits the context, purpose and readers; register and tone are appropriate throughout; the blog conventions are fully incorporated.",
+                    "Kriterium C, note: balance all three elements (fit to context and readers, register and tone, conventions) to reach the mark. A complete checklist of conventions with the wrong register does not reach 5–6.",
+                    "Kernaspekte: Black Friday – ein Monat ohne neue Käufe (eigenes Experiment) – Bericht über das Experiment – Folgen des Konsumverhaltens für die Umwelt und für die Menschen in den Produktionsländern – Leser zu bewussterem Einkaufen motivieren – Leser: junge Leute (eigener Blog).",
+                    "Kriterium B, Experiment: Regeln, Ablauf und konkrete Erlebnisse (z. B. Versuchungen, eigene Tricks, Reaktionen anderer, gespartes Geld, Bilanz). Das Ergebnis kann positiv, negativ oder gemischt sein.",
+                    "Kriterium B, Folgen: für die Umwelt (z. B. Wasser- und Rohstoffverbrauch, CO₂-Ausstoß durch Produktion und Transport, Müll, Chemikalien) und für die Menschen in den Produktionsländern (z. B. niedrige Löhne, lange Arbeitszeiten, fehlende Sicherheit, Kinderarbeit). Beide Bereiche müssen erläutert werden; Zahlen dürfen ungenau oder erfunden sein.",
+                    "Kriterium B, Motivation: konkrete, begründete Vorschläge (z. B. Wartezeit vor dem Kauf, Secondhand, Tauschen, Reparieren, Leihen, Qualität statt Menge) und ein Appell an die Leser; reine Verbote oder Vorwürfe überzeugen wenig.",
+                    "Kriterium C, Textsorte: Der Blog ist vorgegeben und passt: ein persönlicher Erfahrungsbericht für eine breite junge Leserschaft, die zum Mitmachen und Kommentieren eingeladen werden kann; der aktuelle Anlass (Black Friday) eignet sich gut als Einstieg.",
+                    "Kriterium C, Register und Ton: informell bis semiformell, ihr- oder du-Form durchgehend; persönlich, ehrlich, engagiert und motivierend, nicht moralisierend.",
+                    "Kriterium A, Sprache für die oberen Bänder (Beispiele): Themenwortschatz (der Konsum, das Konsumverhalten, der Kaufrausch, nachhaltig, Ressourcen schonen, verschwenden, unter fairen Bedingungen hergestellt); Passiv (Für ein T-Shirt werden … verbraucht); Konjunktiv II (Wenn wir … würden, …; Wärt ihr bereit, …?); Relativsätze; Nominalstil sparsam für Fakten; nicht nur … sondern auch; je … desto; Redewendungen (den wahren Preis zahlen, Bilanz ziehen, sich von selbst erledigen).",
+                    "Kriterium C, Blog-Konventionen: Titel; Datum (evtl. Uhrzeit); Begrüßung bzw. Leseranrede; klarer Anlass am Anfang (Erlebnis, Anekdote, konkreter Vorfall); Ich-Form; direkte Ansprache und Fragen an die Leser; abschließende Bemerkung mit Aufruf zum Kommentieren; Signatur; ggf. sparsam Emojis, Hashtags oder Link-Hinweise.",
+                    "Musterlösung: eine mögliche Antwort auf dem Niveau der oberen Bänder in allen drei Kriterien. Andere Inhalte, Meinungen und Strukturen können genauso gut bewertet werden."
+                  ],
+                  "model": "30 Tage, null Einkäufe: Was mir mein Kaufstopp über mich verraten hat\nFreitag, 27. November 2026 – ja, genau: Black Friday\n\nHallo, ihr Lieben!\n\nHeute ist Black Friday, mein Postfach quillt vor Rabatt-Mails fast über, und ich? Ich kaufe nichts. Genau heute vor einem Monat habe ich mir nämlich vorgenommen, 30 Tage lang nichts Neues zu kaufen – außer Lebensmitteln und Dingen, die ich wirklich brauche. Jetzt ziehe ich Bilanz, und die fällt anders aus, als ich erwartet hatte.\n\nDie erste Woche war härter als gedacht. Ich habe gemerkt, wie oft ich aus reiner Langeweile durch Online-Shops scrolle. Einmal lag ein Paar Sneaker schon im Warenkorb, bevor ich überhaupt gemerkt hatte, was ich da tat. Besonders schwer war es, als meine Freundinnen zum Shoppen in die Stadt gefahren sind. Ich bin zwar mitgekommen, habe aber nur einen Kakao getrunken – und hatte erstaunlicherweise genauso viel Spaß. Deshalb habe ich eine Regel eingeführt, die mich gerettet hat: Alles, was ich haben will, schreibe ich auf eine Liste und warte 48 Stunden. Das Ergebnis? Von zwölf Dingen auf meiner Liste wollte ich nach zwei Tagen noch genau eines – und das habe ich mir am Ende von meiner Schwester ausgeliehen.\n\nWährend des Experiments habe ich mich auch damit beschäftigt, was unser Konsum eigentlich anrichtet. Für ein einziges T-Shirt aus Baumwolle werden etwa 2700 Liter Wasser verbraucht, also ungefähr so viel, wie ein Mensch in zweieinhalb Jahren trinkt. Hinzu kommen Chemikalien beim Färben, lange Transportwege und Berge von Kleidung, die nach kurzer Zeit im Müll landen. Viele Teile werden nur ein paarmal getragen, bevor sie aussortiert werden. Ein großer Teil der aussortierten Kleidung wird übrigens nicht recycelt, sondern verbrannt oder in andere Länder exportiert. Noch schlimmer finde ich aber, unter welchen Bedingungen unsere Kleidung oft hergestellt wird. In vielen Produktionsländern arbeiten Näherinnen zwölf Stunden am Tag für einen Lohn, von dem sie kaum leben können. Wenn ein T-Shirt nur fünf Euro kostet, zahlt eben jemand anderes den wahren Preis.\n\nHeißt das, dass wir nie wieder shoppen dürfen? Natürlich nicht. Aber wir könnten viel bewusster einkaufen, ohne auf alles zu verzichten. Hier sind meine drei Tipps aus dem Kaufstopp-Monat:\n\nErstens: Probiert die 48-Stunden-Regel aus. Ihr werdet staunen, wie viele „Must-haves“ sich von selbst erledigen.\nZweitens: Gebt Secondhandkleidung eine Chance. Auf Flohmärkten, auf Kleidertauschpartys oder in Apps findet man echte Schätze, und zwar für einen Bruchteil des Preises. Wer tauscht, bekommt sogar etwas Neues, ohne etwas zu kaufen.\nDrittens: Kauft lieber weniger, dafür hochwertiger. Ein Pullover, den ihr fünf Jahre lang tragt, ist am Ende günstiger als drei, die nach einer Saison kaputt sind.\n\nMein Fazit: Ich habe in diesem Monat ungefähr 150 Euro gespart, aber das ist fast nebensächlich. Viel wichtiger ist, dass ich mich weniger getrieben fühle und mehr Zeit für Dinge habe, die mir wirklich wichtig sind, zum Beispiel für meine Freunde. Ich hätte nie gedacht, dass Nicht-Kaufen so befreiend sein kann. Je weniger ich kaufe, desto mehr schätze ich die Dinge, die ich schon habe.\n\nUnd jetzt seid ihr gefragt: Wärt ihr bereit, einen Monat lang nichts Neues zu kaufen? Oder habt ihr eigene Tricks gegen den Kaufrausch? Verratet sie mir in den Kommentaren – vielleicht starten wir im Januar ja eine gemeinsame Challenge!\n\nBis bald\neuer Ben",
                   "answer": "",
                   "unit": ""
                 }
