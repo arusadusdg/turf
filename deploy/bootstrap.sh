@@ -63,23 +63,30 @@ chmod -R a+rX "$APP_DIR"
 chmod 700 "$APP_DIR/.git"
 
 say "6/9 Secrets (/etc/turf.env, readable only by root and the app)"
-if [ ! -f "$ENV_FILE" ]; then
+NEW_ENV=0
+[ -f "$ENV_FILE" ] || NEW_ENV=1
+touch "$ENV_FILE"
+# Add any missing setting without touching existing ones (e.g. an AI key saved earlier).
+add_env() { grep -q "^$1=" "$ENV_FILE" || echo "$1=$2" >> "$ENV_FILE"; }
+add_env PORT 3000
+add_env HOST 127.0.0.1
+add_env TURF_DATA "$DATA_DIR"
+if ! grep -q '^ADMIN_INVITE=' "$ENV_FILE"; then
   INVITE=$(node -e "const a='ABCDEFGHJKLMNPQRSTUVWXYZ23456789',b=require('crypto').randomBytes(8);let s='';for(const x of b)s+=a[x%32];console.log(s.slice(0,4)+'-'+s.slice(4))")
-  {
-    echo "PORT=3000"
-    echo "HOST=127.0.0.1"
-    echo "TURF_DATA=$DATA_DIR"
-    echo "ADMIN_INVITE=$INVITE"
-  } > "$ENV_FILE"
-  chown root:"$APP_USER" "$ENV_FILE"
-  chmod 640 "$ENV_FILE"
+  echo "ADMIN_INVITE=$INVITE" >> "$ENV_FILE"
+fi
+chown root:"$APP_USER" "$ENV_FILE"
+chmod 640 "$ENV_FILE"
+if ! grep -qE '^(ANTHROPIC|GEMINI)_API_KEY=' "$ENV_FILE"; then
   echo
   echo "Which AI provider? Type claude, gemini, or press Enter to skip (you can add it later"
-  echo "with: bash $APP_DIR/deploy/set-ai-key.sh)"
+  echo "with: bash $APP_DIR/deploy/set-ai-key.sh gemini)"
   read -r -p "> " PROVIDER || PROVIDER=""
   if [ -n "${PROVIDER:-}" ]; then
     bash "$APP_DIR/deploy/set-ai-key.sh" "$PROVIDER" --no-restart
   fi
+else
+  echo "AI key already saved: $(grep -oE '^AI_PROVIDER=.*' "$ENV_FILE" || echo 'provider set')"
 fi
 
 say "7/9 systemd services: app, nightly backup, auto-deploy"

@@ -20,4 +20,10 @@ printf 'AI_PROVIDER=%s\n%s=%s\n' "$PROVIDER" "$VAR" "$KEY" >> "$ENV_FILE"
 chown root:turf "$ENV_FILE" 2>/dev/null || true
 chmod 640 "$ENV_FILE"
 echo "Saved $PROVIDER key to $ENV_FILE."
-if [ "${2:-}" != "--no-restart" ]; then systemctl restart turf && sleep 2 && curl -fsS http://127.0.0.1:3000/healthz && echo; fi
+if [ "${2:-}" != "--no-restart" ]; then
+  if systemctl list-unit-files turf.service >/dev/null 2>&1 && systemctl cat turf.service >/dev/null 2>&1; then
+    systemctl restart turf && sleep 2 && curl -fsS http://127.0.0.1:3000/healthz && echo
+  else
+    echo "Turf isn't installed yet; the key will be used once you run: bash /opt/turf/deploy/bootstrap.sh"
+  fi
+fi
