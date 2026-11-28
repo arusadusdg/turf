@@ -6,7 +6,7 @@
  "paper": {
   "minutes": 90,
   "marks": 61,
-  "note": "Math AA SL semester test: paper 2 style (GDC allowed), Topic 1 Number and algebra, out of 61."
+  "note": "Math AA SL semester test: paper 2 style (GDC allowed), Topic 1 Number and algebra, out of 61, 1 hour 30 minutes. Data booklet allowed. Bring your GDC, a ruler, rubber, pen and pencil."
  },
  "regions": [
   {
@@ -18,7 +18,7 @@
   {
    "id": "number-toolkit",
    "region": "n1",
-   "name": "Scientific notation",
+   "name": "Scientific notation (standard form)",
    "short": "Sci notation"
   },
   {

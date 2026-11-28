@@ -7,7 +7,7 @@
    "type": "flash",
    "prompt": "What conditions must a and k satisfy for a number to be in scientific notation (standard form) a × 10^k?",
    "answer": "1 ≤ a < 10 and k is an integer. Large numbers have k > 0; numbers between 0 and 1 have k < 0.",
-   "explain": "So 45 × 10^4 and 0.45 × 10^6 are not in standard form: both should be written 4.5 × 10^5.",
+   "explain": "So 45 × 10^4 and 0.45 × 10^6 are not in standard form: both should be written 4.5 × 10^5. Not in the data booklet: you must know this form.",
    "source": "IB guide SL 1.1"
   },
   {
@@ -167,6 +167,78 @@
    "source": "IB guide SL 1.1 (scientific notation)"
   },
   {
+   "id": "maths-num-19",
+   "tile": "number-toolkit",
+   "type": "calc",
+   "prompt": "A geometric sequence has u_2 = -48 and u_5 = 162.\nFind S_25, the sum of the first 25 terms. Write it as a × 10^k, where 1 ≤ a < 10 and k ∈ ℤ, and enter the value of a correct to 3 s.f.",
+   "answer": "3.23",
+   "marks": 4,
+   "unit": "",
+   "tolerance": 0.005,
+   "explain": "r^3 = u_5 / u_2 = 162 / (-48) = -3.375, so r = -1.5 and u_1 = u_2 / r = 32. S_25 = 32(1 - (-1.5)^25)/(1 - (-1.5)) = 323 227.7... = 3.23 × 10^5 (a = 3.23, k = 5). Write it in this form, never as 3.23E5.",
+   "source": "Teacher worksheet: Sequences and series (Save My Exams), Hard Q2 style"
+  },
+  {
+   "id": "maths-num-20",
+   "tile": "number-toolkit",
+   "type": "calc",
+   "prompt": "A geometric sequence has u_1 = 3 and r = 4. Find u_20.\nWrite it as a × 10^k, where 1 ≤ a < 10 and k ∈ ℤ, and enter the value of a correct to 3 s.f.",
+   "answer": "8.25",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0.005,
+   "explain": "u_20 = 3 × 4^19 = 824 633 720 832 = 8.246... × 10^11, so a = 8.25 and k = 11. The GDC may show 8.24633720832E11: rewrite it as 8.25 × 10^11.",
+   "source": "IB guide SL 1.1 and 1.3"
+  },
+  {
+   "id": "maths-num-21",
+   "tile": "number-toolkit",
+   "type": "mcq",
+   "prompt": "Which of these numbers is the largest?",
+   "options": [
+    "0.0041",
+    "35 × 10^-4",
+    "3.2 × 10^-3",
+    "4.0 × 10^-4"
+   ],
+   "answer": "0.0041",
+   "explain": "As decimals: 35 × 10^-4 = 0.0035, 3.2 × 10^-3 = 0.0032 and 4.0 × 10^-4 = 0.0004. Note that 35 × 10^-4 is not in standard form: it is 3.5 × 10^-3.",
+   "source": "IB guide SL 1.1 (scientific notation)"
+  },
+  {
+   "id": "maths-num-22",
+   "tile": "number-toolkit",
+   "type": "flash",
+   "prompt": "Is scientific notation (standard form) in the data booklet? What must a number in standard form look like?",
+   "answer": "No, you must know it. It is a × 10^k with 1 ≤ a < 10 and k ∈ ℤ, e.g. 0.000 52 = 5.2 × 10^-4.",
+   "explain": "When a question says 'in the form a × 10^k', give a to 3 s.f. (unless it is exact) and never leave GDC notation such as 5.2E-4.",
+   "source": "IB data booklet (Topic 1) and IB guide SL 1.1"
+  },
+  {
+   "id": "maths-num-23",
+   "tile": "number-toolkit",
+   "type": "calc",
+   "prompt": "Without a calculator, write (6.3 × 10^-4) ÷ (1.8 × 10^5) as a × 10^k, where 1 ≤ a < 10 and k ∈ ℤ.\nEnter the value of k (exact).",
+   "answer": "-9",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "6.3 ÷ 1.8 = 3.5 and 10^-4 ÷ 10^5 = 10^(-4 - 5) = 10^-9, so the answer is 3.5 × 10^-9 and k = -9.",
+   "source": "Revision notes 1.1"
+  },
+  {
+   "id": "maths-num-24",
+   "tile": "number-toolkit",
+   "type": "calc",
+   "prompt": "A colony starts with 500 bacteria and doubles every 20 minutes. Find the number of bacteria after 24 hours.\nWrite it as a × 10^k, where 1 ≤ a < 10 and k ∈ ℤ, and enter the value of a correct to 3 s.f.",
+   "answer": "2.36",
+   "marks": 3,
+   "unit": "",
+   "tolerance": 0.005,
+   "explain": "24 hours is 72 periods of 20 minutes, so the number is 500 × 2^72 = 2.361... × 10^24. a = 2.36 (and k = 24).",
+   "source": "IB guide SL 1.1 and 1.3 (applications)"
+  },
+  {
    "id": "maths-num-07",
    "tile": "exponent-laws",
    "type": "calc",
@@ -226,7 +298,7 @@
    "type": "flash",
    "prompt": "State the laws of exponents for a^m × a^n, a^m ÷ a^n and (a^m)^n.",
    "answer": "a^m × a^n = a^(m+n); a^m ÷ a^n = a^(m-n); (a^m)^n = a^(mn). They only work when the bases are the same.",
-   "explain": "These laws are not in the formula booklet. Change the base first if needed, e.g. 8^3 = (2^3)^3 = 2^9.",
+   "explain": "These laws are not in the data booklet, so you must learn them. Change the base first if needed, e.g. 8^3 = (2^3)^3 = 2^9.",
    "source": "IB guide SL 1.5"
   },
   {
@@ -235,7 +307,7 @@
    "type": "flash",
    "prompt": "What do a^0, a^(-n) and a^(m/n) mean?",
    "answer": "a^0 = 1 (for a ≠ 0); a^(-n) = 1/a^n; a^(m/n) = (nth root of a)^m, e.g. 32^(3/5) = 2^3 = 8.",
-   "explain": "A negative power means a reciprocal, not a negative number: 2^(-3) = 1/8, not -8.",
+   "explain": "A negative power means a reciprocal, not a negative number: 2^(-3) = 1/8, not -8. These are not in the data booklet either.",
    "source": "IB guide SL 1.7"
   },
   {
@@ -341,12 +413,92 @@
    "source": "IB guide SL 1.7"
   },
   {
+   "id": "maths-exl-11",
+   "tile": "exponent-laws",
+   "type": "calc",
+   "prompt": "Given that 4√2 = 2^a, find a. Give your answer as an exact decimal.",
+   "answer": "2.5",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "4 = 2^2 and √2 = 2^(1/2), so 4√2 = 2^(2 + 1/2) = 2^2.5. Add the powers because the bases are the same.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Medium Q5 style"
+  },
+  {
+   "id": "maths-exl-12",
+   "tile": "exponent-laws",
+   "type": "short",
+   "prompt": "Show that (2 + √x)^2 / (4x) can be written as x^-1 + x^(-1/2) + 1/4. [2]",
+   "answer": "(2 + √x)^2 = 4 + 4√x + x. Dividing each term by 4x: 4/(4x) + 4√x/(4x) + x/(4x) = x^-1 + x^(1/2 - 1) + 1/4 = x^-1 + x^(-1/2) + 1/4.",
+   "points": [
+    "M1: expands the numerator correctly: 4 + 4√x + x",
+    "A1: divides each term by 4x and writes each as a power of x, including √x / x = x^(-1/2), to reach the given answer (AG)"
+   ],
+   "marks": 2,
+   "explain": "Write √x as x^(1/2) before dividing: x^(1/2) ÷ x^1 = x^(-1/2). In a 'show that' question every step must be visible.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Medium Q5 style"
+  },
+  {
+   "id": "maths-exl-13",
+   "tile": "exponent-laws",
+   "type": "short",
+   "prompt": "The expression x^3(3x^2 - √x) / x^4 can be written as 3x^a - x^b, where a, b ∈ ℚ. Find a and b. [3]",
+   "answer": "x^3(3x^2 - x^(1/2)) = 3x^5 - x^(7/2). Dividing by x^4: 3x^(5 - 4) - x^(7/2 - 4) = 3x - x^(-1/2). So a = 1 and b = -1/2.",
+   "points": [
+    "M1: multiplies out using x^3 × x^(1/2) = x^(7/2) (or divides each term by x^4 first)",
+    "A1: a = 1",
+    "A1: b = -1/2"
+   ],
+   "marks": 3,
+   "explain": "Turn every root into a fractional power first, then add powers when multiplying and subtract them when dividing.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Medium Q5 style"
+  },
+  {
+   "id": "maths-exl-14",
+   "tile": "exponent-laws",
+   "type": "mcq",
+   "prompt": "What is the value of 16^(3/4) × 8^(-2/3)?",
+   "options": [
+    "2",
+    "32",
+    "1/2",
+    "6"
+   ],
+   "answer": "2",
+   "explain": "16^(3/4) = (fourth root of 16)^3 = 2^3 = 8 and 8^(-2/3) = 1/(cube root of 8)^2 = 1/4. So 8 × 1/4 = 2. 32 comes from treating the negative power as positive.",
+   "source": "IB guide SL 1.7"
+  },
+  {
+   "id": "maths-exl-15",
+   "tile": "exponent-laws",
+   "type": "calc",
+   "prompt": "Write 25^x × 125^(1 - x) ÷ 5^(x + 2) in the form 5^(ax + b), where a, b ∈ ℤ.\nEnter the value of a (exact).",
+   "answer": "-2",
+   "marks": 3,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Base 5: 25^x = 5^(2x) and 125^(1 - x) = 5^(3 - 3x). Powers: 2x + (3 - 3x) - (x + 2) = -2x + 1, so the expression is 5^(-2x + 1): a = -2 and b = 1.",
+   "source": "Teacher worksheet: Exponential equations Section 7.3, Q4 style"
+  },
+  {
+   "id": "maths-exl-16",
+   "tile": "exponent-laws",
+   "type": "calc",
+   "prompt": "Without a calculator, evaluate (32/243)^(-2/5). Give your answer as an exact decimal.",
+   "answer": "2.25",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "The negative power flips the fraction: (243/32)^(2/5). Fifth root: 3/2. Square: 9/4 = 2.25.",
+   "source": "IB guide SL 1.7"
+  },
+  {
    "id": "maths-log-01",
    "tile": "logarithms",
    "type": "flash",
    "prompt": "What does log_a(b) = x mean?",
    "answer": "a^x = b: x is the power you raise a to in order to get b (with a > 0, a ≠ 1 and b > 0).",
-   "explain": "Example: log_5(125) = 3 because 5^3 = 125. ln x means log_e(x) and log x means log_10(x).",
+   "explain": "Example: log_5(125) = 3 because 5^3 = 125. ln x means log_e(x) and log x means log_10(x). The definition a^x = b ⇔ x = log_a b is in the data booklet (1.5).",
    "source": "Revision notes 1.2"
   },
   {
@@ -355,7 +507,7 @@
    "type": "flash",
    "prompt": "State the three laws of logarithms (a, x, y > 0).",
    "answer": "log_a(xy) = log_a x + log_a y; log_a(x/y) = log_a x - log_a y; log_a(x^m) = m log_a x.",
-   "explain": "They are in the formula booklet. There is no law for log_a(x + y).",
+   "explain": "They are in the data booklet (1.7). There is no law for log_a(x + y).",
    "source": "IB guide SL 1.7"
   },
   {
@@ -530,6 +682,98 @@
    "source": "Revision notes 1.2"
   },
   {
+   "id": "maths-log-19",
+   "tile": "logarithms",
+   "type": "short",
+   "prompt": "Let p = ln 2 and q = ln 5. Write down, in terms of p and q:\n(a) ln 20\n(b) ln 12.5 [4]",
+   "answer": "(a) ln 20 = ln(2^2 × 5) = 2 ln 2 + ln 5 = 2p + q. (b) ln 12.5 = ln(25/2) = 2 ln 5 - ln 2 = 2q - p.",
+   "points": [
+    "M1: writes 20 as 2^2 × 5 (or 4 × 5) and uses the product and power laws",
+    "A1: 2p + q",
+    "M1: writes 12.5 as 25/2 and uses the quotient law",
+    "A1: 2q - p"
+   ],
+   "marks": 4,
+   "explain": "Build each number from the numbers whose logs you are given (2 and 5) using ×, ÷ and powers only. ln 12.5 is not ln 12 + ln 0.5.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Medium Q1 and Q2 style"
+  },
+  {
+   "id": "maths-log-20",
+   "tile": "logarithms",
+   "type": "calc",
+   "prompt": "Find the value of 25^(log_5 3) (exact).",
+   "answer": "9",
+   "marks": 3,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Write 25 as 5^2: 25^(log_5 3) = 5^(2 log_5 3) = 5^(log_5 9) = 9, using a^(log_a x) = x (in the data booklet). The base of the power must match the base of the log.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Hard Q5 style"
+  },
+  {
+   "id": "maths-log-21",
+   "tile": "logarithms",
+   "type": "calc",
+   "prompt": "Let f(x) = 3 ln(x - 4), for x > 4. The graph of y = f(x) crosses the x-axis at (p, 0). Find p (exact).",
+   "answer": "5",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "f(p) = 0 gives ln(p - 4) = 0, so p - 4 = e^0 = 1 and p = 5. A log is zero only when its argument is 1, whatever number multiplies it.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Medium Q7 style"
+  },
+  {
+   "id": "maths-log-22",
+   "tile": "logarithms",
+   "type": "short",
+   "prompt": "It is given that log_a 16 = 4.\n(a) Find the value of log_a 64.\n(b) Find the value of a. [4]",
+   "answer": "(a) 64 = 16^(3/2), so log_a 64 = (3/2) log_a 16 = (3/2)(4) = 6. (b) log_a 16 = 4 means a^4 = 16, so a = 2.",
+   "points": [
+    "M1: writes 64 as a power of 16 or of 4 and uses the power law, e.g. log_a 64 = (3/2) log_a 16 or 3 log_a 4",
+    "A1: 6",
+    "M1: rewrites the log as a power: a^4 = 16",
+    "A1: a = 2"
+   ],
+   "marks": 4,
+   "explain": "Part (a) does not need a: use the given log and the power law. Check: 2^6 = 64.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Medium Q3 style"
+  },
+  {
+   "id": "maths-log-23",
+   "tile": "logarithms",
+   "type": "mcq",
+   "prompt": "What is the value of log 25 + log 4?",
+   "options": [
+    "2",
+    "log 29",
+    "100",
+    "10"
+   ],
+   "answer": "2",
+   "explain": "log with no base means log_10. Product law: log 25 + log 4 = log 100 = 2, since 10^2 = 100. log 29 adds the numbers instead of multiplying them.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Easy Q1"
+  },
+  {
+   "id": "maths-log-24",
+   "tile": "logarithms",
+   "type": "calc",
+   "prompt": "Find the value of log_2 40 - log_2 5 (exact).",
+   "answer": "3",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Quotient law (data booklet): log_2(40/5) = log_2 8 = 3, since 2^3 = 8.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Easy Q1 style"
+  },
+  {
+   "id": "maths-log-25",
+   "tile": "logarithms",
+   "type": "flash",
+   "prompt": "Which log facts are NOT in the data booklet, so you must remember them?",
+   "answer": "log_a 1 = 0, log_a a = 1, ln x = log_e x, log x = log_10 x, and a log needs a positive argument (so reject values that make it zero or negative).",
+   "explain": "The booklet gives a^x = b ⇔ x = log_a b, the three log laws, the change of base formula and a^(log_a x) = x. The rest you must know.",
+   "source": "IB data booklet (Topic 1)"
+  },
+  {
    "id": "maths-log-04",
    "tile": "change-of-base",
    "type": "calc",
@@ -547,7 +791,7 @@
    "type": "flash",
    "prompt": "Write the change of base formula, and use it to write log_4 7 in terms of natural logarithms.",
    "answer": "log_a x = log_b x / log_b a, so log_4 7 = ln 7 / ln 4.",
-   "explain": "Any base b works; on a non-calculator paper choose b so that both logs are easy (often base 2 or 3).",
+   "explain": "Any base b works; on a non-calculator paper choose b so that both logs are easy (often base 2 or 3). The change of base formula is in the data booklet (1.7).",
    "source": "IB guide SL 1.7"
   },
   {
@@ -694,12 +938,96 @@
    "source": "IB guide SL 1.7 (change of base)"
   },
   {
+   "id": "maths-cob-11",
+   "tile": "change-of-base",
+   "type": "calc",
+   "prompt": "It is given that p = log_80 81 × log_79 80 × log_78 79 × … × log_3 4. Find the value of p (exact).",
+   "answer": "4",
+   "marks": 4,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Change every log to base e: (ln 81/ln 80) × (ln 80/ln 79) × … × (ln 4/ln 3). Each numerator cancels the next denominator, leaving ln 81/ln 3 = log_3 81 = 4.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Hard Q2 style"
+  },
+  {
+   "id": "maths-cob-12",
+   "tile": "change-of-base",
+   "type": "short",
+   "prompt": "Solve the equation log_9(x + 6) = log_3 x. [5]",
+   "answer": "log_9(x + 6) = log_3(x + 6) / log_3 9 = (1/2) log_3(x + 6). So log_3(x + 6) = 2 log_3 x = log_3 x^2, giving x + 6 = x^2, x^2 - x - 6 = 0 and (x - 3)(x + 2) = 0. x = -2 is rejected because log_3(-2) is not defined, so x = 3.",
+   "points": [
+    "M1: uses the change of base formula to write both logs in one base, e.g. log_9(x + 6) = log_3(x + 6) / log_3 9",
+    "A1: (1/2) log_3(x + 6) = log_3 x, or log_3(x + 6) = 2 log_3 x",
+    "M1: uses the power law and removes the logs: x + 6 = x^2",
+    "A1: x^2 - x - 6 = 0, so x = 3 or x = -2",
+    "R1: rejects x = -2 because log_3(-2) is not defined, so x = 3"
+   ],
+   "marks": 5,
+   "explain": "Substitute each value back into every log in the original equation: each argument must be positive. Check: log_9 9 = 1 and log_3 3 = 1.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Very hard Q1 style"
+  },
+  {
+   "id": "maths-cob-13",
+   "tile": "change-of-base",
+   "type": "calc",
+   "prompt": "Without a calculator, find the value of log_16 8. Give your answer as an exact decimal.",
+   "answer": "0.75",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Change to base 2: log_16 8 = log_2 8 / log_2 16 = 3/4 = 0.75. Check: 16^0.75 = (fourth root of 16)^3 = 2^3 = 8.",
+   "source": "IB guide SL 1.7 (change of base)"
+  },
+  {
+   "id": "maths-cob-14",
+   "tile": "change-of-base",
+   "type": "calc",
+   "prompt": "Given that log_a 81 = 4, find the value of log_(a^2) 81 without finding a (exact).",
+   "answer": "2",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Change to base a: log_(a^2) 81 = log_a 81 / log_a a^2 = 4/2 = 2. (Here a = 3 and a^2 = 9, and 9^2 = 81.)",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Medium Q3 style"
+  },
+  {
+   "id": "maths-cob-15",
+   "tile": "change-of-base",
+   "type": "mcq",
+   "prompt": "Which expression is equal to 5^x, for all real x?",
+   "options": [
+    "e^(x ln 5)",
+    "e^(5 ln x)",
+    "x e^(ln 5)",
+    "ln(5^x)"
+   ],
+   "answer": "e^(x ln 5)",
+   "explain": "a^x = e^(x ln a) is in the data booklet: 5 = e^(ln 5), so 5^x = (e^(ln 5))^x = e^(x ln 5). e^(5 ln x) is x^5 and x e^(ln 5) is 5x.",
+   "source": "IB data booklet (Topic 1) and IB guide SL 1.7"
+  },
+  {
+   "id": "maths-cob-16",
+   "tile": "change-of-base",
+   "type": "short",
+   "prompt": "Find the integers x and y such that x + y log_9 2 = log_3 12. [4]",
+   "answer": "log_9 2 = log_3 2 / log_3 9 = (1/2) log_3 2. log_3 12 = log_3 3 + log_3 4 = 1 + 2 log_3 2. So x + (y/2) log_3 2 = 1 + 2 log_3 2. Comparing: x = 1 and y/2 = 2, so y = 4.",
+   "points": [
+    "M1: changes base: log_9 2 = (1/2) log_3 2",
+    "M1: splits log_3 12 = log_3 3 + log_3 4 = 1 + 2 log_3 2",
+    "A1: x = 1",
+    "A1: y = 4"
+   ],
+   "marks": 4,
+   "explain": "log_3 2 is irrational, so with integers x and y the constant terms and the log_3 2 terms must match separately.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Very hard Q2 and Q3 style"
+  },
+  {
    "id": "maths-exq-01",
    "tile": "exp-equations",
    "type": "flash",
    "prompt": "How do you solve an equation like 5^x = 18, where the unknown is in the power?",
    "answer": "Take logarithms of both sides and use the power law: x ln 5 = ln 18, so x = ln 18 / ln 5 (or x = log_5 18).",
-   "explain": "If both sides can be written as powers of the same base (e.g. 8 and 4 are powers of 2), equate the powers instead.",
+   "explain": "If both sides can be written as powers of the same base (e.g. 8 and 4 are powers of 2), equate the powers instead. The data booklet gives a^x = b ⇔ x = log_a b.",
    "source": "Revision notes 1.2"
   },
   {
@@ -881,6 +1209,115 @@
    "source": "Revision notes 1.2 (hidden quadratics)"
   },
   {
+   "id": "maths-exq-19",
+   "tile": "exp-equations",
+   "type": "calc",
+   "prompt": "Without a calculator, solve 3(2^(2x - 1)) + 5 = 29 (exact).",
+   "answer": "2",
+   "marks": 3,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Isolate the power first: 3(2^(2x - 1)) = 24, so 2^(2x - 1) = 8 = 2^3. Equate the exponents: 2x - 1 = 3, so x = 2.",
+   "source": "Teacher worksheet: Exponential equations Section 7.3, Q3 style"
+  },
+  {
+   "id": "maths-exq-20",
+   "tile": "exp-equations",
+   "type": "calc",
+   "prompt": "Without a calculator, solve (1/9)^x = 27^(x + 5) (exact).",
+   "answer": "-3",
+   "marks": 3,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Base 3: (1/9)^x = 3^(-2x) and 27^(x + 5) = 3^(3x + 15). So -2x = 3x + 15, -5x = 15 and x = -3.",
+   "source": "Teacher worksheet: Exponential equations Section 7.3, Q2 style"
+  },
+  {
+   "id": "maths-exq-21",
+   "tile": "exp-equations",
+   "type": "calc",
+   "prompt": "Without a calculator, solve 9^(x + 1) / 27^x = (1/81)^(x - 2) (exact).",
+   "answer": "2",
+   "marks": 3,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Base 3: the left side is 3^(2x + 2) ÷ 3^(3x) = 3^(-x + 2); the right side is 3^(-4(x - 2)) = 3^(-4x + 8). So -x + 2 = -4x + 8, 3x = 6 and x = 2.",
+   "source": "Teacher worksheet: Exponential equations Section 7.3, Q4 style"
+  },
+  {
+   "id": "maths-exq-22",
+   "tile": "exp-equations",
+   "type": "short",
+   "prompt": "Solve the equation 9^x - 2(3^(x + 1)) = 27. [5]",
+   "answer": "Write 9^x = (3^x)^2 and 3^(x + 1) = 3 × 3^x. With m = 3^x: m^2 - 6m - 27 = 0, (m - 9)(m + 3) = 0, so m = 9 or m = -3. 3^x > 0 for all x, so 3^x = -3 has no solution. 3^x = 9 gives x = 2.",
+   "points": [
+    "M1: writes every term in terms of 3^x, using 3^(x + 1) = 3 × 3^x: (3^x)^2 - 6(3^x) - 27 = 0",
+    "A1: (m - 9)(m + 3) = 0, or m = 9 and m = -3",
+    "R1: rejects 3^x = -3 because 3^x > 0 for all x",
+    "M1: 3^x = 9 = 3^2",
+    "A1: x = 2"
+   ],
+   "marks": 5,
+   "explain": "The trap is 3^(x + 1): it equals 3 × 3^x, not 3^x + 1. Check: 81 - 2(27) = 27.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Medium Q9 style"
+  },
+  {
+   "id": "maths-exq-23",
+   "tile": "exp-equations",
+   "type": "calc",
+   "prompt": "Solve 16^x - 5(4^x) - 14 = 0. Give x correct to 3 s.f.",
+   "answer": "1.40",
+   "marks": 4,
+   "unit": "",
+   "tolerance": 0.005,
+   "explain": "Let m = 4^x, so 16^x = m^2: m^2 - 5m - 14 = 0, (m - 7)(m + 2) = 0. Reject 4^x = -2 (4^x > 0). 4^x = 7 gives x = ln 7 / ln 4 = 1.4036... ≈ 1.40.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Medium Q6 style"
+  },
+  {
+   "id": "maths-exq-24",
+   "tile": "exp-equations",
+   "type": "short",
+   "prompt": "Solve 9^(p + 2) = 6^(2p). Give p in terms of ln 2 and ln 3. [5]",
+   "answer": "9^(p + 2) = 3^(2p + 4) and 6^(2p) = 2^(2p) × 3^(2p). So 3^(2p + 4) = 2^(2p) × 3^(2p). Divide by 3^(2p): 3^4 = 2^(2p). Take ln: 4 ln 3 = 2p ln 2, so p = 2 ln 3 / ln 2.",
+   "points": [
+    "M1: writes 9 = 3^2 and 6 = 2 × 3 (or takes ln of both sides with ln 6 = ln 2 + ln 3)",
+    "A1: 3^(2p + 4) = 2^(2p) × 3^(2p)",
+    "A1: 3^4 = 2^(2p) (or 4 ln 3 = 2p ln 2 after cancelling)",
+    "M1: takes logs and uses the power law to bring down p",
+    "A1: p = 2 ln 3 / ln 2 (accept 4 ln 3 / (2 ln 2))"
+   ],
+   "marks": 5,
+   "explain": "The required form tells you the bases: split everything into powers of 2 and 3 before taking logs. p ≈ 3.17.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Hard Q1 style"
+  },
+  {
+   "id": "maths-exq-25",
+   "tile": "exp-equations",
+   "type": "calc",
+   "prompt": "Solve 2 × 9^x - 12 × 3^(x - 1) = 1. Give x correct to 3 s.f.",
+   "answer": "0.728",
+   "marks": 5,
+   "unit": "",
+   "tolerance": 0.0005,
+   "explain": "With y = 3^x: 9^x = y^2 and 3^(x - 1) = y/3, so 2y^2 - 4y - 1 = 0. Quadratic formula: y = (4 ± √24)/4. The negative root is rejected (3^x > 0), so 3^x = 2.2247... and x = ln 2.2247... / ln 3 = 0.7278... ≈ 0.728.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Hard Q9 style"
+  },
+  {
+   "id": "maths-exq-26",
+   "tile": "exp-equations",
+   "type": "mcq",
+   "prompt": "In the equation 4^x - 2^(x + 3) = 128, which expression is equal to 2^(x + 3)?",
+   "options": [
+    "8 × 2^x",
+    "3 × 2^x",
+    "2^x + 8",
+    "(2^x)^3"
+   ],
+   "answer": "8 × 2^x",
+   "explain": "2^(x + 3) = 2^x × 2^3 = 8 × 2^x. With m = 2^x the equation becomes m^2 - 8m - 128 = 0, (m - 16)(m + 8) = 0, so 2^x = 16 and x = 4 (2^x = -8 is rejected because 2^x > 0).",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Medium Q9 (examiner tip)"
+  },
+  {
    "id": "maths-exq-10",
    "tile": "log-equations",
    "type": "calc",
@@ -914,7 +1351,7 @@
    "type": "flash",
    "prompt": "Why must you check the solutions of a logarithmic equation?",
    "answer": "A logarithm is only defined for positive arguments, so any value that makes an argument zero or negative must be rejected.",
-   "explain": "Combining logs can create extra solutions, so substitute each answer back into the original equation.",
+   "explain": "Combining logs can create extra solutions, so substitute each answer back into the original equation. This domain rule is not in the data booklet.",
    "source": "Revision notes 1.2"
   },
   {
@@ -1045,12 +1482,91 @@
    "source": "IB guide SL 1.5"
   },
   {
+   "id": "maths-lgq-11",
+   "tile": "log-equations",
+   "type": "calc",
+   "prompt": "Solve log_4 x - log_4 3 = 2 + log_4 2 (exact).",
+   "answer": "96",
+   "marks": 4,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Write 2 = log_4 16. Then log_4(x/3) = log_4(16 × 2) = log_4 32, so x/3 = 32 and x = 96.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Hard Q4 style"
+  },
+  {
+   "id": "maths-lgq-12",
+   "tile": "log-equations",
+   "type": "calc",
+   "prompt": "Solve log_2 5 + log_2 x = 4 - log_2 10. Give your answer as an exact decimal.",
+   "answer": "0.32",
+   "marks": 4,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Write 4 = log_2 16. Then log_2(5x) = log_2(16/10), so 5x = 1.6 and x = 0.32.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Hard Q3 style"
+  },
+  {
+   "id": "maths-lgq-13",
+   "tile": "log-equations",
+   "type": "calc",
+   "prompt": "Solve 4 ln 3 - ln 27 = -ln x. Give x correct to 3 s.f.",
+   "answer": "0.333",
+   "marks": 4,
+   "unit": "",
+   "tolerance": 0.0005,
+   "explain": "4 ln 3 = ln 81, so the left side is ln(81/27) = ln 3. -ln x = ln(1/x), so ln 3 = ln(1/x) and x = 1/3 = 0.333 (3 s.f.). x = -3 is a common slip: ln x needs x > 0.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Medium Q11 style"
+  },
+  {
+   "id": "maths-lgq-14",
+   "tile": "log-equations",
+   "type": "short",
+   "prompt": "Let f(x) = 2 ln(x - 5).\n(a) Find the values of x for which f(x) is undefined.\n(b) The graph of y = f(x) crosses the x-axis at the point (p, 0). Find p. [4]",
+   "answer": "(a) ln needs a positive argument, so f is defined only for x - 5 > 0, i.e. x > 5. So f(x) is undefined for x ≤ 5. (b) 2 ln(p - 5) = 0, so ln(p - 5) = 0, p - 5 = 1 and p = 6.",
+   "points": [
+    "M1: recognises x - 5 > 0 (the argument of ln must be positive)",
+    "A1: undefined for x ≤ 5 (5 included, since ln 0 is undefined)",
+    "M1: sets f(p) = 0 and uses ln 1 = 0: p - 5 = 1",
+    "A1: p = 6"
+   ],
+   "marks": 4,
+   "explain": "Check (b) against (a): p = 6 is in the domain x > 5.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Medium Q7 and Q13 style"
+  },
+  {
+   "id": "maths-lgq-15",
+   "tile": "log-equations",
+   "type": "calc",
+   "prompt": "Solve log_2(x + 3) + log_2(x - 3) = 4 (exact).",
+   "answer": "5",
+   "marks": 4,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Product law: log_2((x + 3)(x - 3)) = 4, so x^2 - 9 = 2^4 = 16 and x = ±5. x = -5 makes both arguments negative, so x = 5 only.",
+   "source": "Revision notes 1.2"
+  },
+  {
+   "id": "maths-lgq-16",
+   "tile": "log-equations",
+   "type": "mcq",
+   "prompt": "To solve log_3 x + log_3 2 = 3, you write the 3 on the right as a logarithm to base 3. Which is correct?",
+   "options": [
+    "3 = log_3 27",
+    "3 = log_3 9",
+    "3 = log_3 6",
+    "3 = log_3 3"
+   ],
+   "answer": "3 = log_3 27",
+   "explain": "3 = 3 log_3 3 = log_3 3^3 = log_3 27. Then log_3 2x = log_3 27, so 2x = 27 and x = 13.5.",
+   "source": "Teacher worksheet: Exponentials and logs (Save My Exams), Hard Q3 and Q7 method"
+  },
+  {
    "id": "maths-ari-01",
    "tile": "arithmetic",
    "type": "flash",
    "prompt": "Arithmetic sequence: what are the formulae for u_n and S_n?",
    "answer": "u_n = u_1 + (n - 1)d. S_n = (n/2)(2u_1 + (n - 1)d) = (n/2)(u_1 + u_n).",
-   "explain": "Both are in the formula booklet. Use (n/2)(u_1 + u_n) when you know the last term.",
+   "explain": "Both are in the data booklet (1.2). Use (n/2)(u_1 + u_n) when you know the last term.",
    "source": "IB guide SL 1.2"
   },
   {
@@ -1231,12 +1747,112 @@
    "source": "IB guide SL 1.2 (approximate common difference)"
   },
   {
+   "id": "maths-ari-16",
+   "tile": "arithmetic",
+   "type": "calc",
+   "prompt": "The sum of the first n terms of an arithmetic sequence is S_n = 2n^2 + 3n. Find u_7 (exact).",
+   "answer": "29",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "u_7 = S_7 - S_6 = (98 + 21) - (72 + 18) = 119 - 90 = 29.",
+   "source": "Teacher practice sheet 26.11.2026, Task 2 style"
+  },
+  {
+   "id": "maths-ari-17",
+   "tile": "arithmetic",
+   "type": "short",
+   "prompt": "The sum of the first n terms of an arithmetic sequence is S_n = n^2 + 6n.\n(a) Find u_1.\n(b) Find the common difference d.\n(c) Write an expression for u_n in terms of n. [4]",
+   "answer": "(a) u_1 = S_1 = 1 + 6 = 7. (b) S_2 = 4 + 12 = 16, so u_2 = S_2 - S_1 = 9 and d = 9 - 7 = 2. (c) u_n = 7 + 2(n - 1) = 2n + 5.",
+   "points": [
+    "A1: u_1 = S_1 = 7",
+    "M1: uses u_2 = S_2 - S_1 (or u_n = S_n - S_(n-1)): 16 - 7 = 9",
+    "A1: d = 2",
+    "A1: u_n = 2n + 5"
+   ],
+   "marks": 4,
+   "explain": "The data booklet gives S_n in terms of u_1 and d, but here S_n is given: the key fact u_n = S_n - S_(n-1) is not in the booklet. Check: S_3 = 27 = 7 + 9 + 11.",
+   "source": "Teacher practice sheet 26.11.2026, Task 2"
+  },
+  {
+   "id": "maths-ari-18",
+   "tile": "arithmetic",
+   "type": "calc",
+   "prompt": "A pattern is made of matchsticks. Figure 1 is a triangle made of 3 matchsticks. Each new figure adds one more triangle to the row, which uses 2 more matchsticks.\nFigure n contains 81 matchsticks. Find n (exact).",
+   "answer": "40",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "u_n = 3 + 2(n - 1) = 2n + 1. 2n + 1 = 81 gives n = 40.",
+   "source": "Teacher practice sheet 26.11.2026, Task 7 style"
+  },
+  {
+   "id": "maths-ari-19",
+   "tile": "arithmetic",
+   "type": "calc",
+   "prompt": "In the matchstick pattern (Figure 1 has 3 matchsticks and each figure has 2 more than the one before), find the total number of matchsticks needed to make the first 40 figures (exact).",
+   "answer": "1680",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "u_40 = 3 + 39 × 2 = 81. S_40 = (40/2)(u_1 + u_40) = 20(3 + 81) = 1680. S_n = (n/2)(u_1 + u_n) is in the data booklet.",
+   "source": "Teacher practice sheet 26.11.2026, Task 7 style"
+  },
+  {
+   "id": "maths-ari-20",
+   "tile": "arithmetic",
+   "type": "calc",
+   "prompt": "The sum of the first 20 terms of an arithmetic sequence is 1150 and the first term is 10. Find the common difference d (exact).",
+   "answer": "5",
+   "marks": 3,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "S_20 = (20/2)(2 × 10 + 19d) = 1150, so 20 + 19d = 115, 19d = 95 and d = 5.",
+   "source": "Teacher worksheet: Sequences and series (Save My Exams), Medium Q2 style"
+  },
+  {
+   "id": "maths-ari-21",
+   "tile": "arithmetic",
+   "type": "calc",
+   "prompt": "In an arithmetic sequence, u_5 = 14 and S_10 = 125. Find the common difference d (exact).",
+   "answer": "-3",
+   "marks": 4,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "u_1 + 4d = 14 and (10/2)(2u_1 + 9d) = 125, so 2u_1 + 9d = 25. Subtract 2(u_1 + 4d) = 28: d = -3, and then u_1 = 26.",
+   "source": "Teacher worksheet: Sequences and series (Save My Exams), Hard Q12 style"
+  },
+  {
+   "id": "maths-ari-22",
+   "tile": "arithmetic",
+   "type": "short",
+   "prompt": "The first three terms of an arithmetic sequence are 2k + 1, 5k - 2 and 6k + 3. Find k and the common difference. [3]",
+   "answer": "Equal differences: (5k - 2) - (2k + 1) = (6k + 3) - (5k - 2), so 3k - 3 = k + 5 and k = 4. The terms are 9, 18, 27, so d = 9.",
+   "points": [
+    "M1: sets u_2 - u_1 = u_3 - u_2 (or 2u_2 = u_1 + u_3)",
+    "A1: k = 4",
+    "A1: d = 9"
+   ],
+   "marks": 3,
+   "explain": "For geometric terms you would use equal ratios instead: u_2/u_1 = u_3/u_2.",
+   "source": "Teacher worksheet: Sequences and series (Save My Exams), Very hard Q8 style"
+  },
+  {
+   "id": "maths-ari-23",
+   "tile": "arithmetic",
+   "type": "flash",
+   "prompt": "Which sequence facts are NOT in the data booklet, so you must know them?",
+   "answer": "d = u_(n+1) - u_n; r = u_(n+1)/u_n; u_n = S_n - S_(n-1); a, b, c arithmetic means 2b = a + c, geometric means b^2 = ac; the sum from k = m to n has n - m + 1 terms.",
+   "explain": "The booklet gives u_n and S_n for arithmetic and geometric sequences, S_∞ (|r| < 1) and the compound interest formula.",
+   "source": "IB data booklet (Topic 1)"
+  },
+  {
    "id": "maths-geo-01",
    "tile": "geometric",
    "type": "flash",
    "prompt": "Geometric sequence: what are the formulae for u_n and S_n?",
    "answer": "u_n = u_1 r^(n - 1). S_n = u_1(r^n - 1)/(r - 1) = u_1(1 - r^n)/(1 - r), for r ≠ 1.",
-   "explain": "Both versions are in the formula booklet; the second is neater when r < 1.",
+   "explain": "Both versions are in the data booklet (1.3); the second is neater when r < 1.",
    "source": "IB guide SL 1.3"
   },
   {
@@ -1406,12 +2022,125 @@
    "source": "Revision notes 1.3"
   },
   {
+   "id": "maths-geo-19",
+   "tile": "geometric",
+   "type": "calc",
+   "prompt": "The fourth term, u_4, of a geometric sequence is 81. The fifth term, u_5, is 60.75. Find the common ratio of the sequence (exact).",
+   "answer": "0.75",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "Consecutive terms: r = u_5 / u_4 = 60.75 / 81 = 0.75.",
+   "source": "Teacher practice sheet 26.11.2026, Task 1 style"
+  },
+  {
+   "id": "maths-geo-20",
+   "tile": "geometric",
+   "type": "calc",
+   "prompt": "A geometric sequence has u_4 = 81 and u_5 = 60.75. Find u_1, the first term of the sequence (exact).",
+   "answer": "192",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "r = 0.75 and u_4 = u_1 r^3, so u_1 = 81 / 0.75^3 = 81 / 0.421875 = 192.",
+   "source": "Teacher practice sheet 26.11.2026, Task 1 style"
+  },
+  {
+   "id": "maths-geo-21",
+   "tile": "geometric",
+   "type": "calc",
+   "prompt": "A geometric sequence has u_4 = 81 and u_5 = 60.75. Calculate the sum of the first 10 terms of the sequence. Give your answer correct to 3 s.f.",
+   "answer": "725",
+   "marks": 2,
+   "unit": "",
+   "tolerance": 0.5,
+   "explain": "u_1 = 192 and r = 0.75, so S_10 = 192(1 - 0.75^10)/(1 - 0.75) = 724.75... ≈ 725.",
+   "source": "Teacher practice sheet 26.11.2026, Task 1 style"
+  },
+  {
+   "id": "maths-geo-22",
+   "tile": "geometric",
+   "type": "calc",
+   "prompt": "A set of 24 nesting dolls is made in different sizes. The largest doll is 30 cm tall and each smaller doll is 88% of the height of the one before.\nFind the height of the smallest doll. Give your answer correct to 3 s.f.",
+   "answer": "1.59",
+   "marks": 3,
+   "unit": "cm",
+   "tolerance": 0.005,
+   "explain": "The heights are geometric with u_1 = 30 and r = 0.88. The smallest is u_24 = 30 × 0.88^23 = 1.5857... ≈ 1.59 cm. The 24th term has the power 23.",
+   "source": "Teacher practice sheet 26.11.2026, Task 5 style"
+  },
+  {
+   "id": "maths-geo-23",
+   "tile": "geometric",
+   "type": "calc",
+   "prompt": "For the 24 nesting dolls (largest 30 cm, each 88% of the height of the one before), find the total height if all 24 dolls were stood one on top of another. Give your answer correct to 3 s.f.",
+   "answer": "238",
+   "marks": 2,
+   "unit": "cm",
+   "tolerance": 0.5,
+   "explain": "S_24 = 30(1 - 0.88^24)/(1 - 0.88) = 238.37... ≈ 238 cm.",
+   "source": "Teacher practice sheet 26.11.2026, Task 5 style"
+  },
+  {
+   "id": "maths-geo-24",
+   "tile": "geometric",
+   "type": "short",
+   "prompt": "An arithmetic sequence has u_n = 4n - 1. A geometric sequence v_n has v_2 = u_1 and v_4 = u_7.\n(a) Find the possible values of the common ratio r.\n(b) Given that v_51 < 0, find v_5. [5]",
+   "answer": "(a) u_1 = 3 and u_7 = 27, so v_2 = 3 and v_4 = 27. v_4 = v_2 r^2 gives 3r^2 = 27, r^2 = 9 and r = ±3. (b) v_51 = v_2 r^49 = 3r^49. This is negative only if r < 0, so r = -3. Then v_5 = v_4 r = 27 × (-3) = -81.",
+   "points": [
+    "A1: u_1 = 3 and u_7 = 27",
+    "M1: uses v_4 = v_2 r^2: 3r^2 = 27",
+    "A1: r = ±3",
+    "R1: v_51 = 3r^49 < 0 needs r < 0, so r = -3",
+    "A1: v_5 = -81"
+   ],
+   "marks": 5,
+   "explain": "An odd power keeps the sign of r, so the sign condition chooses between r = 3 and r = -3.",
+   "source": "Teacher practice sheet 26.11.2026, Task 2 parts 5 and 6 style"
+  },
+  {
+   "id": "maths-geo-25",
+   "tile": "geometric",
+   "type": "calc",
+   "prompt": "A geometric sequence has a first term of 40 and a fourth term of 135. The sum of the first n terms is S_n. Find the smallest value of n such that S_n > 50 000.",
+   "answer": "16",
+   "marks": 4,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "40r^3 = 135, so r^3 = 3.375 and r = 1.5. S_n = 40(1.5^n - 1)/0.5 > 50 000. GDC table: S_15 = 34 951.5 and S_16 = 52 467.3, so n = 16.",
+   "source": "Teacher practice sheet 26.11.2026, Task 3 style"
+  },
+  {
+   "id": "maths-geo-26",
+   "tile": "geometric",
+   "type": "calc",
+   "prompt": "A bird population was 62 500 in 2019 and 50 000 in 2020. Assuming it continues to decrease by the same percentage each year, find the exact population in 2023.",
+   "answer": "25600",
+   "marks": 3,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "r = 50 000 / 62 500 = 0.8 (a 20% decrease each year). 2023 is 4 years after 2019: 62 500 × 0.8^4 = 25 600.",
+   "source": "Teacher practice sheet 26.11.2026, Task 6 style"
+  },
+  {
+   "id": "maths-geo-27",
+   "tile": "geometric",
+   "type": "calc",
+   "prompt": "For the bird population (62 500 in 2019, decreasing by 20% each year), find the number of complete years after 2019 until the population first falls below a quarter of its 2019 value.",
+   "answer": "7",
+   "marks": 3,
+   "unit": "years",
+   "tolerance": 0,
+   "explain": "0.8^n < 0.25 gives n > ln 0.25 / ln 0.8 = 6.21, so after 7 years (in 2026). After 6 years it is 16 384, still above 15 625.",
+   "source": "Teacher practice sheet 26.11.2026, Task 6 style"
+  },
+  {
    "id": "maths-sig-01",
    "tile": "sigma",
    "type": "flash",
    "prompt": "What does 'sum from k=1 to n of u_k' mean?",
    "answer": "Substitute k = 1, 2, 3, ..., n into the expression and add the results: u_1 + u_2 + ... + u_n.",
-   "explain": "The numbers below and above the sigma are the first and last values of k; they do not have to start at 1.",
+   "explain": "The numbers below and above the sigma are the first and last values of k; they do not have to start at 1. Sigma notation is not explained in the data booklet.",
    "source": "Revision notes 1.3"
   },
   {
@@ -1580,12 +2309,78 @@
    "source": "IB guide SL 1.2 and 1.7"
   },
   {
+   "id": "maths-sig-16",
+   "tile": "sigma",
+   "type": "calc",
+   "prompt": "A sequence is defined by a_n = 40 - 3n, for n ∈ ℤ+. Evaluate the sum from n = 4 to 15 of a_n (exact).",
+   "answer": "138",
+   "marks": 3,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "There are 15 - 4 + 1 = 12 terms, from a_4 = 28 to a_15 = -5. Sum = (12/2)(28 + (-5)) = 6 × 23 = 138.",
+   "source": "Teacher worksheet: Sequences and series (Save My Exams), Medium Q9 style"
+  },
+  {
+   "id": "maths-sig-17",
+   "tile": "sigma",
+   "type": "calc",
+   "prompt": "Evaluate the sum from n = 6 to 12 of 5 × 2^(n - 1) (exact).",
+   "answer": "20320",
+   "marks": 3,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "7 terms, geometric with first term 5 × 2^5 = 160 and r = 2: 160(2^7 - 1)/(2 - 1) = 160 × 127 = 20 320. Or: the sum to 12 minus the sum to 5.",
+   "source": "Teacher worksheet: Sequences and series (Save My Exams), Medium Q10 style"
+  },
+  {
+   "id": "maths-sig-18",
+   "tile": "sigma",
+   "type": "short",
+   "prompt": "Write the series 7 + 11 + 15 + … + 87 in sigma notation, and find its sum. [3]",
+   "answer": "The terms are 4k + 3 for k = 1, 2, …, and 4k + 3 = 87 gives k = 21. So the series is the sum from k = 1 to 21 of (4k + 3) = (21/2)(7 + 87) = 987.",
+   "points": [
+    "A1: a correct general term, e.g. 4k + 3 (for k starting at 1)",
+    "A1: correct limits, k = 1 to 21 (or equivalent for another starting value)",
+    "A1: 987"
+   ],
+   "marks": 3,
+   "explain": "Count the terms from the last term: 7 + 4(n - 1) = 87 gives n = 21.",
+   "source": "Teacher worksheet: Sequences and series (Save My Exams), Medium Q9 style"
+  },
+  {
+   "id": "maths-sig-19",
+   "tile": "sigma",
+   "type": "mcq",
+   "prompt": "Deposits are $50 in month 1, and each month after that the deposit is 8% more than the month before. Which expression gives the total deposited in the first n months?",
+   "options": [
+    "sum from k=1 to n of 50(1.08)^(k - 1)",
+    "sum from k=1 to n of 50(1.08)^k",
+    "sum from k=1 to n of (50 + 8k)",
+    "sum from k=0 to n of 50(1.08)^k"
+   ],
+   "answer": "sum from k=1 to n of 50(1.08)^(k - 1)",
+   "explain": "k = 1 must give 50, so the power is k - 1. Starting at k = 0 with the power k also gives 50 first, but then the top limit must be n - 1, not n. 50 + 8k would be an arithmetic (+$8) pattern.",
+   "source": "Teacher worksheet: Sequences and series (Save My Exams), Very hard Q5 style"
+  },
+  {
+   "id": "maths-sig-20",
+   "tile": "sigma",
+   "type": "calc",
+   "prompt": "Find the least value of n for which the sum from r = 1 to n of (2r + 5) is greater than 500.",
+   "answer": "20",
+   "marks": 3,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "The terms 7, 9, 11, … are arithmetic, so the sum is (n/2)(14 + 2(n - 1)) = n^2 + 6n. n = 19 gives 475 and n = 20 gives 520, so n = 20.",
+   "source": "IB guide SL 1.2 (sigma notation)"
+  },
+  {
    "id": "maths-geo-02",
    "tile": "infinite-geometric",
    "type": "flash",
    "prompt": "When does a geometric series have a sum to infinity, and what is it?",
-   "answer": "Only when |r| < 1 (that is -1 < r < 1). Then S_infinity = u_1 / (1 - r).",
-   "explain": "If |r| ≥ 1 the terms do not shrink towards 0, so the series diverges and S_infinity does not exist.",
+   "answer": "Only when |r| < 1 (that is -1 < r < 1). Then S_∞ = u_1 / (1 - r).",
+   "explain": "If |r| ≥ 1 the terms do not shrink towards 0, so the series diverges and S_∞ does not exist. S_∞ = u_1/(1 - r) is in the data booklet (1.8), with the condition |r| < 1.",
    "source": "IB guide SL 1.8"
   },
   {
@@ -1597,7 +2392,7 @@
    "marks": 2,
    "unit": "",
    "tolerance": 0,
-   "explain": "r = 18/24 = 0.75, and |r| < 1. S_infinity = 24 / (1 - 0.75) = 24 / 0.25 = 96.",
+   "explain": "r = 18/24 = 0.75, and |r| < 1. S_∞ = 24 / (1 - 0.75) = 24 / 0.25 = 96.",
    "source": "IB guide SL 1.8"
   },
   {
@@ -1638,7 +2433,7 @@
    "marks": 2,
    "unit": "",
    "tolerance": 0,
-   "explain": "The first term (k = 1) is 12 × 0.25 = 3, not 12. r = 0.25, so S_infinity = 3 / (1 - 0.25) = 4.",
+   "explain": "The first term (k = 1) is 12 × 0.25 = 3, not 12. r = 0.25, so S_∞ = 3 / (1 - 0.25) = 4.",
    "source": "IB guide SL 1.8"
   },
   {
@@ -1650,7 +2445,7 @@
    "marks": 2,
    "unit": "m",
    "tolerance": 0.05,
-   "explain": "u_1 = 3.2 and r = 0.85, with |r| < 1. S_infinity = 3.2 / (1 - 0.85) = 3.2 / 0.15 = 21.33... ≈ 21.3 m.",
+   "explain": "u_1 = 3.2 and r = 0.85, with |r| < 1. S_∞ = 3.2 / (1 - 0.85) = 3.2 / 0.15 = 21.33... ≈ 21.3 m.",
    "source": "IB guide SL 1.8"
   },
   {
@@ -1662,7 +2457,7 @@
    "marks": 2,
    "unit": "",
    "tolerance": 0,
-   "explain": "r = -54/81 = -2/3, and |r| < 1. S_infinity = 81 / (1 - (-2/3)) = 81 / (5/3) = 48.6. Watch the sign: 1 - r = 1 + 2/3.",
+   "explain": "r = -54/81 = -2/3, and |r| < 1. S_∞ = 81 / (1 - (-2/3)) = 81 / (5/3) = 48.6. Watch the sign: 1 - r = 1 + 2/3.",
    "source": "IB guide SL 1.8"
   },
   {
@@ -1681,12 +2476,12 @@
    "id": "maths-inf-04",
    "tile": "infinite-geometric",
    "type": "calc",
-   "prompt": "For the geometric series 50 + 40 + 32 + ..., find S_infinity - S_10. Give your answer correct to 3 s.f.",
+   "prompt": "For the geometric series 50 + 40 + 32 + ..., find S_∞ - S_10. Give your answer correct to 3 s.f.",
    "answer": "26.8",
    "marks": 2,
    "unit": "",
    "tolerance": 0.05,
-   "explain": "r = 0.8. S_infinity = 50 / 0.2 = 250 and S_10 = 50(1 - 0.8^10)/0.2 = 223.156.... The difference is 26.84... ≈ 26.8.",
+   "explain": "r = 0.8. S_∞ = 50 / 0.2 = 250 and S_10 = 50(1 - 0.8^10)/0.2 = 223.156.... The difference is 26.84... ≈ 26.8.",
    "source": "IB guide SL 1.8"
   },
   {
@@ -1707,19 +2502,19 @@
    "id": "maths-inf-06",
    "tile": "infinite-geometric",
    "type": "calc",
-   "prompt": "For the series 6 + 3 + 1.5 + ..., find the least n for which S_infinity - S_n < 0.01. (whole number)",
+   "prompt": "For the series 6 + 3 + 1.5 + ..., find the least n for which S_∞ - S_n < 0.01. (whole number)",
    "answer": "11",
    "marks": 2,
    "unit": "",
    "tolerance": 0,
-   "explain": "S_infinity = 6 / 0.5 = 12 and S_infinity - S_n = 12 × 0.5^n. 12 × 0.5^n < 0.01 gives 0.5^n < 1/1200, so n > log_2 1200 = 10.2 and n = 11. Check: 12 × 0.5^10 = 0.0117 and 12 × 0.5^11 = 0.0059.",
+   "explain": "S_∞ = 6 / 0.5 = 12 and S_∞ - S_n = 12 × 0.5^n. 12 × 0.5^n < 0.01 gives 0.5^n < 1/1200, so n > log_2 1200 = 10.2 and n = 11. Check: 12 × 0.5^10 = 0.0117 and 12 × 0.5^11 = 0.0059.",
    "source": "IB guide SL 1.8"
   },
   {
    "id": "maths-inf-07",
    "tile": "infinite-geometric",
    "type": "short",
-   "prompt": "A geometric series has u_2 = 6 and S_infinity = 32. Find the possible values of r. [4]",
+   "prompt": "A geometric series has u_2 = 6 and S_∞ = 32. Find the possible values of r. [4]",
    "answer": "u_1 r = 6 and u_1 / (1 - r) = 32, so u_1 = 32(1 - r). Then 32r(1 - r) = 6, 32r^2 - 32r + 6 = 0, 16r^2 - 16r + 3 = 0, (4r - 1)(4r - 3) = 0, so r = 0.25 or r = 0.75 (both have |r| < 1).",
    "points": [
     "A1: u_1 r = 6 and u_1 / (1 - r) = 32",
@@ -1755,7 +2550,82 @@
    "marks": 2,
    "unit": "units",
    "tolerance": 500,
-   "explain": "S_infinity = 40 000 / (1 - 0.82) = 40 000 / 0.18 = 222 222... ≈ 222 000 units (3 s.f.).",
+   "explain": "S_∞ = 40 000 / (1 - 0.82) = 40 000 / 0.18 = 222 222... ≈ 222 000 units (3 s.f.).",
+   "source": "IB guide SL 1.8"
+  },
+  {
+   "id": "maths-inf-10",
+   "tile": "infinite-geometric",
+   "type": "calc",
+   "prompt": "A geometric series has S_2 = 32 and S_∞ = 50, with r > 0. Find r (exact).",
+   "answer": "0.6",
+   "marks": 4,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "u_1 = 50(1 - r) and u_1(1 + r) = 32, so 50(1 - r)(1 + r) = 32, 1 - r^2 = 0.64 and r^2 = 0.36. r > 0, so r = 0.6 (and u_1 = 20).",
+   "source": "Teacher worksheet: Sequences and series (Save My Exams), Medium Q16 style"
+  },
+  {
+   "id": "maths-inf-11",
+   "tile": "infinite-geometric",
+   "type": "calc",
+   "prompt": "A ball is dropped from a height of 2 m. After each bounce it rises to 75% of the height it fell from. Find the total vertical distance the ball travels before coming to rest (exact).",
+   "answer": "14",
+   "marks": 4,
+   "unit": "m",
+   "tolerance": 0,
+   "explain": "First fall 2 m. The rebound heights 1.5, 1.125, … are geometric with sum 1.5 / (1 - 0.75) = 6 m. The ball goes up and down after each bounce, so the total is 2 + 2 × 6 = 14 m.",
+   "source": "Teacher worksheet: Sequences and series (Save My Exams), Hard Q8 style"
+  },
+  {
+   "id": "maths-inf-12",
+   "tile": "infinite-geometric",
+   "type": "short",
+   "prompt": "The first three terms of a geometric sequence are p + 3, 6 and p - 2.\n(a) Show that p^2 + p - 42 = 0.\n(b) The series has a sum to infinity. Find p, the common ratio and S_∞. [6]",
+   "answer": "(a) Equal ratios: 6/(p + 3) = (p - 2)/6, so (p + 3)(p - 2) = 36, p^2 + p - 6 = 36 and p^2 + p - 42 = 0. (b) (p + 7)(p - 6) = 0, so p = 6 or p = -7. p = -7 gives the terms -4, 6, -9 with r = -1.5 and |r| > 1, so no sum to infinity. p = 6 gives 9, 6, 4 with r = 2/3, and S_∞ = 9/(1 - 2/3) = 27.",
+   "points": [
+    "M1: sets equal ratios, 6/(p + 3) = (p - 2)/6 (or 6^2 = (p + 3)(p - 2))",
+    "A1: expands to p^2 + p - 6 = 36 and reaches p^2 + p - 42 = 0 (AG)",
+    "A1: p = 6 or p = -7",
+    "R1: rejects p = -7 because then r = -1.5 and |r| ≥ 1",
+    "A1: r = 2/3",
+    "A1: S_∞ = 27"
+   ],
+   "marks": 6,
+   "explain": "S_∞ = u_1/(1 - r) (data booklet) only applies when |r| < 1, and that is what decides p.",
+   "source": "Teacher worksheet: Sequences and series (Save My Exams), Very hard Q11 style"
+  },
+  {
+   "id": "maths-inf-13",
+   "tile": "infinite-geometric",
+   "type": "calc",
+   "prompt": "The geometric series 1 + (2x - 1) + (2x - 1)^2 + … has a sum to infinity of 4. Find x. Give your answer as an exact decimal.",
+   "answer": "0.875",
+   "marks": 3,
+   "unit": "",
+   "tolerance": 0,
+   "explain": "u_1 = 1 and r = 2x - 1. 1/(1 - (2x - 1)) = 4 gives 2 - 2x = 0.25, so x = 0.875. Check: r = 0.75 and |r| < 1.",
+   "source": "IB guide SL 1.8 (modulus notation)"
+  },
+  {
+   "id": "maths-inf-14",
+   "tile": "infinite-geometric",
+   "type": "flash",
+   "prompt": "Is the sum to infinity formula in the data booklet, and what must you state when you use it?",
+   "answer": "Yes: S_∞ = u_1/(1 - r) (section 1.8). It only applies when |r| < 1, so show that |r| < 1 for your r.",
+   "explain": "If |r| ≥ 1 the series has no sum to infinity: the terms do not get closer to 0.",
+   "source": "IB data booklet (Topic 1)"
+  },
+  {
+   "id": "maths-inf-15",
+   "tile": "infinite-geometric",
+   "type": "calc",
+   "prompt": "A 3D printer lays down 50 cm of filament for the first layer of a spiral, and each layer after that uses 96% of the filament of the layer before. Find the greatest total length of filament it could ever use (exact).",
+   "answer": "1250",
+   "marks": 2,
+   "unit": "cm",
+   "tolerance": 0,
+   "explain": "r = 0.96 and |r| < 1, so S_∞ = 50/(1 - 0.96) = 50/0.04 = 1250 cm.",
    "source": "IB guide SL 1.8"
   },
   {
@@ -1764,7 +2634,7 @@
    "type": "flash",
    "prompt": "State the compound interest formula and explain k.",
    "answer": "FV = PV × (1 + r/(100k))^(kn), where r% is the nominal annual rate, n the number of years and k the number of compounding periods per year.",
-   "explain": "k = 1 annually, 2 half-yearly, 4 quarterly, 12 monthly. The formula is in the booklet.",
+   "explain": "k = 1 annually, 2 half-yearly, 4 quarterly, 12 monthly. The formula is in the data booklet (1.4).",
    "source": "IB guide SL 1.4"
   },
   {
@@ -1773,7 +2643,7 @@
    "type": "flash",
    "prompt": "How do you model annual depreciation at r% per year?",
    "answer": "Value after n years = initial value × (1 - r/100)^n. The values form a geometric sequence with ratio 1 - r/100.",
-   "explain": "It is the compound interest formula with a minus sign and k = 1.",
+   "explain": "It is the compound interest formula with a minus sign and k = 1. There is no separate depreciation formula in the data booklet.",
    "source": "Revision notes 1.3"
   },
   {
@@ -1951,6 +2821,99 @@
    "tolerance": 0.05,
    "explain": "85 000(1 - r/100)^5 = 41 000, so 1 - r/100 = (41/85)^(1/5) = 0.86432 and r = 13.568... ≈ 13.6%.",
    "source": "Revision notes 1.3 (depreciation)"
+  },
+  {
+   "id": "maths-fin-17",
+   "tile": "finance",
+   "type": "calc",
+   "prompt": "Jana invests $6500 into a savings account that pays an annual interest rate of 4.2%, compounded annually. Calculate the amount in the account after 3 years, correct to the nearest cent.",
+   "answer": "7353.88",
+   "marks": 2,
+   "unit": "$",
+   "tolerance": 0.005,
+   "explain": "FV = 6500 × (1 + 4.2/100)^3 = 6500 × 1.042^3 = 7353.8795... ≈ $7353.88. Finance solver: N = 3, I% = 4.2, PV = -6500, PMT = 0, P/Y = C/Y = 1, solve FV.",
+   "source": "Teacher practice sheet 26.11.2026, Task 4 style"
+  },
+  {
+   "id": "maths-fin-18",
+   "tile": "finance",
+   "type": "short",
+   "prompt": "Maya invests $12 000 at a nominal annual interest rate of 3.6%, compounded monthly. She needs $14 000 for a car. Determine if she will have enough within 4 years. [3]",
+   "answer": "FV = 12 000 × (1 + 3.6/(100 × 12))^(12 × 4) = 12 000 × 1.003^48 = $13 855.62. This is less than $14 000, so she will not have enough within 4 years.",
+   "points": [
+    "M1: substitutes into FV = PV × (1 + r/(100k))^(kn) with k = 12 and n = 4 (or correct finance solver entries: N = 48, I% = 3.6, PV = -12 000, P/Y = C/Y = 12)",
+    "A1: $13 855.62 (accept 13 856)",
+    "R1: compares with $14 000 and concludes no (consistent with their value)"
+   ],
+   "marks": 3,
+   "explain": "A 'Determine if' question needs a value and a conclusion: the last mark is for the comparison and a clear answer.",
+   "source": "Teacher practice sheet 26.11.2026, Task 4 style"
+  },
+  {
+   "id": "maths-fin-19",
+   "tile": "finance",
+   "type": "calc",
+   "prompt": "An investment doubles in value in 12 years. Interest is compounded half-yearly at a nominal annual rate of r%. Find r. Give your answer correct to 3 s.f.",
+   "answer": "5.86",
+   "marks": 3,
+   "unit": "%",
+   "tolerance": 0.005,
+   "explain": "k = 2 and kn = 24: (1 + r/200)^24 = 2, so 1 + r/200 = 2^(1/24) and r = 200(2^(1/24) - 1) = 5.8604... ≈ 5.86%. Or use the finance solver with PV = -1, FV = 2, N = 24, P/Y = C/Y = 2 and solve for I%.",
+   "source": "Teacher worksheet: Sequences and series (Save My Exams), Medium Q14 style"
+  },
+  {
+   "id": "maths-fin-20",
+   "tile": "finance",
+   "type": "calc",
+   "prompt": "Lina invests $9000 at a nominal annual interest rate of 3.9%, compounded monthly. Find the least number of complete years after which the investment is worth at least 1.5 times the amount invested.",
+   "answer": "11",
+   "marks": 3,
+   "unit": "years",
+   "tolerance": 0,
+   "explain": "9000(1 + 3.9/1200)^(12n) ≥ 13 500, so 1.00325^(12n) ≥ 1.5 and n ≥ ln 1.5 / (12 ln 1.00325) = 10.41. So 11 complete years.",
+   "source": "Teacher worksheet: Sequences and series (Save My Exams), Medium Q15 style"
+  },
+  {
+   "id": "maths-fin-21",
+   "tile": "finance",
+   "type": "calc",
+   "prompt": "Laptop A costs $1200 and depreciates by 10% each year. Laptop B costs $2000 and depreciates by 16% each year. Find the time, in years, after which they have the same value. Give your answer correct to 3 s.f.",
+   "answer": "7.40",
+   "marks": 3,
+   "unit": "years",
+   "tolerance": 0.005,
+   "explain": "1200 × 0.9^t = 2000 × 0.84^t, so (0.9/0.84)^t = 2000/1200 and t = ln(5/3) / ln(0.9/0.84) = 7.404... ≈ 7.40 years. On the GDC: intersect y = 1200 × 0.9^x and y = 2000 × 0.84^x.",
+   "source": "Teacher worksheet: Sequences and series (Save My Exams), Hard Q11 style"
+  },
+  {
+   "id": "maths-fin-22",
+   "tile": "finance",
+   "type": "calc",
+   "prompt": "Laptop A ($1200, 10% depreciation per year) and laptop B ($2000, 16% per year) have the same value after about 7.40 years. Find this value, correct to the nearest dollar.",
+   "answer": "550",
+   "marks": 2,
+   "unit": "$",
+   "tolerance": 0.5,
+   "explain": "Use the unrounded t = 7.4040...: 1200 × 0.9^7.4040... = 550.04 ≈ $550 (the same from 2000 × 0.84^t).",
+   "source": "Teacher worksheet: Sequences and series (Save My Exams), Hard Q11 style"
+  },
+  {
+   "id": "maths-fin-23",
+   "tile": "finance",
+   "type": "flash",
+   "prompt": "Jeremy invests $8000 at 5.5% per year, compounded annually, for 5 years. What do you enter in the GDC finance solver (TVM)?",
+   "answer": "N = 5, I% = 5.5, PV = -8000, PMT = 0, P/Y = 1, C/Y = 1, then solve for FV = 10 455.68.",
+   "explain": "PV is negative because the money is paid in. When P/Y = C/Y = k, N is the total number of periods (e.g. N = 48 for 4 years monthly). Write the entries down as working.",
+   "source": "Teacher practice sheet 26.11.2026, Task 4"
+  },
+  {
+   "id": "maths-fin-24",
+   "tile": "finance",
+   "type": "flash",
+   "prompt": "Which finance formula is in the data booklet, and what is not?",
+   "answer": "In: FV = PV × (1 + r/(100k))^(kn) (section 1.4). Not in: depreciation, so use V = V_0(1 - r/100)^n (or the FV formula with a negative r).",
+   "explain": "k is the number of compounding periods per year: 1 annually, 2 half-yearly, 4 quarterly, 12 monthly. r is the nominal annual rate in %.",
+   "source": "IB data booklet (Topic 1)"
   }
  ]
 }

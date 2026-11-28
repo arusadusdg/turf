@@ -6,7 +6,7 @@
    "title": "Practice paper A (paper 2, calculator)",
    "minutes": 90,
    "total": 61,
-   "instructions": "Paper 2 style: a graphic display calculator (GDC) is allowed, and you are expected to use it. Answer all questions. Section A (questions 1 to 5, 30 marks) is short response. Section B (questions 6 and 7, 31 marks) is extended response. Suggested timing: about 40 minutes for Section A and 45 minutes for Section B, leaving 5 minutes to check. Unless otherwise stated, give answers exactly or correct to three significant figures. Do not write a final answer in calculator notation: write 2.5 × 10^6, not 2.5E6. Show your working. When you use your GDC, write down the equation you solved, the table values you compared or the finance solver entries you used. You may use the Maths AA SL formula booklet. Content: Topic 1 Number and algebra only (scientific notation, exponents and logarithms, sequences and series, financial applications).",
+   "instructions": "Paper 2 style: a graphic display calculator (GDC) is allowed, and you are expected to use it. Answer all questions. Section A (questions 1 to 5, 30 marks) is short response. Section B (questions 6 and 7, 31 marks) is extended response. Suggested timing: about 40 minutes for Section A and 45 minutes for Section B, leaving 5 minutes to check. Unless otherwise stated, give answers exactly or correct to three significant figures. Do not write a final answer in calculator notation: write 2.5 × 10^6, not 2.5E6. Show your working. When you use your GDC, write down the equation you solved, the table values you compared or the finance solver entries you used. You may use the Maths AA SL data booklet (formula booklet). Bring your GDC, a ruler, rubber, pen and pencil. Content: Topic 1 Number and algebra only (scientific notation, exponents and logarithms, sequences and series, financial applications).",
    "sections": [
     {
      "title": "Section A: short response (30 marks)",
@@ -393,10 +393,10 @@
          "prompt": "Find the long-term amount of medicine in the body just after a dose, as n becomes very large.",
          "marks": 2,
          "markscheme": [
-          "(M1): uses S_infinity = 200/(1 - 0.4), or states that 0.4^n → 0 because |r| < 1 [1]",
+          "(M1): uses S_∞ = 200/(1 - 0.4), or states that 0.4^n → 0 because |r| < 1 [1]",
           "A1: 333 mg (1000/3, 333.33...) [1]"
          ],
-         "model": "Because |0.4| < 1, 0.4^n → 0 as n increases, so D_n approaches S_infinity = 200/(1 - 0.4) = 1000/3 = 333.33... ≈ 333 mg.",
+         "model": "Because |0.4| < 1, 0.4^n → 0 as n increases, so D_n approaches S_∞ = 200/(1 - 0.4) = 1000/3 = 333.33... ≈ 333 mg.",
          "answer": "333",
          "unit": "mg"
         },
@@ -425,7 +425,7 @@
           "(M1): sets d/(1 - 0.4) = 250 [1]",
           "A1: d = 150 mg [1]"
          ],
-         "model": "With first term d and r = 0.4, the long-term amount is S_infinity = d/(1 - 0.4) = d/0.6. Setting d/0.6 = 250 gives d = 150 mg.",
+         "model": "With first term d and r = 0.4, the long-term amount is S_∞ = d/(1 - 0.4) = d/0.6. Setting d/0.6 = 250 gives d = 150 mg.",
          "answer": "150",
          "unit": "mg"
         }
@@ -440,7 +440,7 @@
    "title": "Practice paper B (paper 2, calculator)",
    "minutes": 90,
    "total": 61,
-   "instructions": "Paper 2 style: a graphic display calculator (GDC) is allowed, and you are expected to use it. Answer all questions. Section A (questions 1 to 5, 30 marks) is short response. Section B (questions 6 and 7, 31 marks) is extended response. Suggested timing: about 40 minutes for Section A and 45 minutes for Section B, leaving 5 minutes to check. Unless otherwise stated, give answers exactly or correct to three significant figures. Do not write a final answer in calculator notation: write 2.5 × 10^6, not 2.5E6. Show your working. When you use your GDC, write down the equation you solved, the table values you compared or the finance solver entries you used. You may use the Maths AA SL formula booklet. Content: Topic 1 Number and algebra only (scientific notation, exponents and logarithms, sequences and series, financial applications).",
+   "instructions": "Paper 2 style: a graphic display calculator (GDC) is allowed, and you are expected to use it. Answer all questions. Section A (questions 1 to 5, 30 marks) is short response. Section B (questions 6 and 7, 31 marks) is extended response. Suggested timing: about 40 minutes for Section A and 45 minutes for Section B, leaving 5 minutes to check. Unless otherwise stated, give answers exactly or correct to three significant figures. Do not write a final answer in calculator notation: write 2.5 × 10^6, not 2.5E6. Show your working. When you use your GDC, write down the equation you solved, the table values you compared or the finance solver entries you used. You may use the Maths AA SL data booklet (formula booklet). Bring your GDC, a ruler, rubber, pen and pencil. Content: Topic 1 Number and algebra only (scientific notation, exponents and logarithms, sequences and series, financial applications).",
    "sections": [
     {
      "title": "Section A: short response (30 marks)",
@@ -821,28 +821,28 @@
          "id": "7c",
          "tile": "arithmetic",
          "type": "calc",
-         "prompt": "The company spends €3000 on maintaining the machine in year 1, and the maintenance cost increases by €450 each year after that. Find the maintenance cost in year 12.",
+         "prompt": "The company spends €3000 on maintaining the machine in year 1, and the maintenance cost rises by the same amount each year after that. The total maintenance cost for the first n years is S_n = 225n^2 + 2775n euros. Find the total maintenance cost over the first 12 years.",
          "marks": 2,
          "markscheme": [
-          "(M1): 3000 + 11 × 450 [1]",
-          "A1: €7950 [1]"
+          "(M1): substitutes n = 12 into S_n: 225 × 12^2 + 2775 × 12 [1]",
+          "A1: €65 700 [1]"
          ],
-         "model": "The costs are arithmetic with u_1 = 3000 and d = 450. u_12 = 3000 + (12 - 1) × 450 = 3000 + 4950 = €7950.",
-         "answer": "7950",
+         "model": "S_12 = 225(12)^2 + 2775(12) = 32 400 + 33 300 = €65 700.",
+         "answer": "65700",
          "unit": "€"
         },
         {
          "id": "7d",
          "tile": "arithmetic",
          "type": "calc",
-         "prompt": "Find the total maintenance cost over the first 12 years.",
+         "prompt": "Find the maintenance cost in year 12.",
          "marks": 2,
          "markscheme": [
-          "(M1): S_12 = (12/2)(2 × 3000 + 11 × 450) or (12/2)(3000 + 7950) [1]",
-          "A1: €65 700 (FT from their (c)) [1]"
+          "(M1): uses u_12 = S_12 - S_11, with S_11 = 225 × 11^2 + 2775 × 11 = 57 750 [1]",
+          "A1: €7950 (FT from their (c)) [1]"
          ],
-         "model": "S_12 = (12/2)(3000 + 7950) = 6 × 10 950 = €65 700.",
-         "answer": "65700",
+         "model": "S_11 = 225(11)^2 + 2775(11) = 27 225 + 30 525 = 57 750, so u_12 = S_12 - S_11 = 65 700 - 57 750 = €7950. (The costs are arithmetic with u_1 = S_1 = 3000 and d = 450.)",
+         "answer": "7950",
          "unit": "€"
         },
         {
@@ -866,10 +866,10 @@
          "prompt": "Find the greatest total number of items the machine could ever make if it were never replaced. Give your answer in the form a × 10^k, where 1 ≤ a < 10 and k ∈ ℤ, with a correct to three significant figures.",
          "marks": 2,
          "markscheme": [
-          "(M1): uses S_infinity = 56 000/(1 - 0.94), valid because |r| = 0.94 < 1 [1]",
+          "(M1): uses S_∞ = 56 000/(1 - 0.94), valid because |r| = 0.94 < 1 [1]",
           "A1: 9.33 × 10^5 (933 333.3...) [1]"
          ],
-         "model": "Since |r| = 0.94 < 1 the series converges. S_infinity = 56 000/(1 - 0.94) = 56 000/0.06 = 933 333.3... = 9.33 × 10^5 items (3 s.f.). The total gets closer to this but never reaches it.",
+         "model": "Since |r| = 0.94 < 1 the series converges. S_∞ = 56 000/(1 - 0.94) = 56 000/0.06 = 933 333.3... = 9.33 × 10^5 items (3 s.f.). The total gets closer to this but never reaches it.",
          "answer": "9.33 × 10^5",
          "unit": "items"
         },
