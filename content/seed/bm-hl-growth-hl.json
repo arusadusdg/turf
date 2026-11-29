@@ -3264,6 +3264,124 @@
       "tolerance": 0.5,
       "explain": "Output needed = 18,000 + 5,000 = 23,000 tiles. 23,000 − 20,000 = 3,000 tiles a month above capacity.",
       "source": "Teacher model answers: ANSWERS November summative assessment"
+    },
+    {
+      "id": "bm-seg-12",
+      "tile": "segmentation",
+      "type": "flash",
+      "prompt": "Demographic segmentation: what is it, with examples?",
+      "answer": "Dividing a market by measurable population characteristics: age, gender, income, education, occupation, religion, ethnicity or family size. Example: a bank offers a student account for 18 to 25 year olds.",
+      "explain": "Demographic = facts about people that can be counted (census-style data).",
+      "source": "IB syllabus (teacher list: market segmentation types)"
+    },
+    {
+      "id": "bm-seg-13",
+      "tile": "segmentation",
+      "type": "flash",
+      "prompt": "Geographic segmentation: what is it, with examples?",
+      "answer": "Dividing a market by where customers live: country, region, city size, urban or rural area, or climate. Example: a clothing firm sells heavy winter coats in Norway and light jackets in Spain.",
+      "explain": "Location changes needs (climate, culture, language) and how products are distributed.",
+      "source": "IB syllabus (teacher list: market segmentation types)"
+    },
+    {
+      "id": "bm-seg-14",
+      "tile": "segmentation",
+      "type": "flash",
+      "prompt": "Psychographic segmentation: what is it, with examples?",
+      "answer": "Dividing a market by lifestyle, values, attitudes, interests or personality. Example: an outdoor brand targets eco-conscious adventurers who value sustainability.",
+      "explain": "Psychographic = how people think and live, not just who they are.",
+      "source": "IB syllabus (teacher list: market segmentation types)"
+    },
+    {
+      "id": "bm-seg-15",
+      "tile": "segmentation",
+      "type": "flash",
+      "prompt": "Behavioural segmentation: what is it, with examples?",
+      "answer": "Dividing a market by how customers behave towards the product: usage rate (heavy or light users), brand loyalty, benefits sought, or when they buy (occasion). Example: an airline's frequent-flyer programme rewards heavy users.",
+      "explain": "Behavioural = what customers do with the product.",
+      "source": "IB syllabus (teacher list: market segmentation types)"
+    },
+    {
+      "id": "bm-seg-16",
+      "tile": "segmentation",
+      "type": "mcq",
+      "prompt": "A supermarket uses its loyalty-card data to send coupons only to customers who buy baby products every week. Which type of segmentation is this?",
+      "answer": "Behavioural",
+      "options": [
+        "Behavioural",
+        "Demographic",
+        "Geographic",
+        "Psychographic"
+      ],
+      "explain": "It groups customers by their buying behaviour (usage rate and purchases), even though the products are for babies.",
+      "source": "IB syllabus (teacher list: market segmentation types)"
+    },
+    {
+      "id": "bm-seg-17",
+      "tile": "segmentation",
+      "type": "mcq",
+      "prompt": "A gym offers cheaper off-peak memberships to retired people over 65. Which type of segmentation is it mainly using?",
+      "answer": "Demographic",
+      "options": [
+        "Demographic",
+        "Psychographic",
+        "Geographic",
+        "Behavioural"
+      ],
+      "explain": "Age (over 65 / retired) is a demographic characteristic.",
+      "source": "IB syllabus (teacher list: market segmentation types)"
+    },
+    {
+      "id": "bm-seg-18",
+      "tile": "segmentation",
+      "type": "flash",
+      "prompt": "State two disadvantages of market segmentation for a business.",
+      "answer": "1) Higher costs: market research to identify segments, and a different marketing mix (products, promotion) for each segment. 2) Risk of missing or putting off customers outside the chosen segment, or picking a segment that is too small to be profitable.",
+      "explain": "Balance against the advantages: better meeting customer needs, less wasted promotion, spotting gaps in the market.",
+      "source": "IB syllabus (teacher list: market segmentation types)"
+    },
+    {
+      "id": "bm-seg-19",
+      "tile": "segmentation",
+      "type": "short",
+      "prompt": "Explain one advantage and one disadvantage of market segmentation for a business. [4]",
+      "answer": "Advantage: the business can design products and promotions for the specific needs of each segment, so customers are more satisfied and less money is wasted advertising to people who would never buy, which can raise sales and profit. Disadvantage: researching segments and running a separate marketing mix for each is expensive, so costs rise and profit may fall if the segments are small.",
+      "points": [
+        "Identifies an advantage, e.g. meets the needs of each group better / more focused promotion",
+        "Explains the effect, e.g. higher sales or less wasted marketing spending, so higher profit",
+        "Identifies a disadvantage, e.g. higher costs of research and different marketing mixes",
+        "Explains the effect, e.g. lower profit, or customers outside the segment are missed"
+      ],
+      "marks": 4,
+      "source": "IB syllabus (teacher list: market segmentation types)"
+    },
+    {
+      "id": "bm-seg-20",
+      "tile": "segmentation",
+      "type": "short",
+      "prompt": "Describe one type of market segmentation, using an example. [2]",
+      "answer": "Geographic segmentation divides customers by where they live, e.g. a soft-drinks company sells smaller cans in city kiosks and large multipacks in rural supermarkets.",
+      "points": [
+        "Describes a type of segmentation correctly (demographic, geographic, psychographic or behavioural)",
+        "Gives a relevant example of a business using it"
+      ],
+      "marks": 2,
+      "source": "IB syllabus (teacher list: market segmentation types)"
+    },
+    {
+      "id": "bm-seg-21",
+      "tile": "segmentation",
+      "type": "short",
+      "prompt": "A new vegan café is opening in a university city. Explain two types of market segmentation it could use. [4]",
+      "answer": "Psychographic: it could target people whose values and lifestyle include animal welfare or healthy eating, promoting the café through vegan and environmental social-media groups. Demographic: it could target students aged 18 to 25, using student discounts and opening hours that suit lectures, since the city has a large university.",
+      "points": [
+        "Identifies one type, e.g. psychographic (values, lifestyle)",
+        "Explains how the café would use it, applied to the case",
+        "Identifies a second type, e.g. demographic (age/students), geographic or behavioural",
+        "Explains how the café would use it, applied to the case"
+      ],
+      "marks": 4,
+      "source": "IB syllabus (teacher list: market segmentation types)"
     }
   ]
 }
