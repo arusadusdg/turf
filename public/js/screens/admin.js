@@ -25,6 +25,18 @@ export default async function adminScreen(main) {
       h('h1', { class: 'page-title' }, 'Admin'),
       h('p', { class: 'page-sub' }, `AI: ${d.ai.enabled ? `${d.ai.provider} · ${d.ai.model}` : 'off (run deploy/set-ai-key.sh on the server)'}`),
       h('p', { class: 'hint' }, `This month: ${Math.round(d.monthTokens / 1000).toLocaleString()}k of ${Number(d.settings.monthlyTokenCapK).toLocaleString()}k tokens used (monthlyTokenCapK; 0 = no cap). All AI stops at the cap until the 1st.`),
+      (() => {
+        const out = h('p', { class: 'hint' }, d.lastAiError ? `Last AI error (${ago(d.lastAiError.at)} ago, ${d.lastAiError.kind}): ${d.lastAiError.message}` : 'No AI errors since the server started.');
+        const btn = h('button', { class: 'btn small', onclick: async () => {
+          btn.disabled = true; out.textContent = 'Testing…';
+          try {
+            const r = await post('/api/admin/ai-test');
+            out.textContent = r.ok ? `AI works: ${r.model} answered in ${(r.ms / 1000).toFixed(1)} s (${JSON.stringify(r.reply)}).` : `AI failed (${r.model || 'no model'}): ${r.error}`;
+          } catch (e) { out.textContent = e.message; }
+          btn.disabled = false;
+        } }, 'Test AI');
+        return h('div', { style: { display: 'flex', gap: '12px', alignItems: 'center', flexWrap: 'wrap', margin: '8px 0' } }, btn, out);
+      })(),
 
       h('p', { class: 'section-title' }, 'Invite codes'),
       h('div', { style: { display: 'flex', gap: '8px', flexWrap: 'wrap', alignItems: 'center' } },

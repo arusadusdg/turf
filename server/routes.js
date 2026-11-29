@@ -257,7 +257,8 @@ export function registerRoutes(app) {
             outcome = { ratio: g.score / marks, correct: g.score / marks >= 0.5, score: g.score, marks, feedback: g.feedback, hit: g.hit, missed: g.missed };
           } catch (e) {
             if (!(e instanceof QuotaError || e instanceof AiUnavailable)) req.log.error(e, 'grading failed');
-            return { needsSelfMark: true, reason: e instanceof QuotaError ? e.message : 'AI marking is unavailable, so mark yourself against the points.', ...reveal };
+            const why = e instanceof QuotaError ? e.message : 'AI marking is unavailable right now, so mark yourself against the points.';
+            return { needsSelfMark: true, reason: req.user.is_admin && !(e instanceof QuotaError) ? `${why} (Admin detail: ${String(e.message || e).slice(0, 200)})` : why, ...reveal };
           }
         }
       }

@@ -9,9 +9,12 @@ const MODEL = process.env.AI_MODEL || (PROVIDER === 'gemini' ? 'gemini-2.5-flash
 let anthropic = null;
 if (PROVIDER === 'claude' && process.env.ANTHROPIC_API_KEY) anthropic = new Anthropic({ maxRetries: 2, timeout: 240000 });
 
+let lastError = null;
+export const aiLastError = () => lastError;
+
 export function aiInfo() {
   const enabled = (PROVIDER === 'claude' && !!anthropic) || (PROVIDER === 'gemini' && !!process.env.GEMINI_API_KEY);
-  return { enabled, provider: enabled ? PROVIDER : null, model: enabled ? MODEL : null };
+  return { enabled, provider: enabled ? PROVIDER : null, model: enabled ? (PROVIDER === 'gemini' ? geminiModel() : MODEL) : null };
 }
 
 export class QuotaError extends Error {}
@@ -78,6 +81,8 @@ export async function aiJson({ system, prompt, schema, effort = 'medium', maxTok
     return json;
   } catch (e) {
     logUsage(userId, kind, 0, 0, false);
+    lastError = { at: now(), kind, message: String(e.message || e).slice(0, 500) };
+    console.error(`[ai] ${kind} failed: ${lastError.message}`);
     throw e;
   }
 }
@@ -108,47 +113,104 @@ async function claudeJson({ system, prompt, schema, effort, maxTokens, files }) 
   return { json: JSON.parse(text), inTok: msg.usage?.input_tokens, outTok: msg.usage?.output_tokens };
 }
 
-async function geminiJson({ system, prompt, schema, maxTokens, files }) {
+// Gemini: the configured model, or the one we discovered when the default was retired.
+function geminiModel() {
+  if (process.env.AI_MODEL) return process.env.AI_MODEL;
+  return db.prepare('SELECT v FROM kv WHERE k = ?').get('geminiModel')?.v || 'gemini-2.5-flash';
+}
+
+/** Ask Google which models this key can use and pick the newest stable Flash model. */
+async function discoverGeminiModel() {
+  const r = await fetch('https://generativelanguage.googleapis.com/v1beta/models?pageSize=200', {
+    headers: { 'x-goog-api-key': process.env.GEMINI_API_KEY }, signal: AbortSignal.timeout(30000),
+  });
+  if (!r.ok) return null;
+  const names = ((await r.json()).models || [])
+    .filter((m) => (m.supportedGenerationMethods || []).includes('generateContent'))
+    .map((m) => m.name.replace(/^models\//, ''))
+    .filter((n) => /flash/.test(n) && !/(image|tts|audio|live|embedding|vision|8b|lite|thinking)/.test(n));
+  const ver = (n) => parseFloat((n.match(/gemini-(\d+(?:\.\d+)?)/) || [])[1] || 0);
+  const unstable = (n) => (/(preview|exp)/.test(n) ? 1 : 0);
+  names.sort((a, b) => unstable(a) - unstable(b) || ver(b) - ver(a) || a.length - b.length);
+  const pick = names[0] || null;
+  if (pick) db.prepare('INSERT INTO kv(k, v) VALUES(?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v').run('geminiModel', pick);
+  return pick;
+}
+
+function parseJsonText(text) {
+  const t = text.replace(/^\s*```(?:json)?\s*|\s*```\s*$/g, '').trim();
+  try { return JSON.parse(t); } catch { /* fall through */ }
+  const a = t.indexOf('{'), b = t.lastIndexOf('}');
+  if (a >= 0 && b > a) return JSON.parse(t.slice(a, b + 1));
+  throw new Error('The AI reply was not valid JSON.');
+}
+
+async function geminiJson({ system, prompt, schema, effort, maxTokens, files }) {
   const parts = [];
   for (const f of files) parts.push({ inline_data: { mime_type: f.mime, data: f.base64 } });
-  parts.push({ text: prompt });
-  const body = (withSchema) => ({
+  parts.push({ text: prompt + '\n\nReply with JSON only, matching this schema:\n' + JSON.stringify(schema) });
+  // Thinking tokens count against maxOutputTokens, so leave plenty of room and cap thinking on 2.5 models.
+  const outTokens = Math.min(65536, Math.max(maxTokens, 16384));
+  const body = (model, { withSchema, withThinking }) => ({
     systemInstruction: { parts: [{ text: system }] },
     contents: [{ role: 'user', parts }],
     generationConfig: {
       responseMimeType: 'application/json',
-      maxOutputTokens: Math.min(maxTokens, 65000),
+      maxOutputTokens: outTokens,
       ...(withSchema ? { responseJsonSchema: schema } : {}),
+      ...(withThinking && /2\.5/.test(model) ? { thinkingConfig: { thinkingBudget: effort === 'low' ? 512 : 2048 } } : {}),
     },
   });
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(MODEL)}:generateContent`;
-  const call = async (withSchema) => fetch(url, {
+  const call = (model, opts) => fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
     method: 'POST',
     headers: { 'content-type': 'application/json', 'x-goog-api-key': process.env.GEMINI_API_KEY },
-    body: JSON.stringify(body(withSchema)),
+    body: JSON.stringify(body(model, opts)),
     signal: AbortSignal.timeout(240000),
   });
   // Free tier: back off and retry when Google says "too many requests" or is briefly overloaded.
-  const withRetry = async (withSchema) => {
+  const withRetry = async (model, opts) => {
     for (let attempt = 0; ; attempt++) {
-      const r = await call(withSchema);
+      const r = await call(model, opts);
       if ((r.status !== 429 && r.status !== 503) || attempt >= 2) return r;
       const wait = Math.min(30, Number(r.headers.get('retry-after')) || 8 * (attempt + 1));
       await new Promise((ok) => setTimeout(ok, wait * 1000));
     }
   };
-  let res = await withRetry(true);
-  if (res.status === 400) res = await withRetry(false); // older models: schema only in the prompt
+  // Try the full request, then simpler variants if this model rejects a field.
+  const variants = [{ withSchema: true, withThinking: true }, { withSchema: false, withThinking: true }, { withSchema: false, withThinking: false }];
+  let model = geminiModel();
+  let res, errText = '';
+  for (let round = 0; round < 2; round++) {
+    for (const v of variants) {
+      res = await withRetry(model, v);
+      if (res.status !== 400) break;
+      errText = await res.text();
+    }
+    // Model retired or unknown: discover a current one and try again once.
+    if ((res.status === 404 || (res.status === 400 && /not (found|supported)/i.test(errText))) && round === 0 && !process.env.AI_MODEL) {
+      const found = await discoverGeminiModel();
+      if (found && found !== model) { model = found; continue; }
+    }
+    break;
+  }
   if (res.status === 429) throw new Error('The free Gemini allowance is used up for now. Try again later.');
-  if (!res.ok) throw new Error(`Gemini error ${res.status}: ${(await res.text()).slice(0, 300)}`);
+  if (!res.ok) {
+    const raw = errText || await res.text();
+    let msg = raw;
+    try { msg = JSON.parse(raw).error?.message || raw; } catch { /* not JSON */ }
+    throw new Error(`Gemini error ${res.status} (model ${model}): ${String(msg).slice(0, 300)}`);
+  }
   const data = await res.json();
   const cand = data.candidates?.[0];
-  if (!cand || cand.finishReason === 'SAFETY') throw new Error('The AI declined this request.');
-  const text = (cand.content?.parts || []).map((p) => p.text || '').join('');
-  return {
-    json: JSON.parse(text.replace(/^```json\s*|\s*```$/g, '')),
-    inTok: data.usageMetadata?.promptTokenCount, outTok: data.usageMetadata?.candidatesTokenCount,
-  };
+  if (!cand) throw new Error(`Gemini returned no answer (${data.promptFeedback?.blockReason || 'no candidates'}).`);
+  if (cand.finishReason === 'SAFETY' || cand.finishReason === 'PROHIBITED_CONTENT') throw new Error('The AI declined this request.');
+  const text = (cand.content?.parts || []).filter((p) => !p.thought).map((p) => p.text || '').join('');
+  if (!text.trim()) throw new Error(`Gemini returned an empty answer (finish reason ${cand.finishReason}).`);
+  let json;
+  try { json = parseJsonText(text); } catch (e) {
+    throw new Error(cand.finishReason === 'MAX_TOKENS' ? 'The AI ran out of room before finishing.' : e.message);
+  }
+  return { json, inTok: data.usageMetadata?.promptTokenCount, outTok: (data.usageMetadata?.candidatesTokenCount || 0) + (data.usageMetadata?.thoughtsTokenCount || 0) };
 }
 
 // ---------- schemas ----------

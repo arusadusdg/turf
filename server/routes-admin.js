@@ -1,6 +1,6 @@
 import { db, settings, saveSettings, now } from './db.js';
 import { inviteCode, hashPassword, token } from './auth.js';
-import { aiInfo, monthTokens } from './ai.js';
+import { aiInfo, monthTokens, aiJson, aiLastError } from './ai.js';
 import { emit } from './game.js';
 
 export function registerAdmin(app) {
@@ -25,7 +25,7 @@ export function registerAdmin(app) {
         WHERE x.at > ? GROUP BY x.user_id, x.kind ORDER BY calls DESC`).all(since);
     const counts = db.prepare(`SELECT s.id, s.short, (SELECT COUNT(*) FROM cards c WHERE c.subject_id = s.id AND c.status = 'active') AS cards,
         (SELECT COUNT(*) FROM tiles t WHERE t.subject_id = s.id AND t.retired = 0) AS tiles FROM subjects s ORDER BY s.exam_at`).all();
-    return { users, invites, reports, usage, settings: settings(), ai: aiInfo(), counts, monthTokens: monthTokens() };
+    return { users, invites, reports, usage, settings: settings(), ai: aiInfo(), counts, monthTokens: monthTokens(), lastAiError: aiLastError() };
   });
 
   app.post('/api/admin/invites', { preHandler: admin }, async (req) => {
@@ -72,6 +72,23 @@ export function registerAdmin(app) {
       if (req.body?.restore) db.prepare("UPDATE cards SET status = 'active' WHERE id = ? AND status = 'hidden'").run(r.card_id);
     }
     return { ok: true };
+  });
+
+  // One tiny AI call so problems show up here instead of in the server logs.
+  app.post('/api/admin/ai-test', { preHandler: admin }, async (req) => {
+    if (!aiInfo().enabled) return { ok: false, error: 'No AI key on the server. Run deploy/set-ai-key.sh gemini.' };
+    const t = Date.now();
+    try {
+      const out = await aiJson({
+        system: 'You are a test endpoint. Output JSON only.',
+        prompt: 'Return {"ok": "yes", "answer": <the sum of 17 and 25 as a number>}.',
+        schema: { type: 'object', properties: { ok: { type: 'string' }, answer: { type: 'number' } }, required: ['ok', 'answer'] },
+        effort: 'low', maxTokens: 2000, userId: req.user.id, kind: 'test',
+      });
+      return { ok: true, model: aiInfo().model, ms: Date.now() - t, reply: out };
+    } catch (e) {
+      return { ok: false, model: aiInfo().model, ms: Date.now() - t, error: String(e.message || e).slice(0, 500) };
+    }
   });
 
   app.put('/api/admin/settings', { preHandler: admin }, async (req) => saveSettings(req.body || {}));
